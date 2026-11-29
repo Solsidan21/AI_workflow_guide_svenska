@@ -4,18 +4,18 @@
 
 !!! abstract "Kort version"
     - Svarets kvalitet avgörs mest av vad modellen har framför sig, inte av hur lång eller välformulerad frågan är.
-    - Med instruktioner, kunskap och regler i ett projekt räcker en kort fråga som "uppgift 11 i 13.5".
+    - När instruktioner, material och regler redan finns i ett projekt eller en mapp räcker det för mig med en kort fråga som "uppgift 11 i 13.5".
     - Kontextfönstret är ett begränsat skrivbord, så det lönar sig att lägga dit rätt material och inte allt.
-    - När jag korrigerar Claude ändras svaret direkt, och återkommande korrigeringar kan bli en regel i projektet.
-    - Filer och minne har fällor som går att undvika med några enkla vanor.
+    - När jag korrigerar Claude ändras svaret direkt, och korrigeringar som återkommer kan bli en regel i projektet.
+    - Filer och minne har fällor som jag undviker med några enkla vanor.
 
 ---
 
-Det här kapitlet handlar om vad kontext är, varför den väger tyngre än prompten, hur en kort fråga kan ge rätt svar och hur systemet lär sig av det jag rättar. Där finns också de vanligaste fällorna med filer och minne.
+Det här kapitlet handlar om vad kontext är, varför den väger tyngre än prompten, hur en kort fråga kan ge rätt svar och hur upplägget lär sig av det jag rättar. Där finns också de vanligaste fällorna med filer och minne.
 
 ## Vad kontext är
 
-När Claude svarar bygger svaret på all information som finns tillgänglig i det ögonblicket: min fråga, konversationen hittills, uppladdade filer, projektets instruktioner och kunskap, och i Claude Code även regelfilerna i mappen. Allt det tillsammans är kontexten.
+När Claude svarar bygger svaret på all information som finns tillgänglig i det ögonblicket: min fråga, konversationen hittills, uppladdade filer, projektinstruktionerna och projektets kontext, minnet, och när Claude arbetar i en lokal mapp även regelfilerna där, som CLAUDE.md. Det gäller både Claude-appen på datorn med en lokal mapp och Claude Code. Allt det tillsammans är kontexten.
 
 ??? begrepp "Begrepp: Kontext"
     --8<-- "kontext.md"
@@ -79,9 +79,9 @@ eller:
 förklara gradienten igen
 ```
 
-Det räcker, eftersom projektets instruktioner redan säger vilken kurs det är, vilken nivå jag ligger på, vilken notation som gäller och att varje steg ska motiveras. Kunskapsfilerna innehåller kursboken, så Claude vet vad uppgift 11 i 13.5 är utan att jag klistrar in den. Uppsättningen av ett sådant projekt visar jag i kapitel 05.
+Det räcker, eftersom projektinstruktionerna redan säger vilken kurs det är, vilken nivå jag ligger på, vilken notation som gäller och att varje steg ska motiveras. Kursboken ligger i projektets kontext, så Claude vet vad uppgift 11 i 13.5 är utan att jag klistrar in den. Uppsättningen av ett sådant projekt visar jag i kapitel 05.
 
-Det här är hela poängen med upplägget. Jag lägger arbetet en gång, i instruktioner, filer och regler, och sedan kostar varje fråga nästan ingenting att ställa.
+Det är därför jag har byggt mitt upplägg som jag har gjort. Jag lägger arbetet en gång, i instruktioner, filer och regler, och sedan kostar varje fråga nästan ingenting att ställa.
 
 ## Systemet lär sig av dina korrigeringar
 
@@ -100,7 +100,7 @@ När jag korrigerar hur du svarar och det verkar gälla framöver: föreslå en
 formulering jag kan lägga in i projektinstruktionerna.
 ```
 
-Kommer jag med samma korrigering för tredje gången svarar Claude med ett förslag på en rad att lägga in. Jag bestämmer själv om den läggs in. Claude ändrar aldrig mina instruktioner på egen hand, och det är en fördel: instruktionerna är den del av systemet där jag ser exakt vad som gäller. Över tid blir de kortare frågorna möjliga just för att korrigeringarna samlas där.
+Kommer jag med samma korrigering för tredje gången svarar Claude med ett förslag på en rad att lägga in. Jag bestämmer själv om den läggs in. Claude ändrar aldrig mina instruktioner på egen hand, och det är en fördel: instruktionerna är den del av upplägget där jag ser exakt vad som gäller. Över tid blir de kortare frågorna möjliga just för att korrigeringarna samlas där.
 
 ## När en längre instruktion ändå är rätt
 
@@ -117,19 +117,26 @@ Instruktioner och filer i ett projekt är något jag skriver och styr. Minnet ä
 
     [Se alla begrepp i ordlistan](ordlista.md#minne)
 
-Så här fungerar det i Claude. Minnet är påslaget som standard på Free, Pro och Max, och sparas som enskilda ämnen medan du chattar. Känsliga ämnen som hälsa, politik och religion sparas inte som standard, och uppgifter som id-nummer och kontonummer sparas aldrig. På betalplaner kan Claude dessutom söka i tidigare samtal. Chattar utanför projekt kan sökas överallt, medan projektchattar bara kan sökas inom sitt eget projekt.
+Så här fungerar det i Claude. På de privata planerna är minnet påslaget som standard. Supportsidorna nämner Free, Pro och Max, och jag utgår från att Ultra fungerar likadant. På Team och Enterprise bestämmer organisationens ägare om minnet finns, och varje medlem slår på det själv. Enligt Anthropics supportsidor sparas personliga och känsliga ämnen, som hälsa, politik och religion, inte som standard, och id-nummer och kontonummer sparas aldrig. På betalplanerna kan Claude dessutom söka i tidigare samtal. Chattar utanför projekt kan sökas överallt, medan projektchattar bara kan sökas inom sitt eget projekt.
 
-Varje projekt har sitt eget minne som inte blandas med andra projekts. Vill du ha full isolering kan du stänga av kontominnet för projektet. Du kan också slå av minnet för ett enskilt samtal, och inkognitochattar sparas varken i historiken eller i minnet. Ta för vana att då och då titta på vad som sparats och rensa det som är fel eller inaktuellt. ChatGPT har också ett minne, med begränsat utrymme i gratisnivån och mer i de dyrare planerna.
+Varje projekt har sitt eget minne som inte blandas med andra projekts. Vill man ha full isolering går det att stänga av kontominnet för ett projekt. Inkognitochattar sparas varken i historiken eller i minnet. Själv tittar jag då och då på vad som sparats och rensar det som är fel eller inaktuellt. ChatGPT har också ett minne, med begränsat utrymme i gratisnivån och mer i de dyrare planerna.
 
-Minnet är ett komplement, aldrig grunden. Det är en sammanfattning som modellen själv väljer. Det som måste gälla varje gång hör hemma i projektinstruktioner eller en regelfil, där jag ser exakt vad som står.
+För mig är minnet ett komplement, inte grunden. Det är en sammanfattning som modellen själv väljer. Det som måste gälla varje gång lägger jag i projektinstruktioner eller en regelfil, där jag ser exakt vad som står.
+
+En fråga jag ställer mig när något ska bli en regel är var den hör hemma. Gäller den allt jag gör passar den i kontominnet eller kontots inställningar. Gäller den ett område hör den hemma i projektinstruktionerna eller i CLAUDE.md för den mappen, och gäller den bara en del av området i en undermapp. Reglerna ligger alltså i lager, och hur lagren hänger ihop beskriver jag i [kapitel 04](04-arkitekturen.md#lager-av-regler).
 
 ## Artifacts
 
 När Claude gör något fristående, som ett dokument, en tabell eller en liten sida, kan det visas som en artifact i ett eget fönster bredvid samtalet. Då kan jag be om ändringar i just det objektet i stället för att leta i ett långt samtal.
 
+??? begrepp "Begrepp: Artifact"
+    --8<-- "artifact.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#artifact)
+
 ## Sammanfattning
 
-Det viktigaste att ta med sig är att kontext slår promptkvalitet. En kort fråga med rätt filer, tydliga regler och bra struktur ger nästan alltid bättre resultat än en perfekt prompt utan något av det.
+Det viktigaste jag har lärt mig är att kontext slår promptkvalitet. En kort fråga med rätt filer, tydliga regler och bra struktur ger för mig nästan alltid bättre resultat än en perfekt prompt utan något av det.
 
 ---
 

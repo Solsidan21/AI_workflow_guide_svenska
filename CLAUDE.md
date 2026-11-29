@@ -12,9 +12,16 @@
 - Repot är för läsarens egen AI. Prompterna i rutorna "Gör det med din Claude" pekar därför på råfilerna på raw.githubusercontent.com, inte på sajten.
 - Efter varje ändring i docs/ eller begrepp/: kör `python3 scripts/build_llms.py` och commita llms.txt och llms-full.txt.
 
+## Begrepp
+
+- "Lager" betyder lager av regler (konto, projekt eller överordnad mapp, undermapp). Ett områdes delade resultat heter lägesrapport: området man arbetar på skriver den, områden som arbetar utifrån den läser. Principen heter en skrivare per dokument.
+- Claude-appen (webb, dator, mobil), Claude-appen på datorn när det lokala spelar roll. Cowork nämns bara historiskt.
+- Priser, gränser och modellnamn ligger i en daterad ruta "Läget <månad år>" med källa.
+
 ## Setup-sessionen
 
 - Läsarens första steg är prompten på startsidan och sidan Kom igång. Den pekar på `setup/setup-session.md`, som är instruktionen läsarens AI följer. Filerna i `setup/` är skrivna till AI:n, inte till läsaren.
+- Lokala mappar med CLAUDE.md eller AGENTS.md räknas som samma byggsten som projekt. En läsare som arbetar så har inte gjort fel.
 - Setup-sessionen sätter bara upp läsarens upplägg och arbetar aldrig med läsarens egna uppgifter. Grunden är projekt, inte Hjärnan. Sessionen frågar tidigt vilka projekt läsaren har. Har läsaren inga skapas ett projekt för det hen främst vill göra. Har läsaren projekt väljs det viktigaste, och sessionen ger snabbt en prompt dit så att utvärderingen görs inne i projektet. Guiden och min setup är en mall, inget facit, och sessionen ska inte försöka ge läsaren ett lika utbyggt upplägg som guiden beskriver.
 - Hjärnan, listor och morgonbrev skapas inte av setup-sessionen om inte läsaren själv vill. Vill hen det tar sessionen först reda på vad hen vill åstadkomma, vad det ska innehålla och vad som behövs, och föreslår det minsta som löser problemet.
 - Setup-sessionen förklarar vad läsaren lägger grunden till när den vet hur läsaren arbetar, med längd och djup efter det, och utgår från att läsaren inte har läst något annat. Grundprincipen ska alltid fram: strukturerat material är ingenting utan tydliga regler, och reglerna blir bra först när de justeras med användning.
@@ -26,7 +33,7 @@
 - Projektets setup (`setup/fokusprojekt.md`) har två lägen: nytt projekt och projekt som redan används. Ett projekt som används analyseras först (instruktioner, material, minne, chattar), läsaren intervjuas om det som skaver och sessionen frågar innan den ändrar något.
 - Sedan materialet: analysera, strukturera och skriv om till Markdown i en egen mapp innan instruktionerna skrivs och innan något arbete görs, gärna med subagenter. Originalfilerna ändras aldrig. Filer som är uppladdade i projektets kontext tas via en kopplad mapp på datorn. Markdown-filerna ligger lokalt, med en kopia i molnet om läsaren vill nå dem från mobilen.
 - Projektinstruktionerna som setupen skriver har med hur Claude hanterar det den producerar (vem läser, behövs ett dokument alls, var ska det ligga) och att instruktionerna är levande.
-- Appen ser olika ut i webbläsaren, i appen för datorn och mellan versioner (klassisk och ny projektvy). Setup-sessionen tar därför först reda på app, versionsnummer och vy, och har instruktioner för båda vyerna.
+- Appen ser olika ut i webbläsaren, i Claude-appen på datorn och mellan versioner (klassisk och ny projektvy). Setup-sessionen börjar med samtalet om hur läsaren arbetar och tar reda på app, versionsnummer och vy innan den första klickinstruktionen. Fliknamn i den nya vyn hårdkodas inte, läsaren får beskriva vad hen ser.
 - Projektet sätts upp i en egen chatt som startas med en prompt från setup-sessionen och följer `setup/fokusprojekt.md`. Prompten innehåller länken till llms-full.txt, säger om projektet är nytt eller redan används och har en bakgrund från setup-sessionen. Chatten slutar med en prompt för nästa arbetschatt.
 - Båda filerna innehåller en karta med länkar till kapitel och avsnitt på sajten. När en rubrik i docs/ byts eller ett kapitel flyttas: uppdatera kartan och kontrollera att ankarlänkarna fortfarande fungerar.
 - Prompterna i rutorna "Gör det med din Claude" klistras in i det projekt kapitlet gäller, inte i en lös chatt.

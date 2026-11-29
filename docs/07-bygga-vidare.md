@@ -1,21 +1,21 @@
 # Kapitel 07 — Att bygga vidare på
 
-*Ett system som fungerar är sällan färdigt. Här går jag igenom var mitt eget system har glapp och vilka sätt det finns att utveckla det, plus några idéer som inte alls handlar om plugg.*
+*Ett upplägg som fungerar är sällan färdigt. Här går jag igenom var mitt eget har glapp och vilka sätt det finns att utveckla det, plus några idéer som inte alls handlar om plugg.*
 
 !!! abstract "Kort version"
-    - Kapitlet är en idébank över var systemet har glapp och hur det kan utvecklas.
+    - Kapitlet är en idébank över var mitt upplägg har glapp och hur det kan utvecklas.
     - Begrepp, misstag och repetition är de delar som oftast är minst strukturerade.
-    - Lärdomar kan föras tillbaka till gemensamma mallar och mappar, så att nästa kurs eller projekt börjar starkare.
-    - Det behöver finnas en tydlig gräns för vad som är offentligt och vad som är privat.
-    - Du väljer det som passar dig och låter resten ligga.
+    - Lärdomar kan föras tillbaka till gemensamma mallar och mappar, så att nästa kurs eller projekt börjar starkare. Det är också ett sätt att ge information en väg tillbaka mellan områden.
+    - Jag håller en tydlig gräns för vad som är offentligt och vad som är privat, skriven i regelfilerna.
+    - Ta det som passar och låt resten ligga.
 
 Det som följer är inga löften om vad jag kommer att bygga. Det är en lista över möjligheter, hämtade från de ställen där jag själv märker friktion. Läs den som en idébank: välj det som passar ditt eget upplägg och låt resten ligga. Plugget är fortfarande exemplet. Varje punkt har en motsvarighet i ett jobb, en hobby eller en vardag med många bollar i luften, och jag pekar ut den där det är tydligt.
 
 ## Var friktionen sitter
 
-I kapitel 05 beskrev jag hur jag läser en kurs nerifrån och upp, med förklaringar som utgår från varför. Det fungerar, men när jag letar efter svaga punkter i systemet hamnar jag nästan alltid hos begreppen. Kursmaterialet är stabilt och delat, och statusen är föränderlig och privat. Begreppen är det som binder ihop dem, och just de är den minst strukturerade delen.
+I kapitel 05 beskrev jag hur jag läser en kurs nerifrån och upp, med förklaringar som utgår från varför. Det fungerar, men när jag letar efter svaga punkter i upplägget hamnar jag nästan alltid hos begreppen. Kursmaterialet är stabilt och delat, och statusen är föränderlig och privat. Begreppen är det som binder ihop dem, och just de är den minst strukturerade delen.
 
-Begrepp finns idag på tre ställen. Definitioner och satser ligger i kursens fulltext, med rubriker som går att länka till. Begrepp jag har haft svårt för dyker upp i loggen och under en rubrik för sådant som är osäkert. Och för en av mina andra kurser finns en separat begreppsöversikt med modeller, distinktioner och fällor från gamla duggor, men den är byggd för just den kursen. Fyra saker skaver:
+Begrepp finns idag på tre ställen. Definitioner och satser ligger i kursens fulltext, med rubriker som går att länka till. Begrepp jag har haft svårt för dyker upp i loggen, ibland markerade som osäkra. Och för en av mina andra kurser finns en separat begreppsöversikt med modeller, distinktioner och fällor från gamla duggor, men den är byggd för just den kursen. Fyra saker skaver:
 
 - En förklaring som fungerade, som bilden av gradienten som berg och karta, står som en loggrad med datum. Loggen är kronologisk, så förklaringen hittas inte nästa gång begreppet dyker upp.
 - Beroendena mellan begrepp är underförstådda. Att Hessianen bygger på Taylor framgår bara av studieplanens ordning och av löptexten i sammanfattningarna.
@@ -67,13 +67,15 @@ Mina schemalagda uppgifter styr redan efter närhet till tentan och antal timmar
 
 Det som skulle behövas är en datumkolumn per begrepp som uppdateras när jag svarar rätt eller fel, och en regel om att morgonbrevet bara föreslår det som är dags. Det är inte komplicerat, men det kräver att någon, antingen jag eller en uppgift med strikta regler, är ansvarig för att skriva till den kolumnen. Principen om en skrivare per dokument gäller även här.
 
-Specialtjänster för flashcards gör just det här färdigt och snyggt, och jag återkommer till dem i nästa kapitel. Skälet att ändå bygga själv är att repetitionen då styrs av mina egna taggade misstag och av kursens begrepp, inte av ett generiskt kortset.
+Specialtjänster för flashcards gör just det här färdigt och snyggt, och jag återkommer till dem i [kapitel 11](11-vad-en-prenumeration-racker-till.md). Skälet att ändå bygga själv är att repetitionen då styrs av mina egna taggade misstag och av kursens begrepp, inte av ett generiskt kortset.
 
 ## Föra upp lärdomar till repot
 
 Det som jag lär mig i ett kursprojekt hamnar i loggraderna i arket på Drive, medan det varaktiga materialet bor i repot. Ett avslutande steg efter varje pass kunde knyta ihop dem: de begrepp som loggats som osäkra sammanställs och föreslås som ändringar i `begrepp/`. Kursprojektet föreslår, jag läser igenom och pushar med det skript jag redan använder. Då har ingen automatisk process rätt att skriva i det som är offentligt, och en människa har sista ordet.
 
-Samma mönster är användbart i vilket system som helst med två lager. Det föränderliga får hållas lösligt, men det som ska bli bestående passerar en granskning på vägen.
+Det här är också ett exempel på en fråga jag inte har löst i stort: hur information hittar tillbaka. När ett område bara läser ett annat områdes lägesrapport behövs ett sätt att säga till när något inte stämmer, utan att ändra i det andra områdets material. Här är vägen tillbaka ett förslag som jag godkänner. Fler sådana öppna frågor tar jag upp i [kapitel 04](04-arkitekturen.md#oppna-fragor).
+
+Mönstret går att använda överallt där något föränderligt och något bestående finns sida vid sida. Det föränderliga får hållas lösligt, men det som ska bli bestående passerar en granskning på vägen.
 
 ## En gemensam mall för nya kursrepon
 
@@ -106,7 +108,7 @@ Kontrollerna behöver inte vara avancerade. Ett skript som skriver ut en lista �
 
 ## Tydlig gräns för vad som är offentligt
 
-Mina kursrepon är offentliga, medan Drive och minnet är privata. Den gränsen skyddas bäst av att den står skriven där arbetet sker. En kort regel i varje `CLAUDE.md` om vad som får skrivas i repot och vad som ska stanna på Drive är ett billigt skydd mot misstag. I praktiken kan regeln lyda ungefär så här:
+Varför jag skiljer offentligt från privat beskriver jag i [kapitel 04](04-arkitekturen.md). Här vill jag bara visa hur regeln kan se ut. Jag tycker att gränsen skyddas bäst av att den står skriven där arbetet sker, så en kort regel i varje `CLAUDE.md` om vad som får skrivas i repot och vad som ska stanna på Drive är ett billigt skydd mot misstag. Ungefär så här:
 
 ```markdown
 ## Vad som får skrivas i repot
@@ -116,7 +118,17 @@ Mina kursrepon är offentliga, medan Drive och minnet är privata. Den gränsen 
 - Osäker? Skriv det i Drive-dokumentet i stället och fråga mig.
 ```
 
-Samma sorts regel behövs på varje ställe där ett privat och ett offentligt lager möts, som i ett jobb där en del av materialet är kundens och en del är ditt eget.
+Samma sorts regel passar där privat och offentligt material möts, som i ett jobb där en del av materialet är kundens och en del är ens eget.
+
+## Bättre lägesrapporter mellan områdena
+
+Mina områden delar sitt resultat i stället för sitt innehåll. Kursprojekten skriver en kort rad var i arket, och Hjärnan läser raderna utan att se resten. Det fungerar, men lägesrapporterna i sig går att utveckla:
+
+- Datum på varje rad, och en regel om att den som läser säger till när en rad är för gammal för att lita på, i stället för att använda den ändå.
+- Olika rapporter för olika mottagare. Morgonbrevet behöver veta hur mycket plugg dagen kräver, men ett framtida jobbprojekt skulle kanske bara behöva veta vilka veckor som är tentaveckor. Frågan är om ett område ska ha en rapport för alla eller en per mottagare, och jag vet inte svaret än.
+- En tydligare väg tillbaka, så att ett läsande område kan flagga något utan att röra det andra områdets material.
+
+Det här hänger ihop med de öppna frågorna i [kapitel 04](04-arkitekturen.md#oppna-fragor). Jag har inte löst dem, men det är här jag tror att mitt upplägg har mest kvar att vinna.
 
 ## Idéer utanför plugget
 
@@ -127,7 +139,9 @@ Det här är samma byggstenar i andra miljöer, utan att något av det är beslu
 - Ett arbetsprojekt för det du lär dig på ett nytt jobb: begrepp, förkortningar, interna processer. Begreppsmappen blir då en personlig introduktionsbok som växer av sig själv.
 - En enkel loggrutin för ett eget byggprojekt, där Claude ställer samma tre frågor efter varje arbetspass och föreslår vad som ska föras in i regelfilen.
 
-Gemensamt för alla fyra är att ingen av dem kräver mer än en vanlig prenumeration och en mapp. Börja med det som skaver mest i just din vardag, bygg det minsta som hjälper, och låt nästa steg komma ur det du märker.
+Gemensamt för alla fyra är att ingen av dem kräver mer än en vanlig prenumeration och ett projekt eller en mapp. Själv börjar jag med det som skaver mest, bygger det minsta som hjälper och låter nästa steg komma ur det jag märker.
+
+---
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).

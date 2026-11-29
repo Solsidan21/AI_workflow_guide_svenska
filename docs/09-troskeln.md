@@ -11,7 +11,7 @@
 
     **Min tes (min egen bedömning):**
 
-    - Förutsättningarna för de nya produkterna fanns redan i en vanlig prenumeration. Produkterna sänker den tekniska tröskeln, så att fler kommer åt det som redan gick att göra. Cowork är det tydligaste exemplet.
+    - Förutsättningarna för de nya produkterna fanns redan i en vanlig prenumeration. Produkterna sänker den tekniska tröskeln, så att fler kommer åt det som redan gick att göra. Det tydligaste exemplet är det som först hette Cowork och som sedan blev en del av Claude-appen.
     - Anthropic skriver inte själva att syftet är att sänka en tröskel. Tesen är en medveten förenkling.
 
 ---
@@ -29,7 +29,7 @@ Claude började som en chattbot, och chatten är kvar. Listan handlar om det som
 - 12 januari 2026: Cowork släpps som förhandsversion i Claude-appen på datorn, först för Max på Mac och några dagar senare för Pro. Källa: [Anthropics versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes).
 - 25 februari 2026: Schemalagda uppgifter kommer till Cowork, enligt samma [versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes), och [hjälpsidan](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) beskriver hur de fungerar.
 - 9 april 2026: Cowork blir allmänt tillgängligt på Mac och Windows, enligt versionsanteckningarna.
-- 16 september 2026: Cowork och chatten slås ihop till en och samma Claude. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
+- 16 september 2026: Cowork och chatten slås ihop till en och samma Claude-app, och namnet Cowork försvinner som egen produkt. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
 
 ??? begrepp "Begrepp: Claude Code"
     --8<-- "claude-code.md"
@@ -60,15 +60,15 @@ Anthropic är själva försiktiga. Kodrader är ett ofullkomligt mått och åtta
 
 ## Har takten ökat?
 
-Det finns belägg för att släppen blivit tätare. [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop) räknar att tiden mellan Anthropics modellsläpp krympte från ungefär 46 dagar första halvåret 2026 till ungefär 26 dagar andra halvåret. Tidslinjen ovan pekar åt samma håll, med många nya produkter och funktioner på kort tid efter att Claude Code kom.
+Det finns belägg för att släppen blivit tätare. [Fast Company](https://fastcompany.com/91611158/why-ai-model-releases-feel-nonstop) räknar att tiden mellan Anthropics släpp av toppmodeller krympte från ungefär 46 dagar första halvåret 2026 till ungefär 26 dagar under andra halvåret fram till artikeln. Det är tidningens egen räkning, och andra halvåret var inte slut när den gjordes. Tidslinjen ovan pekar åt samma håll, med många nya produkter och funktioner på kort tid efter att Claude Code kom.
 
 Artikeln är dock skeptisk till orsaken. Tiden mellan helt nya flaggskepp har ändrats lite för både Anthropic och OpenAI, och många släpp är omprissatta eller ompaketerade versioner av äldre modeller. En analytiker på IDC tvivlar på att självförbättrande system ligger bakom och pekar på konkurrens och bättre förståelse för vad marknaden efterfrågar. En analytiker på Gartner menar att bolagen tajmar släpp för att försvara marknadsandelar och binda kunder. Att takten ökat är alltså belagt, men varför är det inte.
 
-## Hur Anthropic beskriver Cowork och skills
+## Hur Anthropic beskrev Cowork och skills
 
-När Cowork släpptes hette inlägget [Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview). Anthropic skriver där att Cowork är byggt för kunskapsarbete som inte är kodning, och att det använder samma agentiska arbetssätt som Claude Code. [TechCrunch](https://www.techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/) skrev att verktyget delvis byggde på att allt fler prenumeranter redan använde Claude Code till annat än kod, och att Cowork inte kräver kommandorad eller virtuella miljöer. Enligt tidningen gör det verktyget mindre avskräckande för icke-tekniska användare.
+Det som i dag är en del av Claude-appen släpptes först under namnet Cowork. Inlägget hette [Cowork: Claude Code for the rest of your work](https://claude.com/blog/cowork-research-preview). Anthropic skrev där att Cowork var byggt för kunskapsarbete som inte är kodning, och att det använde samma agentiska arbetssätt som Claude Code. [TechCrunch](https://www.techcrunch.com/2026/01/12/anthropics-new-cowork-tool-offers-claude-code-without-the-code/) skrev att verktyget delvis byggde på att allt fler prenumeranter redan använde Claude Code till annat än kod, och att Cowork inte krävde kommandorad eller virtuella miljöer. Enligt tidningen gjorde det verktyget mindre avskräckande för icke-tekniska användare.
 
-Skills är ett exempel på hur Anthropic själva arbetar. De skriver att de [använder skills i Claude Code i stor utsträckning internt](https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills), med hundratals i aktiv användning, och att nyttiga skills sprids organiskt mellan kollegor innan de blir en del av ett gemensamt galleri. I [lanseringsinlägget](https://claude.com/blog/skills) står att Claude redan använde skills för att skapa filer som kalkylblad och presentationer i Claude-apparna.
+Skills är ett exempel på hur Anthropic själva arbetar. De skriver att de [använder skills i Claude Code i stor utsträckning internt](https://claude.com/blog/lessons-from-building-claude-code-how-we-use-skills), med hundratals i aktiv användning, och att nyttiga skills sprids organiskt mellan kollegor innan de blir en del av ett gemensamt galleri. I [lanseringsinlägget](https://claude.com/blog/skills) står att Claude redan använde skills för att skapa filer som kalkylblad och presentationer i Claude-appen.
 
 ## Modellerna har också blivit bättre
 
@@ -102,9 +102,9 @@ Med det som bakgrund kan min tes sägas så här: en del av förmågeöverhänge
 
 ## Vad det betyder för dig
 
-Tröskeln är lägre än många tror. Du behöver inte kunna programmera. Mycket av det som för två år sedan krävde en terminal går i dag att göra i Claude-appen, med en mapp du väljer och en uppgift du beskriver.
+Tröskeln är lägre än många tror. Du behöver inte kunna programmera. Mycket av det som för två år sedan krävde en terminal går i dag att göra i Claude-appen på datorn, med en lokal mapp du väljer och en uppgift du beskriver.
 
-Den som går ett steg upp i trappan, från chatt till projekt, till appen på datorn eller vidare till Claude Code, får tillgång till sådant som modellen redan kan. Trappan beskrivs i [kapitel 01](01-fran-chatt-till-system.md). Du får fler saker att ge modellen att arbeta med. Ju mer självständigt Claude arbetar, desto viktigare är det att du säger vad den får ändra och läser resultatet som ett utkast.
+Det som öppnar upp det modellen redan kan är mer material och mer självständighet: instruktioner och filer i ett projekt eller en lokal mapp, connectors till dina tjänster och uppgifter som Claude får arbeta med på egen hand. Byggstenarna beskrivs i [kapitel 01](01-fran-chatt-till-system.md#byggstenarna). Ju mer du ger modellen att arbeta med, desto mer av förmågan syns. Ju mer självständigt Claude arbetar, desto viktigare är det att du säger vad den får ändra och läser resultatet som ett utkast.
 
 En ironisk slutpoäng: med den här guiden arbetar jag på sätt och vis gratis som säljare åt Claude. Någon provision har jag inte sett röken av, men jag får åtminstone använda produkten för att skriva reklamen.
 

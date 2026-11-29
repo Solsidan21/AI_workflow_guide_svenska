@@ -1,4 +1,4 @@
-**Vad det är:** Ett textbaserat gränssnitt där du skriver kommandon till datorn i stället för att klicka. Claude Code startas därifrån.
+**Vad det är:** Ett textbaserat gränssnitt där du skriver kommandon till datorn i stället för att klicka. Claude Code kan startas därifrån.
 
 **Liknelse:** Att skriva en beställningslista i stället för att peka på varorna i butiken. Det är mer exakt, men kräver att man skriver.
 

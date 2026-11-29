@@ -1,13 +1,13 @@
 # Kapitel 05 — Individanpassad inlärning
 
-*En kurs är byggd för 500 studenter, eller 30. Med AI kan upplägget formas efter hur just du lär dig, och kursens ramar och mål ligger kvar. Kapitlet visar hur jag gjort det i Flervariabelanalys, och hur du gör ditt eget.*
+*En kurs är byggd för 500 studenter, eller 30. Med AI kan upplägget formas efter hur just du lär dig, och kursens ramar och mål ligger kvar. Kapitlet visar hur jag gjort det i Flervariabelanalys, och hur du kan forma ditt.*
 
 !!! abstract "Kort version"
     - Kurser är byggda för en genomsnittlig student, och med AI kan upplägget formas efter hur just du lär dig.
     - Det börjar med en kartläggning av kursen och hur kapitlen hänger ihop, innan några uppgifter.
     - Ordningen följer begreppens beroenden, och konkreta bilder gör att abstrakta begrepp fastnar.
     - Regler i projektet tvingar fram förståelse i stället för memorering, och gamla tentor används som test.
-    - Du formar ditt eget upplägg genom att beskriva hur du lär dig och vilka regler Claude ska följa.
+    - Ett eget upplägg kan börja med att beskriva hur man lär sig och vilka regler Claude ska följa.
 
 ---
 
@@ -37,7 +37,7 @@ På vårterminen läste jag Algebra och vektorgeometri. Jag satt med en uppgift,
 
 Jag tog en ny screenshot, den här gången på facit, och skrev: "Lös som de gör här istället." Claude anpassade sig halvvägs men blandade fortfarande in notation som inte hörde till kursen. Tredje försöket var att tvinga Claude att läsa en hel föreläsnings-PDF på fyrtio sidor. Det funkade till slut, men det tog femton minuter. Nästa dag, ny uppgift, och Claude hade glömt allt.
 
-Felet låg inte i modellen. Den fick kursens material i fel format, utan regler och utan minne mellan samtalen. Det här kapitlet handlar om vad som hände när jag i stället byggde ett system där kursens egen text och mina egna regler alltid finns med. De tekniska delarna, alltså mappar, Markdown och CLAUDE.md, förklaras i [kapitel 03](03-struktur.md). Här visar jag vad de används till för att lära sig.
+Felet låg inte i modellen. Den fick kursens material i fel format, utan regler och utan minne mellan samtalen. Det här kapitlet handlar om vad som hände när jag i stället byggde ett upplägg där kursens egen text och mina egna regler alltid finns med. De tekniska delarna, alltså mappar, Markdown och CLAUDE.md, förklaras i [kapitel 03](03-struktur.md). Här visar jag vad de används till för att lära sig.
 
 ---
 
@@ -57,7 +57,7 @@ funktioner (13.8) -> Taylors formel för flera variabler (13.9).
 
 Det är en kedja jag kan hålla i huvudet. Och längre ned i samma fil står varför kapitlet spelar roll: det är förutsättningen för kapitel 14 om extremvärden, och Jacobideterminanten från 13.8 återkommer i variabelbytena i kapitel 15. När jag sedan sitter med en uppgift vet jag var i kedjan jag befinner mig.
 
-Planen i mitt kursdokument är med flit omvänd mot en vanlig uppgiftsplan. Först kartläggning och förståelse, sedan en genomgång per avsnitt, och först därefter en uppgift per avsnitt som test. Uppgiften visar om jag förstått. Den är inte själva inlärningen.
+Min studieplan är med flit omvänd mot en vanlig uppgiftsplan. Först kartläggning och förståelse, sedan en genomgång per avsnitt, och först därefter en uppgift per avsnitt som test. Uppgiften visar om jag förstått. Den är inte själva inlärningen.
 
 ??? begrepp "Begrepp: Markdown"
     --8<-- "markdown.md"
@@ -90,7 +90,7 @@ level curve of f that passes through (a, b).
 
 Satsen har jag läst många gånger. Berget är det som gjorde att jag trodde på den. Och bilden bär längre än till den ena satsen: tät gruppering av nivåkurvor betyder brant terräng, vilket kapitel 13 också påpekar med en hänvisning till topografiska kartor.
 
-Bilder kommer med en risk. En liknelse som är nästan rätt kan ge ett fel som sitter kvar. Därför har jag en fråga som jag ställer själv, och det är den som ligger kvar under rubriken "Osäkert" i mitt kursdokument. Om grafen är z = h(x, y), pekar gradienten av h uppför i kartan, medan gradienten av F(x, y, z) = z minus h(x, y) är normal till tangentplanet i rummet. Två gradienter, två olika objekt, samma regel. Jag lät den stå som osäker tills jag testat den på en riktig tentauppgift. En bild är en genväg till förståelse, och förståelsen prövas mot uppgifter.
+Bilder kommer med en risk. En liknelse som är nästan rätt kan ge ett fel som sitter kvar. Därför har jag en fråga som jag ställer själv, och den ligger kvar som osäker i kursens logg. Om grafen är z = h(x, y), pekar gradienten av h uppför i kartan, medan gradienten av F(x, y, z) = z minus h(x, y) är normal till tangentplanet i rummet. Två gradienter, två olika objekt, samma regel. Jag lät den stå som osäker tills jag testat den på en riktig tentauppgift. En bild är en genväg till förståelse, och förståelsen prövas mot uppgifter.
 
 ---
 
@@ -122,7 +122,7 @@ Ett tips om regler: skriv dem när något går fel. Varje gång Claude gör någ
 
     [Se alla begrepp i ordlistan](ordlista.md#projekt)
 
-Kursen har sitt eget projekt i Claude, med repot i projektets kontext. Projektinstruktionerna är en kortare version av CLAUDE.md, så att de viktigaste reglerna alltid finns med. Det är samma upplägg som i kapitel 04, men tillämpat på en enda kurs.
+Kursen har sitt eget projekt i Claude, med repot i projektets kontext. Projektinstruktionerna är en kortare version av CLAUDE.md, så att de viktigaste reglerna alltid finns med. Samma sak fungerar utan projekt: en lokal mapp med en CLAUDE.md i Claude-appen på datorn eller i Claude Code ger samma regler. Det är samma upplägg som i kapitel 04, men tillämpat på en enda kurs.
 
 ---
 
@@ -145,7 +145,7 @@ Varje sektion i boken ligger som en egen fil, [`07_fulltext/kap_13/13.7.md`](htt
 
 Varje övning har alltså en egen rubrik, och en rubrik är ett ankare man kan länka till. När jag skriver "uppgift 11 i 13.5" går Claude direkt till `07_fulltext/kap_13/13.5.md#uppgift-11`, läser teorin som står ovanför och löser uppgiften med den. Boksidorna finns kvar som markörer i texten, så jag kan alltid gå till boken om jag vill se figuren.
 
-Ovanpå det ligger [`00_index/uppgiftsindex.md`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/00_index/uppgiftsindex.md), en tabell över sektion, uppgiftsspann och filväg. Den är inte skriven för hand. Ett skript, [`scripts/build_uppgiftsindex.py`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/scripts/build_uppgiftsindex.py), genererar den ur de faktiska rubrikerna, så att indexet inte kan komma ur synk med texterna. Det är ett litet exempel på något jag har lärt mig av det här: allt som kan genereras bör genereras. Då behöver jag aldrig fråga mig om indexet stämmer.
+Ovanpå det ligger [`00_index/uppgiftsindex.md`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/00_index/uppgiftsindex.md), en tabell över sektion, uppgiftsspann och filväg. Den är inte skriven för hand. Ett skript, [`scripts/build_uppgiftsindex.py`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/scripts/build_uppgiftsindex.py), genererar den ur de faktiska rubrikerna, så att indexet inte kan komma ur synk med texterna. Det är ett litet exempel på något jag har lärt mig av det här: det som kan genereras låter jag generera. Då behöver jag aldrig fråga mig om indexet stämmer.
 
 Skripten ersätter inte tänkandet, men de tar bort en sorts fel. Jag har också ett skript som kontrollerar att ingen sats eller definition försvunnit när jag extraherade boken ur PDF, för där hade jag tappat innehåll vid sidgränser. Det kan du läsa mer om i [kapitel 03](03-struktur.md).
 
@@ -157,20 +157,23 @@ Veckoplanen nämnde jag redan i samband med ordningen. Det finns en poäng till 
 
 Jag skriver varje veckas mål som en förmåga som går att pröva: "avgöra om ett gränsvärde existerar genom att jämföra olika vägar", "tillämpa kedjeregeln med variabelträd i flera led", "verifiera villkoren i implicita funktionssatsen". Ett kapitelnummer kan jag läsa utan att ha förstått något. En förmåga kan jag inte intyga utan att visa den. När veckan är slut är frågan om jag kan göra det, och inte om jag har läst klart.
 
-Tidsstyrningen sköts av kursdokumentet i mitt projekt, som har samma sektioner för varje kurs: Nästa examination, Läget, Kvar (med timmar per avsnitt), Nästa pass, Osäkert och Logg. Jag skriver inte mycket i det själv. Kursprojektet uppdaterar det när jag har pluggat klart, och en schemalagd uppgift läser det varje morgon och föreslår hur mycket plugg dagen kräver. Ju närmare tentan, desto tydligare förslag. Hur det hänger ihop beskrivs i [kapitel 04](04-arkitekturen.md) och [kapitel 06](06-hjarnan.md).
+Tidsstyrningen sköts av en kort lägesrapport för varje kurs. Den ligger i mitt Google-ark Hjärnan på Drive: en rad per kurs i fliken Plugg, med nästa examination, läget, vad som är kvar och nästa pass, och loggposterna i fliken Plugglogg. Jag skriver inte mycket där själv. Kursprojektet skriver sin rad och sina loggposter när jag har pluggat klart, och det är bara kursprojektet som skriver. Mitt centrala projekt Hjärnan och en schemalagd uppgift läser raderna varje morgon och föreslår hur mycket plugg dagen kräver. De ser aldrig resten av kursens material. Ju närmare tentan, desto tydligare förslag. Hur det hänger ihop beskrivs i [kapitel 04](04-arkitekturen.md#dela-resultat-inte-innehall) och [kapitel 06](06-hjarnan.md).
+
+??? begrepp "Begrepp: Lägesrapport"
+    --8<-- "lagesrapport.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#lagesrapport)
 
 ??? begrepp "Begrepp: Schemalagd uppgift"
     --8<-- "schemalagd-uppgift.md"
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
-
-
 ---
 
 ## Steg 7: gamla tentor som test, misstag på felnivå
 
-Gamla tentor är den bästa testen jag har. I repot ligger de som [skarpa tentor](https://github.com/Solsidan21/Flervariabelanalys_ht26/tree/main/05_tentor/skarpa_tentor) med [lösningsförslag](https://github.com/Solsidan21/Flervariabelanalys_ht26/tree/main/05_tentor/losningsforslag) i samma format, `### Uppgift N` och `### Lösning N`. Eftersom formatet är detsamma kan Claude plocka ut en uppgift, låta mig försöka och sedan jämföra med lösningsförslaget.
+Gamla tentor är det bästa testet jag har. I repot ligger de som [skarpa tentor](https://github.com/Solsidan21/Flervariabelanalys_ht26/tree/main/05_tentor/skarpa_tentor) med [lösningsförslag](https://github.com/Solsidan21/Flervariabelanalys_ht26/tree/main/05_tentor/losningsforslag) i samma format, `### Uppgift N` och `### Lösning N`. Eftersom formatet är detsamma kan Claude plocka ut en uppgift, låta mig försöka och sedan jämföra med lösningsförslaget.
 
 Jag använder dem på tre sätt. De visar vilken sorts uppgifter som brukar komma, så att jag vet vilka förmågor veckomålen egentligen ska leda till. De avgör om en bild håller: den osäkra frågan om de två gradienterna prövas mot en tentauppgift och inte mot min känsla. Och de är sista kontrollen före en tenta, där jag räknar en hel tenta på tid och ser vilka sektioner som inte sitter.
 
@@ -182,17 +185,17 @@ Loggen är också där jag ser mönster. Skriver jag tre gånger att jag tappar 
 
 ## Vad Claude gör, och vad jag gör
 
-Jag vill vara tydlig med en sak, eftersom det är lätt att få fel intryck. Systemet gör inte jobbet åt mig. Reglerna är byggda för att göra det motsatta: Claude ska visa stegen, motivera dem och utgå från kursens text, så att jag kan följa med och göra om det själv. Skulle jag använda upplägget för att få färdiga lösningar att skriva av skulle det fungera sämre än att inte ha något system alls, eftersom jag då skulle sakna det som tentan prövar.
+Jag vill vara tydlig med en sak, eftersom det är lätt att få fel intryck. Upplägget gör inte jobbet åt mig. Reglerna är byggda för att göra det motsatta: Claude ska visa stegen, motivera dem och utgå från kursens text, så att jag kan följa med och göra om det själv. Skulle jag använda upplägget för att få färdiga lösningar att skriva av skulle det fungera sämre än att inte ha något upplägg alls, eftersom jag då skulle sakna det som tentan prövar.
 
-Arbetsfördelningen ser ut så här. Claude Code och jag bygger repot: extraherar boken, skriver skripten, justerar reglerna. Det är jobb som görs ibland. Claude i kursprojektet läser repot och är min studiekamrat i det dagliga: förklarar, ger bilder, rättar mina lösningar, föreslår nästa pass. Jag gör själva räknandet och själva tänkandet. Claude-appen på datorn kan arbeta i mina lokala mappar, och det betyder att jag kan lägga till nytt material i en mapp och att det finns med nästa gång jag frågar.
+Arbetsfördelningen ser ut så här. Claude och jag bygger repot, i Claude Code eller i Claude-appen på datorn: extraherar boken, skriver skripten, justerar reglerna. Det är jobb som görs ibland. Claude i kursprojektet läser repot och är min studiekamrat i det dagliga: förklarar, ger bilder, rättar mina lösningar, föreslår nästa pass. Jag gör själva räknandet och själva tänkandet. Claude-appen på datorn kan arbeta i mina lokala mappar, och det betyder att jag kan lägga till nytt material i en mapp och att det finns med nästa gång jag frågar.
 
-Det är också en gräns. Repot är offentligt, så det innehåller bara kursmaterial och arbetssätt. Det som är personligt, som hur det går för mig och vad som är på gång, ligger i privata dokument. Mer om den gränsen finns i kapitel 04.
+Det är också en gräns. Repot är offentligt, så det innehåller bara kursmaterial och arbetssätt. Det som är personligt, som hur det går för mig och vad som är på gång, ligger privat, bland annat i arket på Drive. Mer om den gränsen finns i [kapitel 04](04-arkitekturen.md).
 
 ---
 
-## Så formar du ditt eget upplägg
+## Hur du kan forma ditt eget upplägg
 
-Du behöver inte kopiera mitt. Det är viktigare att du hittar ditt eget, och det första steget är att ta reda på hur du lär dig. Det kan du göra tillsammans med Claude. Börja en ny konversation och be den intervjua dig. Du kan klistra in något i stil med det här:
+Du behöver inte kopiera mitt. Det viktiga är att hitta ett som passar dig, och för mig var första steget att ta reda på hur jag lär mig. Det går att göra tillsammans med Claude, i kursens projekt eller mapp. Be Claude intervjua dig, till exempel med något i stil med det här:
 
 ```text
 Jag ska läsa [kurs] och vill att du hjälper mig bygga ett upplägg som
@@ -211,7 +214,7 @@ Sammanfatta svaren i ett utkast till regler som jag kan lägga i en
 CLAUDE.md för kursen.
 ```
 
-När du har svaren går du igenom mekanismerna ovan och väljer ut dem som passar:
+Med svaren kan du gå igenom mekanismerna ovan och välja ut dem som passar:
 
 | Om du känner igen dig i det här | Prova det här |
 |---|---|
@@ -222,9 +225,9 @@ När du har svaren går du igenom mekanismerna ovan och väljer ut dem som passa
 | Du repeterar fel saker | Logga misstag på felnivå och låt nästa pass bygga på dem |
 | Du vet inte om du har förstått | Skriv veckomål som förmågor och testa mot gamla tentor |
 
-Börja med en kurs och med det som stör dig mest. En enda regel i CLAUDE.md som löser ett återkommande irritationsmoment är en bra början, och det är bättre än att bygga hela systemet på en gång.
+Jag började med en kurs och med det som störde mig mest. En enda regel i CLAUDE.md som löser ett återkommande irritationsmoment är en bra början, och för mig fungerade det bättre än att bygga allt på en gång.
 
-Mallen för CLAUDE.md kan se ut så här i sin enklaste form:
+En CLAUDE.md, eller projektinstruktioner, kan se ut så här i sin enklaste form:
 
 ```text
 ## Om mig
@@ -253,7 +256,7 @@ Det finns en direkt översättning. Kartläggningen blir en genomgång av föret
 
 Det finns ett exempel på hur en sådan översättning kan se ut i [bilagan om arbetslivet](bilaga-arbetsliv.md). Det är också ett bra ställe att börja om du inte studerar just nu.
 
-Det som bär hela vägen är en enkel tanke. Modellen är densamma för dig som för alla andra. Det som skiljer är vad du ger den att arbeta med och vilka regler du sätter. Det går att göra på en eftermiddag, med den prenumeration du redan har, och det blir bättre för varje vecka.
+Det som bär hela vägen är en enkel tanke. Modellen är densamma för dig som för alla andra. Det som skiljer är vad du ger den att arbeta med och vilka regler du sätter. Det går att börja smått med den prenumeration man redan har, och för mig har det blivit bättre för varje vecka.
 
 ---
 

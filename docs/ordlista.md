@@ -2,6 +2,24 @@
 
 *Här samlas begreppen i guiden, ordnade efter vad de hör ihop med. Du behöver inte läsa sidan från början till slut. Kom tillbaka när du stöter på ett ord du inte känner igen.*
 
+## Arbetsytor och regler
+
+### Projekt { #projekt }
+
+--8<-- "projekt.md"
+
+### Projektinstruktioner { #projektinstruktioner }
+
+--8<-- "projektinstruktioner.md"
+
+### CLAUDE.md { #claude-md }
+
+--8<-- "claude-md.md"
+
+### Lägesrapport { #lagesrapport }
+
+--8<-- "lagesrapport.md"
+
 ## Modellen och det den får att arbeta med
 
 ### Kontext { #kontext }
@@ -20,13 +38,13 @@
 
 --8<-- "prompt.md"
 
-### Benchmark { #benchmark }
-
---8<-- "benchmark.md"
-
 ### Modell { #modell }
 
 --8<-- "modell.md"
+
+### Benchmark { #benchmark }
+
+--8<-- "benchmark.md"
 
 ### Minne { #minne }
 
@@ -54,11 +72,7 @@
 
 --8<-- "github.md"
 
-## Regler och återanvändbara arbetsflöden
-
-### CLAUDE.md { #claude-md }
-
---8<-- "claude-md.md"
+## Fler regelfiler och återanvändbara arbetsflöden
 
 ### AGENTS.md { #agents-md }
 
@@ -67,10 +81,6 @@
 ### Skill { #skill }
 
 --8<-- "skill.md"
-
-### Projekt { #projekt }
-
---8<-- "projekt.md"
 
 ## Verktyg och kopplingar
 

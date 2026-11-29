@@ -5,7 +5,7 @@
 !!! abstract "Kort version"
     - Vid varje nytt meddelande bearbetar modellen hela konversationen igen, så en lång chatt blir dyrare för varje meddelande.
     - Stora filer, särskilt PDF, och toppmodellen med mycket tänkande drar mest.
-    - Ny chatt per uppgift, Markdown i stället för PDF, material i projektets kunskap och rätt modell för rätt uppgift ger störst effekt.
+    - Ny chatt per uppgift, Markdown i stället för PDF, material i projektets kontext och rätt modell för rätt uppgift är det som gett störst effekt för mig.
     - Vid större arbete kan huvudkonversationen delegera till subagenter som arbetar i egen kontext och bara skickar tillbaka en kort rapport.
     - Delegering har en egen kostnad och lönar sig för större uppgifter, inte för en snabb fråga.
 
@@ -15,7 +15,16 @@ När jag först fick en betald plan trodde jag att gränsen var till för dem so
 
 ## Hur gränsen fungerar
 
-Anthropic beskriver två slags gränser på betalplanerna: en sessionsgräns som återställs fem timmar efter ditt första meddelande, och veckogränser. Förbrukningen delas mellan claude.ai, Claude Code och Claude Desktop, så det är ett gemensamt förråd. Hur mycket som finns kvar ser du under Settings och Usage. Anthropic förbehåller sig dessutom rätten att justera gränserna, så exakta tal är det ingen idé att lära sig utantill. Det som däremot består är vad som driver förbrukningen.
+Anthropic beskriver två slags gränser: en sessionsgräns som räknas över fem timmar från ditt första meddelande, och veckogränser. Förbrukningen delas mellan Claude-appen, oavsett om du är på webben, datorn eller mobilen, och Claude Code, så det är ett gemensamt förråd. Hur mycket som finns kvar ser du i inställningarna, under användning. Anthropic förbehåller sig dessutom rätten att justera gränserna, så exakta tal är det ingen idé att lära sig utantill. Det som däremot består är vad som driver förbrukningen.
+
+!!! info "Läget november 2026"
+    - **Pro:** grundnivån, en femtimmarsgräns och en veckogräns.
+    - **Max:** fem gånger så mycket som Pro.
+    - **Ultra:** tio gånger Pro per vecka, och ingen femtimmarsgräns för verifierade konton.
+    - **Free:** har också gränser, men lägre och utan angiven multipel.
+    - På Max och Ultra får upp till hälften av veckogränsen gå till Fable, se [kapitel 08](08-modellerna.md). När gränsen är nådd kan betalplaner fortsätta med usage credits till API-pris.
+
+    Källor: [claude.com/pricing](https://claude.com/pricing) och [Anthropics supportsida om användningsgränser](https://support.claude.com/en/articles/11647753-understanding-usage-and-length-limits). Kontrollera själv, det ändras.
 
 ## Varför långa chattar blir dyra
 
@@ -28,9 +37,9 @@ Det viktigaste att förstå är att modellen inte minns tidigare meddelanden på
 
 Ett exempel. Du har en chatt med femtio meddelanden och ställer nummer femtioett. Då bearbetas alla femtio tidigare meddelanden plus det nya, bara för att svara på en kort fråga. Varje meddelande kostar alltså mer än det förra. Tjugo korta frågor i en lång chatt kostar mycket mer än tjugo korta frågor i varsin ny chatt, trots att du skrivit exakt lika mycket.
 
-Det finns en mildrande mekanism som heter caching: det som redan bearbetats och inte ändrats kan återanvändas till en bråkdel av priset. Men cachen är kortlivad. På API-nivå är standardlivslängden fem minuter, och den förlängs varje gång den används. Tar du en längre paus går den ut, och nästa meddelande bearbetar hela historiken till fullt pris igen. Anthropics supportsida säger själva att cachat innehåll i projekt förfaller efter inaktivitet. Hur länge det gäller i claude.ai specifikt har jag inte sett angivet, så siffran fem minuter är en indikation och inget löfte.
+Det finns en mildrande mekanism som heter caching: det som redan bearbetats och inte ändrats kan återanvändas till en bråkdel av priset. Men cachen är kortlivad. På API-nivå är standardlivslängden fem minuter, och den förlängs varje gång den används. Tar du en längre paus går den ut, och nästa meddelande bearbetar hela historiken till fullt pris igen. Hur länge cachen gäller i Claude-appen har jag inte sett angivet, så siffran fem minuter är en indikation och inget löfte.
 
-Filer gör det värre. En PDF läses som text plus en bild av varje sida. Det blir ungefär några tusen tokens per sida, och det är en uppskattning som varierar med hur tät sidan är. En kursbok på trehundra sidor kan då motsvara en miljon tokens, vilket är mer än en vanlig konversation rymmer. Det är där PDF-problemet från kapitel 02 blir en användningsfråga och inte bara en precisionsfråga.
+Filer gör det värre. En PDF läses som text plus en bild av varje sida. Det blir ungefär några tusen tokens per sida, och det är en uppskattning som varierar med hur tät sidan är. En kursbok på trehundra sidor kan då motsvara en miljon tokens. De nyaste modellerna har ett stort kontextfönster, upp till en miljon tokens på betalplanerna, så boken kanske ryms. Problemet är förbrukningen: allt som ligger i chatten läses om vid varje nytt meddelande. Det är där PDF-problemet från kapitel 02 blir en användningsfråga och inte bara en precisionsfråga.
 
 Anthropics egen lista över vad som driver förbrukningen är i korthet: långa meddelanden, stora bifogade filer, lång pågående konversation, verktyg som Research och webbsökning, modellval, effort-nivån, artifacts och flerstegsuppgifter som att köra kod eller skapa filer. Toppmodellen och mycket tänkande drar mer än en mindre modell med lite tänkande, vilket också syns i priserna i kapitel 08.
 
@@ -38,13 +47,13 @@ Anthropics egen lista över vad som driver förbrukningen är i korthet: långa 
 
 Det här är åtgärderna jag själv fått mest ut av, i ungefär den ordningen.
 
-**Ny chatt per uppgift.** När ämnet byts, börja om. Historiken från en uppgift hjälper sällan nästa, men du betalar för den ändå. Inom ett projekt finns instruktioner och kunskap kvar, så du förlorar ingenting.
+**Ny chatt per uppgift.** När ämnet byts börjar jag om. Historiken från en uppgift hjälper sällan nästa, men du betalar för den ändå. Inom ett projekt eller en lokal mapp finns instruktioner och material kvar, så du förlorar inte mycket.
 
 **Låt Claude sammanfatta läget innan du byter chatt.** Skriv något i stil med: "Sammanfatta var vi är, vad vi bestämt och vad som återstår, så att jag kan fortsätta i en ny chatt." Klistra in sammanfattningen i den nya. Du tar med dig det viktiga och lämnar tiotusentals tokens av omvägar.
 
 **Markdown i stället för PDF.** Samma innehåll som Markdown är en bråkdel av kostnaden och läses exakt som det står. Hur du omvandlar dokument beskrivs i kapitel 03.
 
-**Material i projektets kunskap, inte uppladdat i chatten.** Innehåll i ett projekt cachas, så det räknas mindre när det återanvänds. Dessutom slår RAG på automatiskt på betalplaner när innehållet blir stort, så Claude hämtar bara det som är relevant för frågan i stället för att läsa allt.
+**Material i projektets kontext, inte uppladdat i chatten.** Innehåll i ett projekt cachas, så det räknas mindre när det återanvänds. Dessutom slår RAG på automatiskt på betalplaner när innehållet blir stort, så Claude hämtar bara det som är relevant för frågan i stället för att läsa allt.
 
 ??? begrepp "Begrepp: RAG"
     --8<-- "rag.md"
@@ -53,15 +62,15 @@ Det här är åtgärderna jag själv fått mest ut av, i ungefär den ordningen.
 
 En brasklapp: du styr inte själv när RAG används, och svaret blir beroende av vad sökningen hittar. Anthropic anger att noggrannheten ska vara jämförbar med att läsa allt, men det är deras eget påstående och jag har inte kunnat pröva det. Vid frågor där det är viktigt att inget missas kontrollerar jag därför mot källan.
 
-**Rätt modell för rätt uppgift.** Kör vardagsfrågorna på en lägre nivå och spara toppmodellen till de tillfällen där den behövs. Bara det här kan märkas tydligt över en vecka.
+**Rätt modell för rätt uppgift.** Jag kör vardagsfrågorna på en lägre nivå och sparar toppmodellen till de tillfällen där den behövs. Bara det här kan märkas tydligt över en vecka.
 
 **Samla frågor.** Tre relaterade frågor i ett komplett meddelande är billigare än tre separata, eftersom varje separat meddelande ger ett nytt varv över hela konversationen.
 
-**Lägg ingen tid på oanvända connectors.** Varje connector som är påslagen beskrivs för Claude när en chatt startar, och schemalagda uppgifter får som standard alla kontots kopplingar. Det kostar en del tokens, men sällan mycket jämfört med en lång chatt. Att starta nya chattar ofta gör betydligt mer, både för förbrukningen och för kvaliteten.
+**Connectors kostar lite.** Påslagna connectors behöver beskrivas för Claude, och det kostar en del tokens, men sällan mycket jämfört med en lång chatt. Jag stänger av dem jag aldrig använder, men lägger hellre tiden på att starta nya chattar oftare. Det gör betydligt mer för både förbrukningen och kvaliteten.
 
 ## Orkestrering: låt en agent delegera
 
-När jag arbetar aktivt, alltså bygger om ett system, går igenom många filer eller skriver längre texter, räcker inte ovanstående. Då låter jag huvudkonversationen delegera till subagenter.
+När jag arbetar aktivt, alltså bygger om mitt upplägg, går igenom många filer eller skriver längre texter, räcker inte ovanstående. Då låter jag huvudkonversationen delegera till subagenter.
 
 ??? begrepp "Begrepp: Subagent"
     --8<-- "subagent.md"
@@ -72,7 +81,7 @@ Så fungerar det. En subagent börjar med ren kontext, alltså utan historiken f
 
 Subagenter är väl dokumenterade i Claude Code. Jag använder dem även i Claude-appen när den arbetar agentiskt. Om du bara chattar i en vanlig konversation har du sannolikt inte tillgång till dem, och jag har inte kunnat bekräfta exakt vilka ytor som stöder det, så kolla i din egen app. OpenAIs Codex har en motsvarighet med samma princip.
 
-Här är en projektinstruktion jag utgått från. Lägg den i projektets instruktioner och justera till din situation:
+Här är en projektinstruktion jag utgått från. Den fungerar lika bra i en CLAUDE.md som i projektinstruktionerna, och behöver justeras till din situation:
 
 ```text
 När vi arbetar aktivt med något som består av flera delar ska du agera orkestrerare.
@@ -101,7 +110,7 @@ Delegering är inte gratis. Varje subagent måste läsa in sitt eget underlag, o
 
 Därför lönar det sig för större uppgifter: många filer, långa dokument, arbete som annars skulle fylla huvudkonversationen med mellanresultat. För en snabb fråga eller en liten ändring är det ofta billigare att fråga direkt. Tumregeln jag använder är att om jag ändå skulle behöva läsa tiotals sidor underlag för att svara, delegerar jag. Annars gör jag det inte.
 
-Ett sista råd är att inte jaga det perfekta upplägget. Börja med att byta chatt oftare och lägga PDF-filerna i Markdown. Det räcker långt, och orkestrering är något du lägger till när du märker att de enkla greppen inte räcker.
+Själv jagar jag inte det perfekta upplägget. Att byta chatt oftare och göra om PDF-filerna till Markdown räckte långt för mig, och orkestrering lade jag till först när de enkla greppen inte räckte.
 
 ---
 

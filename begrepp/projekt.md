@@ -1,5 +1,5 @@
-**Vad det är:** Ett arbetsrum i Claude med egna instruktioner och eget material, till exempel uppladdade filer eller ett kopplat GitHub-repo. Materialet läggs under Kontext på projektsidan (Project knowledge i den engelska appen). I den nya projektvyn, som rullas ut gradvis, öppnas projektet som en konversation och materialet ligger under Files i fliken Context. Instruktionerna gäller i alla chattar i projektet.
+**Vad det är:** Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.
 
 **Liknelse:** En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.
 
-**Varför det spelar roll här:** Ett projekt per kurs eller område håller kontexten samlad. Du kan ställa en fråga utan att först förklara vem du är och vad kursen handlar om.
+**Varför det spelar roll här:** Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.

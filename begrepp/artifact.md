@@ -1,4 +1,4 @@
-**Vad det är:** Ett färdigt dokument, en liten app eller en sida som Claude skapar vid sidan av chatten och som du kan öppna, ändra och spara.
+**Vad det är:** Ett dokument, en liten app eller en sida som Claude skapar vid sidan av chatten och som du kan öppna, ändra, spara och dela.
 
 **Liknelse:** Ett utkast som läggs på bordet bredvid samtalet, så att det går att arbeta vidare i.
 

@@ -1,5 +1,5 @@
-**Vad det är:** Anthropics verktyg för att låta Claude arbeta direkt i dina mappar: läsa filer, skriva och ändra dem och köra kommandon. Det startas från terminalen och ingår i betalplanerna.
+**Vad det är:** Anthropics verktyg för agentisk kodning. Claude arbetar direkt i dina mappar och repon: läser och ändrar filer, kör kommandon och testar. Det finns i terminalen, i kodredigerare, i Claude-appen på datorn, på webben och i mobilen, och ingår i Pro och uppåt.
 
 **Liknelse:** En assistent som sitter vid din dator och får öppna mapparna, i stället för att du skickar texten fram och tillbaka.
 
-**Varför det spelar roll här:** Claude Code är verktyget som bygger och underhåller mappstrukturen, regelfilerna och skripten. Du beskriver vad du vill ha, och det skapar filerna.
+**Varför det spelar roll här:** Claude Code är byggt för utvecklare, men det läser samma slags regelfiler som resten av guiden bygger på. Jag använder det för kursrepon och skript. Den som inte vill arbeta med kod kommer långt med Claude-appen och en lokal mapp.
