@@ -1,0 +1,2104 @@
+
+<!doctype html>
+<html lang="sv" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+      
+      
+      
+        <link rel="canonical" href="https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/">
+      
+      
+        <link rel="prev" href="../03-struktur/">
+      
+      
+        <link rel="next" href="../05-individanpassad-inlarning/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>04 Arkitekturen - AI-workflowguide på svenska: från chatt till eget system</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/begrepp.css">
+    
+      <link rel="stylesheet" href="../stylesheets/consent.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-YDFX3B82KF"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-YDFX3B82KF",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-YDFX3B82KF",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  
+
+    
+    
+  
+    <meta name="google-site-verification" content="hUEKbQgmLFbhiKHtTyx-k8Jzjp6YFeoOhKEFrp8EBu4">
+  
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="04 Arkitekturen - AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta property="og:url" content="https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/">
+  <meta property="og:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="04 Arkitekturen - AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta name="twitter:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kapitel-04-arkitekturen" class="md-skip">
+          Gå till innehållet
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Sidhuvud">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-header__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI-workflowguide på svenska: från chatt till eget system
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              04 Arkitekturen
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Byt till mörkt läge"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Byt till mörkt läge" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Byt till ljust läge"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Byt till ljust läge" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Sök" placeholder="Sök" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Sök">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Rensa" aria-label="Rensa" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialiserar sök
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Flikar" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../kom-igang/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Kom igång
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01-fran-chatt-till-system/" class="md-tabs__link">
+          
+  
+  
+  Del 1: Grunden
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Del 2: Mitt system
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../08-modellerna/" class="md-tabs__link">
+          
+  
+  
+  Del 3: Bakgrund
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../ordlista/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Ordlista
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-nav__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI-workflowguide på svenska: från chatt till eget system
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kom-igang/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kom igång
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 1: Grunden
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 1: Grunden
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-fran-chatt-till-system/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Från chatt till system
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-kontext/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 Kontext i stället för långa prompter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-struktur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 Struktur som kontext
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 2: Mitt system
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 2: Mitt system
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Arkitekturen
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Arkitekturen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tumregeln-vem-laser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tumregeln: vem läser?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#byggstenarna-regler-material-och-minne" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byggstenarna: regler, material och minne
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lager-av-regler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lager av regler
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lager av regler">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hur-projekten-hanger-ihop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hur projekten hänger ihop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dela-resultat-inte-innehall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dela resultat, inte innehåll
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#principen-en-skrivare-per-dokument-manga-lasare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principen: en skrivare per dokument, många läsare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#oppna-fragor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Öppna frågor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#var-saker-ligger-hos-mig" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Var saker ligger hos mig
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Var saker ligger hos mig">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fem-delar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fem delar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lokala-mappar-och-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lokala mappar och GitHub
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#en-ny-kurs-pa-en-eftermiddag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        En ny kurs på en eftermiddag
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ett-projekt-per-omrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ett projekt per område
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arket-dar-lagesrapporterna-ligger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arket där lägesrapporterna ligger
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Arket där lägesrapporterna ligger">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#varfor-ett-ark-och-inte-ett-dokument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varför ett ark och inte ett dokument
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#varfor-inte-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varför inte GitHub
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#om-du-borjar-fran-noll" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Om du börjar från noll
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schemalagda-uppgifter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schemalagda uppgifter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lokalt-i-drive-eller-i-ditt-claude-konto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lokalt, i Drive eller i ditt Claude-konto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#samma-arkitektur-i-ett-jobb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma arkitektur i ett jobb
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-individanpassad-inlarning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 Individanpassad inlärning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-hjarnan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 Hjärnan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-bygga-vidare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Att bygga vidare på
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 3: Bakgrund
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 3: Bakgrund
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-modellerna/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Modellerna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-troskeln/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 Tröskeln, inte förmågan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-anvandningsgransen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Därför slår du i taket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-vad-en-prenumeration-racker-till/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 Vad en prenumeration räcker till
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bilaga-arbetsliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bilaga: Arbetslivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordlista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ordlista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tumregeln-vem-laser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tumregeln: vem läser?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#byggstenarna-regler-material-och-minne" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byggstenarna: regler, material och minne
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lager-av-regler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lager av regler
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Lager av regler">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hur-projekten-hanger-ihop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hur projekten hänger ihop
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dela-resultat-inte-innehall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dela resultat, inte innehåll
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#principen-en-skrivare-per-dokument-manga-lasare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principen: en skrivare per dokument, många läsare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#oppna-fragor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Öppna frågor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#var-saker-ligger-hos-mig" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Var saker ligger hos mig
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Var saker ligger hos mig">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fem-delar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fem delar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lokala-mappar-och-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lokala mappar och GitHub
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#en-ny-kurs-pa-en-eftermiddag" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        En ny kurs på en eftermiddag
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ett-projekt-per-omrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ett projekt per område
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#arket-dar-lagesrapporterna-ligger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arket där lägesrapporterna ligger
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Arket där lägesrapporterna ligger">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#varfor-ett-ark-och-inte-ett-dokument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varför ett ark och inte ett dokument
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#varfor-inte-github" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Varför inte GitHub
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#om-du-borjar-fran-noll" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Om du börjar från noll
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#schemalagda-uppgifter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schemalagda uppgifter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lokalt-i-drive-eller-i-ditt-claude-konto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lokalt, i Drive eller i ditt Claude-konto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#samma-arkitektur-i-ett-jobb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma arkitektur i ett jobb
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="kapitel-04-arkitekturen">Kapitel 04 — Arkitekturen<a class="headerlink" href="#kapitel-04-arkitekturen" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><em>Några projekt eller mappar, några regler och ett kalkylark räcker långt, så länge det är tydligt vilka regler som gäller var och vem som skriver vad. Här beskriver jag hur jag tänker kring det och hur delarna hänger ihop hos mig. En del av det har jag inte löst, och det säger jag också.</em></p>
+</blockquote>
+<div class="admonition abstract">
+<p class="admonition-title">Kort version</p>
+<ul>
+<li>Jag bestämmer var något ska ligga utifrån vem som läser det, inte hur ofta det ändras.</li>
+<li>Projekt i Claude-appen och mappar med CLAUDE.md är samma byggstenar: regler, material och minne. Den som har ett ordnat mappträd med CLAUDE.md har inte gjort fel.</li>
+<li>Regler gäller i lager, från det generella till det specifika: kontot, sedan projektet eller den överordnade mappen, sedan undermappen. Var jag startar avgör vilka lager som gäller.</li>
+<li>Mellan områden delar jag resultat, inte innehåll. Området jag arbetar på skriver en kort lägesrapport, och områden som arbetar utifrån den läser bara den.</li>
+<li>Varje dokument har en skrivare och många läsare. Den som läser och ser ett fel flaggar det, men ändrar inte.</li>
+<li>Flera frågor är öppna för mig: hur rapporten hålls aktuell, hur vägen tillbaka ska se ut och när en uppdelning är värd vad den kostar.</li>
+</ul>
+</div>
+<hr />
+<p>Hittills har guiden handlat om enskilda delar: hur jag skriver prompter, hur jag ordnar material och hur CLAUDE.md styr arbetet. Det här kapitlet handlar om helheten. När jag fick fler än ett område, till exempel flera kurser samtidigt, behövde delarna ett gemensamt upplägg. Annars började information ligga på fel ställen, bli inaktuell eller finnas i två versioner.</p>
+<p>Det här är mitt sätt att tänka, inte ett facit. Jag använder mina kurser som exempel eftersom det är där jag har byggt mest, men inget av det är bundet till plugg. Mot slutet visar jag hur samma tanke ser ut i ett jobb.</p>
+<h2 id="tumregeln-vem-laser">Tumregeln: vem läser?<a class="headerlink" href="#tumregeln-vem-laser" title="Permanent link">&para;</a></h2>
+<p>Den vanligaste frågan när man bygger sitt upplägg är var saker ska ligga. Jag brukade utgå från hur ofta något ändras, och det leder lätt fel. Den fråga jag ställer nu är vem som läser. Då hamnar innehållet hos tre slags läsare.</p>
+<table>
+<thead>
+<tr>
+<th>Läsare</th>
+<th>Vad det är</th>
+<th>Var det hör hemma hos mig</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude, i det löpande arbetet</td>
+<td>Det som främst Claude läser och skriver: att göra-listan, läget per område och loggar</td>
+<td>Där det är billigast och tydligast för Claude, och där mina schemalagda uppgifter når det</td>
+</tr>
+<tr>
+<td>Människor</td>
+<td>Det jag och andra läser: en affärsplan, ett CV, en text vi skriver tillsammans</td>
+<td>Drive eller motsvarande, eftersom delning och mobilen spelar roll</td>
+</tr>
+<tr>
+<td>Claude, när den ska förstå ett område</td>
+<td>Det som talar om vad Claude vet och hur den ska arbeta: regler, kursmaterial och minne</td>
+<td>Projektinstruktioner, CLAUDE.md, projektets kontext, repon och minnet</td>
+</tr>
+</tbody>
+</table>
+<p>Gränserna är inte skarpa. Även det Claude läser behöver jag kunna läsa ibland. Jag öppnar sällan min att göra-lista, eftersom morgonbrevet berättar det jag behöver veta. Men när jag blir klar med något mellan två brev vill jag kunna se allt på en gång. Därför ligger listan i ett kalkylark med flikar för Claude och en flik för mig, som <a href="#arket-dar-lagesrapporterna-ligger">avsnittet om arket</a> visar. Frågan om vem som läser avgör alltså inte bara var något ska ligga, utan också vilket format det ska ha.</p>
+<h2 id="byggstenarna-regler-material-och-minne">Byggstenarna: regler, material och minne<a class="headerlink" href="#byggstenarna-regler-material-och-minne" title="Permanent link">&para;</a></h2>
+<p>Oavsett verktyg arbetar Claude med samma tre saker:</p>
+<ul>
+<li><strong>Regler</strong> för hur den ska arbeta. I ett projekt i Claude-appen är det projektinstruktionerna. I en mapp på datorn är det CLAUDE.md, eller AGENTS.md. Jag kallar dem alla för regelfiler.</li>
+<li><strong>Material</strong> att arbeta med. I ett projekt är det projektets kontext. I en mapp är det filerna i mappen.</li>
+<li><strong>Minne</strong>, alltså korta anteckningar som Claude själv för om mig mellan chattarna.</li>
+</ul>
+<p>Den fjärde byggstenen från <a href="../01-fran-chatt-till-system/#byggstenarna">kapitel 01</a>, automatisering, bygger på de här tre och kommer längre ned under schemalagda uppgifter.</p>
+<details class="begrepp">
+<summary>Begrepp: Projektinstruktioner</summary>
+<p><strong>Vad det är:</strong> Reglerna för ett projekt i Claude-appen. Claude läser dem först i varje chatt i projektet, innan din fråga.</p>
+<p><strong>Liknelse:</strong> Lappen på kylskåpet i ett delat kök. Alla som kommer in ser den innan de börjar.</p>
+<p><strong>Varför det spelar roll här:</strong> Projektinstruktionerna fyller samma roll som en CLAUDE.md i en mapp. Jag ser dem som levande: när Claude gör samma fel två gånger justerar jag instruktionerna i stället för att rätta i varje chatt.</p>
+<p><a href="../ordlista/#projektinstruktioner">Se alla begrepp i ordlistan</a></p>
+</details>
+<details class="begrepp">
+<summary>Begrepp: CLAUDE.md</summary>
+<p><strong>Vad det är:</strong> En Markdown-fil med regler som Claude läser när den börjar arbeta i en mapp, i Claude Code eller i Claude-appen med en lokal mapp. Filen kan ligga på flera nivåer. Alla filer från den översta mappen ner till mappen där sessionen startar gäller, och undermappens regler gäller utöver den överordnades.</p>
+<p><strong>Liknelse:</strong> Ett introduktionsdokument som en ny konsult får första dagen: så jobbar vi, de här filerna är viktiga, så här vill vi ha det.</p>
+<p><strong>Varför det spelar roll här:</strong> CLAUDE.md motsvarar projektinstruktionerna i ett projekt i Claude-appen. I guiden kallar jag båda, och AGENTS.md, för regelfiler. Med en regelfil slipper du upprepa dina regler i varje chatt.</p>
+<p><a href="../ordlista/#claude-md">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Ett projekt i appen och en mapp med en CLAUDE.md är alltså i grunden samma sak. Den som redan har ett välordnat mappträd med CLAUDE.md-filer, i Claude Code eller i Claude-appen på datorn med en lokal mapp, har inte gjort fel och behöver inte flytta något till projekt. Allt i det här kapitlet gäller lika mycket där.</p>
+<details class="begrepp">
+<summary>Begrepp: Projekt</summary>
+<p><strong>Vad det är:</strong> Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.</p>
+<p><strong>Liknelse:</strong> En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.</p>
+<p><strong>Varför det spelar roll här:</strong> Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.</p>
+<p><a href="../ordlista/#projekt">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Det projekt i appen ger mig utöver en mapp är främst tre saker:</p>
+<ul>
+<li><strong>Minne per område.</strong> Varje projekt har ett eget minne som bara gäller där, och jag kan välja om det ska vara kopplat till kontots minne eller hållas helt för sig. <a href="../02-kontext/#minne-vad-claude-kommer-ihag-mellan-samtal">Kapitel 02</a> går igenom minnet närmare.</li>
+<li><strong>Chattarna samlade per område.</strong> Allt jag har pratat om i en kurs ligger i kursens projekt och går att söka i.</li>
+<li><strong>Åtkomst från mobil och webb</strong> utan att datorn är igång.</li>
+</ul>
+<p>Det är därför jag har mina områden som projekt. Men det är ett val som passar hur jag lever, med mycket av vardagen i mobilen, inte en regel.</p>
+<h2 id="lager-av-regler">Lager av regler<a class="headerlink" href="#lager-av-regler" title="Permanent link">&para;</a></h2>
+<p>Regler gäller i lager. Det generella ligger överst och gäller överallt, och ju längre ned jag kommer desto mer specifikt blir det. Alla lager från toppen ned till där jag startar en chatt eller session gäller samtidigt, och det specifika kompletterar det generella i stället för att ersätta det.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>  I CLAUDE-APPEN                       I EN MAPPSTRUKTUR
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  Kontot                               Användarnivån
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  minne och allmänna inställningar     din egen CLAUDE.md för allt
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>  (gäller i alla chattar)              (gäller i alla sessioner)
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>        |                                    |
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        v                                    v
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  Projektet                            Den överordnade mappen
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  projektinstruktioner, kontext        CLAUDE.md för området, t.ex. Plugg/
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>  och projektets minne                 (gäller allt där under)
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>        |                                    |
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>        v                                    v
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>  (projekt kan inte ligga              Undermappen
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>   i projekt)                          CLAUDE.md för en kurs, t.ex. Plugg/MATB21/
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>                                       (gäller bara här, utöver det ovanför)
+</code></pre></div>
+<p>Var jag startar avgör vilka lager som gäller. Startar jag en chatt i ett kursprojekt gäller kontots minne och kursens instruktioner, men inget från de andra kursprojekten. Startar jag en session i en kursmapp gäller min egen CLAUDE.md och kursens, och skulle jag lägga en CLAUDE.md i Plugg-mappen för allt plugg gällde den också. De andra kursernas regler gäller inte.</p>
+<p>Det ger en enkel fråga när jag ska skriva en ny regel: hur generell är den? Att jag vill ha kort svar på svenska gäller överallt och hör hemma i kontot. Att jag vill förstå varför innan jag tar en regel gäller allt plugg. Att en viss kurs examinerar matematisk kommunikation gäller bara den kursen. Hamnar en regel för högt börjar den störa i områden där den inte passar. Hamnar den för lågt får jag skriva den flera gånger.</p>
+<p>Liknelsen med Claude Code gjorde det här tydligt för mig. Tänk dig att du utvecklar tre appar. Varje app får en egen mapp med en egen CLAUDE.md, och de tre mapparna ligger i en gemensam övermapp som också har en CLAUDE.md. I den övre står det som gäller allt: vem du är, hur du vill arbeta och hur apparna hänger ihop. I varje undermapp står bara det som gäller just den appen.</p>
+<p>Du utvecklar inte apparna från övermappen. Startar du där har Claude allt framför sig på en gång, och då ökar risken att den arbetar i fel app eller blandar ihop reglerna. När du bygger en viss app startar du i dess mapp. Övermappen använder du till annat: att se helheten, planera mellan apparna och ändra det som gäller alla.</p>
+<p>Översatt till Claude-appen är varje projekt en sådan undermapp. Projektinstruktionerna motsvarar undermappens CLAUDE.md, projektets kontext motsvarar filerna och projektets minne en anteckningsfil som Claude själv för. Kontots minne och mina allmänna inställningar motsvarar den CLAUDE.md som gäller överallt. Varje chatt motsvarar en session.</p>
+<p>Liknelsen är en tankemodell, inte en beskrivning av hur produkterna byggdes, och allt motsvarar inte varandra exakt. I Claude Code kan Claude själv ändra sin CLAUDE.md, medan jag i appen oftast klistrar in ändringar i projektinstruktionerna själv. Anthropic har också börjat föra in projekt i Claude Code, i beta när jag skriver det här. Som karta tycker jag ändå att den stämmer, och den förklarar varför samma principer fungerar i båda. Det hänger ihop med min tes i <a href="../09-troskeln/#min-tes">kapitel 09</a>, att mycket av Anthropics produktutveckling handlar om att sänka tröskeln till det som redan gick att göra.</p>
+<h3 id="hur-projekten-hanger-ihop">Hur projekten hänger ihop<a class="headerlink" href="#hur-projekten-hanger-ihop" title="Permanent link">&para;</a></h3>
+<p>Det finns en skillnad som spelar roll. Projekt kan inte ligga i varandra, och de ser inte varandra. Ett kursprojekt vet inte vad som händer i ett annat, och inget projekt ser in i de andra av sig självt. Chattar och projektdokument stannar i sitt projekt. Artifacts, alltså sidor och dokument som Claude gör åt mig, ligger däremot på kontot.</p>
+<p>Att projekten inte ser varandra är för det mesta en fördel, eftersom kontexten blir ren. Men det betyder att det inte finns någon övermapp i appen. Hjärnan i <a href="../06-hjarnan/">kapitel 06</a> är mitt sätt att få en: ett vanligt projekt som spelar övermappens roll. Det ser inte in i kursprojekten, utan läser det de själva väljer att dela. Det är nästa avsnitt.</p>
+<h2 id="dela-resultat-inte-innehall">Dela resultat, inte innehåll<a class="headerlink" href="#dela-resultat-inte-innehall" title="Permanent link">&para;</a></h2>
+<p>Lagren ovan går vertikalt, från det generella till det specifika. Men områden behöver också något från varandra, i sidled. Där är min tanke att ett område delar sitt resultat, inte sitt innehåll.</p>
+<p>Ta privatekonomin. Det är ett område jag arbetar <em>på</em>: jag går igenom utgifter, letar efter mönster och försöker göra det bättre. Där behöver Claude hela underlaget. Säg sedan att jag planerar en resa. Resplaneringen behöver också veta något om ekonomin, men bara vad jag har råd med. Den arbetar <em>utifrån</em> ekonomin. Budgeten är en ram för resan, inte något att analysera. Man ber inte resebyrån gå igenom hushållets utgiftsvanor.</p>
+<p>Samma information har alltså olika roll beroende på vem som tittar. Därför låter jag området jag arbetar på ta fram en kort <strong>lägesrapport</strong>: det andra behöver veta, med ett datum. Områden som arbetar utifrån läser bara den och ser aldrig resten.</p>
+<details class="begrepp">
+<summary>Begrepp: Lägesrapport</summary>
+<p><strong>Vad det är:</strong> Ett områdes delade resultat: en kort, daterad sammanfattning som andra områden kan läsa utan att se resten av materialet. Området man arbetar på skriver den, och områden som arbetar utifrån den läser den.</p>
+<p><strong>Liknelse:</strong> Man ber inte resebyrån gå igenom hushållets utgiftsvanor. Man säger vad resan får kosta.</p>
+<p><strong>Varför det spelar roll här:</strong> Samma information kan ha olika roll på olika ställen. Hos mig skriver kursprojekten var sin rad i ett Google-ark som Hjärnan läser. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.</p>
+<p><a href="../ordlista/#lagesrapport">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Hos mig syns det tydligast i plugget. Varje kursprojekt arbetar på sin kurs, med hela studieplanen, alla gamla tentor och allt jag har varit osäker på. När ett pass är klart skriver kursprojektet sin rad i fliken Plugg i mitt kalkylark: nästa examination, läget och nästa steg, plus en loggrad i fliken Plugglogg. Hjärnan arbetar utifrån plugget. Den läser raderna för att kunna föreslå vad som är rimligt att göra en viss dag, och ser aldrig resten av kursen. Den behöver inte heller det.</p>
+<p>Arket är var mina lägesrapporter ligger, inte själva principen. Var de ska ligga beror på upplägget. Projekt i Claude-appen kan inte läsa varandras dokument direkt, så de behöver något gemensamt som alla når, till exempel ett ark eller ett dokument i Drive via en connector. Arbetar man i mappar på datorn kan det vara en fil i den överordnade mappen, och i ett repo en fil som flera läser.</p>
+<h2 id="principen-en-skrivare-per-dokument-manga-lasare">Principen: en skrivare per dokument, många läsare<a class="headerlink" href="#principen-en-skrivare-per-dokument-manga-lasare" title="Permanent link">&para;</a></h2>
+<p>Det som håller ihop det hela är en enda regel. Varje dokument har exakt en skrivare. Alla andra får läsa.</p>
+<table>
+<thead>
+<tr>
+<th>Vad</th>
+<th>Vem skriver</th>
+<th>Vem läser</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kursens mapp i repot Plugg</td>
+<td>jag och Claude, när kursen sätts upp</td>
+<td>kursprojektet</td>
+</tr>
+<tr>
+<td>Kursens rad i fliken Plugg och dess loggrader</td>
+<td>kursprojektet</td>
+<td>Hjärnan och de schemalagda uppgifterna</td>
+</tr>
+<tr>
+<td>Fliken Att göra</td>
+<td>Hjärnan, när jag nämner något, och mejlkollen enligt snäva regler</td>
+<td>de schemalagda uppgifterna och jag</td>
+</tr>
+<tr>
+<td>Fliken Jobbannonser</td>
+<td>bara bevakningen av jobbannonser</td>
+<td>morgonbrevet, eftermiddagskollen och jag</td>
+</tr>
+<tr>
+<td>Fliken Översikt</td>
+<td>ingen, bara formler</td>
+<td>jag</td>
+</tr>
+<tr>
+<td>Kalendern</td>
+<td>Hjärnan, för sådant med fast tid</td>
+<td>alla</td>
+</tr>
+<tr>
+<td>Arket för hobbyprojektet</td>
+<td>bara den nattliga uppgiften</td>
+<td>jag</td>
+</tr>
+</tbody>
+</table>
+<p>Regeln löser ett problem som annars dyker upp snabbt. Om två projekt kan skriva i samma dokument skriver de över varandra, eller så uppstår två versioner av sanningen och ingen vet vilken som gäller. Med en skrivare per dokument finns alltid ett svar på frågan "var ska jag titta?", och ett fel går att spåra till en enda källa.</p>
+<p>Fliken Att göra är numera ett medvetet undantag. Där skriver både Hjärnan och den schemalagda mejlkollen, eftersom mejlkollen körs oftare än något annat och därför är den som håller listan i takt med inkorgen. Undantaget hålls smalt: mejlkollen läser om en rad precis innan den ändrar den, ändrar bara status, datum och kommentar, lägger till sin text efter det som redan står och tar aldrig bort något. Det fungerar, men det är just den sortens glidning som principen finns för att stoppa, så jag håller ögonen på det.</p>
+<p>Det betyder också att det läsande området flaggar men inte ändrar. Hjärnan rättar aldrig i kursernas rader, hur frestande det än är när den ser att något verkar fel. Den säger det till mig, och jag tar det med kursprojektet. Det är ett litet extra steg, men det gör att jag kan lita på att varje rad är vad dess skrivare faktiskt vet.</p>
+<p>Varje rad har dessutom ett datum. Då kan den som läser se hur gammal uppgiften är, och morgonbrevet kan skriva att en kursrad inte har uppdaterats på länge i stället för att behandla den som aktuell.</p>
+<h2 id="oppna-fragor">Öppna frågor<a class="headerlink" href="#oppna-fragor" title="Permanent link">&para;</a></h2>
+<p>Det här är inte färdigtänkt. Några frågor har jag inget bra svar på än, och jag tror att de är värda att fundera på för den som bygger något liknande.</p>
+<p><strong>Hur håller man rapporten aktuell?</strong> En lägesrapport är bara så färsk som senaste gången någon skrev den. Datum och en enda skrivare gör att jag ser när den är gammal, men inte att den blir uppdaterad. Har jag inte öppnat en kurs på två veckor står där fortfarande läget från för två veckor sedan.</p>
+<p><strong>Hur ser vägen tillbaka ut?</strong> När ett läsande område märker något som borde ändras i källan flaggar det, och sedan är det jag som för det vidare. Det fungerar, men det hänger på mig. Jag vet inte om det finns ett bättre sätt som inte bryter mot principen om en skrivare.</p>
+<p><strong>När är en uppdelning värd det?</strong> Varje gång jag delar upp något kostar det: en fil till, en regel till, något mer som kan bli inaktuellt. Jag tror att det bara lönar sig när ett område faktiskt används från flera håll. Ett område som ingen annan behöver något från klarar sig utan lägesrapport. Men jag har ingen tydlig gräns för när det slår över.</p>
+<p><strong>En rapport för alla eller olika för olika mottagare?</strong> Resplaneringen behöver veta vad jag har råd med. Hjärnan kanske behöver veta om det finns räkningar att betala i veckan. Det är samma område men olika frågor. En rapport för alla blir lätt för lång för var och en. Flera rapporter blir fler saker att hålla aktuella.</p>
+<p><strong>Var ska rapporten ligga?</strong> För mig fungerar Drive, eftersom både projekten och de schemalagda uppgifterna når det. Med ett annat upplägg kan ett repo eller en fil i en mapp vara bättre. Det beror på vilka verktyg man använder och vad de når.</p>
+<p>Har du tänkt på det här på ett annat sätt vill jag gärna höra det.</p>
+<h2 id="var-saker-ligger-hos-mig">Var saker ligger hos mig<a class="headerlink" href="#var-saker-ligger-hos-mig" title="Permanent link">&para;</a></h2>
+<p>Resten av kapitlet är mitt konkreta upplägg. Det är så jag gör, och varför, inte en mall att följa rakt av.</p>
+<h3 id="fem-delar">Fem delar<a class="headerlink" href="#fem-delar" title="Permanent link">&para;</a></h3>
+<p>Mitt upplägg består av fem delar. Det enklaste sättet att se dem är en skiss där information rör sig från sådant som sällan ändras till sådant som ändras varje dag.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>  LOKALT (~/Projects/Plugg)             GITHUB
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>  ett repo, en mapp per kurs    ---&gt;    samma repo, pushas med ett skript
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  (kursmaterial, fulltext, tentor)            |
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>                                              | läggs till i projektets kontext
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>                                              v
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>                             CLAUDE-PROJEKT, ett per kurs, som pekar
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>                             på kursens mapp (+ Hjärnan, helheten)
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>                                   |                       ^
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>             skriver lägesrapport  |                       | läser
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>                                   v                       |
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>                    GOOGLE-ARKET "HJÄRNAN" I DRIVE
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>                    Att göra + en rad per kurs + logg + Översikt
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>                                   |
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>                  läses av         v
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>                    SCHEMALAGDA UPPGIFTER (morgon, eftermiddag, mejl,
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>                    bevakningar, natt)
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>                    + GOOGLE KALENDER (allt som har en fast tid)
+</code></pre></div>
+<p>Det som ligger högst upp är stabilt och delat. Det som ligger längst ned är föränderligt och personligt.</p>
+<h3 id="lokala-mappar-och-github">Lokala mappar och GitHub<a class="headerlink" href="#lokala-mappar-och-github" title="Permanent link">&para;</a></h3>
+<p>Alla mina kursmappar ligger i en mapp på datorn, Plugg, och sedan december 2026 är hela den mappen ett enda repo med en mapp per kurs. Tidigare var varje kurs ett eget repo. Varför jag bytte står i <a href="#en-ny-kurs-pa-en-eftermiddag">avsnittet om en ny kurs</a> nedan. Alla kursmappar har samma skelett: en mapp för översikt och index, en för kursmaterial, en för föreläsningar, en för studieplan, en för gamla tentor, en för bokens innehåll, en för fulltext och en för skript. Att skelettet är detsamma gör att Claude hittar rätt oavsett kurs. Kapitel 03 går igenom varför.</p>
+<details class="begrepp">
+<summary>Begrepp: Repo</summary>
+<p><strong>Vad det är:</strong> Förkortning för repository: en projektmapp som Git håller koll på, med alla filer och hela ändringshistoriken.</p>
+<p><strong>Liknelse:</strong> En projektmapp med inbyggd dagbok som skriver ned varje ändring.</p>
+<p><strong>Varför det spelar roll här:</strong> I mitt upplägg ligger alla kurser i ett repo, med en mapp per kurs och samma skelett i varje mapp. Då vet både jag och Claude var tentor, fulltext och studieplan ligger, oavsett kurs.</p>
+<p><a href="../ordlista/#repo">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Repot synkar jag till GitHub. Där kan det läggas till i ett projekts kontext, och det är kopplingen mellan filerna på min dator och det Claude har framför sig när jag pratar med den i appen. Repot Plugg är privat. Mina äldre kursrepon, som det för Flervariabelanalys som guiden länkar till, är offentliga och ligger kvar på GitHub, men de uppdateras inte längre. Det går lika bra att låta mapparna stanna på datorn.</p>
+<details class="begrepp">
+<summary>Begrepp: GitHub</summary>
+<p><strong>Vad det är:</strong> En webbtjänst där Git-repon lagras och kan delas. Ett repo kan vara privat eller offentligt, och man kan lägga till det i ett Claude-projekts kontext.</p>
+<p><strong>Liknelse:</strong> Ett gemensamt arkiv i molnet där alla ser samma senaste version av mappen.</p>
+<p><strong>Varför det spelar roll här:</strong> GitHub gör att samma material når både Claude Code på datorn och Claude i ett projekt. Du bearbetar underlaget en gång och återanvänder det överallt.</p>
+<p><a href="../ordlista/#github">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Själva pushandet sköter jag med ett litet skript som pushar mina repon i ett svep. Det går att dubbelklicka på i filhanteraren, så att synken inte kräver att jag öppnar en terminal. Det låter som en detalj, men en rutin som är besvärlig att köra är en rutin som slutar köras.</p>
+<p>Kursmapparna bygger jag tillsammans med Claude, i Claude Code eller i en tråd i Hjärnan där Claude arbetar på min dator. När en kurs är uppsatt är innehållet i huvudsak statiskt. Claude i kursprojektet läser repot men skriver aldrig till det.</p>
+<p>Gränsen mellan offentligt och privat följer samma linje. Kursmaterial är stabilt, detsamma för alla som läser kursen och ofta redan offentligt, så det kan ligga på GitHub. Hur långt jag har kommit och vad jag är osäker på ändras varje dag och angår ingen annan, så det ligger i arket. Därför har jag en kort regel i varje CLAUDE.md om vad som får hamna i repot, så att inget privat av misstag följer med vid nästa push. Den regeln gäller även nu när repot är privat, eftersom gränsen handlar om vad som är kursmaterial och vad som är mitt.</p>
+<h3 id="en-ny-kurs-pa-en-eftermiddag">En ny kurs på en eftermiddag<a class="headerlink" href="#en-ny-kurs-pa-en-eftermiddag" title="Permanent link">&para;</a></h3>
+<p>Det senaste exemplet är Matematiska metoder, en kurs där jag skulle skriva omtenta två dagar senare. Hela kursen blev en mapp med Markdown samma eftermiddag, och det mesta jag lärde mig gäller vilket material som helst.</p>
+<p><strong>Materialet hämtar jag, inte ett skript.</strong> Kursens sidor, filer och gamla tentor ligger bakom inloggning i Canvas, universitetets lärplattform. Ett skript som hämtar allt via Canvas API kräver en åtkomstnyckel som jag inte kan skapa på mitt konto. I stället för att låta Claude leta vägar runt det har jag en regel i projektets minne: Claude säger exakt vad jag ska ladda ned, och jag lägger det i Hämtade filer. Den här gången kunde Claude hämta kursens sidor och filer i den inbyggda webbläsaren i Claude-appen, där jag redan var inloggad. Kursboken och de gamla tentorna låg redan i Hämtade filer.</p>
+<p><strong>En överlämning när något avbryts.</strong> Första försöket avbröts mitt i ett kommando. Claude skrev då en kort överlämning: vad som var hämtat, var allt låg, var det avbröts och hur resten var tänkt. Nästa tråd började med att läsa den och kontrollera vad som redan fanns, i stället för att börja om.</p>
+<p><strong>Sju subagenter samtidigt.</strong> Claude arbetade på min dator, i mappen Plugg, och delade omvandlingen till Markdown på sju subagenter som arbetade parallellt: tentorna med lösningar, kursboken med formelsamlingen och Canvas-modulerna med övningsproblemen. Lösningarna i de äldsta tentorna är inskannade och lästes som bilder. Från start till commit tog det drygt tjugo minuter. Resultatet blev kursboken i tolv kapitel, formelsamlingen, 30 moduler med 185 övningsproblem och lösningar, och 28 tentor från 2016 till 2026 med lösningar. Till det kom ett tentaindex med ämnet för varje uppgift och hur ofta ämnena återkommer.</p>
+<details class="begrepp">
+<summary>Begrepp: Subagent</summary>
+<p><strong>Vad det är:</strong> En hjälpagent som en huvudagent startar för att sköta en avgränsad deluppgift. Den arbetar med egen kontext och lämnar tillbaka ett resultat.</p>
+<p><strong>Liknelse:</strong> En projektledare som delar ut var sin del av uppdraget och sedan sätter ihop svaren.</p>
+<p><strong>Varför det spelar roll här:</strong> Subagenter låter en uppgift delas upp utan att huvudsamtalet fylls av detaljer.</p>
+<p><a href="../ordlista/#subagent">Se alla begrepp i ordlistan</a></p>
+</details>
+<p><strong>Det jag behövde säga.</strong> Att bara tentor i just den här kursen skulle med, och att Claude skulle gå på kursnamn och kurskod med tanke på att koden kan ha ändrats genom åren. Kurser med nästan samma namn på högre nivå är andra kurser. Ett arkiv med tentor från många kurser skulle lämnas orört, eftersom mina andra kurser behöver det.</p>
+<p><strong>Claude märker det den har gjort själv.</strong> Där facit saknades, för en omtenta och för 40 övningsproblem som bara hade videolösning, räknade Claude fram egna lösningar och märkte dem "Kommentar (Claude)". Fel i boken och i lösningarna kommenterades i filerna. Då ser jag vad som är kursens och vad som är Claudes.</p>
+<p><strong>Instruktionerna kartlägger, de bestämmer inte arbetssättet.</strong> Första versionen av projektinstruktionerna hade ett arbetssätt för plugget. Jag strök det. Hur jag ska plugga kursen vill jag komma fram till inne i kursprojektet, inte bestämma innan jag har börjat. Instruktionerna förklarar nu vad projektet gäller, var materialet ligger och vad varje mapp innehåller. För hur jag lär mig pekar de på ett ark om mig, på en viss flik och de kolumner som handlar om lärande, i stället för att kopiera in en beskrivning. Arket ändras när jag ändras, så projektet hänger med. Det som bara gäller den här kursen läggs till under pekaren när det dyker upp. Sist står reglerna för kursens lägesrapport: vilken rad i fliken Plugg som är kursens och att passen loggas i Plugglogg.</p>
+<p><strong>Ett repo med en mapp per kurs.</strong> Tanken var först ett eget repo för kursen, som för mina tidigare kurser. Men i det nya projektformatet kunde jag bara länka ett repo till projektet, och inte välja en undermapp. Därför ligger nu alla mina kurser som mappar i repot Plugg, och kursprojektet länkar hela repot. Instruktionerna håller projektet till kursens mapp. Mapparna för Flervariabelanalys och Linjär algebra läses bara när jag hänvisar till dem eller när det behövs för att förstå mitt resonemang, eftersom mycket i kursen bygger på dem. Svaren ska ändå följa den här kursens bok och beteckningar, eftersom det är så tentan rättas. Kursernas gamla git-historik flyttades till en egen mapp på datorn i stället för att raderas, och grupparbeten med egna repon hölls utanför.</p>
+<p><strong>Behövs GitHub?</strong> Inte för det här. Det viktiga är att projektet når filerna, och kopplar jag kursmappen på datorn till Claude-appen läser Claude samma filer som i repot, PDF:erna inräknade. Det enda ett repo tillför är att jag kan plugga från mobilen eller en annan dator utan att min dator är igång. När jag tittar på hur jag faktiskt pluggar behövs inte det: jag sitter alltid vid datorn, och när jag fotograferar mina uträkningar med mobilen har jag ändå Claude uppe på datorn. Att mina kurser ligger på GitHub beror mest på hur upplägget växte fram, inte på att det krävs. Vill du ha ett kursprojekt som mitt, säg det i <a href="../kom-igang/">setup-sessionen</a>, så utgår den från en mapp på datorn och nämner GitHub bara om du vill nå materialet utan datorn.</p>
+<p><strong>Spärren för det som inte går att ångra.</strong> Att skapa ett nytt repo, flytta kursernas git-mappar och pusha stoppades av behörighetsspärren tills jag själv gav ett uttryckligt ok i tråden, och repot fick jag skapa själv. Det kostar några sekunder, och jag tycker att avvägningen är rätt: det som inte går att ta tillbaka ska jag ha sagt ja till.</p>
+<h3 id="ett-projekt-per-omrade">Ett projekt per område<a class="headerlink" href="#ett-projekt-per-omrade" title="Permanent link">&para;</a></h3>
+<p>Varje kurs har ett eget projekt i Claude-appen med repot Plugg i projektets kontext. Projektinstruktionerna säger vilken mapp som är kursens, kartlägger vad som ligger var och pekar på kursens CLAUDE.md. Instruktionerna är det första Claude läser i varje chatt, så det viktigaste står där utan att Claude först behöver gå igenom hela filträdet.</p>
+<p>Att jag har ett projekt per område och inte ett stort för allt har två skäl. Kontexten blir ren, så Claude blandar inte ihop reglerna för en kurs med en annans. Och varje projekt kan få just de regler som passar området. En kurs där matematisk kommunikation examineras behöver andra instruktioner än en kurs som bygger på modeller och begreppsdistinktioner.</p>
+<p>Utöver kursprojekten har jag Hjärnan, som håller koll på helheten. Den får ett eget kapitel, <a href="../06-hjarnan/">kapitel 06</a>. Den behövs inte för att resten ska fungera.</p>
+<h3 id="arket-dar-lagesrapporterna-ligger">Arket där lägesrapporterna ligger<a class="headerlink" href="#arket-dar-lagesrapporterna-ligger" title="Permanent link">&para;</a></h3>
+<p>Kursprojekten behöver ett ställe att skriva sin lägesrapport, och jag behöver ett ställe där allt jag ska göra står. Båda ligger i ett och samma Google-ark som heter Hjärnan. Bland flikarna finns:</p>
+<ul>
+<li><strong>Att göra:</strong> en rad per sak, med kolumner för område, vad det är, när det lades till, när jag vill bli påmind, status, när det blev klart och en kommentar.</li>
+<li><strong>Plugg:</strong> en rad per kurs med nästa examination, läget och nästa pass. Varje rad skrivs av sitt eget kursprojekt.</li>
+<li><strong>Plugglogg:</strong> en rad per pass, också skriven av kursprojekten.</li>
+<li><strong>Översikt:</strong> min dashboard. Den består bara av formler som läser de andra flikarna, och ingen skriver där.</li>
+</ul>
+<p>Arket har alltså två slags läsare på en gång. Dataflikarna läser och skriver Claude rad för rad, och Översikt är för mig när jag vill se allt i mobilen.</p>
+<p>Claude når arket via en connector till Google Drive.</p>
+<details class="begrepp">
+<summary>Begrepp: Connector</summary>
+<p><strong>Vad det är:</strong> En koppling mellan Claude och en annan tjänst, till exempel Google Drive, Kalender eller GitHub, så att Claude kan läsa eller skriva där du tillåter det.</p>
+<p><strong>Liknelse:</strong> Ett uttag i väggen: apparaten fungerar utan det, men får tillgång till något den inte hade själv.</p>
+<p><strong>Varför det spelar roll här:</strong> Connectors gör att Claude kan läsa din kalender eller ett delat dokument i stället för att du kopierar in innehållet. Det är så mina områden kan dela resultat med varandra.</p>
+<p><a href="../ordlista/#connector">Se alla begrepp i ordlistan</a></p>
+</details>
+<h4 id="varfor-ett-ark-och-inte-ett-dokument">Varför ett ark och inte ett dokument<a class="headerlink" href="#varfor-ett-ark-och-inte-ett-dokument" title="Permanent link">&para;</a></h4>
+<p>Jag började med vanliga Google-dokument: en att göra-lista med rubriker och ett statusdokument per kurs. Det fungerade, men det var dyrt och klumpigt för Claude. Att göra-listan var drygt 5 kB text, men när Claude läste den via kopplingen till Google Docs blev det ungefär 186 000 tecken, eftersom hela dokumentets struktur och formatering följer med. För att ändra en rad behövde Claude dessutom räkna ut var i dokumentet texten stod. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Det blir snabbare, billigare och svårare att göra fel, och det är ett bra exempel på att formatet spelar lika stor roll som platsen.</p>
+<h4 id="varfor-inte-github">Varför inte GitHub<a class="headerlink" href="#varfor-inte-github" title="Permanent link">&para;</a></h4>
+<p>Att slippa pusha är inget bra argument, eftersom Claude kan pusha själv. Skälet är ett annat. GitHub är byggt för filer och versionshantering, inte för en lista som en människa vill öppna och överblicka. Jag vill kunna gå in i listan i mobilen och se varje sak, och det är enkelt i ett ark men inte i en datafil i ett repo. Till det kommer att varje session måste klona repot innan den kan läsa, och att två som skriver samtidigt kan krocka.</p>
+<h4 id="om-du-borjar-fran-noll">Om du börjar från noll<a class="headerlink" href="#om-du-borjar-fran-noll" title="Permanent link">&para;</a></h4>
+<p>Drive är inte det enda svaret. Jag skulle i första hand ta det man redan har. Nästan alla har ett Google- eller Microsoft-konto genom sin mejl, och då ligger Google Drive eller OneDrive nära till hands. Den som redan använder Notion kan använda det, eftersom Notion har en connector där Claude kan läsa och skriva sidor och databaser. GitHub passar enligt mig bättre för material som ska versionshanteras än för listor man vill överblicka.</p>
+<p>Det viktiga för mig är att listan finns där Claude, de schemalagda uppgifterna och jag själv når den. Notion tillför inget i mitt fall, eftersom Drive, GitHub och mina lokala filer redan täcker samma behov. Det säger mer om mitt upplägg än om Notion. För den som jobbar i ett team ser frågan annorlunda ut, vilket <a href="../bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra">bilagan om arbetslivet</a> tar upp.</p>
+<p>Allt som har en fast tid ligger i kalendern. Det som saknar tid ligger i arket. Det är en liten regel, men den gör att jag aldrig behöver fundera på var en uppgift hör hemma.</p>
+<h3 id="schemalagda-uppgifter">Schemalagda uppgifter<a class="headerlink" href="#schemalagda-uppgifter" title="Permanent link">&para;</a></h3>
+<p>Ovanpå arket och kalendern ligger schemalagda uppgifter, alltså instruktioner som Claude kör på bestämda tider utan att jag är inblandad. De går att köra i molnet, där datorn inte behöver vara på men lokala filer inte nås, eller i Claude-appen på datorn, där datorn måste vara igång men lokala mappar nås. Man skapar dem genom att beskriva uppgiften i en chatt.</p>
+<details class="begrepp">
+<summary>Begrepp: Schemalagd uppgift</summary>
+<p><strong>Vad det är:</strong> En uppgift som Claude utför vid en bestämd tid utan att du startar den, till exempel varje morgon. Den kan köras i molnet, där datorn inte behöver vara på men lokala filer inte nås, eller i Claude-appen på datorn, där datorn måste vara igång men lokala mappar går att läsa. Du skapar den genom att beskriva uppgiften i en chatt.</p>
+<p><strong>Liknelse:</strong> En väckarklocka som inte bara ringer utan också gör jobbet.</p>
+<p><strong>Varför det spelar roll här:</strong> Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.</p>
+<p><a href="../ordlista/#schemalagd-uppgift">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>I Hjärnan har jag fem, och alla körs i molnet eftersom de bara behöver arket, kalendern, mejlen och webben. En körs på morgonen och sammanfattar läget, en körs på eftermiddagen och gör en kort avstämning, och en mejlkoll körs fem gånger om dagen och håller att göra-listan i takt med inkorgen. Två bevakningar körs en eller två gånger i veckan: en letar jobbannonser och lägger de intressanta i en egen flik, och en letar Claude-event i Norden. Utöver dem synkar en uppgift på natten ett hobbyprojekts statusfiler till ett eget kalkylark. Morgonbrevet och eftermiddagskollen läser bara. De som skriver gör det i en bestämd flik eller kolumn och enligt strikta regler, till exempel att aldrig ta bort något. Kapitel 06 beskriver dem närmare.</p>
+<h3 id="lokalt-i-drive-eller-i-ditt-claude-konto">Lokalt, i Drive eller i ditt Claude-konto<a class="headerlink" href="#lokalt-i-drive-eller-i-ditt-claude-konto" title="Permanent link">&para;</a></h3>
+<p>Tumregeln om vem som läser säger vem något är till för. Här är platserna jag använder, och vad var och en är bra på.</p>
+<p><strong>I ditt Claude-konto</strong> ligger fyra saker som ofta blandas ihop:</p>
+<ul>
+<li><em>Projektinstruktioner</em> är reglerna för hur Claude ska arbeta i projektet. De läses i början av varje chatt, så det som måste gälla varje gång hör hemma här.</li>
+<li><em>Projektets kontext</em> är referensmaterial som Claude kan läsa i alla chattar i projektet: en kursplan, riktlinjer, en mall, en beskrivning av mig. En uppladdad fil är en ögonblicksbild och uppdateras inte av sig själv. En kopplad källa, som mina GitHub-repon, följer med när källan ändras.</li>
+<li><em>Minne</em> är det Claude själv väljer att spara om mig mellan chattar. Det är bra för bestående fakta men går inte att styra exakt, vilket <a href="../02-kontext/#minne-vad-claude-kommer-ihag-mellan-samtal">kapitel 02</a> går igenom.</li>
+<li><em>Chatthistorik och artifacts</em> är samtalen och de dokument eller sidor Claude har gjort, som jag kan gå tillbaka till.</li>
+</ul>
+<p><strong>Google Drive</strong> (eller OneDrive, Notion och liknande, via en connector) är platsen för det som människor ska läsa och dela, och för det Claude skriver som jag också vill kunna öppna, som min att göra-lista. Schemalagda uppgifter i molnet når det som ligger där, men inte filer på datorn.</p>
+<p><strong>Lokalt på datorn</strong> når jag med Claude-appen på datorn och en lokal mapp, eller med Claude Code. Här ligger det som är stort, det som ska bearbetas med verktyg och det som ska versionshanteras: mitt kursrepo med fulltext och skript, regelfiler som CLAUDE.md och material som jag gör om från PDF till Markdown.</p>
+<table>
+<thead>
+<tr>
+<th>Vad det är</th>
+<th>Var jag lägger det</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regler för hur Claude ska arbeta i ett område</td>
+<td>Projektinstruktioner, eller CLAUDE.md i en mapp</td>
+</tr>
+<tr>
+<td>Stabilt material som ska läsas, till exempel en kursplan</td>
+<td>Projektets kontext, eller filer i mappen</td>
+</tr>
+<tr>
+<td>Fakta om mig som är bra att Claude minns</td>
+<td>Minne</td>
+</tr>
+<tr>
+<td>Listor och lägesrapporter som Claude skriver och jag vill kunna läsa</td>
+<td>Ett ark i Drive</td>
+</tr>
+<tr>
+<td>Det som bara Claude läser</td>
+<td>Där det är billigast för Claude, till exempel ett repo eller en fil i projektet</td>
+</tr>
+<tr>
+<td>Det jag delar med andra människor</td>
+<td>Drive, i en delad mapp</td>
+</tr>
+<tr>
+<td>Stora mängder rådata, skript och sådant som versionshanteras</td>
+<td>Lokalt, och vid behov GitHub</td>
+</tr>
+</tbody>
+</table>
+<p>Jag började inte med alla tre. Med bara projekt och Drive kom jag långt, och det fungerar på alla enheter. Den lokala delen blev intressant för mig först när jag ville att Claude skulle arbeta med många filer på en gång eller bygga saker åt mig. Setup-sessionen på sidan <a href="../kom-igang/">Kom igång</a> går igenom fördelningen utifrån vad du har.</p>
+<h2 id="samma-arkitektur-i-ett-jobb">Samma arkitektur i ett jobb<a class="headerlink" href="#samma-arkitektur-i-ett-jobb" title="Permanent link">&para;</a></h2>
+<p>Inget i det här är specifikt för kurser. Byt ut orden så ser det ut så här.</p>
+<table>
+<thead>
+<tr>
+<th>I mitt plugg</th>
+<th>I ett jobb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>En mapp per kurs i ett gemensamt repo</td>
+<td>En mapp per kund, projekt eller affär med avtal, underlag och mallar</td>
+</tr>
+<tr>
+<td>Kursprojekt med repot i projektets kontext</td>
+<td>Ett projekt eller en mapp med CLAUDE.md per kund eller team</td>
+</tr>
+<tr>
+<td>En rad per kurs i fliken Plugg</td>
+<td>En lägesrapport per kund: läget, nästa steg, öppna frågor</td>
+</tr>
+<tr>
+<td>Att göra-listan</td>
+<td>En gemensam lista över åtaganden</td>
+</tr>
+<tr>
+<td>Kalender</td>
+<td>Kalender, precis som förut</td>
+</tr>
+<tr>
+<td>Morgon och eftermiddag</td>
+<td>En sammanfattning inför dagens möten och en avstämning på eftermiddagen</td>
+</tr>
+</tbody>
+</table>
+<p>Lagren av regler finns där också: det som gäller hela bolaget, det som gäller ett team och det som gäller en kund. Den som arbetar på kundrelationen skriver lägesrapporten, och andra arbetar utifrån den. Ekonomiavdelningen behöver veta vad som är fakturerat, inte allt som sagts på mötena. Hur flera personers upplägg kan prata med varandra tar <a href="../bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra">bilagan om arbetslivet</a> upp.</p>
+<p>Själv byggde jag inte allt på en gång. Jag började med en mapp och ett projekt för det område där jag tillbringade mest tid. Statusraden kom när jag märkte att jag förklarade läget för Claude om och om igen, och de schemalagda uppgifterna först när jag hade något som var värt att sammanfatta varje dag.</p>
+<div class="admonition tip">
+<p class="admonition-title">Gör det med din Claude</p>
+<p>Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med <a href="../kom-igang/">setup-sessionen</a>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-arkitekturen.md
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>Fråga vilka områden jag har, om jag arbetar i projekt eller mappar, och var information hamnar fel, dubbleras eller blir inaktuell.
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>Hjälp mig sedan att se vilka lager av regler jag har och om någon regel ligger på fel nivå.
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>Fråga om något område behöver något från ett annat, och om en kort lägesrapport i så fall skulle räcka. Föreslå det minsta första steget.
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>Ställ en fråga i taget innan du föreslår något.
+</code></pre></div>
+</div>
+<p>Nästa: <a href="../05-individanpassad-inlarning/">Kapitel 05: Individanpassad inlärning</a></p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Tillbaka till toppen
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="#__consent">Ändra cookie-inställningar</a> · <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+
+  
+
+<h4>Cookies</h4>
+<p>Jag respekterar din integritet. Utan cookies räknar jag bara att sidan har besökts och från vilken webbplats besöket kom, inget som kan kopplas till dig. Får jag också använda Google Analytics för att se mer om hur guiden används? Det sätter cookies och skickar uppgifter om ditt besök till Google. Avvisar du laddas det inte. Du kan ändra ditt val när som helst längst ner på sidan. Läs mer på sidan <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>.</p>
+<input class="md-toggle" type="checkbox" id="__settings" checked>
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+    
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="github" checked>
+      <span class="task-list-indicator"></span>
+      GitHub
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Acceptera</button>
+    
+    
+    
+  
+    
+    
+      <button type="reset" class="md-button md-button--primary">Acceptera inte</button>
+    
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopierat till urklipp", "clipboard.copy": "Kopiera till urklipp", "search.result.more.one": "1 till p\u00e5 denna sida", "search.result.more.other": "# till p\u00e5 denna sida", "search.result.none": "Inga s\u00f6kresultat", "search.result.one": "1 s\u00f6kresultat", "search.result.other": "# s\u00f6kresultat", "search.result.placeholder": "Skriv s\u00f6kord", "search.result.term.missing": "Saknas", "select.version": "V\u00e4lj version"}, "version": null}</script>
+    
+    
+  
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "082df3d8cc544b5aae1c39e3bb90c79d"}'></script>
+  
+
+  </body>
+</html>

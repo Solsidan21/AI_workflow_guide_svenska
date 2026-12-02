@@ -1,0 +1,1696 @@
+
+<!doctype html>
+<html lang="sv" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+      
+      
+      
+        <link rel="canonical" href="https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/">
+      
+      
+        <link rel="prev" href="../kom-igang/">
+      
+      
+        <link rel="next" href="../02-kontext/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>01 Från chatt till system - AI-workflowguide på svenska: från chatt till eget system</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/begrepp.css">
+    
+      <link rel="stylesheet" href="../stylesheets/consent.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-YDFX3B82KF"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-YDFX3B82KF",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-YDFX3B82KF",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  
+
+    
+    
+  
+    <meta name="google-site-verification" content="hUEKbQgmLFbhiKHtTyx-k8Jzjp6YFeoOhKEFrp8EBu4">
+  
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="01 Från chatt till system - AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta property="og:url" content="https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/">
+  <meta property="og:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="01 Från chatt till system - AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta name="twitter:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kapitel-01-fran-chatt-till-system" class="md-skip">
+          Gå till innehållet
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Sidhuvud">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-header__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI-workflowguide på svenska: från chatt till eget system
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              01 Från chatt till system
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Byt till mörkt läge"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Byt till mörkt läge" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Byt till ljust läge"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Byt till ljust läge" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Sök" placeholder="Sök" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Sök">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Rensa" aria-label="Rensa" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialiserar sök
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Flikar" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../kom-igang/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Kom igång
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Del 1: Grunden
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../04-arkitekturen/" class="md-tabs__link">
+          
+  
+  
+  Del 2: Mitt system
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../08-modellerna/" class="md-tabs__link">
+          
+  
+  
+  Del 3: Bakgrund
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../ordlista/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Ordlista
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-nav__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI-workflowguide på svenska: från chatt till eget system
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kom-igang/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kom igång
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 1: Grunden
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 1: Grunden
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Från chatt till system
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Från chatt till system
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#samma-modell-olika-forutsattningar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma modell, olika förutsättningar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problemet-du-redan-kanner-till" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemet du redan känner till
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#byggstenarna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byggstenarna
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verktygen-ar-olika-ingangar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verktygen är olika ingångar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verktygen är olika ingångar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#claude-appen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude-appen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#projekt-eller-mapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projekt eller mapp
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chatgpt-och-codex" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ChatGPT och Codex
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#projekten-ser-olika-ut-hos-olika-anvandare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projekten ser olika ut hos olika användare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#samma-ting-under-olika-namn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma ting under olika namn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#planer-och-priser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Planer och priser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#borja-dar-det-skaver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Börja där det skaver
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-kontext/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 Kontext i stället för långa prompter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-struktur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 Struktur som kontext
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 2: Mitt system
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 2: Mitt system
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-arkitekturen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Arkitekturen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-individanpassad-inlarning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 Individanpassad inlärning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-hjarnan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 Hjärnan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-bygga-vidare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Att bygga vidare på
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 3: Bakgrund
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 3: Bakgrund
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-modellerna/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Modellerna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-troskeln/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 Tröskeln, inte förmågan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-anvandningsgransen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Därför slår du i taket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-vad-en-prenumeration-racker-till/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11 Vad en prenumeration räcker till
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bilaga-arbetsliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bilaga: Arbetslivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordlista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ordlista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#samma-modell-olika-forutsattningar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma modell, olika förutsättningar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#problemet-du-redan-kanner-till" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Problemet du redan känner till
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#byggstenarna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Byggstenarna
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verktygen-ar-olika-ingangar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verktygen är olika ingångar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Verktygen är olika ingångar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#claude-appen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude-appen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude Code
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#projekt-eller-mapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projekt eller mapp
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chatgpt-och-codex" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ChatGPT och Codex
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#projekten-ser-olika-ut-hos-olika-anvandare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Projekten ser olika ut hos olika användare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#samma-ting-under-olika-namn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Samma ting under olika namn
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#planer-och-priser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Planer och priser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#borja-dar-det-skaver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Börja där det skaver
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="kapitel-01-fran-chatt-till-system">Kapitel 01 — Från chatt till system<a class="headerlink" href="#kapitel-01-fran-chatt-till-system" title="Permanent link">&para;</a></h1>
+<p><em>Du chattar redan med AI och får bra svar. Det här kapitlet går igenom vad som gör att Claude kan minnas, följa dina regler och arbeta åt dig medan du gör annat, och vilka verktyg det finns i.</em></p>
+<div class="admonition abstract">
+<p class="admonition-title">Kort version</p>
+<ul>
+<li>Samma modell ger olika resultat beroende på vilka regler, vilket material och vilka verktyg den får arbeta med.</li>
+<li>Det som gör skillnad är fyra byggstenar: instruktioner, material, minne och automatisering. De finns i flera verktyg.</li>
+<li>Ett projekt i Claude-appen och en lokal mapp med en CLAUDE.md är samma byggstenar. Jobbar du redan i mappar har du inte gjort fel.</li>
+<li>Verktygen är olika ingångar, inte steg i en trappa. Hos mig är Claude-appen där jag är mest, och Claude Code använder jag för att utveckla mitt upplägg.</li>
+<li>Samma funktioner finns under andra namn hos ChatGPT, så det mesta går att flytta mellan dem.</li>
+</ul>
+</div>
+<hr />
+<h2 id="samma-modell-olika-forutsattningar">Samma modell, olika förutsättningar<a class="headerlink" href="#samma-modell-olika-forutsattningar" title="Permanent link">&para;</a></h2>
+<p>När du öppnar Claude eller ChatGPT pratar du med en modell från ett av de stora labben. Modellen är densamma för alla som betalar för samma plan. Ändå får en person ut mycket mer av den än en annan, och skillnaden ligger nästan alltid i vad modellen får att arbeta med: vilka regler den följer, vilket material den ser och vilka verktyg den får använda.</p>
+<p>Exemplen i kapitlet kommer från mina kurser, men plugget är bara ett fall. Samma sak gäller i ett jobb, i en hobby eller när du ska hålla ordning på vardagen.</p>
+<h2 id="problemet-du-redan-kanner-till">Problemet du redan känner till<a class="headerlink" href="#problemet-du-redan-kanner-till" title="Permanent link">&para;</a></h2>
+<p>Tre saker gnager när du bara chattar. Du upprepar dig: vem du är, hur du vill ha svaret, vad som gäller. Varje samtal börjar från noll, så det du lade en timme på igår är borta idag. Och du kopierar material fram och tillbaka mellan dokument och chattfönster.</p>
+<p>Det är inget fel på dina prompter. Det är upplägget runt dem som saknar något, och det går att bygga.</p>
+<h2 id="byggstenarna">Byggstenarna<a class="headerlink" href="#byggstenarna" title="Permanent link">&para;</a></h2>
+<p>Jag tänker på det som fyra byggstenar. Ingen av dem hör till ett visst verktyg. De finns i Claude-appen, i Claude Code och i motsvarande form hos ChatGPT, bara med olika namn.</p>
+<p><strong>Instruktioner.</strong> Regler som gäller varje gång, så att du slipper skriva dem i varje chatt. I ett projekt i Claude-appen heter de projektinstruktioner. I en mapp på datorn ligger de i en fil som heter CLAUDE.md (AGENTS.md hos flera andra verktyg). Jag kallar alla tre för regelfiler, eftersom de gör samma sak. Hos mig är projektinstruktionerna för en kurs en kort beskrivning av kursen och hur jag vill ha hjälp, till exempel att Claude ska förklara varför innan den ger mig en regel. Vill du lägga en återkommande uppgift i ett fast format kan du dessutom skriva en skill, som Claude laddar när uppgiften passar. Kapitel 03 går igenom båda.</p>
+<details class="begrepp">
+<summary>Begrepp: Projektinstruktioner</summary>
+<p><strong>Vad det är:</strong> Reglerna för ett projekt i Claude-appen. Claude läser dem först i varje chatt i projektet, innan din fråga.</p>
+<p><strong>Liknelse:</strong> Lappen på kylskåpet i ett delat kök. Alla som kommer in ser den innan de börjar.</p>
+<p><strong>Varför det spelar roll här:</strong> Projektinstruktionerna fyller samma roll som en CLAUDE.md i en mapp. Jag ser dem som levande: när Claude gör samma fel två gånger justerar jag instruktionerna i stället för att rätta i varje chatt.</p>
+<p><a href="../ordlista/#projektinstruktioner">Se alla begrepp i ordlistan</a></p>
+</details>
+<details class="begrepp">
+<summary>Begrepp: CLAUDE.md</summary>
+<p><strong>Vad det är:</strong> En Markdown-fil med regler som Claude läser när den börjar arbeta i en mapp, i Claude Code eller i Claude-appen med en lokal mapp. Filen kan ligga på flera nivåer. Alla filer från den översta mappen ner till mappen där sessionen startar gäller, och undermappens regler gäller utöver den överordnades.</p>
+<p><strong>Liknelse:</strong> Ett introduktionsdokument som en ny konsult får första dagen: så jobbar vi, de här filerna är viktiga, så här vill vi ha det.</p>
+<p><strong>Varför det spelar roll här:</strong> CLAUDE.md motsvarar projektinstruktionerna i ett projekt i Claude-appen. I guiden kallar jag båda, och AGENTS.md, för regelfiler. Med en regelfil slipper du upprepa dina regler i varje chatt.</p>
+<p><a href="../ordlista/#claude-md">Se alla begrepp i ordlistan</a></p>
+</details>
+<p><strong>Material.</strong> Det Claude ska arbeta utifrån: anteckningar, gamla tentor, kurslitteratur, dokument från jobbet. I ett projekt ligger det i projektets kontext, och i en mapp är det filerna i mappen. Formen spelar stor roll. Strukturerad Markdown fungerar mycket bättre än stora PDF:er, vilket kapitel 02 och 03 handlar om. Jag har kursmaterialet i ett GitHub-repo som är kopplat till kursens projekt, så att projektet alltid ser senaste versionen.</p>
+<p><strong>Minne.</strong> Det Claude kommer ihåg mellan samtal. Claude har ett minne för kontot och ett eget minne per projekt, och kan söka i tidigare chattar. Minnet är en sammanfattning som Claude själv gör, så det går inte att styra lika exakt som en fil. Därför lägger jag det som måste vara rätt i instruktioner och material, och låter minnet ta resten. Kapitel 02 går igenom hur det fungerar.</p>
+<p><strong>Automatisering.</strong> Saker som händer utan att du sitter där: en längre uppgift som Claude jobbar med medan du gör annat, eller en schemalagd uppgift som körs vid en bestämd tid. Jag har bland annat ett morgonbrev som sammanfattar läget, en kort koll på eftermiddagen, en mejlkoll som håller min att göra-lista i takt med inkorgen och en nattlig synk av ett hobbyprojekt. De flesta läser dokument och kalender och skickar ett meddelande. Kapitel 06 visar hur det är uppbyggt.</p>
+<details class="begrepp">
+<summary>Begrepp: Schemalagd uppgift</summary>
+<p><strong>Vad det är:</strong> En uppgift som Claude utför vid en bestämd tid utan att du startar den, till exempel varje morgon. Den kan köras i molnet, där datorn inte behöver vara på men lokala filer inte nås, eller i Claude-appen på datorn, där datorn måste vara igång men lokala mappar går att läsa. Du skapar den genom att beskriva uppgiften i en chatt.</p>
+<p><strong>Liknelse:</strong> En väckarklocka som inte bara ringer utan också gör jobbet.</p>
+<p><strong>Varför det spelar roll här:</strong> Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.</p>
+<p><a href="../ordlista/#schemalagd-uppgift">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Byggstenarna hänger ihop. Material utan tydliga regler ger inte mycket, och reglerna blir bra först när du har justerat dem efter att ha använt dem ett tag. Mina instruktioner ser inte ut som de gjorde för tre månader sedan.</p>
+<p>Instruktionerna gäller dessutom i lager. Det som står på kontonivå gäller överallt, det som står i ett projekt eller en överordnad mapp gäller där, och en undermapp kan lägga till egna regler ovanpå. Var du startar en chatt eller en session avgör alltså vilka regler som gäller. Det förklaras närmare i <a href="../04-arkitekturen/#lager-av-regler">kapitel 04</a>.</p>
+<h2 id="verktygen-ar-olika-ingangar">Verktygen är olika ingångar<a class="headerlink" href="#verktygen-ar-olika-ingangar" title="Permanent link">&para;</a></h2>
+<p>Samma byggstenar går att nå på flera sätt. Jag ser verktygen som olika ingångar som passar olika saker, inte som steg där det sista är bäst.</p>
+<h3 id="claude-appen">Claude-appen<a class="headerlink" href="#claude-appen" title="Permanent link">&para;</a></h3>
+<p>Claude-appen finns på webben, på datorn och i mobilen, och det är där de flesta jobbar. Det är där jag är mest av tiden, till exempel när jag pluggar: jag ber om en förklaring, ställer följdfrågor och bollar fram och tillbaka tills jag förstår. Det gör jag inne i kursens projekt, så att Claude redan vet vad kursen handlar om.</p>
+<details class="begrepp">
+<summary>Begrepp: Projekt</summary>
+<p><strong>Vad det är:</strong> Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.</p>
+<p><strong>Liknelse:</strong> En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.</p>
+<p><strong>Varför det spelar roll här:</strong> Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.</p>
+<p><a href="../ordlista/#projekt">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Appen kan också ta längre uppgifter, arbeta med filer och lämna ifrån sig färdiga dokument. I Claude-appen på datorn kan du koppla en lokal mapp, och då kan Claude läsa och skriva filer i just den mappen och inga andra. Den delen av appen hette först Cowork och blev en del av Claude-appen i september 2026. Resonemanget om varför det spelar roll står i <a href="../09-troskeln/">kapitel 09</a>.</p>
+<p>Schemalagda uppgifter skapar du genom att beskriva uppgiften i en chatt. De kan köras i molnet, och då behöver datorn inte vara på, men de når inte dina lokala filer. De kan också köras lokalt i Claude-appen på datorn, och då når de dina lokala mappar men datorn måste vara igång.</p>
+<p>Här gäller samma sak som för allt Claude levererar: jag läser resultatet som ett utkast från en snabb medarbetare. Tydliga uppdrag ger bättre resultat än vaga, och det är värt att vara noga med vad som får ändras och vad som bara får läsas.</p>
+<h3 id="claude-code">Claude Code<a class="headerlink" href="#claude-code" title="Permanent link">&para;</a></h3>
+<p>Claude Code är Anthropics verktyg för agentisk kodning. Det finns i terminalen, i kodredigerare, i Claude-appen på datorn, på webben och i mobilen. Claude arbetar direkt i en mapp eller ett repo: läser hela strukturen, skapar och ändrar filer, kör skript och följer CLAUDE.md.</p>
+<details class="begrepp">
+<summary>Begrepp: Claude Code</summary>
+<p><strong>Vad det är:</strong> Anthropics verktyg för agentisk kodning. Claude arbetar direkt i dina mappar och repon: läser och ändrar filer, kör kommandon och testar. Det finns i terminalen, i kodredigerare, i Claude-appen på datorn, på webben och i mobilen, och ingår i Pro och uppåt.</p>
+<p><strong>Liknelse:</strong> En assistent som sitter vid din dator och får öppna mapparna, i stället för att du skickar texten fram och tillbaka.</p>
+<p><strong>Varför det spelar roll här:</strong> Claude Code är byggt för utvecklare, men det läser samma slags regelfiler som resten av guiden bygger på. Jag använder det för kursrepon och skript. Den som inte vill arbeta med kod kommer långt med Claude-appen och en lokal mapp.</p>
+<p><a href="../ordlista/#claude-code">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Jag använder Claude Code för att utveckla mitt upplägg: bygga repon, skript och regler, och skriva den här guiden. Jag pluggar inte i det, det gör jag i appen. Du behöver inte kunna programmera för att använda det. Ett sätt som har fungerat för mig är att först prata ut det jag vill bygga i en vanlig chatt, tills jag har en tydlig bild, och sedan be chatten sammanfatta det som en beskrivning som jag klistrar in i Claude Code.</p>
+<h3 id="projekt-eller-mapp">Projekt eller mapp<a class="headerlink" href="#projekt-eller-mapp" title="Permanent link">&para;</a></h3>
+<p>Ett projekt i Claude-appen och en lokal mapp med CLAUDE.md är samma byggstenar: regler som gäller varje gång, material som Claude läser och en plats där arbetet hålls samlat. Har du redan ett välordnat mappträd med CLAUDE.md-filer har du inte gjort fel, och det går att bygga vidare på precis som det är.</p>
+<p>Det projekt i appen ger utöver en mapp är framför allt tre saker. Varje projekt har ett eget minne, avgränsat till området. Chattarna ligger samlade per område och går att söka i. Och du når allt från mobilen och webben utan att datorn är igång. Det är därför jag har ett projekt per område, men en del av mitt material ligger lokalt eller i repon och kopplas in därifrån. Hur jag har delat upp det står i <a href="../04-arkitekturen/">kapitel 04</a>.</p>
+<h3 id="chatgpt-och-codex">ChatGPT och Codex<a class="headerlink" href="#chatgpt-och-codex" title="Permanent link">&para;</a></h3>
+<p>ChatGPT har motsvarigheter till det mesta: projekt, minne, ett agentläge som kan utföra uppgifter åt dig och schemalagda uppgifter. OpenAI har dessutom Codex för samma slags arbete som Claude Code, med regelfilen AGENTS.md.</p>
+<details class="begrepp">
+<summary>Begrepp: Codex</summary>
+<p><strong>Vad det är:</strong> OpenAI:s kodagent. Den arbetar i repon, kan läsa och ändra filer och följer regler i en AGENTS.md.</p>
+<p><strong>Varför det spelar roll här:</strong> Codex är motsvarigheten till Claude Code i ChatGPT-världen. Struktur som mappar, tydliga namn och en regelfil hjälper på samma sätt där.</p>
+<p><a href="../ordlista/#codex">Se alla begrepp i ordlistan</a></p>
+</details>
+<p>Jag började faktiskt med Codex och bytte senare till Claude Code. Jag kan inte säga att den ena är bäst, och landskapet ändras ofta. Claude är huvudspåret i guiden eftersom det är det jag kan bäst.</p>
+<h2 id="projekten-ser-olika-ut-hos-olika-anvandare">Projekten ser olika ut hos olika användare<a class="headerlink" href="#projekten-ser-olika-ut-hos-olika-anvandare" title="Permanent link">&para;</a></h2>
+<p>Anthropic har gjort om projekten, och den nya vyn rullas ut gradvis. Du kan därför se något helt annat än en vän med samma plan, och du kan ha båda vyerna själv, med nya projekt i den nya vyn och äldre projekt som ser ut som förut. Claude i webbläsaren och Claude-appen på datorn kan också skilja sig åt, liksom olika versioner av appen.</p>
+<p>Byggstenarna är desamma i alla vyer: instruktioner som gäller varje gång, material som alla samtal i projektet kan läsa och ett eget minne. Allt i guiden som handlar om vad som ska stå var gäller alltså oavsett vy. Det är namnen och var knapparna sitter som skiljer, och därför skriver jag inte ut knappnamnen här. Setup-sessionen på sidan <a href="../kom-igang/">Kom igång</a> ber dig i stället berätta vad du ser innan den säger var du ska klicka.</p>
+<p>En chatt kan ofta flyttas in i ett projekt i efterhand, men det beror på vyn, så setup-sessionen litar inte på det. När du har skapat ett projekt får du en prompt som du klistrar in i en ny chatt där. Den börjar med samma prompt som står på startsidan och har länken till guiden, så den nya chatten vet vad den bygger oavsett hur din app ser ut.</p>
+<h2 id="samma-ting-under-olika-namn">Samma ting under olika namn<a class="headerlink" href="#samma-ting-under-olika-namn" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Det du vill ha</th>
+<th>Claude</th>
+<th>ChatGPT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Samlad kontext för ett område</td>
+<td>Projekt</td>
+<td>Projekt, Custom GPTs</td>
+</tr>
+<tr>
+<td>Minne mellan samtal</td>
+<td>Minne och sökning i tidigare chattar</td>
+<td>Minne</td>
+</tr>
+<tr>
+<td>Regelfil i en mapp</td>
+<td>CLAUDE.md</td>
+<td>AGENTS.md</td>
+</tr>
+<tr>
+<td>Agent som arbetar med kod och filer</td>
+<td>Claude Code</td>
+<td>Codex</td>
+</tr>
+<tr>
+<td>Uppgifter vid bestämda tider</td>
+<td>Schemalagda uppgifter</td>
+<td>Schemalagda uppgifter</td>
+</tr>
+<tr>
+<td>Återanvändbara arbetssätt</td>
+<td>Skills</td>
+<td>Skills (främst i jobb- och skolplanerna), Custom GPTs</td>
+</tr>
+</tbody>
+</table>
+<p>Tabellen är en förenkling. Funktionerna är inte identiska, men de löser samma problem, och det du lär dig i det ena verktyget går att ta med till det andra.</p>
+<h2 id="planer-och-priser">Planer och priser<a class="headerlink" href="#planer-och-priser" title="Permanent link">&para;</a></h2>
+<p>Priser och gränser ändras ofta, så läs alltid av leverantörens egen sida innan du bestämmer dig.</p>
+<div class="admonition info">
+<p class="admonition-title">Läget november 2026</p>
+<p><strong>Claude</strong> (<a href="https://claude.com/pricing">claude.com/pricing</a>): Free har begränsad användning och upp till fem projekt. Pro kostar 20 dollar i månaden, eller 17 dollar i månaden vid årsbetalning, och ger mer användning och Claude Code. Max kostar 100 dollar i månaden och ger fem gånger så mycket användning som Pro. Ultra kostar 200 dollar i månaden och ger tio gånger Pro. Dessutom finns Team och Enterprise för organisationer. När Cowork blev en del av Claude-appen rullades det ut till Pro, Max och Ultra först (<a href="https://claude.com/blog/cowork-is-now-claude">claude.com/blog/cowork-is-now-claude</a>). Anthropic har ingen egen studentrabatt på prissidan, men ditt lärosäte kan ha ett avtal, så fråga.</p>
+<p><strong>ChatGPT</strong> (<a href="https://chatgpt.com/pricing">chatgpt.com/pricing</a>): en gratisnivå och flera betalnivåer, där de högre ger mer av agentläge, Codex och djup research.</p>
+</div>
+<p>Min egen bedömning är att Claude Pro räcker långt för det som beskrivs i guiden. Det går att börja på gratisplanen med projekt och chatt och uppgradera när du märker att du vill ha lokala mappar, schemalagda uppgifter eller Claude Code. Kapitel 11 går igenom vad en prenumeration räcker till.</p>
+<h2 id="borja-dar-det-skaver">Börja där det skaver<a class="headerlink" href="#borja-dar-det-skaver" title="Permanent link">&para;</a></h2>
+<p>Jag skulle börja där problemet finns, inte med ett verktyg. Upprepar du dig hjälper instruktioner, i ett projekt eller en CLAUDE.md. Laddar du upp samma filer gång på gång hjälper det att lägga materialet på ett ställe där Claude når det. Vill du att något ska hända utan att du ber om det finns schemalagda uppgifter. Vet du inte var det skaver kan setup-sessionen på sidan <a href="../kom-igang/">Kom igång</a> ta reda på det tillsammans med dig.</p>
+<p>Modellen blir inte smartare av att du byter verktyg. Det som förändras är vad den har att jobba med: egna regler, eget material, egna rutiner. Nästa kapitel handlar om hur jag ger den det.</p>
+<hr />
+<div class="admonition tip">
+<p class="admonition-title">Gör det med din Claude</p>
+<p>Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med <a href="../kom-igang/">setup-sessionen</a>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Fråga vad jag använder AI till idag, i vilka verktyg, och vad som skaver mest.
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Hjälp mig sedan att se vilken byggsten som skulle lösa det och att ta det första konkreta steget med de verktyg jag redan har.
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Ställ en fråga i taget innan du föreslår något.
+</code></pre></div>
+</div>
+<p>Nästa: <a href="../02-kontext/">Kapitel 02: Kontext i stället för långa prompter</a></p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Tillbaka till toppen
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="#__consent">Ändra cookie-inställningar</a> · <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+
+  
+
+<h4>Cookies</h4>
+<p>Jag respekterar din integritet. Utan cookies räknar jag bara att sidan har besökts och från vilken webbplats besöket kom, inget som kan kopplas till dig. Får jag också använda Google Analytics för att se mer om hur guiden används? Det sätter cookies och skickar uppgifter om ditt besök till Google. Avvisar du laddas det inte. Du kan ändra ditt val när som helst längst ner på sidan. Läs mer på sidan <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>.</p>
+<input class="md-toggle" type="checkbox" id="__settings" checked>
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+    
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="github" checked>
+      <span class="task-list-indicator"></span>
+      GitHub
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Acceptera</button>
+    
+    
+    
+  
+    
+    
+      <button type="reset" class="md-button md-button--primary">Acceptera inte</button>
+    
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopierat till urklipp", "clipboard.copy": "Kopiera till urklipp", "search.result.more.one": "1 till p\u00e5 denna sida", "search.result.more.other": "# till p\u00e5 denna sida", "search.result.none": "Inga s\u00f6kresultat", "search.result.one": "1 s\u00f6kresultat", "search.result.other": "# s\u00f6kresultat", "search.result.placeholder": "Skriv s\u00f6kord", "search.result.term.missing": "Saknas", "select.version": "V\u00e4lj version"}, "version": null}</script>
+    
+    
+  
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "082df3d8cc544b5aae1c39e3bb90c79d"}'></script>
+  
+
+  </body>
+</html>
