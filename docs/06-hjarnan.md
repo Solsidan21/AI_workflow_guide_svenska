@@ -7,7 +7,8 @@
     - Hjärnan är mitt centrala projekt som överblickar vardagen, så att jag slipper hålla allt i huvudet.
     - Kärnan är en att göra-lista i ett kalkylark, med en rad per sak, ett område för varje rad och en prioriteringsordning mellan områdena.
     - Hjärnan arbetar utifrån mina andra områden. Den läser kursprojektens lägesrapporter men ändrar aldrig i dem.
-    - Ett morgonbrev och en eftermiddagskoll gör att viktiga saker kommer till mig, och regeln att aldrig hitta på gör att jag kan lita på det som står i dem.
+    - Ett morgonbrev och en eftermiddagskoll gör att viktiga saker kommer till mig, och en mejlkoll håller listan i takt med inkorgen. Regeln att aldrig hitta på gör att jag kan lita på det som står i dem.
+    - Sedan december 2026 ligger Hjärnan i Claudes nya projektformat. Där tar en koordinator emot det jag skriver, varje uppgift får en egen tråd och allt som skickas ut godkänns i en egen tråd först.
 
 ---
 
@@ -71,6 +72,18 @@ Eftermiddagskollen är kortare. Den tittar på vad som har markerats som klart u
 
 Ingen av dem ändrar något i källorna. De läser och skriver ett meddelande, och det är allt. En uppgift som körs utan att jag ser den ska ha så litet utrymme att göra fel som möjligt.
 
+### Mejlkollen, som får skriva
+
+Min inkorg är full av skräp, och jag vill inte gå igenom den förrän efter tentorna. Därför har jag en tredje uppgift, en mejlkoll som körs fem gånger om dagen. Den letar efter det som spelar roll: mejl från riktiga personer, universitetet, myndigheter, fakturor och svar i jobbsökningen. Har jag skickat ett mejl som motsvarar en öppen punkt bockar den av punkten. Väntar jag på svar lägger den till en rad om det, med en påminnelse några arbetsdagar fram. Kräver ett mejl något av mig blir det en ny rad, och har något en fast tid hamnar det i kalendern.
+
+Det är den enda av de tre som skriver i listan, och reglerna är därefter. I mejlen får den bara läsa: aldrig skicka, svara, radera eller markera något. I listan läser den om en rad precis innan den ändrar den, ändrar bara status, datum och kommentar, behåller det som redan står i kommentaren och tar aldrig bort en rad. Allt den ändrar ska ha stöd i ett mejl, och är den osäker låter den bli och säger det i stället. Varför den alls får skriva, trots principen om en skrivare per dokument, står i [kapitel 04](04-arkitekturen.md#principen-en-skrivare-per-dokument-manga-lasare). Kort sagt körs den oftast och ser mejlen först.
+
+Eftermiddagskollen läser sedan det mejlkollen har gjort. Ett skickat mejl som bockats av räknas som något jag har gjort under dagen, och ett svar som kräver något av mig nämns först bland det som är kvar.
+
+### Regler som följer kalendern
+
+En sak jag lärde mig inför tentorna var att uppgifterna behöver veta när jag inte kan göra något alls. Från två timmar före till två timmar efter en tenta skickar eftermiddagskollen bara en kort lyckönskan eller ett grattis, utan uppgifter och utan prompt, och morgonbrevet hoppar över delen om jobbannonser på tentadagar. Det står som en regel i uppgifternas instruktioner, med tentadatumen och en uppmaning att kolla kalendern efter fler. Utan regeln skulle samma brev som annars hjälper mig bli ett störningsmoment just den dag jag behöver fokus.
+
 ## Brevet som en text, inte en lista
 
 Morgonbrevet är skrivet som ett brev. Det beror på något jag lärde mig tidigt: en punktlista med dagens uppgifter känns som en order, och jag börjar undvika den. Ett brev i löpande text, där förslagen formuleras som "du skulle kunna", känns som hjälp.
@@ -96,6 +109,39 @@ Regeln kan verka självklar, men den är nödvändig av en särskild anledning. 
 
 I praktiken innebär regeln att varje påstående i ett brev ska kunna kopplas till en rad i en källa. Saknas underlag skriver uppgiften det rakt ut, och föreslår hellre att jag kollar än att den fyller i luckan.
 
+## Hjärnan i det nya projektformatet
+
+!!! info "Läget december 2026"
+    Den 1 december 2026 uppgraderade jag Hjärnan från ett klassiskt projekt i Claude-appen till det nya projektformatet. Det som står här är hur det ser ut och fungerar hos mig. Namn och funktioner ändras snabbt och kan se annorlunda ut hos dig. Källa: mitt eget projekt.
+
+Byggstenarna är desamma som förut: instruktioner, material, minne och schemalagda uppgifter. Det som har ändrats är hur arbetet fördelas inne i projektet.
+
+### Koordinator och trådar
+
+I det nya formatet har projektet en egen chatt där jag pratar med en koordinator, som också är Claude. Ber jag om något som tar tid startar koordinatorn en tråd för det. Tråden är ett eget arbetspass med en egen checklista som jag kan följa, och den svarar mig i tråden när den har ett resultat, en fråga eller har kört fast. Koordinatorn sammanfattar i projektets chatt. Jag skriver ungefär som i en gruppchatt: lämnar en fråga, går därifrån och läser när jag kommer tillbaka. Den här uppdateringen av guiden gjordes själv i en sådan tråd.
+
+Det är samma tanke som liknelsen med övermappen i [kapitel 04](04-arkitekturen.md#lager-av-regler). Koordinatorn är övermappen som ser helheten, och varje tråd är en session som startar med bara det den behöver. Kontexten blir ren per uppgift, utan att jag behöver hålla reda på vilka chattar som hör ihop.
+
+En tråd kan också arbeta på min dator, antingen med tillgång till en mapp eller genom att starta en session på datorn med mina egna verktyg och inloggningar. Det var så kursmappen för Matematiska metoder byggdes, se [kapitel 04](04-arkitekturen.md#en-ny-kurs-pa-en-eftermiddag).
+
+### Minne och filer som delas av alla trådar
+
+Projektets minne är en samling filer som koordinatorn och alla trådar läser och skriver, ungefär en fil per ämne. Regeln är att det som en ny tråd annars skulle behöva fråga mig om igen sparas när det dyker upp. Ett exempel är att jag inte kan skapa en åtkomstnyckel till Canvas. Det står i minnet en gång, med beskedet att Claude inte ska leta vägar runt det utan säga exakt vad jag ska ladda ned, och gäller sedan varje gång en ny kurs sätts upp.
+
+Utöver minnet har projektet en delad mapp för filer som överlever trådarna, till exempel utkast, brev och överlämningar mellan trådar. När jag uppgraderade fördes det gamla projektets filer och minne över, det gamla minnet i en egen mapp, och mina tidigare chattar gick att fortsätta därifrån.
+
+### Schemalagda uppgifter i egna trådar
+
+Varje schemalagd uppgift körs i en egen tråd och skickar en notis när den har något att säga. Vid uppgraderingen skapades morgonbrevet, eftermiddagskollen och mejlkollen på nytt i projektet, med samma tider som förut. Sedan dess har två bevakningar tillkommit, en för jobbannonser och en för Claude-event. Att de ligger i projektet betyder att de har samma minne och samma filer som resten av Hjärnan.
+
+### Granskningstrådar för det som går ut
+
+Det mesta Claude gör går att ångra. Ett meddelande som har skickats till någon gör det inte. När jag kontaktar personer i flera steg, till exempel ett första meddelande och sedan en påminnelse, får därför varje steg som kräver mitt godkännande en egen granskningstråd. Tråden som sköter schemat skickar inget själv. Den ber koordinatorn starta granskningstråden, och där läser jag texterna och godkänner dem uttryckligen.
+
+En regel som kom ur det: att godkänna vem som ska kontaktas är inte att godkänna vad som skrivs. Ett godkännande gäller bara det jag faktiskt har sagt ja till, och bara det steget.
+
+Frågor som kräver ett beslut av mig kommer som ett kort med några alternativ, där Claude rekommenderar ett och fortsätter med det medan jag inte har svarat, så länge steget går att ångra. Jag behöver alltså inte vara på plats för att arbetet ska gå framåt, men jag har sista ordet om allt som inte går att ta tillbaka.
+
 ## Så växte min fram
 
 Du behöver inte kopiera mitt upplägg, och du behöver ingen Hjärna för att komma igång. Grunden är projekten. Ett projekt som håller koll på helheten blev värt det för mig först när jag hade flera projekt och det var vardagen i sig som behövde ordning. Den fråga jag hade nytta av att ställa först var vad jag ville åstadkomma: vad ska det hålla koll på, vem ska läsa det och när? Setup-sessionen på sidan [Kom igång](kom-igang.md) kan hjälpa dig att tänka igenom det om du vill.
@@ -107,6 +153,7 @@ Min Hjärna växte fram ungefär så här:
 3. En tid med bara listan, där jag justerade områdena efter vad som kändes fel.
 4. När det var plugget som tog mest tid fick kursprojekten skriva en kort lägesrapport till arket, en rad per kurs, med en tydlig regel om att bara kursprojektet skriver sin rad.
 5. Sist morgonbrevet, när det fanns något att sammanfatta. Det var en uppgift som bara läste, och regeln om att aldrig hitta på fanns med från första dagen.
+6. Senare kom eftermiddagskollen och mejlkollen, och i december 2026 flyttade jag allt till det nya projektformatet med koordinator och trådar.
 
 Det hade gått att stanna efter första steget. Redan ett projekt med en lista och några tydliga regler ersätter mycket av det som annars bor i huvudet eller på lösa lappar.
 

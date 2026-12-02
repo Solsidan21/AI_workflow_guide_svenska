@@ -2,4 +2,4 @@
 
 **Liknelse:** En projektmapp med inbyggd dagbok som skriver ned varje ändring.
 
-**Varför det spelar roll här:** I mitt upplägg har varje kurs ett eget repo med samma skelett. Då vet både jag och Claude var tentor, fulltext och studieplan ligger, oavsett kurs.
+**Varför det spelar roll här:** I mitt upplägg ligger alla kurser i ett repo, med en mapp per kurs och samma skelett i varje mapp. Då vet både jag och Claude var tentor, fulltext och studieplan ligger, oavsett kurs.

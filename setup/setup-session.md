@@ -304,6 +304,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/05-individanpassad-inlarning/ |
 | Hjärnan: listan och reglerna | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#listan |
 | Morgonbrev och schemalagda uppgifter | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#morgonbrev-och-eftermiddagskoll |
+| Hjärnan i det nya projektformatet: koordinator, trådar, delat minne, granskningstrådar | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#hjarnan-i-det-nya-projektformatet |
 | Hur min hjärna växte fram, om du vill bygga en egen | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#sa-vaxte-min-fram |
 | Idéer för att bygga vidare | https://solsidan21.github.io/AI_workflow_guide_svenska/07-bygga-vidare/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/08-modellerna/ |

@@ -126,14 +126,17 @@ Det som håller ihop det hela är en enda regel. Varje dokument har exakt en skr
 
 | Vad | Vem skriver | Vem läser |
 |---|---|---|
-| Kursrepot | jag och Claude Code, när kursen sätts upp | kursprojektet |
+| Kursens mapp i repot Plugg | jag och Claude, när kursen sätts upp | kursprojektet |
 | Kursens rad i fliken Plugg och dess loggrader | kursprojektet | Hjärnan och de schemalagda uppgifterna |
-| Fliken Att göra | Hjärnan, när jag nämner något | de schemalagda uppgifterna och jag |
+| Fliken Att göra | Hjärnan, när jag nämner något, och mejlkollen enligt snäva regler | de schemalagda uppgifterna och jag |
+| Fliken Jobbannonser | bara bevakningen av jobbannonser | morgonbrevet, eftermiddagskollen och jag |
 | Fliken Översikt | ingen, bara formler | jag |
 | Kalendern | Hjärnan, för sådant med fast tid | alla |
 | Arket för hobbyprojektet | bara den nattliga uppgiften | jag |
 
 Regeln löser ett problem som annars dyker upp snabbt. Om två projekt kan skriva i samma dokument skriver de över varandra, eller så uppstår två versioner av sanningen och ingen vet vilken som gäller. Med en skrivare per dokument finns alltid ett svar på frågan "var ska jag titta?", och ett fel går att spåra till en enda källa.
+
+Fliken Att göra är numera ett medvetet undantag. Där skriver både Hjärnan och den schemalagda mejlkollen, eftersom mejlkollen körs oftare än något annat och därför är den som håller listan i takt med inkorgen. Undantaget hålls smalt: mejlkollen läser om en rad precis innan den ändrar den, ändrar bara status, datum och kommentar, lägger till sin text efter det som redan står och tar aldrig bort något. Det fungerar, men det är just den sortens glidning som principen finns för att stoppa, så jag håller ögonen på det.
 
 Det betyder också att det läsande området flaggar men inte ändrar. Hjärnan rättar aldrig i kursernas rader, hur frestande det än är när den ser att något verkar fel. Den säger det till mig, och jag tar det med kursprojektet. Det är ett litet extra steg, men det gör att jag kan lita på att varje rad är vad dess skrivare faktiskt vet.
 
@@ -165,12 +168,12 @@ Mitt upplägg består av fem delar. Det enklaste sättet att se dem är en skiss
 
 ```
   LOKALT (~/Projects/Plugg)             GITHUB
-  en mapp = ett repo per kurs   --->    samma repo, pushas med ett skript
+  ett repo, en mapp per kurs    --->    samma repo, pushas med ett skript
   (kursmaterial, fulltext, tentor)            |
                                               | läggs till i projektets kontext
                                               v
-                             CLAUDE-PROJEKT, ett per kurs
-                             (+ Hjärnan, som håller koll på helheten)
+                             CLAUDE-PROJEKT, ett per kurs, som pekar
+                             på kursens mapp (+ Hjärnan, helheten)
                                    |                       ^
              skriver lägesrapport  |                       | läser
                                    v                       |
@@ -178,7 +181,8 @@ Mitt upplägg består av fem delar. Det enklaste sättet att se dem är en skiss
                     Att göra + en rad per kurs + logg + Översikt
                                    |
                   läses av         v
-                    SCHEMALAGDA UPPGIFTER (morgon, eftermiddag, natt)
+                    SCHEMALAGDA UPPGIFTER (morgon, eftermiddag, mejl,
+                    bevakningar, natt)
                     + GOOGLE KALENDER (allt som har en fast tid)
 ```
 
@@ -186,29 +190,54 @@ Det som ligger högst upp är stabilt och delat. Det som ligger längst ned är 
 
 ### Lokala mappar och GitHub
 
-Alla mina kursmappar ligger på samma ställe på datorn, och varje kurs är ett eget repo. Alla repon har samma skelett: en mapp för översikt och index, en för kursmaterial, en för föreläsningar, en för studieplan, en för gamla tentor, en för bokens innehåll, en för fulltext och en för skript. Att skelettet är detsamma gör att Claude hittar rätt oavsett kurs. Kapitel 03 går igenom varför.
+Alla mina kursmappar ligger i en mapp på datorn, Plugg, och sedan december 2026 är hela den mappen ett enda repo med en mapp per kurs. Tidigare var varje kurs ett eget repo. Varför jag bytte står i [avsnittet om en ny kurs](#en-ny-kurs-pa-en-eftermiddag) nedan. Alla kursmappar har samma skelett: en mapp för översikt och index, en för kursmaterial, en för föreläsningar, en för studieplan, en för gamla tentor, en för bokens innehåll, en för fulltext och en för skript. Att skelettet är detsamma gör att Claude hittar rätt oavsett kurs. Kapitel 03 går igenom varför.
 
 ??? begrepp "Begrepp: Repo"
     --8<-- "repo.md"
 
     [Se alla begrepp i ordlistan](ordlista.md#repo)
 
-Repona synkar jag till GitHub. Där kan de läggas till i ett projekts kontext, och det är kopplingen mellan filerna på min dator och det Claude har framför sig när jag pratar med den i appen. Att publicera kursmaterialet på GitHub är mitt val, eftersom materialet ändå är offentligt och jag vill nå det från alla enheter. Det går lika bra att låta mapparna stanna på datorn.
+Repot synkar jag till GitHub. Där kan det läggas till i ett projekts kontext, och det är kopplingen mellan filerna på min dator och det Claude har framför sig när jag pratar med den i appen. Repot Plugg är privat. Mina äldre kursrepon, som det för Flervariabelanalys som guiden länkar till, är offentliga och ligger kvar på GitHub, men de uppdateras inte längre. Det går lika bra att låta mapparna stanna på datorn.
 
 ??? begrepp "Begrepp: GitHub"
     --8<-- "github.md"
 
     [Se alla begrepp i ordlistan](ordlista.md#github)
 
-Själva pushandet sköter jag med ett litet skript som pushar alla kursrepon i ett svep. Det går att dubbelklicka på i filhanteraren, så att synken inte kräver att jag öppnar en terminal. Det låter som en detalj, men en rutin som är besvärlig att köra är en rutin som slutar köras.
+Själva pushandet sköter jag med ett litet skript som pushar mina repon i ett svep. Det går att dubbelklicka på i filhanteraren, så att synken inte kräver att jag öppnar en terminal. Det låter som en detalj, men en rutin som är besvärlig att köra är en rutin som slutar köras.
 
-Repona bygger jag tillsammans med Claude Code. När en kurs är uppsatt är innehållet i huvudsak statiskt. Claude i kursprojektet läser repot men skriver aldrig till det.
+Kursmapparna bygger jag tillsammans med Claude, i Claude Code eller i en tråd i Hjärnan där Claude arbetar på min dator. När en kurs är uppsatt är innehållet i huvudsak statiskt. Claude i kursprojektet läser repot men skriver aldrig till det.
 
-Gränsen mellan offentligt och privat följer samma linje. Kursmaterial är stabilt, detsamma för alla som läser kursen och ofta redan offentligt, så det kan ligga på GitHub. Hur långt jag har kommit och vad jag är osäker på ändras varje dag och angår ingen annan, så det ligger i arket. Därför har jag en kort regel i varje CLAUDE.md om vad som får hamna i repot, så att inget privat av misstag följer med vid nästa push.
+Gränsen mellan offentligt och privat följer samma linje. Kursmaterial är stabilt, detsamma för alla som läser kursen och ofta redan offentligt, så det kan ligga på GitHub. Hur långt jag har kommit och vad jag är osäker på ändras varje dag och angår ingen annan, så det ligger i arket. Därför har jag en kort regel i varje CLAUDE.md om vad som får hamna i repot, så att inget privat av misstag följer med vid nästa push. Den regeln gäller även nu när repot är privat, eftersom gränsen handlar om vad som är kursmaterial och vad som är mitt.
+
+### En ny kurs på en eftermiddag
+
+Det senaste exemplet är Matematiska metoder, en kurs där jag skulle skriva omtenta två dagar senare. Hela kursen blev en mapp med Markdown samma eftermiddag, och det mesta jag lärde mig gäller vilket material som helst.
+
+**Materialet hämtar jag, inte ett skript.** Kursens sidor, filer och gamla tentor ligger bakom inloggning i Canvas, universitetets lärplattform. Ett skript som hämtar allt via Canvas API kräver en åtkomstnyckel som jag inte kan skapa på mitt konto. I stället för att låta Claude leta vägar runt det har jag en regel i projektets minne: Claude säger exakt vad jag ska ladda ned, och jag lägger det i Hämtade filer. Den här gången kunde Claude hämta kursens sidor och filer i den inbyggda webbläsaren i Claude-appen, där jag redan var inloggad. Kursboken och de gamla tentorna låg redan i Hämtade filer.
+
+**En överlämning när något avbryts.** Första försöket avbröts mitt i ett kommando. Claude skrev då en kort överlämning: vad som var hämtat, var allt låg, var det avbröts och hur resten var tänkt. Nästa tråd började med att läsa den och kontrollera vad som redan fanns, i stället för att börja om.
+
+**Sju subagenter samtidigt.** Claude arbetade på min dator, i mappen Plugg, och delade omvandlingen till Markdown på sju subagenter som arbetade parallellt: tentorna med lösningar, kursboken med formelsamlingen och Canvas-modulerna med övningsproblemen. Lösningarna i de äldsta tentorna är inskannade och lästes som bilder. Från start till commit tog det drygt tjugo minuter. Resultatet blev kursboken i tolv kapitel, formelsamlingen, 30 moduler med 185 övningsproblem och lösningar, och 28 tentor från 2016 till 2026 med lösningar. Till det kom ett tentaindex med ämnet för varje uppgift och hur ofta ämnena återkommer.
+
+??? begrepp "Begrepp: Subagent"
+    --8<-- "subagent.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#subagent)
+
+**Det jag behövde säga.** Att bara tentor i just den här kursen skulle med, och att Claude skulle gå på kursnamn och kurskod med tanke på att koden kan ha ändrats genom åren. Kurser med nästan samma namn på högre nivå är andra kurser. Ett arkiv med tentor från många kurser skulle lämnas orört, eftersom mina andra kurser behöver det.
+
+**Claude märker det den har gjort själv.** Där facit saknades, för en omtenta och för 40 övningsproblem som bara hade videolösning, räknade Claude fram egna lösningar och märkte dem "Kommentar (Claude)". Fel i boken och i lösningarna kommenterades i filerna. Då ser jag vad som är kursens och vad som är Claudes.
+
+**Instruktionerna kartlägger, de bestämmer inte arbetssättet.** Första versionen av projektinstruktionerna hade ett arbetssätt för plugget. Jag strök det. Hur jag ska plugga kursen vill jag komma fram till inne i kursprojektet, inte bestämma innan jag har börjat. Instruktionerna förklarar nu vad projektet gäller, var materialet ligger och vad varje mapp innehåller. För hur jag lär mig pekar de på ett ark om mig, på en viss flik och de kolumner som handlar om lärande, i stället för att kopiera in en beskrivning. Arket ändras när jag ändras, så projektet hänger med. Det som bara gäller den här kursen läggs till under pekaren när det dyker upp. Sist står reglerna för kursens lägesrapport: vilken rad i fliken Plugg som är kursens och att passen loggas i Plugglogg.
+
+**Ett repo med en mapp per kurs.** Tanken var först ett eget repo för kursen, som för mina tidigare kurser. Men i det nya projektformatet kunde jag bara länka ett repo till projektet, och inte välja en undermapp. Därför ligger nu alla mina kurser som mappar i repot Plugg, och kursprojektet länkar hela repot. Instruktionerna håller projektet till kursens mapp. Mapparna för Flervariabelanalys och Linjär algebra läses bara när jag hänvisar till dem eller när det behövs för att förstå mitt resonemang, eftersom mycket i kursen bygger på dem. Svaren ska ändå följa den här kursens bok och beteckningar, eftersom det är så tentan rättas. Kursernas gamla git-historik flyttades till en egen mapp på datorn i stället för att raderas, och grupparbeten med egna repon hölls utanför.
+
+**Spärren för det som inte går att ångra.** Att skapa ett nytt repo, flytta kursernas git-mappar och pusha stoppades av behörighetsspärren tills jag själv gav ett uttryckligt ok i tråden, och repot fick jag skapa själv. Det kostar några sekunder, och jag tycker att avvägningen är rätt: det som inte går att ta tillbaka ska jag ha sagt ja till.
 
 ### Ett projekt per område
 
-Varje kurs har ett eget projekt i Claude-appen med kursens repo i projektets kontext. Projektinstruktionerna är en kortversion av CLAUDE.md i repot. Instruktionerna är det första Claude läser i varje chatt, så de viktigaste reglerna står där utan att Claude först behöver gå igenom hela filträdet.
+Varje kurs har ett eget projekt i Claude-appen med repot Plugg i projektets kontext. Projektinstruktionerna säger vilken mapp som är kursens, kartlägger vad som ligger var och pekar på kursens CLAUDE.md. Instruktionerna är det första Claude läser i varje chatt, så det viktigaste står där utan att Claude först behöver gå igenom hela filträdet.
 
 Att jag har ett projekt per område och inte ett stort för allt har två skäl. Kontexten blir ren, så Claude blandar inte ihop reglerna för en kurs med en annans. Och varje projekt kan få just de regler som passar området. En kurs där matematisk kommunikation examineras behöver andra instruktioner än en kurs som bygger på modeller och begreppsdistinktioner.
 
@@ -257,7 +286,7 @@ Ovanpå arket och kalendern ligger schemalagda uppgifter, alltså instruktioner 
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
-Jag har tre, och alla körs i molnet eftersom de bara behöver arket, kalendern och GitHub. En körs på morgonen och sammanfattar läget, en körs på eftermiddagen och gör en kort avstämning, och en körs på natten och synkar ett hobbyprojekts statusfiler till ett eget kalkylark. Två av dem läser bara. Den tredje skriver, men bara i ett enda ark och enligt strikta regler: aldrig ta bort något, alltid logga ändringen. De två första beskrivs i kapitel 06.
+I Hjärnan har jag fem, och alla körs i molnet eftersom de bara behöver arket, kalendern, mejlen och webben. En körs på morgonen och sammanfattar läget, en körs på eftermiddagen och gör en kort avstämning, och en mejlkoll körs fem gånger om dagen och håller att göra-listan i takt med inkorgen. Två bevakningar körs en eller två gånger i veckan: en letar jobbannonser och lägger de intressanta i en egen flik, och en letar Claude-event i Norden. Utöver dem synkar en uppgift på natten ett hobbyprojekts statusfiler till ett eget kalkylark. Morgonbrevet och eftermiddagskollen läser bara. De som skriver gör det i en bestämd flik eller kolumn och enligt strikta regler, till exempel att aldrig ta bort något. Kapitel 06 beskriver dem närmare.
 
 ### Lokalt, i Drive eller i ditt Claude-konto
 
@@ -272,7 +301,7 @@ Tumregeln om vem som läser säger vem något är till för. Här är platserna 
 
 **Google Drive** (eller OneDrive, Notion och liknande, via en connector) är platsen för det som människor ska läsa och dela, och för det Claude skriver som jag också vill kunna öppna, som min att göra-lista. Schemalagda uppgifter i molnet når det som ligger där, men inte filer på datorn.
 
-**Lokalt på datorn** når jag med Claude-appen på datorn och en lokal mapp, eller med Claude Code. Här ligger det som är stort, det som ska bearbetas med verktyg och det som ska versionshanteras: mina kursrepon med fulltext och skript, regelfiler som CLAUDE.md och material som jag gör om från PDF till Markdown.
+**Lokalt på datorn** når jag med Claude-appen på datorn och en lokal mapp, eller med Claude Code. Här ligger det som är stort, det som ska bearbetas med verktyg och det som ska versionshanteras: mitt kursrepo med fulltext och skript, regelfiler som CLAUDE.md och material som jag gör om från PDF till Markdown.
 
 | Vad det är | Var jag lägger det |
 |---|---|
@@ -292,7 +321,7 @@ Inget i det här är specifikt för kurser. Byt ut orden så ser det ut så här
 
 | I mitt plugg | I ett jobb |
 |---|---|
-| Ett repo per kurs | En mapp per kund, projekt eller affär med avtal, underlag och mallar |
+| En mapp per kurs i ett gemensamt repo | En mapp per kund, projekt eller affär med avtal, underlag och mallar |
 | Kursprojekt med repot i projektets kontext | Ett projekt eller en mapp med CLAUDE.md per kund eller team |
 | En rad per kurs i fliken Plugg | En lägesrapport per kund: läget, nästa steg, öppna frågor |
 | Att göra-listan | En gemensam lista över åtaganden |

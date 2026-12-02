@@ -43,7 +43,7 @@ Jag tänker på det som fyra byggstenar. Ingen av dem hör till ett visst verkty
 
 **Minne.** Det Claude kommer ihåg mellan samtal. Claude har ett minne för kontot och ett eget minne per projekt, och kan söka i tidigare chattar. Minnet är en sammanfattning som Claude själv gör, så det går inte att styra lika exakt som en fil. Därför lägger jag det som måste vara rätt i instruktioner och material, och låter minnet ta resten. Kapitel 02 går igenom hur det fungerar.
 
-**Automatisering.** Saker som händer utan att du sitter där: en längre uppgift som Claude jobbar med medan du gör annat, eller en schemalagd uppgift som körs vid en bestämd tid. Jag har tre: ett morgonbrev som sammanfattar läget, en kort koll på eftermiddagen och en nattlig synk av ett hobbyprojekt. De läser dokument och kalender och skickar ett meddelande. Kapitel 06 visar hur det är uppbyggt.
+**Automatisering.** Saker som händer utan att du sitter där: en längre uppgift som Claude jobbar med medan du gör annat, eller en schemalagd uppgift som körs vid en bestämd tid. Jag har bland annat ett morgonbrev som sammanfattar läget, en kort koll på eftermiddagen, en mejlkoll som håller min att göra-lista i takt med inkorgen och en nattlig synk av ett hobbyprojekt. De flesta läser dokument och kalender och skickar ett meddelande. Kapitel 06 visar hur det är uppbyggt.
 
 ??? begrepp "Begrepp: Schemalagd uppgift"
     --8<-- "schemalagd-uppgift.md"
