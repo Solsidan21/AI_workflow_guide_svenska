@@ -42,6 +42,10 @@ Claude-appen ser inte likadan ut för alla just nu. Projekten har fått en ny vy
 
 Varje prompt du får för en ny chatt börjar med samma text som prompten under "När du vill bygga vidare" nedan och på startsidan. Den har länken till guiden, så att varje ny chatt vet vad den bygger oavsett hur din app ser ut.
 
+## Om du vill göra som i guiden
+
+Du kan säga direkt vad du vill ha, till exempel "jag vill skapa ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder". Då hoppar sessionen över det mesta av kartläggningen och går rakt på det. Kursens material laddar du ned till en mapp på datorn, Claude skriver om det till Markdown och projektet läser mappen. Du behöver Claude-appen på datorn, men inget GitHub-repo. Hur det gick till för mig står i [kapitel 04](04-arkitekturen.md#en-ny-kurs-pa-en-eftermiddag).
+
 ## Om du redan har ett upplägg
 
 Har du redan flera projekt utgår sessionen från dem. Claude frågar vad de används till och var det skaver, och ger dig en prompt till det viktigaste. Utvärderingen görs sedan inne i projektet, eftersom det är där Claude ser instruktionerna, materialet och hur du har använt det. De andra projekten kan du ta ett i taget med samma prompt. Har du redan något som håller ihop dem, som ett centralt projekt eller ett morgonbrev, byggs det inte om. Jag kan inte lova stora förändringar, men det brukar finnas något att hämta.
