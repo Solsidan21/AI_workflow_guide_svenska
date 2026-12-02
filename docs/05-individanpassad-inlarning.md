@@ -189,7 +189,7 @@ Jag vill vara tydlig med en sak, eftersom det är lätt att få fel intryck. Upp
 
 Arbetsfördelningen ser ut så här. Claude och jag bygger repot, i Claude Code eller i Claude-appen på datorn: extraherar boken, skriver skripten, justerar reglerna. Det är jobb som görs ibland. Claude i kursprojektet läser repot och är min studiekamrat i det dagliga: förklarar, ger bilder, rättar mina lösningar, föreslår nästa pass. Jag gör själva räknandet och själva tänkandet. Claude-appen på datorn kan arbeta i mina lokala mappar, och det betyder att jag kan lägga till nytt material i en mapp och att det finns med nästa gång jag frågar.
 
-Det är också en gräns. Repot är offentligt, så det innehåller bara kursmaterial och arbetssätt. Det som är personligt, som hur det går för mig och vad som är på gång, ligger privat, bland annat i arket på Drive. Mer om den gränsen finns i [kapitel 04](04-arkitekturen.md).
+Det är också en gräns. Kursmapparna innehåller bara kursmaterial och arbetssätt, både i det offentliga repot för Flervariabelanalys och i det privata repot där mina kurser ligger i dag. Det som är personligt, som hur det går för mig och vad som är på gång, ligger privat, bland annat i arket på Drive. Mer om den gränsen finns i [kapitel 04](04-arkitekturen.md).
 
 ---
 
