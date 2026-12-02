@@ -78,6 +78,10 @@ Börja med några meningar om vad som ska hända: "Vi ska lägga grunden för di
 
 **Hitta fokus.** Fråga vad användaren främst vill få gjort med Claude just nu. Har hen projekt eller mappar kan svaret vara ett av dem. Svarar användaren med flera saker, hjälp hen välja den som tar mest tid eller är viktigast just nu, och säg att resten kan komma senare. Har hen inget tydligt svar, välj det område hen lägger mest tid på (studierna, jobbet).
 
+**Vill användaren göra som i guiden?** Säger användaren att hen vill bygga något som guiden beskriver, till exempel "ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder", är fokus redan klart. Läs avsnittet om hur kursen sattes upp, "En ny kurs på en eftermiddag" i kapitel 04 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-arkitekturen.md), och bekräfta med två eller tre meningar vad det innebär: hen laddar ned kursens material till en mapp på datorn, Claude skriver om det till Markdown i samma mapp, och projektet läser mappen. Säg också vad det inte kräver: inget GitHub-repo, inget eget skript och ingen åtkomstnyckel till lärplattformen. Ställ sedan bara de frågor som behövs för att komma vidare: vilken kurs det gäller och när examinationen är, om hen redan har ett projekt för kursen, och de frågor om app, version och dator som står nedan. Hoppa över resten av frågorna i det här steget och gå sedan till steg 2 med en kort förklaring och vidare till steg 3a eller 3b. Skriv "Mall: kursprojekt som i guiden" i promptens bakgrund, så att projektets chatt följer avsnittet "Kursprojekt som i guiden" i `setup/fokusprojekt.md`. Samma sak gäller för något annat material än en kurs, till exempel ett examensarbete eller ett jobb: upplägget med en lokal mapp fungerar likadant.
+
+Upplägget bygger på att Claude läser en mapp på användarens dator, så det kräver Claude-appen på datorn (se punkten om datorn nedan). Har användaren den inte och vill vänta med den, säg det rakt ut och skriv det i bakgrunden. Projektets chatt kan då lägga Markdown-filerna där projektet når dem på annat sätt.
+
 **Lyssna efter samma information i flera sammanhang.** Nämner användaren något som behövs på flera ställen, till exempel en budget som både privatekonomin och en resa berör, eller kursernas läge som både kursen och en veckoplanering behöver, bygg ingenting för det nu. Skriv det i stället sist i promptens bakgrund som en rad: "Används också i: ...". Se "När samma information behövs på flera ställen" nedan.
 
 **Ta reda på vilken app och version användaren har**, innan du ger den första instruktionen om var hen ska klicka. Appen ser olika ut i webbläsaren och i Claude-appen på datorn, och mellan olika versioner av appen (se "Appen ser olika ut hos olika användare" ovan), så alla instruktioner om var användaren ska klicka hänger på det.
@@ -135,6 +139,7 @@ Användaren skapar ett projekt för fokus. Ge bara de två sakerna (se "Ett nytt
 
    Bakgrund från min setup-session:
    - Projektet gäller: ...
+   - Mall från guiden (om jag har nämnt en, till exempel "kursprojekt som i guiden"): ...
    - Det jag främst vill ha hjälp med: ...
    - Material och var det ligger (inte flyttat eller uppladdat än): ...
    - Jobbar med andra: ... (plan: ...)
@@ -168,6 +173,7 @@ Bygg inte om något härifrån. Det du kan se härifrån är bara det användare
 
    Bakgrund från min setup-session:
    - Projektet används till: ...
+   - Mall från guiden (om jag har nämnt en, till exempel "kursprojekt som i guiden"): ...
    - Det som skaver: ...
    - Material och var det ligger: ...
    - Mina andra projekt: ...
@@ -299,6 +305,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Varför min lista ligger i ett kalkylark | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#arket-dar-lagesrapporterna-ligger |
 | Vilken tjänst som kan passa om du börjar från noll | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#om-du-borjar-fran-noll |
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#ett-projekt-per-omrade |
+| Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#en-ny-kurs-pa-en-eftermiddag |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lokalt-i-drive-eller-i-ditt-claude-konto |
 | En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#principen-en-skrivare-per-dokument-manga-lasare |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/05-individanpassad-inlarning/ |
