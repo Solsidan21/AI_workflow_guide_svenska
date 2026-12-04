@@ -12,6 +12,7 @@ Instruktion för setupen av ett fokusprojekt: https://raw.githubusercontent.com/
 - [01 Från chatt till system](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md)
 - [02 Kontext i stället för långa prompter](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-kontext.md)
 - [03 Struktur som kontext](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/03-struktur.md)
+- [04 Hur systemet växer (utkast)](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md)
 - [04 Arkitekturen](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-arkitekturen.md)
 - [05 Individanpassad inlärning](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-individanpassad-inlarning.md)
 - [06 Hjärnan](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-hjarnan.md)

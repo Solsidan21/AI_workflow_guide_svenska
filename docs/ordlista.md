@@ -20,6 +20,10 @@
 
 --8<-- "lagesrapport.md"
 
+### Second brain { #second-brain }
+
+--8<-- "second-brain.md"
+
 ## Modellen och det den får att arbeta med
 
 ### Kontext { #kontext }

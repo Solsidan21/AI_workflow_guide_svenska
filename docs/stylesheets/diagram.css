@@ -1,0 +1,22 @@
+/* Diagram i guiden: inline-SVG som följer sajtens färger och mörkt läge */
+.md-typeset .diagram{margin:1.6em 0;display:grid;gap:1.2rem 1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.md-typeset .diagram figure{margin:0;display:flex;flex-direction:column;gap:.4rem}
+.md-typeset .diagram svg{width:100%;height:auto;display:block;background:var(--md-code-bg-color);border-radius:.4rem;color:var(--md-default-fg-color)}
+.md-typeset .diagram figcaption{font-size:.68rem;line-height:1.45;text-align:left;max-width:none;margin:0;font-style:normal;color:var(--md-default-fg-color--light)}
+.md-typeset .diagram figcaption b{display:block;font-size:.8rem;color:var(--md-default-fg-color)}
+.md-typeset .diagram .step{font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--md-primary-fg-color)}
+.md-typeset .diagram figure.valfri svg{outline:2px dashed var(--md-default-fg-color--lighter);outline-offset:-2px}
+.md-typeset .diagram-kalla{font-size:.64rem;color:var(--md-default-fg-color--light);margin-top:-.6em}
+/* Färger inne i SVG */
+.diagram svg .box{fill:var(--md-default-bg-color);stroke:currentColor;stroke-width:2}
+.diagram svg .rule{stroke:currentColor;stroke-width:2}
+.diagram svg .read{stroke:var(--md-primary-fg-color);stroke-width:2.2;fill:none}
+.diagram svg .prop{stroke:var(--md-primary-fg-color);stroke-width:1.8;stroke-dasharray:4 3;fill:none}
+.diagram svg .own{stroke:currentColor;stroke-width:3.2;fill:none}
+.diagram svg .faint{stroke:var(--md-default-fg-color--lighter);stroke-width:1.6;stroke-dasharray:5 4;fill:none}
+.diagram svg text{fill:currentColor;font-family:var(--md-text-font-family,inherit)}
+.diagram svg .t{font-size:14px;font-weight:700}
+.diagram svg .tb{font-size:15px;font-weight:800}
+.diagram svg .s{font-size:12px;fill:var(--md-default-fg-color--light)}
+.diagram svg .acc{fill:var(--md-accent-fg-color)}
+.diagram svg .pri{fill:var(--md-primary-fg-color)}

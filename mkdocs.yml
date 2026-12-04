@@ -35,6 +35,7 @@ theme:
 extra_css:
   - stylesheets/begrepp.css
   - stylesheets/consent.css
+  - stylesheets/diagram.css
 
 not_in_nav: |
   /integritet.md
@@ -97,6 +98,7 @@ nav:
       - "02 Kontext i stället för långa prompter": 02-kontext.md
       - "03 Struktur som kontext": 03-struktur.md
   - "Del 2: Mitt system":
+      - "04 Hur systemet växer (utkast)": 04-hur-systemet-vaxer.md
       - "04 Arkitekturen": 04-arkitekturen.md
       - "05 Individanpassad inlärning": 05-individanpassad-inlarning.md
       - "06 Hjärnan": 06-hjarnan.md
