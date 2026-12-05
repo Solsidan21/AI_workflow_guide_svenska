@@ -40,4 +40,10 @@
 .diagram svg .databg{fill:var(--md-default-bg-color)}
 .md-typeset .diagram .scroll{overflow-x:auto}
 .md-typeset .diagram .scroll svg{min-width:34rem}
-.md-typeset .diagram.tre{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr))}
+.md-typeset .diagram.tre{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:1rem}
+
+/* Startsidan: prompten ska synas */
+.md-typeset .startprompt{border:2px solid var(--md-primary-fg-color);border-radius:.6rem;padding:.4rem 1.2rem 1rem;margin:1.6em 0;background:var(--md-default-bg-color)}
+.md-typeset .startprompt h2{margin-top:.6em}
+.md-typeset .startprompt pre code,.md-typeset .wrap pre code{white-space:pre-wrap;word-break:break-word}
+.md-main__inner:has(.startprompt) .md-content{max-width:46rem;margin:0 auto}

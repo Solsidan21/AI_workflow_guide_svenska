@@ -48,6 +48,7 @@ plugins:
 markdown_extensions:
   - tables
   - attr_list
+  - md_in_html
   - pymdownx.snippets:
       base_path: [begrepp, setup]
       check_paths: true

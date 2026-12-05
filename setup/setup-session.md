@@ -289,7 +289,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 
 | Ämne | Länk för användaren |
 |---|---|
-| Vad användaren lägger grunden till | https://solsidan21.github.io/AI_workflow_guide_svenska/#fran-chatt-till-system |
+| Vad användaren lägger grunden till | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/ |
 | Hur ett system växer, kort på startsidan | https://solsidan21.github.io/AI_workflow_guide_svenska/#ett-system-vaxer-i-steg |
 | Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#kort-fraga-ratt-svar |
 | Varför stora PDF:er ger sämre svar | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#pdf-problemet |
