@@ -23,27 +23,31 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 ## Innehåll
 
-**Del 1: Grunden**
+**Del 1: Varför**
 
-1. [Från chatt till system](docs/01-fran-chatt-till-system.md): byggstenarna och verktygen som är olika ingångar till dem
-2. [Kontext i stället för långa prompter](docs/02-kontext.md): därför räcker en kort fråga
-3. [Struktur som kontext](docs/03-struktur.md): mappar, Markdown, CLAUDE.md och skills
+1. [Från chatt till system](docs/01-fran-chatt-till-system.md): samma modell, olika förutsättningar, och varför kontext slår långa prompter
 
-**Del 2: Mitt system**
+**Del 2: Modellen**
 
-4. [Arkitekturen](docs/04-arkitekturen.md): lager av regler, dela resultat mellan områden och var saker ligger hos mig
-5. [Individanpassad inlärning](docs/05-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
-6. [Hjärnan](docs/06-hjarnan.md): mitt centrala översiktsprojekt, ett exempel och inget steg alla behöver
-7. [Att bygga vidare på](docs/07-bygga-vidare.md): sätt att utveckla upplägget
+2. [Byggstenarna](docs/02-byggstenarna.md): regler, material, minne och automatisering, lager av regler, CLAUDE.md och skills
+3. [Tio sorters information](docs/03-tio-sorters-information.md): vem skriver, hur det ändras och vem läser
+4. [Hur systemet växer](docs/04-hur-systemet-vaxer.md): ett projekt, second brain och förvaltare
+5. [Varven](docs/05-varven.md): uppsättning, användning, utvärdering och städning
+6. [Var saker ligger](docs/06-var-saker-ligger.md): bara datorn eller även mobilen
 
-**Del 3: Bakgrund**
+**Del 3: I praktiken**
 
-8. [Modellerna](docs/08-modellerna.md): Haiku, Sonnet, Opus och Mythos-nivån, benchmarks och produkt mot modell
-9. [Tröskeln, inte förmågan](docs/09-troskeln.md): varför det mesta har gått att göra länge och vad som faktiskt har ändrats
-10. [Därför slår du i taket](docs/10-anvandningsgransen.md): användningsgränsen och hur du får mer för mindre
-11. [Vad en prenumeration räcker till](docs/11-vad-en-prenumeration-racker-till.md): vad du redan betalar för och när en färdig tjänst är värd pengarna
-- [Bilaga: Samma upplägg i arbetslivet](docs/bilaga-arbetsliv.md)
-- [Ordlista](docs/ordlista.md)
+7. [Sätta upp ett projekt](docs/07-satta-upp-ett-projekt.md): materialet först, instruktionerna sist
+8. [Ett arbete från start till slut](docs/08-ett-arbete-fran-start-till-slut.md): ett examensarbete i faser med respons
+9. [Mitt system](docs/09-mitt-system.md): före och efter en gapanalys
+10. [Individanpassad inlärning](docs/10-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
+
+**Del 4: Bakgrund**
+
+11. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer
+12. [Användningen och priset](docs/12-anvandningen-och-priset.md): användningsgränsen och vad en prenumeration räcker till
+
+[Bilaga: Arbetslivet](docs/bilaga-arbetsliv.md) och [Ordlista](docs/ordlista.md).
 
 ## Mallar
 

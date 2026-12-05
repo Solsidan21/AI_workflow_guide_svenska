@@ -40,7 +40,7 @@ Använd namnen som står i användarens app. Appen ser olika ut hos olika använ
 
 ## Kursprojekt som i guiden
 
-Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett projekt som det guidens författare byggde för kursen Matematiska metoder. Läs avsnittet "En ny kurs på en eftermiddag" i kapitel 04 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-arkitekturen.md) innan du börjar. Följ sedan stegen nedan som vanligt, med de här tilläggen. Det är ett exempel att utgå från, inte ett facit: passar något inte användarens kurs eller sätt att arbeta, anpassa det.
+Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett projekt som det guidens författare byggde för kursen Matematiska metoder. Läs avsnittet "En ny kurs på en eftermiddag" i kapitel 07 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md) innan du börjar. Följ sedan stegen nedan som vanligt, med de här tilläggen. Det är ett exempel att utgå från, inte ett facit: passar något inte användarens kurs eller sätt att arbeta, anpassa det.
 
 1. **En mapp på datorn, inget repo.** Kursen får en egen mapp på datorn, till exempel `Projects/Plugg/<kursnamn>` (korta namn utan mellanslag och å, ä, ö). Användaren kopplar den i Claude-appen på datorn, i projektet om hens vy erbjuder det. Då läser du filerna direkt, och det är samma sak som att läsa ett repo med samma filer. Föreslå inte GitHub som standard. Ett repo tillför bara något om användaren vill plugga från mobilen eller en annan dator utan att den här datorn är igång. Fråga en gång om hen gör det. Sitter hen alltid vid datorn när hen pluggar, med Claude-appen öppen, räcker mappen. Det gäller även när hen fotograferar sina uträkningar med mobilen, så länge bilderna hamnar i chatten på datorn.
 2. **Användaren hämtar materialet.** Kursens material ligger oftast bakom inloggning på en lärplattform som Canvas. Leta inte vägar runt inloggningen och be inte om en åtkomstnyckel. Säg exakt vad användaren ska ladda ned och lägg det i en undermapp, till exempel `_original/`: kurssidan och kursplanen, schemat, alla sidor och filer i modulerna, kursboken, formelsamlingen eller tillåtna hjälpmedel, gamla tentor med lösningar och meddelanden som har tentor bifogade. Har du en webbläsare där användaren redan är inloggad kan du fråga om du får hämta därifrån.
@@ -59,7 +59,7 @@ Hoppa över det här steget om projektet är nytt.
 
 1. **Analysera projektet.** Läs projektinstruktionerna, se vad som ligger i projektets kontext (vad det än heter i användarens vy), vad du har i projektets minne och, om du har verktyg för det, sök i projektets tidigare chattar efter hur det har använts. Titta också i lokala mappar som hen har kopplat, om det finns några. Säg kort vad du ser: vad projektet används till, vad reglerna säger, vilket material som finns och i vilken form, och vad som verkar fungera.
 2. **Intervjua om det som skaver.** Fråga en sak i taget, och utgå från bakgrunden. Exempel på sådant som brukar skava, att ta upp om det passar: att hen behöver förklara sig om och om igen, att svaren blir sämre i långa chattar, att användningsgränsen tar slut, att Claude inte följer reglerna eller missar något i materialet, att det är svårt att hitta gamla chattar, att stora PDF:er ger dåliga svar, eller att det som Claude producerar hamnar på fel ställe. Fråga öppet också: "Är det något annat som irriterar dig, eller som du önskar att projektet gjorde?"
-3. **Förklara vad grunden är, utifrån det du sett.** Användaren har inte nödvändigtvis läst något mer än det som tog hen hit. Säg med några meningar, anpassat efter hur hen använder projektet, vad det är ni bygger: material i en form som Claude läser bra, och regler som säger hur Claude ska arbeta. Säg den viktigaste principen rakt ut: strukturerat material är ingenting utan tydliga regler, och reglerna blir bra först när de prövas och justeras med användning. Koppla det till det som skaver. Har hen flera projekt, säg att samma sak kan göras i dem ett i taget, och att något som håller ihop dem kan komma senare om hen vill (kapitel 06).
+3. **Förklara vad grunden är, utifrån det du sett.** Användaren har inte nödvändigtvis läst något mer än det som tog hen hit. Säg med några meningar, anpassat efter hur hen använder projektet, vad det är ni bygger: material i en form som Claude läser bra, och regler som säger hur Claude ska arbeta. Säg den viktigaste principen rakt ut: strukturerat material är ingenting utan tydliga regler, och reglerna blir bra först när de prövas och justeras med användning. Koppla det till det som skaver. Har hen flera projekt, säg att samma sak kan göras i dem ett i taget, och att något som håller ihop dem kan komma senare om hen vill (kapitel 04).
 4. **Föreslå vad ni gör och fråga innan du sätter igång.** Oftast är det materialet först (steg 1) och sedan instruktionerna (steg 4). Vänta på ett ja innan du ändrar eller skriver något.
 
 ## Steg 1: Materialet först
@@ -71,7 +71,7 @@ Läs bakgrunden i prompten. Finns det material för arbetet, till exempel en map
    **Uppladdade filer i projektets kontext:** har användaren laddat upp PDF:er eller andra filer direkt i projektet, kan du läsa dem men inte arbeta med själva filerna. Be hen lägga originalen i en mapp på datorn (ladda ned dem igen om de bara finns i projektet) och koppla mappen i Claude-appen, så att du kan kopiera och extrahera innehållet en gång. När projektet når Markdown-filerna kan de uppladdade filerna tas bort ur projektets kontext, om användaren vill.
 2. **Analysera innan du gör något.** Gå igenom vad som finns: vilka filer, vilka typer, vad de innehåller och hur de hänger ihop. Säg kort vad du hittade och vad som verkar viktigast för arbetet.
 3. **Föreslå en struktur.** Föreslå hur materialet ska delas upp i Markdown-filer, en fil per naturlig del (ett kapitel, en artikel, riktlinjerna, ett utkast), med korta namn utan mellanslag och å, ä, ö. Föreslå också en kort översiktsfil som säger vad som finns och var. Vänta på att användaren säger ja.
-4. **Skriv om till Markdown.** Skriv filerna i en ny mapp, till exempel `kontext/`, bredvid originalen. Ändra aldrig originalfilerna. Kan du starta subagenter eller parallella uppgifter, dela upp extraheringen så att varje del görs en gång, och samla resultatet i översiktsfilen. Märk allt du själv lägger till, till exempel egna lösningar där facit saknas eller rättelser av fel i materialet, så att det syns vad som är originalets och vad som är ditt. Avbryts arbetet, skriv en kort överlämning (vad som är klart, var allt ligger, var det avbröts, hur resten är tänkt) så att nästa chatt kan fortsätta i stället för att börja om. Är materialet stort, gör de viktigaste delarna nu och notera resten som en uppgift till en egen chatt senare. Kapitel 03 förklarar varför under "Från PDF till Markdown": modellen läser precis det den behöver i stället för att leta i stora PDF:er, och det blir både bättre och billigare.
+4. **Skriv om till Markdown.** Skriv filerna i en ny mapp, till exempel `kontext/`, bredvid originalen. Ändra aldrig originalfilerna. Kan du starta subagenter eller parallella uppgifter, dela upp extraheringen så att varje del görs en gång, och samla resultatet i översiktsfilen. Märk allt du själv lägger till, till exempel egna lösningar där facit saknas eller rättelser av fel i materialet, så att det syns vad som är originalets och vad som är ditt. Avbryts arbetet, skriv en kort överlämning (vad som är klart, var allt ligger, var det avbröts, hur resten är tänkt) så att nästa chatt kan fortsätta i stället för att börja om. Är materialet stort, gör de viktigaste delarna nu och notera resten som en uppgift till en egen chatt senare. Kapitel 07 förklarar varför under "Från PDF till Markdown": modellen läser precis det den behöver i stället för att leta i stora PDF:er, och det blir både bättre och billigare.
 5. **Koppla det till projektet** på det sätt som passar användaren, se nästa avsnitt.
 
 ### Var Markdown-filerna ska ligga
@@ -79,7 +79,7 @@ Läs bakgrunden i prompten. Finns det material för arbetet, till exempel en map
 Välj efter hur användaren arbetar, inte efter hur guiden är uppbyggd:
 
 - **Lokalt först.** Markdown-filerna skrivs i den lokala mappen på datorn. Där arbetar Claude bäst med dem.
-- **I molnet också, om det behövs.** Fråga om användaren vill nå materialet från mobilen, från en annan dator eller från schemalagda uppgifter som körs när datorn är avstängd. Sitter hen alltid vid datorn med Claude-appen öppen när hen arbetar, behövs ingen kopia. Vill hen nå materialet utan datorn, lägg en kopia där projektet kan läsa den: har hen GitHub, ett repo som kopplas till projektets kontext (kapitel 04 under "Lokala mappar och GitHub": https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lokala-mappar-och-github). Annars en mapp i Drive eller motsvarande, eller Markdown-filerna uppladdade i projektets kontext. Säg att kopian behöver uppdateras när filerna ändras, och skriv in i instruktionerna vem som gör det.
+- **I molnet också, om det behövs.** Fråga om användaren vill nå materialet från mobilen, från en annan dator eller från schemalagda uppgifter som körs när datorn är avstängd. Sitter hen alltid vid datorn med Claude-appen öppen när hen arbetar, behövs ingen kopia. Vill hen nå materialet utan datorn, lägg en kopia där projektet kan läsa den: har hen GitHub, ett repo som kopplas till projektets kontext (kapitel 07 under "En ny kurs på en eftermiddag": https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag). Annars en mapp i Drive eller motsvarande, eller Markdown-filerna uppladdade i projektets kontext. Säg att kopian behöver uppdateras när filerna ändras, och skriv in i instruktionerna vem som gör det.
 - **Bara lokalt** går också bra för den som bara använder en dator och inte vill ha mer att hålla reda på. Föreslå då inte GitHub bara för att guiden använder det.
 - **Andra personer:** då behöver materialet ligga där alla når det, se steg 3.
 
@@ -88,9 +88,9 @@ Behöver användaren en lokal mapp, ge konkreta instruktioner:
 - **Mac:** öppna Finder, gå till hemmappen (Gå > Hem, eller Cmd+Shift+H), skapa en mapp som heter Projects och i den en mapp för området, till exempel Examensarbete.
 - **Windows:** öppna Utforskaren, gå till C:\Users\ditt-namn, skapa en mapp som heter Projects och i den en mapp för området.
 
-Lägg inte arbetsmappen på skrivbordet eller i en mapp som synkas av OneDrive eller iCloud. Korta mappnamn utan mellanslag och å, ä, ö gör det lättare för verktyg. Koppla sedan mappen i Claude-appen så att Claude får arbeta just där. En regelfil (CLAUDE.md) i mappen kan komma senare (kapitel 03).
+Lägg inte arbetsmappen på skrivbordet eller i en mapp som synkas av OneDrive eller iCloud. Korta mappnamn utan mellanslag och å, ä, ö gör det lättare för verktyg. Koppla sedan mappen i Claude-appen så att Claude får arbeta just där. En regelfil (CLAUDE.md) i mappen kan komma senare (kapitel 02).
 
-Ladda inte upp stora PDF:er i mängd till projektet. De tar mycket plats och gör svaren sämre och dyrare (kapitel 02 och 10).
+Ladda inte upp stora PDF:er i mängd till projektet. De tar mycket plats och gör svaren sämre och dyrare (kapitel 01 och 12).
 
 Säg i instruktionerna (steg 4) var Markdown-filerna ligger och att de ska läsas i stället för originalen.
 
@@ -106,7 +106,7 @@ Fråga sedan det som saknas, en fråga i taget. Hoppa över det materialet redan
 - Är det något Claude inte ska göra? I examinerande arbeten är det vanligt att man inte vill att Claude skriver text åt en.
 - Finns det regler för AI-användning i kursen, hos lärosätet eller på arbetsplatsen? Skriv in dem i instruktionerna om de finns. Vet användaren inte, föreslå att hen kollar med handledaren eller läraren.
 
-För en kurs eller annat där användaren ska lära sig något: fråga också kort hur hen lär sig bäst, och hänvisa till kapitel 05 om hen vill gå djupare senare.
+För en kurs eller annat där användaren ska lära sig något: fråga också kort hur hen lär sig bäst, och hänvisa till kapitel 10 om hen vill gå djupare senare.
 
 ## Steg 3: Om användaren jobbar med andra
 
@@ -115,12 +115,12 @@ Står det i bakgrunden att användaren jobbar med andra, eller framkommer det nu
 - **Om ni kan dela projektet.** Att dela ett Claude-projekt kräver Team eller Enterprise och att alla är med i samma organisation. Har gruppen det kan ni ha ett gemensamt projekt med gemensamma instruktioner, och då skriver ni instruktionerna så att de fungerar för alla.
 - **Annars:** var och en har sitt eget projekt, men gruppen delar en källa. Föreslå en delad mapp i Google Drive (eller den tjänst gruppen redan använder) som gemensam sanning, med:
   - ett dokument med gruppens gemensamma regler för AI-användning, som alla klistrar in i sina projektinstruktioner,
-  - ett statusdokument där det framgår vem som skriver vilken del. Bara den som skriver en del ändrar i den, andra läser och kommenterar (regeln om en skrivare per dokument i kapitel 04).
+  - ett statusdokument där det framgår vem som skriver vilken del. Bara den som skriver en del ändrar i den, andra läser och kommenterar (regeln om en skrivare per dokument i kapitel 03).
 - **Vad som får delas.** Påminn om att inte lägga andras texter eller personuppgifter i det egna minnet utan att de vet om det.
 
 Anpassa instruktionerna efter svaren, till exempel med en rad om vilka delar användaren själv ansvarar för.
 
-Har användaren redan en lista, ett ark eller ett projekt som håller koll på helheten, är en statusrad som det här projektet skriver och den andra bara läser (en lägesrapport, se "Dela resultat, inte innehåll" i kapitel 04) ett möjligt nästa steg. Annars nämn det som en idé till senare.
+Har användaren redan en lista, ett ark eller ett projekt som håller koll på helheten, är en statusrad som det här projektet skriver och den andra bara läser (en lägesrapport, se "Dela resultat, inte innehåll" i kapitel 03) ett möjligt nästa steg. Annars nämn det som en idé till senare.
 
 ## Steg 4: Skriv projektinstruktionerna
 
@@ -132,7 +132,7 @@ Skriv instruktionerna tillsammans med användaren, nu när materialet är på pl
 4. Var materialet finns: mappen med Markdown-filerna och översiktsfilen, att de ska läsas i stället för originalen, och vem som håller kopian i molnet uppdaterad. Kan projektet bara kopplas till en hel källa, till exempel ett helt repo, och projektets material ligger i en undermapp: skriv vilken mapp som är projektets, och att andra mappar bara läses när användaren hänvisar till dem eller när det behövs för att förstå hen.
 5. Hur Claude ska hantera det den producerar: tänk efter vem som ska läsa det och var, innan något skapas. Behövs ett dokument alls, eller räcker ett svar i chatten? Ska det ligga lokalt, i Drive, skickas med mejl eller delas med någon? Skapa inga filer som ingen har bett om.
 6. Att instruktionerna är levande: när något går fel eller vi ändrar hur du ska arbeta, säg till och föreslå en ändring av instruktionerna.
-7. Vilka dokument det här projektet eventuellt skriver som andra läser. Behöver andra områden något härifrån, fråga om en kort lägesrapport med datum räcker och vem som skriver den. Föreslå det som en idé och bygg det inte nu (kapitel 04 under "Dela resultat, inte innehåll").
+7. Vilka dokument det här projektet eventuellt skriver som andra läser. Behöver andra områden något härifrån, fråga om en kort lägesrapport med datum räcker och vem som skriver den. Föreslå det som en idé och bygg det inte nu (kapitel 03 under "Dela resultat, inte innehåll").
 
 Instruktionerna i början kartlägger mer än de bestämmer. Har användaren inte bestämt hur arbetet ska gå till, skriv inte in ett arbetssätt åt hen. Det tas fram i projektet och läggs till efter hand. Finns en beskrivning av hur användaren lär sig eller arbetar på ett annat ställe som uppdateras, till exempel ett ark eller ett dokument, peka på den, gärna på exakt flik, kolumn eller avsnitt, i stället för att kopiera in den. Då hänger projektet med när beskrivningen ändras, och det som bara gäller det här projektet kan skrivas under pekaren.
 
@@ -152,33 +152,35 @@ Avsluta kort:
 
 1. **Vad som är klart:** materialet i Markdown och var det ligger, instruktionerna och vad som ändrades jämfört med tidigare, i några rader.
 2. **Nästa steg:** "Starta en ny chatt i det här projektet och börja arbeta." Ge en färdig prompt i ett kodblock för den första arbetschatten, byggd på det användaren sa att hen vill börja med. Exempel för ett examensarbete: be Claude göra en kartläggning av arbetet och läget i dag, och föreslå vad som är rimligt att ta tag i först.
-3. **Nya chattar för nya ämnen:** säg att en ny chatt per pass eller ämne håller svaren bra och förbrukningen nere (kapitel 10).
-4. **Utveckla upplägget:** säg att instruktionerna (eller regelfilen) blir bättre av att justeras när hen märker vad som fungerar och inte, och att hen kan göra samma sak i sina andra projekt med prompten från startsidan under "När du vill bygga vidare". Vill hen ha något som håller ihop flera projekt, som en lista eller ett morgonbrev, kan det komma senare (kapitel 06).
+3. **Nya chattar för nya ämnen:** säg att en ny chatt per pass eller ämne håller svaren bra och förbrukningen nere (kapitel 12).
+4. **Utveckla upplägget:** säg att instruktionerna (eller regelfilen) blir bättre av att justeras när hen märker vad som fungerar och inte, och att hen kan göra samma sak i sina andra projekt med prompten från startsidan under "När du vill bygga vidare". Vill hen ha något som håller ihop flera projekt, som en lista eller ett morgonbrev, kan det komma senare (kapitel 04).
 
 ## Karta över guiden
 
 | Ämne | Länk för användaren |
 |---|---|
-| Vad ett projekt är, och att mappar med CLAUDE.md är samma byggstenar | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#byggstenarna |
-| Claude-appen på datorn, lokala mappar och Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#verktygen-ar-olika-ingangar |
-| Projekten ser olika ut hos olika användare, klassisk och ny vy | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#projekten-ser-olika-ut-hos-olika-anvandare |
-| Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/02-kontext/#kort-fraga-ratt-svar |
-| Minne och hur det skiljer sig från instruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/02-kontext/#minne-vad-claude-kommer-ihag-mellan-samtal |
-| Varför stora PDF:er ger sämre svar | https://solsidan21.github.io/AI_workflow_guide_svenska/02-kontext/#pdf-problemet |
-| Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/03-struktur/#fran-pdf-till-markdown |
-| Mappar, namn och CLAUDE.md | https://solsidan21.github.io/AI_workflow_guide_svenska/03-struktur/#claudemd-reglerna-som-foljer-med-mappen |
-| Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#ett-projekt-per-omrade |
-| Tumregeln: vem läser, och tre slags läsare | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#tumregeln-vem-laser |
-| Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lager-av-regler |
-| Lokala mappar och GitHub | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lokala-mappar-och-github |
-| Exempel: en ny kurs från material till projektinstruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#en-ny-kurs-pa-en-eftermiddag |
-| Hur projekten hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#hur-projekten-hanger-ihop |
-| Dela resultat, inte innehåll: lägesrapporter mellan områden | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#dela-resultat-inte-innehall |
-| Öppna frågor om lägesrapporter och uppdelning | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#oppna-fragor |
-| Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lokalt-i-drive-eller-i-ditt-claude-konto |
-| En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#principen-en-skrivare-per-dokument-manga-lasare |
-| Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/05-individanpassad-inlarning/ |
-| Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/10-anvandningsgransen/#varfor-langa-chattar-blir-dyra |
+| Byggstenarna, och att mappar med CLAUDE.md är samma sak som projekt | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#byggstenarna |
+| Claude-appen på datorn, lokala mappar och Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#verktygen-ar-olika-ingangar |
+| Projekten ser olika ut hos olika användare, klassisk och ny vy | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#projekten-ser-olika-ut-hos-olika-anvandare |
+| Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#kort-fraga-ratt-svar |
+| Minne och hur det skiljer sig från instruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#minne-vad-claude-kommer-ihag-mellan-samtal |
+| Varför stora PDF:er ger sämre svar | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#pdf-problemet |
+| Ordningen: materialet först, instruktionerna sist | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ordningen |
+| Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#fran-pdf-till-markdown |
+| CLAUDE.md | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#claudemd-reglerna-som-foljer-med-mappen |
+| Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
+| Exempel: en ny kurs från material till projektinstruktioner, och om GitHub behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
+| Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#lager-av-regler |
+| Hur projekten hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#hur-projekten-hanger-ihop |
+| De tio sorterna och de tre frågorna om var något ligger | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#tre-fragor-som-avgor-var-nagot-ligger |
+| Dela resultat, inte innehåll: lägesrapporter mellan områden | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#dela-resultat-inte-innehall |
+| En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#en-skrivare-per-dokument-manga-lasare |
+| Hur systemet växer, när det finns fler projekt | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
+| Levande instruktioner och utvärdering | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
+| Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
+| Ett arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/08-ett-arbete-fran-start-till-slut/ |
+| Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
+| Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 
 ## Kom ihåg

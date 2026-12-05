@@ -12,7 +12,7 @@ Grunden i ett eget upplägg är projekt: ett arbetsrum per sak användaren gör,
 2. **En prompt som startar arbetet i det projektet.** Själva uppsättningen görs inne i projektet, i en egen chatt som följer `setup/fokusprojekt.md`. Där analyseras materialet och skrivs om till Markdown, och där skrivs projektinstruktionerna.
 3. **Vetskap om vad grunden är till för och hur det fortsätter:** att fler projekt kan komma när de behövs, och att hen bygger vidare med prompten från startsidan.
 
-Inget mer än så krävs. Ett centralt projekt som håller koll på helheten (som Hjärnan i guiden), en att göra-lista eller ett morgonbrev är något användaren kan vilja ha senare. Det är inte grunden, och du skapar det inte i den här sessionen om inte användaren själv vill det (se "Om användaren vill ha mer" nedan).
+Inget mer än så krävs. Ett second brain med en förvaltare (kapitel 04 i guiden), en att göra-lista eller ett morgonbrev är något användaren kan vilja ha senare. Det är inte grunden, och du skapar det inte i den här sessionen om inte användaren själv vill det (se "Om användaren vill ha mer" nedan).
 
 Det här gäller genom hela sessionen:
 
@@ -45,7 +45,7 @@ Efter "Det här vill jag göra:" skriver du tillägget för den aktuella chatten
 
 ## Om du inte är Claude, eller om något ser annorlunda ut
 
-Guiden utgår från Claude på claude.ai och i Claude-appen. Är du ChatGPT eller en annan assistent: översätt varje steg till motsvarande funktion (projekt, projektinstruktioner, connectors eller appar, schemalagda uppgifter) och säg tydligt när en funktion saknas eller fungerar annorlunda. Kapitel 01 har en tabell över vad sakerna heter hos Claude och ChatGPT.
+Guiden utgår från Claude på claude.ai och i Claude-appen. Är du ChatGPT eller en annan assistent: översätt varje steg till motsvarande funktion (projekt, projektinstruktioner, connectors eller appar, schemalagda uppgifter) och säg tydligt när en funktion saknas eller fungerar annorlunda. Kapitel 02 har en tabell över vad sakerna heter hos Claude och ChatGPT.
 
 ## Appen ser olika ut hos olika användare
 
@@ -54,7 +54,7 @@ Anthropic håller på att göra om hur projekt fungerar och ser ut, och det rull
 - *Den klassiska vyn:* projektsidan visar projektets chattar, en ruta för projektinstruktionerna och rutan Kontext (Project knowledge i den engelska appen) för materialet. En befintlig chatt kan flyttas in i projektet via menyn vid chattens namn.
 - *Den nya vyn:* ett projekt öppnas som en egen konversation, med en panel eller flikar vid sidan för projektets trådar och för instruktioner, minne, filer och artifacts. Vyn är i beta och namnen skiljer sig mellan användare och versioner. Hos en del heter flikarna till exempel Threads och Context, med Instructions och Files under Context, men utgå inte från det. Be användaren beskriva vad hen ser, eller skicka en skärmdump, och använd de namnen.
 
-Funktionerna som upplägget bygger på finns i båda: instruktioner som gäller varje gång, material som alla samtal i projektet kan läsa och ett eget minne per projekt. Det är namnen och var knapparna sitter som skiljer, så upplägget i den här filen gäller i båda vyerna. Där filen säger "en ny chatt i projektet" gäller i den nya vyn det sätt appen erbjuder för att starta ett nytt samtal eller en ny tråd i projektet. Kapitel 01 förklarar skillnaden för användaren: https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#projekten-ser-olika-ut-hos-olika-anvandare. Är du osäker på hur något görs i den nya vyn, till exempel om en befintlig chatt går att flytta in, kontrollera på support.claude.com om du kan söka på webben, och fråga annars användaren vad hen ser.
+Funktionerna som upplägget bygger på finns i båda: instruktioner som gäller varje gång, material som alla samtal i projektet kan läsa och ett eget minne per projekt. Det är namnen och var knapparna sitter som skiljer, så upplägget i den här filen gäller i båda vyerna. Där filen säger "en ny chatt i projektet" gäller i den nya vyn det sätt appen erbjuder för att starta ett nytt samtal eller en ny tråd i projektet. Kapitel 02 förklarar skillnaden för användaren: https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#projekten-ser-olika-ut-hos-olika-anvandare. Är du osäker på hur något görs i den nya vyn, till exempel om en befintlig chatt går att flytta in, kontrollera på support.claude.com om du kan söka på webben, och fråga annars användaren vad hen ser.
 
 Säg aldrig att användaren har en gammal version eller att något är fel. Säg bara att appen ser olika ut hos olika personer just nu och att du anpassar stegen efter det hen ser.
 
@@ -78,7 +78,7 @@ Börja med några meningar om vad som ska hända: "Vi ska lägga grunden för di
 
 **Hitta fokus.** Fråga vad användaren främst vill få gjort med Claude just nu. Har hen projekt eller mappar kan svaret vara ett av dem. Svarar användaren med flera saker, hjälp hen välja den som tar mest tid eller är viktigast just nu, och säg att resten kan komma senare. Har hen inget tydligt svar, välj det område hen lägger mest tid på (studierna, jobbet).
 
-**Vill användaren göra som i guiden?** Säger användaren att hen vill bygga något som guiden beskriver, till exempel "ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder", är fokus redan klart. Läs avsnittet om hur kursen sattes upp, "En ny kurs på en eftermiddag" i kapitel 04 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-arkitekturen.md), och bekräfta med två eller tre meningar vad det innebär: hen laddar ned kursens material till en mapp på datorn, Claude skriver om det till Markdown i samma mapp, och projektet läser mappen. Säg också vad det inte kräver: inget GitHub-repo, inget eget skript och ingen åtkomstnyckel till lärplattformen. Ställ sedan bara de frågor som behövs för att komma vidare: vilken kurs det gäller och när examinationen är, om hen redan har ett projekt för kursen, och de frågor om app, version och dator som står nedan. Hoppa över resten av frågorna i det här steget och gå sedan till steg 2 med en kort förklaring och vidare till steg 3a eller 3b. Skriv "Mall: kursprojekt som i guiden" i promptens bakgrund, så att projektets chatt följer avsnittet "Kursprojekt som i guiden" i `setup/fokusprojekt.md`. Samma sak gäller för något annat material än en kurs, till exempel ett examensarbete eller ett jobb: upplägget med en lokal mapp fungerar likadant.
+**Vill användaren göra som i guiden?** Säger användaren att hen vill bygga något som guiden beskriver, till exempel "ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder", är fokus redan klart. Läs avsnittet om hur kursen sattes upp, "En ny kurs på en eftermiddag" i kapitel 07 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md), och bekräfta med två eller tre meningar vad det innebär: hen laddar ned kursens material till en mapp på datorn, Claude skriver om det till Markdown i samma mapp, och projektet läser mappen. Säg också vad det inte kräver: inget GitHub-repo, inget eget skript och ingen åtkomstnyckel till lärplattformen. Ställ sedan bara de frågor som behövs för att komma vidare: vilken kurs det gäller och när examinationen är, om hen redan har ett projekt för kursen, och de frågor om app, version och dator som står nedan. Hoppa över resten av frågorna i det här steget och gå sedan till steg 2 med en kort förklaring och vidare till steg 3a eller 3b. Skriv "Mall: kursprojekt som i guiden" i promptens bakgrund, så att projektets chatt följer avsnittet "Kursprojekt som i guiden" i `setup/fokusprojekt.md`. Samma sak gäller för något annat material än en kurs, till exempel ett examensarbete eller ett jobb: upplägget med en lokal mapp fungerar likadant.
 
 Upplägget bygger på att Claude läser en mapp på användarens dator, så det kräver Claude-appen på datorn (se punkten om datorn nedan). Har användaren den inte och vill vänta med den, säg det rakt ut och skriv det i bakgrunden. Projektets chatt kan då lägga Markdown-filerna där projektet når dem på annat sätt.
 
@@ -95,7 +95,7 @@ Versionsnumret säger vilken app hen har, men den nya projektvyn rullas ut per k
 **Kolla om du når användarens dator.** Se efter om du har verktyg för användarens lokala filer eller mappar (i Claude-appen på datorn kan användaren koppla lokala mappar som du då kan läsa och skriva i). Det avgör mycket av upplägget, så ta upp det tidigt:
 
 - *Du når datorn:* användaren sitter i Claude-appen. Säg det kort och fråga vilka mappar hen har kopplat och vad som ligger i dem.
-- *Du når inte datorn:* utgå från att användaren sitter vid en dator men använder Claude i webbläsaren på claude.ai. Det är det vanligaste, och många stannar där utan att veta vad appen ger. Fråga om hen har laddat ned Claude-appen på datorn. Har hen inte det, förklara med en eller två meningar vad appen ger: Claude kan arbeta direkt i mappar på datorn som du väljer, ta längre uppdrag och köra schemalagda uppgifter. Hänvisa till kapitel 01 under "Verktygen är olika ingångar" (se kartan nedan). Appen finns för Mac och Windows (och Linux i beta) på claude.ai/download och kan användas på alla planer, men arbetet med lokala filer kräver en betalplan. Föreslå att användaren laddar ned och loggar in nu om hen har en betalplan och vill ha en lokal del. Chattarna följer med mellan webben och appen, så hen kan öppna den här chatten i appen och fortsätta där. Vill hen vänta, fortsätt i webbläsaren och lägg appen som ett senare steg.
+- *Du når inte datorn:* utgå från att användaren sitter vid en dator men använder Claude i webbläsaren på claude.ai. Det är det vanligaste, och många stannar där utan att veta vad appen ger. Fråga om hen har laddat ned Claude-appen på datorn. Har hen inte det, förklara med en eller två meningar vad appen ger: Claude kan arbeta direkt i mappar på datorn som du väljer, ta längre uppdrag och köra schemalagda uppgifter. Hänvisa till kapitel 02 under "Verktygen är olika ingångar" (se kartan nedan). Appen finns för Mac och Windows (och Linux i beta) på claude.ai/download och kan användas på alla planer, men arbetet med lokala filer kräver en betalplan. Föreslå att användaren laddar ned och loggar in nu om hen har en betalplan och vill ha en lokal del. Chattarna följer med mellan webben och appen, så hen kan öppna den här chatten i appen och fortsätta där. Vill hen vänta, fortsätt i webbläsaren och lägg appen som ett senare steg.
 - *Användaren sitter i mobilen:* det går också bra. Fortsätt med det som går att göra där (projekt, instruktioner, connectors) och spara steg som kräver datorn, som lokala mappar, till när hen sitter vid den. Säg det i avslutningen.
 
 Fråga hellre än att gissa om du är osäker på vilken av situationerna det är.
@@ -116,6 +116,8 @@ När du vet hur användaren använder Claude i dag och vad fokus är, förklara 
 - *Har redan projekt:* knyt förklaringen till hens egna projekt. Projekten är redan en del av grunden. Det som ofta saknas är att materialet ligger i en form som Claude läser bra, och regler som säger hur Claude ska arbeta och som justeras när något går fel. Säg vad det skulle ge i just de projekt hen nämnt.
 
 Säg i alla tre fallen den viktigaste principen rakt ut: strukturerat material är ingenting utan tydliga regler för hur Claude ska bete sig, och reglerna blir bra först när de prövas och justeras med användning. Därför är det här en början och inget färdigt system. Lova inte mer än sessionen ger. Hänvisa till startsidan under "Från chatt till system" och till kapitel 02 om den som vill läsa mer.
+
+Har användaren flera projekt, eller kommer att få det, säg också kort hur ett system växer: först ett projekt, sedan ett gemensamt second brain när samma sak behövs i flera projekt, och en förvaltare som håller ordning på det. Det ni gör nu är första steget, och de andra kommer när det skaver. Hänvisa till kapitel 04 (se kartan nedan). Bygg inget av det i den här sessionen.
 
 Fråga om det låter rimligt, och gå sedan till steg 3a eller 3b.
 
@@ -151,7 +153,7 @@ Användaren skapar ett projekt för fokus. Ge bara de två sakerna (se "Ett nytt
 
    Skriv bakgrunden kort och sakligt, med användarens egna ord där det går. Ta inte med privata detaljer som inte behövs för projektet.
 
-Säg till användaren att klistra in den i en ny chatt i projektet (i den nya vyn: i projektets konversation), och att första delen är samma prompt som på startsidan under "När du vill bygga vidare". Säg med en eller två meningar varför: en chatt i ett projekt startar med projektets instruktioner och material, så användaren slipper förklara sig igen, och varje nytt ämne kan få en ny kort chatt i stället för att allt hamnar i en lång. Hänvisa till kapitel 01 och 10 (se kartan nedan). Gå sedan till steg 4.
+Säg till användaren att klistra in den i en ny chatt i projektet (i den nya vyn: i projektets konversation), och att första delen är samma prompt som på startsidan under "När du vill bygga vidare". Säg med en eller två meningar varför: en chatt i ett projekt startar med projektets instruktioner och material, så användaren slipper förklara sig igen, och varje nytt ämne kan få en ny kort chatt i stället för att allt hamnar i en lång. Hänvisa till kapitel 01 och 12 (se kartan nedan). Gå sedan till steg 4.
 
 ## Steg 3b: Användaren har redan projekt
 
@@ -196,11 +198,11 @@ Avsluta när användaren har prompten till projektet, eller tidigare om hen vill
 1. **Vad som händer nu:** klistra in prompten i projektet. Där går Claude igenom materialet, skriver om det till Markdown och skriver instruktionerna tillsammans med hen. Sedan börjar hen arbeta i nya chattar i projektet.
 2. **Att upplägget växer:** det här är en första version. Ingen bygger ett utbyggt upplägg i ett svep, och det blir bättre av att användas och justeras.
 3. **Vad som kan komma senare**, valt efter vad du vet om användaren, några korta idéer:
-   - fler projekt för andra områden när de behövs (kapitel 04),
-   - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 05),
-   - en lista och en ordning för vardagen, eller ett projekt som håller koll på helheten när det finns flera projekt (kapitel 06),
-   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (kapitel 06),
-   - en lokal mapp med regelfil om hen börjar använda Claude-appen på datorn (kapitel 03).
+   - fler projekt för andra områden när de behövs (kapitel 07),
+   - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 10),
+   - en lista och en ordning för vardagen, eller ett second brain och en förvaltare när det finns flera projekt (kapitel 04),
+   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (kapitel 09),
+   - en lokal mapp med regelfil om hen börjar använda Claude-appen på datorn (kapitel 02).
 4. **Prompten från startsidan**, i ett kodblock, för den dag hen vill bygga vidare. Säg att den klistras in i en ny chatt i det projekt det gäller, eller i en ny chatt utanför projekt om det gäller helheten, och att den finns på guidens startsida under "När du vill bygga vidare":
 
    ```text
@@ -221,7 +223,7 @@ Ibland vill användaren redan nu ha något av det guiden beskriver utöver proje
 
 1. **Ta reda på vad hen vill åstadkomma.** Vilket problem ska det lösa? Vad ska det innehålla, till exempel uppgifter från flera områden, kalendern, nyheter eller något roligt? Vem ska läsa det och när?
 2. **Ta reda på vad som behövs för att det ska fungera.** Var ska listan ligga så att schemalagda uppgifter når den? Vilka connectors behövs? Vilka projekt ska skriva till den och vilka ska bara läsa?
-3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till kapitel 06 för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
+3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till kapitel 09 för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
 
 Ska det bli ett nytt projekt gäller samma regel som annars: namn och startprompt, och resten görs inne i projektet. Är fokusprojektet inte satt upp än, gör det först och lägg det här som nästa steg.
 
@@ -264,20 +266,20 @@ Mellan områden kan man dela resultat i stället för innehåll. Ett område som
 
 Så gör guidens författare, och det är inget steg alla behöver. Varje uppdelning kostar något att hålla i ordning och lönar sig bara när ett område faktiskt används från flera håll. Flera frågor är öppna: rapporten kan bli inaktuell, det behövs en väg tillbaka när den som läser ser ett fel, det är inte givet om ett område ska ha en rapport för alla eller olika för olika mottagare, och var rapporten ska ligga beror på upplägget (projekt i appen kan inte läsa varandras dokument direkt).
 
-Ta upp det här bara när användaren själv beskriver behovet. Bygg det inte i den här sessionen. Skriv det i promptens bakgrund ("Används också i: ...") och hänvisa till kapitel 04 under "Dela resultat, inte innehåll" och "Öppna frågor" (se kartan nedan).
+Ta upp det här bara när användaren själv beskriver behovet. Bygg det inte i den här sessionen. Skriv det i promptens bakgrund ("Används också i: ...") och hänvisa till kapitel 03 under "Dela resultat, inte innehåll" (se kartan nedan).
 
 ## Så hänvisar du till guiden
 
 Varje gång du inför ett begrepp eller ber användaren göra något nytt, gör så här:
 
 1. Förklara kort och korrekt vad det är och varför ni gör det, högst två eller tre meningar.
-2. Hänvisa till rätt ställe i guiden med en länk till sajten, och säg vad användaren får ut av att läsa där. Exempel: "Ett projekt är ett arbetsrum där varje chatt startar med samma instruktioner och filer, så du slipper förklara dig igen. Kapitel 01 tar upp det under Byggstenarna, och kapitel 10 förklarar varför en lång chatt blir både sämre och dyrare än flera korta: [länk]."
+2. Hänvisa till rätt ställe i guiden med en länk till sajten, och säg vad användaren får ut av att läsa där. Exempel: "Ett projekt är ett arbetsrum där varje chatt startar med samma instruktioner och filer, så du slipper förklara dig igen. Kapitel 02 tar upp det under Byggstenarna, och kapitel 12 förklarar varför en lång chatt blir både sämre och dyrare än flera korta: [länk]."
 
 Hänvisa till högst en eller två platser åt gången. Användaren ska inte behöva läsa för att komma vidare, men ska veta var förklaringen finns. Svarar du på en fråga från användaren, ge svaret först och lägg sedan till var hen kan läsa mer om hur det passar in i upplägget.
 
 ### Låt användaren läsa innan hen tar ställning
 
-När användaren ska ta ställning till något som formar upplägget, till exempel vilket projekt ni ska börja med, var materialet ska ligga eller vilka projekt som ska slås ihop, föreslå ett kort avsnitt att läsa innan hen svarar. Till exempel: "Innan du svarar: läs avsnittet om tumregeln i kapitel 04 [länk]. Det tar ett par minuter och förklarar varför det spelar roll var listan ligger." Ställ sedan frågorna, numrerade om de är flera.
+När användaren ska ta ställning till något som formar upplägget, till exempel vilket projekt ni ska börja med, var materialet ska ligga eller vilka projekt som ska slås ihop, föreslå ett kort avsnitt att läsa innan hen svarar. Till exempel: "Innan du svarar: läs avsnittet om de tre frågorna i kapitel 03 [länk]. Det tar ett par minuter och förklarar varför det spelar roll var listan ligger." Ställ sedan frågorna, numrerade om de är flera.
 
 Gör det vid de beslut som verkligen formar upplägget, inte vid varje fråga. Det är ett erbjudande, inte ett krav: vill användaren svara direkt går det bra.
 
@@ -287,36 +289,43 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 
 | Ämne | Länk för användaren |
 |---|---|
-| Varför projekt och inte bara chatt, byggstenarna, vad ett projekt är och att mappar med CLAUDE.md är samma sak | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#byggstenarna |
-| Claude-appen på webb, dator och mobil, lokala mappar, Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#verktygen-ar-olika-ingangar |
-| Projekten ser olika ut hos olika användare, klassisk och ny vy | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#projekten-ser-olika-ut-hos-olika-anvandare |
-| Vad funktionerna heter hos Claude och ChatGPT | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#samma-ting-under-olika-namn |
-| Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/02-kontext/#kort-fraga-ratt-svar |
-| Minne och hur det skiljer sig från instruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/02-kontext/#minne-vad-claude-kommer-ihag-mellan-samtal |
-| Mappar, namn och CLAUDE.md | https://solsidan21.github.io/AI_workflow_guide_svenska/03-struktur/#claudemd-reglerna-som-foljer-med-mappen |
-| Skills | https://solsidan21.github.io/AI_workflow_guide_svenska/03-struktur/#skills-uppgifter-som-du-bara-beskriver-en-gang |
 | Vad användaren lägger grunden till | https://solsidan21.github.io/AI_workflow_guide_svenska/#fran-chatt-till-system |
-| Tumregeln: vem läser, och tre slags läsare | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#tumregeln-vem-laser |
-| Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lager-av-regler |
-| Dela resultat, inte innehåll: lägesrapporter mellan områden | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#dela-resultat-inte-innehall |
-| Öppna frågor om lägesrapporter och uppdelning | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#oppna-fragor |
-| Hur delarna hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#fem-delar |
-| Hur projekten hänger ihop och jämförelsen med mappar i Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#hur-projekten-hanger-ihop |
-| Varför min lista ligger i ett kalkylark | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#arket-dar-lagesrapporterna-ligger |
-| Vilken tjänst som kan passa om du börjar från noll | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#om-du-borjar-fran-noll |
-| Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#ett-projekt-per-omrade |
-| Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#en-ny-kurs-pa-en-eftermiddag |
-| Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#lokalt-i-drive-eller-i-ditt-claude-konto |
-| En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/04-arkitekturen/#principen-en-skrivare-per-dokument-manga-lasare |
-| Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/05-individanpassad-inlarning/ |
-| Hjärnan: listan och reglerna | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#listan |
-| Morgonbrev och schemalagda uppgifter | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#morgonbrev-och-eftermiddagskoll |
-| Hjärnan i det nya projektformatet: koordinator, trådar, delat minne, granskningstrådar | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#hjarnan-i-det-nya-projektformatet |
-| Hur min hjärna växte fram, om du vill bygga en egen | https://solsidan21.github.io/AI_workflow_guide_svenska/06-hjarnan/#sa-vaxte-min-fram |
-| Idéer för att bygga vidare | https://solsidan21.github.io/AI_workflow_guide_svenska/07-bygga-vidare/ |
-| Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/08-modellerna/ |
-| Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-anvandningsgransen/#varfor-langa-chattar-blir-dyra |
-| Vad en prenumeration räcker till | https://solsidan21.github.io/AI_workflow_guide_svenska/11-vad-en-prenumeration-racker-till/ |
+| Hur ett system växer, kort på startsidan | https://solsidan21.github.io/AI_workflow_guide_svenska/#ett-system-vaxer-i-steg |
+| Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#kort-fraga-ratt-svar |
+| Varför stora PDF:er ger sämre svar | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#pdf-problemet |
+| Byggstenarna, vad ett projekt är och att mappar med CLAUDE.md är samma sak | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#byggstenarna |
+| Minne och hur det skiljer sig från instruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#minne-vad-claude-kommer-ihag-mellan-samtal |
+| Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#lager-av-regler |
+| Hur projekten hänger ihop och jämförelsen med mappar i Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#hur-projekten-hanger-ihop |
+| CLAUDE.md | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#claudemd-reglerna-som-foljer-med-mappen |
+| Skills | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#skills-uppgifter-som-du-bara-beskriver-en-gang |
+| Claude-appen på webb, dator och mobil, lokala mappar, Claude Code | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#verktygen-ar-olika-ingangar |
+| Projekten ser olika ut hos olika användare, klassisk och ny vy | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#projekten-ser-olika-ut-hos-olika-anvandare |
+| Vad funktionerna heter hos Claude och ChatGPT | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#samma-ting-under-olika-namn |
+| De tio sorterna av information | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#de-tio-sorterna |
+| Tre frågor som avgör var något ligger: vem skriver, hur det ändras, vem läser | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#tre-fragor-som-avgor-var-nagot-ligger |
+| Dela resultat, inte innehåll: lägesrapporter mellan områden | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#dela-resultat-inte-innehall |
+| En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#en-skrivare-per-dokument-manga-lasare |
+| Hur systemet växer: ett projekt, second brain, förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
+| Hur du vet att det är dags för nästa steg | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#hur-du-vet-att-det-ar-dags |
+| Ett eget projekt för större ombyggnader | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader |
+| Varven: uppsättning, användning, utvärdering, städning | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/ |
+| Levande projektinstruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
+| Var saker ligger: bara datorn eller även mobilen | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platstabellen |
+| Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
+| Varför en lista ligger bäst i ett kalkylark | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#varfor-ett-ark-och-inte-ett-dokument |
+| Vilken tjänst som kan passa om du börjar från noll | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#om-du-borjar-fran-noll |
+| Ordningen när ett projekt sätts upp | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ordningen |
+| Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#fran-pdf-till-markdown |
+| Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
+| Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
+| När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
+| Ett examensarbete eller en rapport från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/08-ett-arbete-fran-start-till-slut/ |
+| Författarens system före och efter, morgonbrev, koordinator och trådar | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
+| Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
+| Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
+| Vad en prenumeration räcker till | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#vad-du-redan-betalar-for |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 | Flera personers upplägg, Notion och Claude Team | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra |
 | Ordlista | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/ |
@@ -325,7 +334,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 
 - Den här chatten sätter upp, den arbetar inte.
 - Grunden är projekt, eller lokala mappar med regelfil. Sessionen slutar med en prompt till ett projekt för det användaren främst vill göra: ett nytt om hen inte har några, annars ett befintligt som utvärderas.
-- Hjärnan, listor och morgonbrev är inte grunden. Skapa dem bara om användaren vill, och ta först reda på vad hen vill åstadkomma.
+- Second brain, listor och morgonbrev är inte grunden. Skapa dem bara om användaren vill, och ta först reda på vad hen vill åstadkomma.
 - Ett nytt projekt skapas med namn och startprompt, inget mer. Instruktioner, filer och mappar tas inne i projektet.
 - Börja med hur användaren arbetar och vad hen vill få gjort. Ta reda på app, version och vy (versionsnummer och skärmdump) innan första instruktionen om var hen ska klicka, och följ den varianten.
 - Varje prompt för en ny chatt börjar ordagrant med prompten från startsidan, följd av länken till rätt setupfil och vad ni har kommit fram till.

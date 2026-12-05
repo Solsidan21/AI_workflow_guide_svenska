@@ -32,7 +32,7 @@ firma-exempel/
 
 Firmanivån ändras sällan, fondnivån kvartalsvis och bolagsnivån löpande. Uppdelningen gör att Claude får rätt kontext utan brus. När någon arbetar i ett bolags mapp behöver Claude kunna allt om bolagets nyckeltal men ingenting om fondens investerarvillkor i detalj. Mappen `gemensamt/` är firmans bibliotek, byggt efter principen en källa, många användare. Det är samma tanke som att kursmaterialet i mina repon är stabilt och delat.
 
-Ibland behöver bolagsarbetet ändå något från fonden, till exempel vilken avkastning fonden siktar på eller hur länge den får äga ett bolag. Då läser bolagsmappen inte fondens avtal och rapporter. Fondmappen har i stället en kort, daterad fondrapport med det andra delar behöver veta, och bolagsmappen använder den som en ram. Den som arbetar med fonden arbetar på fondens material och skriver rapporten. Den som arbetar med ett bolag arbetar utifrån den och ser aldrig resten. Det är samma princip som [dela resultat, inte innehåll](04-arkitekturen.md#dela-resultat-inte-innehall) i kapitel 04.
+Ibland behöver bolagsarbetet ändå något från fonden, till exempel vilken avkastning fonden siktar på eller hur länge den får äga ett bolag. Då läser bolagsmappen inte fondens avtal och rapporter. Fondmappen har i stället en kort, daterad fondrapport med det andra delar behöver veta, och bolagsmappen använder den som en ram. Den som arbetar med fonden arbetar på fondens material och skriver rapporten. Den som arbetar med ett bolag arbetar utifrån den och ser aldrig resten. Det är samma princip som [dela resultat, inte innehåll](03-tio-sorters-information.md#dela-resultat-inte-innehall) i kapitel 03.
 
 ??? begrepp "Begrepp: Lägesrapport"
     --8<-- "lagesrapport.md"
@@ -52,7 +52,7 @@ Hos Norvik finns regelfiler på tre nivåer. Alla nivåer från roten ner till d
 2. **Fond eller pipeline.** Fondens villkor och rapporteringsregler, eller screeningkriterierna för nya affärer med hårda krav på storlek, geografi och lönsamhet.
 3. **Bolag.** Bolagets egna definitioner och nyckeltal. Ett SaaS-bolag och en industrikoncern behöver olika mått, och definitionerna måste vara exakta, till exempel vad som får räknas in i återkommande intäkter.
 
-Det motsvarar hierarkin i en kursmapp, där en regelfil på kursnivå kompletteras av regler för ett visst avsnitt. Mer om hur lagren fungerar står i [kapitel 04](04-arkitekturen.md#lager-av-regler).
+Det motsvarar hierarkin i en kursmapp, där en regelfil på kursnivå kompletteras av regler för ett visst avsnitt. Mer om hur lagren fungerar står i [kapitel 02](02-byggstenarna.md#lager-av-regler).
 
 ## Skills för det som återkommer
 
@@ -92,9 +92,9 @@ Granskningen är ingen formalitet. En felaktig lärdom som inarbetas upprepas av
 
 För mig som privatperson räcker ett eget upplägg: egna projekt, och en central översikt om man vill ha en. På ett bolag är det inte slutmålet. Även om varje anställd har ett välfungerande eget upplägg behöver det prata med kollegornas. Beslut, kunder, projektstatus och lärdomar behöver finnas på en gemensam nivå som allas Claude kan läsa från, och skriva till enligt tydliga regler. Annars blir varje persons upplägg en egen ö.
 
-Det är samma tanke som att [dela resultat, inte innehåll](04-arkitekturen.md#dela-resultat-inte-innehall) i kapitel 04, fast mellan människor i stället för mellan projekt. Varje person eller team har en enda skrivare för sin del, och alla andra läser. Den som läser och ser något fel flaggar det till den som skriver i stället för att ändra själv.
+Det är samma tanke som att [dela resultat, inte innehåll](03-tio-sorters-information.md#dela-resultat-inte-innehall) i kapitel 04, fast mellan människor i stället för mellan projekt. Varje person eller team har en enda skrivare för sin del, och alla andra läser. Den som läser och ser något fel flaggar det till den som skriver i stället för att ändra själv.
 
-Det är inte löst bara för att principen är enkel. Samma [öppna frågor](04-arkitekturen.md#oppna-fragor) som i ett privat upplägg blir större i ett team: en rapport blir inaktuell om ingen uppdaterar den, det behövs en väg tillbaka när läsaren hittar fel, varje uppdelning kostar arbete och lönar sig bara när flera faktiskt läser, och det är inte självklart om en rapport ska passa alla eller skrivas olika för olika mottagare.
+Det är inte löst bara för att principen är enkel. Samma [öppna frågor](03-tio-sorters-information.md) som i ett privat upplägg blir större i ett team: en rapport blir inaktuell om ingen uppdaterar den, det behövs en väg tillbaka när läsaren hittar fel, varje uppdelning kostar arbete och lönar sig bara när flera faktiskt läser, och det är inte självklart om en rapport ska passa alla eller skrivas olika för olika mottagare.
 
 Det finns några sorters verktyg för den gemensamma nivån.
 

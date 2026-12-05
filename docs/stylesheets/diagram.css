@@ -1,6 +1,6 @@
 /* Diagram i guiden: inline-SVG som följer sajtens färger och mörkt läge */
 .md-typeset .diagram{margin:1.6em 0;display:grid;gap:1.2rem 1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
-.md-typeset .diagram figure{margin:0;display:flex;flex-direction:column;gap:.4rem}
+.md-typeset .diagram figure{margin:0;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:.4rem}
 .md-typeset .diagram svg{width:100%;height:auto;display:block;background:var(--md-code-bg-color);border-radius:.4rem;color:var(--md-default-fg-color)}
 .md-typeset .diagram figcaption{font-size:.68rem;line-height:1.45;text-align:left;max-width:none;margin:0;font-style:normal;color:var(--md-default-fg-color--light)}
 .md-typeset .diagram figcaption b{display:block;font-size:.8rem;color:var(--md-default-fg-color)}
@@ -20,3 +20,24 @@
 .diagram svg .s{font-size:12px;fill:var(--md-default-fg-color--light)}
 .diagram svg .acc{fill:var(--md-accent-fg-color)}
 .diagram svg .pri{fill:var(--md-primary-fg-color)}
+.diagram svg .bar{fill:var(--md-primary-fg-color)}
+.md-typeset .diagram.bred{grid-template-columns:minmax(0,1fr)}
+.md-typeset .diagram{--diagram-bal:#d84315}
+[data-md-color-scheme=slate] .md-typeset .diagram{--diagram-bal:#ff8a65}
+.diagram svg .bal{stroke:var(--diagram-bal)}
+.diagram svg .balt{fill:var(--diagram-bal)}
+.diagram svg .rule{stroke:currentColor}
+.md-typeset .diagram.varv{grid-template-columns:minmax(0,22rem) minmax(0,1fr);align-items:center}
+@media(max-width:44em){.md-typeset .diagram.varv{grid-template-columns:minmax(0,1fr)}}
+.md-typeset .diagram .faser{display:grid;gap:.7rem;font-size:.75rem}
+.md-typeset .diagram .faser div{border-left:4px solid var(--md-default-fg-color);padding-left:.7rem}
+.md-typeset .diagram .faser div.b{border-left-color:var(--diagram-bal)}
+.md-typeset .diagram .faser b{display:block}
+.diagram svg .balf{fill:var(--diagram-bal)}
+.diagram svg .gate{fill:var(--md-default-bg-color);stroke:var(--diagram-bal);stroke-width:2.2}
+.diagram svg .lane0{fill:var(--md-default-fg-color--lightest)}
+.diagram svg .lane1{fill:transparent}
+.diagram svg .databg{fill:var(--md-default-bg-color)}
+.md-typeset .diagram .scroll{overflow-x:auto}
+.md-typeset .diagram .scroll svg{min-width:34rem}
+.md-typeset .diagram.tre{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr))}

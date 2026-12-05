@@ -36,6 +36,7 @@ extra_css:
   - stylesheets/begrepp.css
   - stylesheets/consent.css
   - stylesheets/diagram.css
+  - stylesheets/diagram.css
 
 not_in_nav: |
   /integritet.md
@@ -93,20 +94,21 @@ extra:
 nav:
   - Start: index.md
   - Kom igång: kom-igang.md
-  - "Del 1: Grunden":
+  - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
-      - "02 Kontext i stället för långa prompter": 02-kontext.md
-      - "03 Struktur som kontext": 03-struktur.md
-  - "Del 2: Mitt system":
-      - "04 Hur systemet växer (utkast)": 04-hur-systemet-vaxer.md
-      - "04 Arkitekturen": 04-arkitekturen.md
-      - "05 Individanpassad inlärning": 05-individanpassad-inlarning.md
-      - "06 Hjärnan": 06-hjarnan.md
-      - "07 Att bygga vidare på": 07-bygga-vidare.md
-  - "Del 3: Bakgrund":
-      - "08 Modellerna": 08-modellerna.md
-      - "09 Tröskeln, inte förmågan": 09-troskeln.md
-      - "10 Därför slår du i taket": 10-anvandningsgransen.md
-      - "11 Vad en prenumeration räcker till": 11-vad-en-prenumeration-racker-till.md
+  - "Del 2: Modellen":
+      - "02 Byggstenarna": 02-byggstenarna.md
+      - "03 Tio sorters information": 03-tio-sorters-information.md
+      - "04 Hur systemet växer": 04-hur-systemet-vaxer.md
+      - "05 Varven": 05-varven.md
+      - "06 Var saker ligger": 06-var-saker-ligger.md
+  - "Del 3: I praktiken":
+      - "07 Sätta upp ett projekt": 07-satta-upp-ett-projekt.md
+      - "08 Ett arbete från start till slut": 08-ett-arbete-fran-start-till-slut.md
+      - "09 Mitt system": 09-mitt-system.md
+      - "10 Individanpassad inlärning": 10-individanpassad-inlarning.md
+  - "Del 4: Bakgrund":
+      - "11 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
+      - "12 Användningen och priset": 12-anvandningen-och-priset.md
       - "Bilaga: Arbetslivet": bilaga-arbetsliv.md
   - Ordlista: ordlista.md

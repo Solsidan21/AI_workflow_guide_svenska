@@ -38,23 +38,23 @@ Ibland ber Claude dig ta ställning till något och föreslår ett avsnitt i gui
 
 ## Om din app ser annorlunda ut
 
-Claude-appen ser inte likadan ut för alla just nu. Projekten har fått en ny vy som rullas ut gradvis, och Claude-appen på datorn kan se annorlunda ut än Claude i webbläsaren. Upplägget är detsamma, men knapparna sitter på olika ställen. Därför ber setup-sessionen dig berätta vilken app och version du har och vad du ser, gärna med en skärmdump, innan den ger dig instruktioner om var du ska klicka. [Kapitel 01](01-fran-chatt-till-system.md#projekten-ser-olika-ut-hos-olika-anvandare) förklarar skillnaden.
+Claude-appen ser inte likadan ut för alla just nu. Projekten har fått en ny vy som rullas ut gradvis, och Claude-appen på datorn kan se annorlunda ut än Claude i webbläsaren. Upplägget är detsamma, men knapparna sitter på olika ställen. Därför ber setup-sessionen dig berätta vilken app och version du har och vad du ser, gärna med en skärmdump, innan den ger dig instruktioner om var du ska klicka. [Kapitel 02](02-byggstenarna.md#projekten-ser-olika-ut-hos-olika-anvandare) förklarar skillnaden.
 
 Varje prompt du får för en ny chatt börjar med samma text som prompten under "När du vill bygga vidare" nedan och på startsidan. Den har länken till guiden, så att varje ny chatt vet vad den bygger oavsett hur din app ser ut.
 
 ## Om du vill göra som i guiden
 
-Du kan säga direkt vad du vill ha, till exempel "jag vill skapa ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder". Då hoppar sessionen över det mesta av kartläggningen och går rakt på det. Kursens material laddar du ned till en mapp på datorn, Claude skriver om det till Markdown och projektet läser mappen. Du behöver Claude-appen på datorn, men inget GitHub-repo. Hur det gick till för mig står i [kapitel 04](04-arkitekturen.md#en-ny-kurs-pa-en-eftermiddag).
+Du kan säga direkt vad du vill ha, till exempel "jag vill skapa ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder". Då hoppar sessionen över det mesta av kartläggningen och går rakt på det. Kursens material laddar du ned till en mapp på datorn, Claude skriver om det till Markdown och projektet läser mappen. Du behöver Claude-appen på datorn, men inget GitHub-repo. Hur det gick till för mig står i [kapitel 07](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
 ## Om du redan har ett upplägg
 
 Har du redan flera projekt utgår sessionen från dem. Claude frågar vad de används till och var det skaver, och ger dig en prompt till det viktigaste. Utvärderingen görs sedan inne i projektet, eftersom det är där Claude ser instruktionerna, materialet och hur du har använt det. De andra projekten kan du ta ett i taget med samma prompt. Har du redan något som håller ihop dem, som ett centralt projekt eller ett morgonbrev, byggs det inte om. Jag kan inte lova stora förändringar, men det brukar finnas något att hämta.
 
-Arbetar du i lokala mappar på datorn med en CLAUDE.md eller AGENTS.md, i Claude Code eller i Claude-appen med en lokal mapp, räknas de på samma sätt. En mapp med en regelfil är samma byggstenar som ett projekt i appen, och sessionen utgår från det du har i stället för att flytta allt till projekt. [Kapitel 01](01-fran-chatt-till-system.md#byggstenarna) förklarar varför.
+Arbetar du i lokala mappar på datorn med en CLAUDE.md eller AGENTS.md, i Claude Code eller i Claude-appen med en lokal mapp, räknas de på samma sätt. En mapp med en regelfil är samma byggstenar som ett projekt i appen, och sessionen utgår från det du har i stället för att flytta allt till projekt. [Kapitel 02](02-byggstenarna.md#byggstenarna) förklarar varför.
 
 ## Varför en egen chatt för setup-sessionen?
 
-Om du börjar jobba med en uppgift i samma chatt som du sätter upp ditt upplägg i, hamnar allt i en lång chatt utan instruktioner, och det är just det upplägget ska ersätta. Därför används setup-sessionen bara till att komma fram till rätt projekt, och det riktiga arbetet görs i nya chattar i projektet. [Kapitel 01](01-fran-chatt-till-system.md#byggstenarna) förklarar vad ett projekt ger som en lös chatt saknar, och [kapitel 10](10-anvandningsgransen.md#varfor-langa-chattar-blir-dyra) varför en lång chatt blir både sämre och dyrare än flera korta.
+Om du börjar jobba med en uppgift i samma chatt som du sätter upp ditt upplägg i, hamnar allt i en lång chatt utan instruktioner, och det är just det upplägget ska ersätta. Därför används setup-sessionen bara till att komma fram till rätt projekt, och det riktiga arbetet görs i nya chattar i projektet. [Kapitel 02](02-byggstenarna.md#byggstenarna) förklarar vad ett projekt ger som en lös chatt saknar, och [kapitel 12](12-anvandningen-och-priset.md#varfor-langa-chattar-blir-dyra) varför en lång chatt blir både sämre och dyrare än flera korta.
 
 ## Efter setup-sessionen
 
@@ -70,7 +70,7 @@ Ställ en fråga i taget.
 Det här vill jag göra:
 ```
 
-Samma prompt finns på startsidan, så att du hittar den när du behöver den. Sajten fungerar som uppslagsverk när du vill förstå en viss del, och kapitlen slutar med prompter som du klistrar in i ett av dina projekt för att ta nästa steg. Vill du se hur långt det går att ta, beskriver [kapitel 04](04-arkitekturen.md) och [kapitel 06](06-hjarnan.md) mitt eget upplägg. Det är ett exempel, inget facit.
+Samma prompt finns på startsidan, så att du hittar den när du behöver den. Sajten fungerar som uppslagsverk när du vill förstå en viss del, och kapitlen slutar med prompter som du klistrar in i ett av dina projekt för att ta nästa steg. Vill du se hur långt det går att ta, beskriver [kapitel 09](09-mitt-system.md) mitt eget upplägg, och [kapitel 04](04-hur-systemet-vaxer.md) hur det växte fram. Det är ett exempel, inget facit.
 
 ??? note "Hela instruktionen, om din AI inte kan öppna länken"
     Kopiera allt i rutan och klistra in det i en ny chatt.

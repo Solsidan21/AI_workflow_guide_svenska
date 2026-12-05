@@ -89,7 +89,7 @@ Alla börjar här, och många behöver aldrig mer. Ett projekt i Claude-appen, e
 
 Om det är ditt enda projekt finns inget gemensamt ställe att hämta en beskrivning av dig från. Det gör inget. Det Claude behöver veta om dig står i projektets regler eller växer fram i minnet.
 
-Ett enda projekt med bra material och tydliga regler ersätter mycket av det som annars bor i långa prompter och lösa lappar. Hur du sätter upp det står i kapitel 7.
+Ett enda projekt med bra material och tydliga regler ersätter mycket av det som annars bor i långa prompter och lösa lappar. Hur du sätter upp det står i [kapitel 07](07-satta-upp-ett-projekt.md).
 
 ??? begrepp "Begrepp: Projekt"
     --8<-- "projekt.md"
@@ -108,11 +108,11 @@ Det gemensamma stället kallar jag ett second brain, efter Tiago Forte. Det har 
 - **Läge och logg**: varje områdes senaste läge, och vad som har hänt.
 - **Anteckningar och idéer**: tankar som inte är uppgifter eller resultat än.
 
-Projekten läser därifrån, och varje projekt skriver bara sina egna rader. Kursprojektet skriver sin kurs läge, inte de andras. Det är principen en skrivare per dokument, som kapitel 3 går igenom.
+Projekten läser därifrån, och varje projekt skriver bara sina egna rader. Kursprojektet skriver sin kurs läge, inte de andras. Det är principen en skrivare per dokument, som [kapitel 03](03-tio-sorters-information.md#en-skrivare-per-dokument-manga-lasare) går igenom.
 
 Profilen och de gemensamma reglerna behöver inte skrivas för hand från början. De växer när projekten använder dem och föreslår tillägg.
 
-Var second brain ska ligga bestämmer du. Kraven är att Claude når det från alla projekt, att schemalagda uppgifter når det om du vill ha sådana och att du själv kan läsa det. Kapitel 6 går igenom alternativen.
+Var second brain ska ligga bestämmer du. Kraven är att Claude når det från alla projekt, att schemalagda uppgifter når det om du vill ha sådana och att du själv kan läsa det. [Kapitel 06](06-var-saker-ligger.md) går igenom alternativen.
 
 ??? begrepp "Begrepp: Second brain"
     --8<-- "second-brain.md"
@@ -159,7 +159,7 @@ Mitt eget system har gått igenom alla stegen, men inte i den ordning jag hade p
 3. **Hjärnan gjorde för mycket.** Det var både förvaltare, jobbsök, idéverkstad och ombyggnadsprojekt. Jobbet bröts ut till ett eget projekt, och ombyggnaderna av setupen fick ett eget projekt.
 4. **Ett riktigt second brain.** I december 2026 slog jag ihop mina två ark till ett, Second Brain, med en flik per sort: uppgifter, plugg, profil, regler och anteckningar. Hjärnan bytte namn till Second Brain Admin och blev bara förvaltare. De andra projekten lägger förslag som rader med status förslag.
 
-Jag hade kunnat stanna efter första steget. Det jag lärde mig av att inte göra det är att varje steg blev rätt först när jag hade märkt problemet själv. Steg 3 visar vad som händer när en roll växer utan att någon säger stopp, och det är därför varven i kapitel 5 finns.
+Jag hade kunnat stanna efter första steget. Det jag lärde mig av att inte göra det är att varje steg blev rätt först när jag hade märkt problemet själv. Steg 3 visar vad som händer när en roll växer utan att någon säger stopp, och det är därför varven i [kapitel 05](05-varven.md) finns.
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.

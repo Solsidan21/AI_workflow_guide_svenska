@@ -1,4 +1,4 @@
-# Kapitel 05 — Individanpassad inlärning
+# Kapitel 10 — Individanpassad inlärning
 
 *En kurs är byggd för 500 studenter, eller 30. Med AI kan upplägget formas efter hur just du lär dig, och kursens ramar och mål ligger kvar. Kapitlet visar hur jag gjort det i Flervariabelanalys, och hur du kan forma ditt.*
 
@@ -37,7 +37,7 @@ På vårterminen läste jag Algebra och vektorgeometri. Jag satt med en uppgift,
 
 Jag tog en ny screenshot, den här gången på facit, och skrev: "Lös som de gör här istället." Claude anpassade sig halvvägs men blandade fortfarande in notation som inte hörde till kursen. Tredje försöket var att tvinga Claude att läsa en hel föreläsnings-PDF på fyrtio sidor. Det funkade till slut, men det tog femton minuter. Nästa dag, ny uppgift, och Claude hade glömt allt.
 
-Felet låg inte i modellen. Den fick kursens material i fel format, utan regler och utan minne mellan samtalen. Det här kapitlet handlar om vad som hände när jag i stället byggde ett upplägg där kursens egen text och mina egna regler alltid finns med. De tekniska delarna, alltså mappar, Markdown och CLAUDE.md, förklaras i [kapitel 03](03-struktur.md). Här visar jag vad de används till för att lära sig.
+Felet låg inte i modellen. Den fick kursens material i fel format, utan regler och utan minne mellan samtalen. Det här kapitlet handlar om vad som hände när jag i stället byggde ett upplägg där kursens egen text och mina egna regler alltid finns med. De tekniska delarna, alltså mappar, Markdown och CLAUDE.md, förklaras i [kapitel 07](07-satta-upp-ett-projekt.md). Här visar jag vad de används till för att lära sig.
 
 ---
 
@@ -122,7 +122,7 @@ Ett tips om regler: skriv dem när något går fel. Varje gång Claude gör någ
 
     [Se alla begrepp i ordlistan](ordlista.md#projekt)
 
-Kursen har sitt eget projekt i Claude, med repot i projektets kontext. Projektinstruktionerna är en kortare version av CLAUDE.md, så att de viktigaste reglerna alltid finns med. Samma sak fungerar utan projekt: en lokal mapp med en CLAUDE.md i Claude-appen på datorn eller i Claude Code ger samma regler. Det är samma upplägg som i kapitel 04, men tillämpat på en enda kurs.
+Kursen har sitt eget projekt i Claude, med repot i projektets kontext. Projektinstruktionerna är en kortare version av CLAUDE.md, så att de viktigaste reglerna alltid finns med. Samma sak fungerar utan projekt: en lokal mapp med en CLAUDE.md i Claude-appen på datorn eller i Claude Code ger samma regler. Det är samma upplägg som i [kapitel 07](07-satta-upp-ett-projekt.md), tillämpat på en enda kurs.
 
 ---
 
@@ -130,24 +130,11 @@ Kursen har sitt eget projekt i Claude, med repot i projektets kontext. Projektin
 
 Regeln om att läsa teorin först fungerar bara om Claude hittar rätt text snabbt. Femton minuter med en PDF på fyrtio sidor är precis det jag ville bort från. Så fulltexten är byggd för att gå att slå upp i.
 
-Varje sektion i boken ligger som en egen fil, [`07_fulltext/kap_13/13.7.md`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/07_fulltext/kap_13/13.7.md) för sektion 13.7 om gradienter. I filen har varje definition, sats och exempel en egen rubrik:
-
-```text
-## DEFINITION 6
-## EXAMPLE 1
-## THEOREM 6
-### PROOF
-...
-## Exercises 13.7
-### Uppgift 1
-### Uppgift 2
-```
-
-Varje övning har alltså en egen rubrik, och en rubrik är ett ankare man kan länka till. När jag skriver "uppgift 11 i 13.5" går Claude direkt till `07_fulltext/kap_13/13.5.md#uppgift-11`, läser teorin som står ovanför och löser uppgiften med den. Boksidorna finns kvar som markörer i texten, så jag kan alltid gå till boken om jag vill se figuren.
+Varje sektion i boken ligger som en egen fil, [`07_fulltext/kap_13/13.7.md`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/07_fulltext/kap_13/13.7.md) för sektion 13.7 om gradienter, och i filen har varje definition, sats, exempel och övning en egen rubrik. En rubrik är ett ankare man kan länka till. När jag skriver "uppgift 11 i 13.5" går Claude direkt till `07_fulltext/kap_13/13.5.md#uppgift-11`, läser teorin som står ovanför och löser uppgiften med den.
 
 Ovanpå det ligger [`00_index/uppgiftsindex.md`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/00_index/uppgiftsindex.md), en tabell över sektion, uppgiftsspann och filväg. Den är inte skriven för hand. Ett skript, [`scripts/build_uppgiftsindex.py`](https://github.com/Solsidan21/Flervariabelanalys_ht26/blob/main/scripts/build_uppgiftsindex.py), genererar den ur de faktiska rubrikerna, så att indexet inte kan komma ur synk med texterna. Det är ett litet exempel på något jag har lärt mig av det här: det som kan genereras låter jag generera. Då behöver jag aldrig fråga mig om indexet stämmer.
 
-Skripten ersätter inte tänkandet, men de tar bort en sorts fel. Jag har också ett skript som kontrollerar att ingen sats eller definition försvunnit när jag extraherade boken ur PDF, för där hade jag tappat innehåll vid sidgränser. Det kan du läsa mer om i [kapitel 03](03-struktur.md).
+Skripten ersätter inte tänkandet, men de tar bort en sorts fel. Jag har också ett skript som kontrollerar att ingen sats eller definition försvunnit när jag extraherade boken ur PDF, för där hade jag tappat innehåll vid sidgränser. Det kan du läsa mer om i [kapitel 07](07-satta-upp-ett-projekt.md).
 
 ---
 
@@ -157,7 +144,7 @@ Veckoplanen nämnde jag redan i samband med ordningen. Det finns en poäng till 
 
 Jag skriver varje veckas mål som en förmåga som går att pröva: "avgöra om ett gränsvärde existerar genom att jämföra olika vägar", "tillämpa kedjeregeln med variabelträd i flera led", "verifiera villkoren i implicita funktionssatsen". Ett kapitelnummer kan jag läsa utan att ha förstått något. En förmåga kan jag inte intyga utan att visa den. När veckan är slut är frågan om jag kan göra det, och inte om jag har läst klart.
 
-Tidsstyrningen sköts av en kort lägesrapport för varje kurs. Den ligger i mitt Google-ark Hjärnan på Drive: en rad per kurs i fliken Plugg, med nästa examination, läget, vad som är kvar och nästa pass, och loggposterna i fliken Plugglogg. Jag skriver inte mycket där själv. Kursprojektet skriver sin rad och sina loggposter när jag har pluggat klart, och det är bara kursprojektet som skriver. Mitt centrala projekt Hjärnan och en schemalagd uppgift läser raderna varje morgon och föreslår hur mycket plugg dagen kräver. De ser aldrig resten av kursens material. Ju närmare tentan, desto tydligare förslag. Hur det hänger ihop beskrivs i [kapitel 04](04-arkitekturen.md#dela-resultat-inte-innehall) och [kapitel 06](06-hjarnan.md).
+Tidsstyrningen sköts av en kort lägesrapport för varje kurs, en rad i fliken Plugg i mitt ark Second Brain, med nästa examination, läget, vad som är kvar och nästa pass, och loggposterna i fliken Plugglogg. Jag skriver inte mycket där själv. Kursprojektet skriver sin rad och sina loggposter när jag har pluggat klart, och det är bara kursprojektet som skriver. Morgonbrevet läser raderna och föreslår hur mycket plugg dagen kräver, utan att se resten av kursens material. Ju närmare tentan, desto tydligare förslag. Hur det hänger ihop beskrivs i [kapitel 03](03-tio-sorters-information.md#dela-resultat-inte-innehall) och [kapitel 09](09-mitt-system.md).
 
 ??? begrepp "Begrepp: Lägesrapport"
     --8<-- "lagesrapport.md"
@@ -189,7 +176,7 @@ Jag vill vara tydlig med en sak, eftersom det är lätt att få fel intryck. Upp
 
 Arbetsfördelningen ser ut så här. Claude och jag bygger repot, i Claude Code eller i Claude-appen på datorn: extraherar boken, skriver skripten, justerar reglerna. Det är jobb som görs ibland. Claude i kursprojektet läser repot och är min studiekamrat i det dagliga: förklarar, ger bilder, rättar mina lösningar, föreslår nästa pass. Jag gör själva räknandet och själva tänkandet. Claude-appen på datorn kan arbeta i mina lokala mappar, och det betyder att jag kan lägga till nytt material i en mapp och att det finns med nästa gång jag frågar.
 
-Det är också en gräns. Kursmapparna innehåller bara kursmaterial och arbetssätt, både i det offentliga repot för Flervariabelanalys och i det privata repot där mina kurser ligger i dag. Det som är personligt, som hur det går för mig och vad som är på gång, ligger privat, bland annat i arket på Drive. Mer om den gränsen finns i [kapitel 04](04-arkitekturen.md).
+Det är också en gräns. Kursmapparna innehåller bara kursmaterial och arbetssätt, både i det offentliga repot för Flervariabelanalys och i det privata repot där mina kurser ligger i dag. Det som är personligt, som hur det går för mig och vad som är på gång, ligger privat, bland annat i arket på Drive. Mer om den gränsen finns i [kapitel 07](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
 ---
 
@@ -264,7 +251,7 @@ Det som bär hela vägen är en enkel tanke. Modellen är densamma för dig som 
     Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
 
     ```text
-    Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-individanpassad-inlarning.md
+    Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
     Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Fråga hur jag lär mig bäst, vad jag har svårt för och vilken kurs eller vilket ämne jag vill börja med.
@@ -272,4 +259,4 @@ Det som bär hela vägen är en enkel tanke. Modellen är densamma för dig som 
     Ställ en fråga i taget innan du föreslår något.
     ```
 
-*Nästa: [Kapitel 06: Hjärnan](06-hjarnan.md)*
+Nästa: [Kapitel 11: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
