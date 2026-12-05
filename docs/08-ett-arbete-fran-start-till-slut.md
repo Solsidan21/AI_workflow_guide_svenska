@@ -1,13 +1,12 @@
 # Kapitel 08 — Ett arbete från start till slut
 
-*Ett projekt är en plats. Ett arbete är något som händer där, med en början och ett slut. Här är ett examensarbete ritat från uppsättning till presentation: faserna, vem som gör vad och var det granskas. Samma form passar en rapport på jobbet eller ett beslut hemma.*
+*Ett examensarbete från uppsättning till presentation: faserna, vem som gör vad och var det granskas.*
 
 !!! abstract "Kort version"
-    - **Du styr i varje steg.** Claude föreslår, förklarar och gör utkast. Du bestämmer, säger nej och skriver om. Det är därför du är författaren.
-    - Arbetet har tre delar: **uppsättningen** görs en gång, **arbetet** upprepas fas för fas, och **inlämningen** görs på slutet.
-    - Varje fas är en slinga där du och Claude bollar tills du är nöjd. Sedan kommer **respons**, och först därefter nästa fas.
-    - Flödet är ritat för en person. Arbetar ni i grupp läggs kamraterna till, men grundflödet ändras inte.
-    - Samma form fungerar för det mesta där du tar reda på något och gör något av det.
+    - **Du styr i varje steg.** Claude föreslår och gör utkast. Du bestämmer och skriver om. Därför är du författaren.
+    - Tre delar: **uppsättningen** en gång, **arbetet** fas för fas, **inlämningen** på slutet.
+    - Efter varje fas kommer respons, först sedan nästa fas.
+    - Samma form passar en rapport på jobbet eller ett beslut hemma.
 
 ---
 
@@ -20,15 +19,11 @@
 
 ## Du styr i varje steg
 
-Det viktigaste i flödet står inte i någon ruta. Arbetet är en dialog mellan dig och Claude, och det är du som bestämmer. Claude föreslår frågeställningar, hittar källor, förklarar metoder, räknar och gör utkast. Du väljer ämne och metod, tolkar resultaten och skriver om varje stycke tills det är ditt. Claude skriver inte uppsatsen och väljer inte metoden.
-
-Det är också det som avgör vem som är författare. Inom forskningen finns vedertagna kriterier för det: att du har bidragit väsentligt till idé, metod eller analys, skrivit eller kritiskt bearbetat texten, godkänt slutversionen och kan stå till svars för den. De handlar om bidrag och ansvar, inte om vem som skrev varje mening, och de går att använda för att resonera om AI också. Att låta Claude göra allt och lämna in det som sitt eget är fusk.
+Claude föreslår frågor, hittar källor, förklarar metoder och gör utkast. Du väljer ämne och metod, tolkar resultaten och skriver om varje stycke tills det är ditt. Forskningens kriterier för författarskap handlar om bidrag och ansvar: idé, analys, kritisk bearbetning och att kunna stå för texten. Att låta Claude göra allt är fusk.
 
 ## Uppsättningen
 
-Uppsättningen görs en gång, och den följer [kapitel 07](07-satta-upp-ett-projekt.md). Du skapar ett projekt för arbetet. Claude läser kursen och kraven, säger vad du ska ladda ned och gör om riktlinjer, mall och bedömningskriterier till Markdown i projektets mapp. PDF:erna ligger kvar som original. Sedan gör ni en plan med faser och datum, och handledaren godkänner den.
-
-Arbetar ni i grupp delar ni upp arbetet och arbetsytan redan här.
+Görs en gång, som i [kapitel 07](07-satta-upp-ett-projekt.md): ett projekt, riktlinjer och mall som Markdown, en plan med faser och datum som handledaren godkänner.
 
 ## Arbetet, fas för fas
 
@@ -41,7 +36,7 @@ Faserna ämne, data, metod, resultat och text går alla genom samma slinga.
 </figure>
 </div>
 
-Varje fas får en egen tråd eller chatt i projektet, som börjar med kraven, planen och det som är klart från tidigare faser. Du och Claude bollar tills du är nöjd. Sedan granskar handledaren, och du godkänner fasen eller går tillbaka. Sist loggar Claude att fasen är klar, så att läget syns för resten av ditt system.
+Varje fas får en egen chatt. Ni bollar tills du är nöjd, handledaren granskar, och Claude loggar att fasen är klar.
 
 | Fas | Du bestämmer | Claude hjälper med | Respons | Var det ligger |
 |---|---|---|---|---|
@@ -55,13 +50,11 @@ Varje fas får en egen tråd eller chatt i projektet, som börjar med kraven, pl
 
 ## Om ni är en grupp
 
-Gruppen är ett tillägg till samma flöde, inte ett annat flöde. Ni enas om frågan och delar upp arbetet, delar på datan och kontrollerar varandras, enas om metoden och frågar er om ni tolkar resultaten likadant. I textfasen skriver var och en sin del och läser de andras. Var och en har sitt eget projekt och sin egen Claude, och principen gäller för var och en: du styr din del.
-
-Det svåra i grupp är den gemensamma arbetsytan: vem som skriver var, och hur ändringar och skälen bakom dem syns för de andra. Det har jag inget färdigt svar på än.
+Gruppen läggs till i samma flöde. Var och en har sitt eget projekt och styr sin del. Den gemensamma arbetsytan, vem som skriver var och hur ändringar syns, har jag inget färdigt svar på än.
 
 ## Samma form för annat
 
-Ta bort det som är specifikt för en uppsats, så blir sex faser kvar som passar det mesta: uppdrag, underlag, bearbetning, slutsats, utformning och leverans.
+Utan det som är specifikt för en uppsats blir sex faser kvar.
 
 | Fas | Plugg | Jobb | Privat |
 |---|---|---|---|
@@ -72,9 +65,7 @@ Ta bort det som är specifikt för en uppsats, så blir sex faser kvar som passa
 | Utformning | Uppsatsen | Rapport, presentation eller mejl | En anteckning, eller inget dokument alls |
 | Leverans | Inlämning och presentation | Mötet eller beslutet | Du fattar beslutet |
 
-Responsen skiljer sig: handledare, chef, kollega, kund eller en vän. Ett litet beslut hemma kan hoppa över flera faser. Men platsen för granskningen i flödet är densamma, och det är fortfarande du som styr.
-
-På jobbet ser det i dag ofta ut så att bara du har ett eget system. Bolagets material är inte strukturerat för det, och kollegorna arbetar inte mot samma underlag. Det fungerar, men det är inget att sträva efter. Hur det skulle kunna se ut när alla har egna system är en fråga jag arbetar med, och [bilagan om arbetslivet](bilaga-arbetsliv.md) är en första skiss.
+Responsen kommer från handledare, chef, kund eller en vän, men den har samma plats i flödet. På jobbet har i dag ofta bara du ett eget system. Hur det kan se ut när alla har det skissar [bilagan om arbetslivet](bilaga-arbetsliv.md).
 
 ---
 

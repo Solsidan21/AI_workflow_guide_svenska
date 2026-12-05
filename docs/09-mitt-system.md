@@ -1,15 +1,15 @@
 # Kapitel 09 — Mitt system
 
-*Resten av guiden beskriver en modell. Det här kapitlet visar hur den ser ut hos mig, i december 2026, och hur jag kom dit: jag ritade upp mitt upplägg, jämförde det med modellen och ändrade det på en dag. Det är ett exempel, inte en mall att följa rakt av.*
+*Modellen som den ser ut hos mig i december 2026, och hur jag kom dit. Ett exempel, inte en mall.*
 
 !!! abstract "Kort version"
-    - Mitt system har sex projekt, ett gemensamt ark som heter Second Brain, en förvaltare som heter Second Brain Admin och tre schemalagda vyer utanför projekten.
-    - Jag kom dit genom en gapanalys: nuläget, hur det borde se ut enligt modellen och skillnaden mellan dem.
-    - Det största problemet var att ett projekt hade fem roller, och att samma regel stod på tre ställen.
-    - Morgonbrevet är skrivet som ett brev, inte som en lista, och alla schemalagda uppgifter följer regeln att aldrig hitta på.
-    - Allt är inte klart. Det som återstår står sist i kapitlet.
+    - Sex projekt, ett gemensamt ark (Second Brain), en förvaltare och tre schemalagda vyer utanför projekten.
+    - Jag kom dit genom en gapanalys: nuläge, modell och skillnaden.
+    - Största problemen: ett projekt hade fem roller, och samma regel stod på tre ställen.
+    - Schemalagda uppgifter hittar aldrig på.
 
 ---
+
 
 <div class="diagram bred" markdown="0">
 <figure>
@@ -20,21 +20,14 @@
 
 ## Delarna
 
-**Projekten.** Varje projekt äger ett område. Second Brain Admin äger arket och städar. AI-System, där den här guiden skrivs, äger större ombyggnader av upplägget. Karriär äger jobbsöket. Plugg Admin äger repot med alla kurser och den övergripande planen för plugget, och kursprojektet för Matematiska metoder äger sin kursmapp. Golfapp är ett hobbyprojekt.
-
-**Second Brain.** Ett Google-ark med en flik per sort från [kapitel 03](03-tio-sorters-information.md). Den första fliken, Läs först, säger vad arket är, vem som skriver var och hur det läses. Projekten läser den först och sedan bara de flikar uppgiften behöver. Profil, Regler och Anteckningar ändras bara när jag ber om det. Andra projekt lägger förslag där som rader med status förslag, och Second Brain Admin fastställer dem.
-
-**Globala instruktioner.** Kontots instruktioner, som gäller i alla chattar, är en kort karta: var Second Brain finns och vad det betyder när jag ber om att skapa en uppgift. Därför kan jag lägga till en uppgift eller spara en idé från vilken chatt som helst.
-
-**Vyerna.** Morgonbrevet, eftermiddagskollen och mejlkollen är schemalagda uppgifter som ligger utanför alla projekt, eftersom de visar alla områden. De läser en flik för ungefärlig prioritering mellan områdena först, sedan uppgiftslistan. Bevakningen av jobbannonser ligger däremot i Karriär, eftersom dess regler bestäms där.
-
-**Skills.** Rutiner med steg är skills, och de ägs av projektet som använder dem: att bryta ut ett projekt, att göra en självvärdering och att städa Second Brain.
-
-**Datorn.** Allt kursmaterial ligger i ett repo, Plugg, med en mapp per kurs och en CLAUDE.md i roten för det som gäller alla kurser. CLAUDE.md beskriver materialet i mappen, projektinstruktionerna beskriver arbetet.
+- **Projekten** äger varsitt område: Second Brain Admin (arket), AI-System (ombyggnader och den här guiden), Karriär, Plugg Admin, ett kursprojekt och ett hobbyprojekt.
+- **Second Brain** är ett Google-ark med en flik per sort. Fliken Läs först säger vem som skriver var. Andra projekt lägger förslag, förvaltaren fastställer.
+- **Globala instruktioner** är en kort karta till arket, så att jag kan spara en uppgift från vilken chatt som helst.
+- **Vyerna** (morgonbrev, eftermiddagskoll, mejlkoll) ligger utanför projekten eftersom de visar alla områden.
+- **Skills** ägs av projektet som använder dem.
+- **Datorn** har allt kursmaterial i ett repo med en mapp per kurs.
 
 ## Före och efter
-
-I början av december hade mitt upplägg vuxit utan att någon sagt stopp. Jag inventerade det, ritade det och jämförde med modellen i kapitel 03 till 06.
 
 | Mätt | Före | Efter |
 |---|---|---|
@@ -50,8 +43,6 @@ Färre är bättre på de fyra första raderna, fler på de tre sista.
 
 ## Gapen
 
-Det här är vad gapanalysen hittade, och vilket etablerat begrepp varje lösning motsvarar.
-
 | Gap | Hur det var | Vad jag bestämde | Begrepp |
 |---|---|---|---|
 | Ett projekt hade flera roller | Hjärnan skötte vardagen, jobbsöket, idéerna och förvaltade arken | Second Brain Admin äger bara arket. Vyerna flyttar ut | Separation of concerns |
@@ -62,62 +53,29 @@ Det här är vad gapanalysen hittade, och vilket etablerat begrepp varje lösnin
 | Projektregler på två ställen | Instruktioner och CLAUDE.md sa delvis samma sak | CLAUDE.md beskriver materialet, instruktionerna arbetet | Samlokalisering |
 | Plugget i flera repon | Kursprojekt pekade på flera repon | Ett repo med en mapp per kurs | Monorepo |
 
-Ändringarna gjordes i åtta steg på en dag: Second Brain först, eftersom resten bygger på det, sedan förvaltaren, vyerna, de globala instruktionerna, projekten, skillsen, plugget och sist en första städrunda.
+Allt gjordes i åtta steg på en dag, Second Brain först eftersom resten bygger på det.
 
 ## Brevet som en text, inte en lista
 
-Morgonbrevet är skrivet som ett brev. Det beror på något jag lärde mig tidigt: en punktlista med dagens uppgifter känns som en order, och jag börjar undvika den. Ett brev i löpande text, där förslagen formuleras som "du skulle kunna", känns som hjälp.
-
-Några av de val jag gjort i utformningen:
-
-- Nyheter och idéer sprids ut mellan de delar som handlar om arbete, så att brevet inte blir en lång arbetslista med en bilaga.
-- Förslag är förslag. Brevet talar om vad som vore klokt, men bestämmer ingenting.
-- Brevet håller en vänlig men saklig ton. Det ska inte peppa, och det ska inte skuldbelägga om något blivit liggande.
-
-??? begrepp "Begrepp: Prompt"
-    --8<-- "prompt.md"
-
-    [Se alla begrepp i ordlistan](ordlista.md#prompt)
-
-Brevet slutar alltid med en färdig prompt i ett kodblock. Den innehåller det första jag skulle vilja be om den dagen, till exempel att gå igenom en viss sak eller sätta igång med dagens viktigaste pass. Jag kopierar den, klistrar in den i rätt projekt och är igång på några sekunder. Det tar bort det besvärligaste ögonblicket i en arbetsdag, nämligen att sitta framför en tom ruta och inte veta var man ska börja.
+En punktlista med dagens uppgifter känns som en order. Ett brev där förslagen formuleras som "du skulle kunna" känns som hjälp. Det sprider ut nyheter mellan arbetsdelarna, peppar inte och skuldbelägger inte. Det slutar alltid med en färdig prompt för dagens första pass, så att jag slipper den tomma rutan.
 
 ## Regeln "hitta aldrig på"
 
-Alla mina schemalagda uppgifter har en gemensam regel i sina instruktioner: hitta aldrig på. Något får bara påstås om det syns i källorna. Om en uppgift inte finns i listan nämns den inte som klar. Om en kursrad inte uppdaterats skriver brevet att det inte uppdaterats, och gissar inte vad som kan ha hänt.
-
-Regeln kan verka självklar, men den är nödvändig av en särskild anledning. När en uppgift körs utan att jag tittar på kan jag inte fånga ett påhitt i stunden. Och ett morgonbrev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt som står i det. Förtroendet för hela upplägget hänger på att texten går att lita på utan kontroll.
-
-I praktiken innebär regeln att varje påstående i ett brev ska kunna kopplas till en rad i en källa. Saknas underlag skriver uppgiften det rakt ut, och föreslår hellre att jag kollar än att den fyller i luckan.
+Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en kursrad inte uppdaterats står det så. Ett brev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt.
 
 ## Mejlkollen, som får skriva
 
-Min inkorg är full av skräp, och jag vill inte gå igenom den förrän efter tentorna. Därför har jag en tredje uppgift, en mejlkoll som körs fem gånger om dagen. Den letar efter det som spelar roll: mejl från riktiga personer, universitetet, myndigheter, fakturor och svar i jobbsökningen. Har jag skickat ett mejl som motsvarar en öppen punkt bockar den av punkten. Väntar jag på svar lägger den till en rad om det, med en påminnelse några arbetsdagar fram. Kräver ett mejl något av mig blir det en ny rad, och har något en fast tid hamnar det i kalendern.
-
-Det är den enda av de tre som skriver i listan, och reglerna är därefter. I mejlen får den bara läsa: aldrig skicka, svara, radera eller markera något. I listan läser den om en rad precis innan den ändrar den, ändrar bara status, datum och kommentar, behåller det som redan står i kommentaren och tar aldrig bort en rad. Allt den ändrar ska ha stöd i ett mejl, och är den osäker låter den bli och säger det i stället. Varför den alls får skriva, trots principen om en skrivare per dokument, står i [kapitel 03](03-tio-sorters-information.md#en-skrivare-per-dokument-manga-lasare). Kort sagt körs den oftast och ser mejlen först.
-
-Eftermiddagskollen läser sedan det mejlkollen har gjort. Ett skickat mejl som bockats av räknas som något jag har gjort under dagen, och ett svar som kräver något av mig nämns först bland det som är kvar.
+Mejlkollen körs fem gånger om dagen, bockar av punkter jag har svarat på och lägger till nya när ett mejl kräver något. I mejlen får den bara läsa. I listan läser den om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något.
 
 ## Koordinator och trådar
 
-I det nya formatet har projektet en egen chatt där jag pratar med en koordinator, som också är Claude. Ber jag om något som tar tid startar koordinatorn en tråd för det. Tråden är ett eget arbetspass med en egen checklista som jag kan följa, och den svarar mig i tråden när den har ett resultat, en fråga eller har kört fast. Koordinatorn sammanfattar i projektets chatt. Jag skriver ungefär som i en gruppchatt: lämnar en fråga, går därifrån och läser när jag kommer tillbaka. Den här uppdateringen av guiden gjordes själv i en sådan tråd.
+I det nya projektformatet pratar jag med en koordinator som startar en tråd för varje större uppgift. Tråden har en egen checklista och svarar när den har ett resultat eller en fråga. Koordinatorn är övermappen från [kapitel 02](02-byggstenarna.md#lager-av-regler), och varje tråd startar med bara det den behöver.
 
-Det är samma tanke som liknelsen med övermappen i [kapitel 02](02-byggstenarna.md#lager-av-regler). Koordinatorn är övermappen som ser helheten, och varje tråd är en session som startar med bara det den behöver. Kontexten blir ren per uppgift, utan att jag behöver hålla reda på vilka chattar som hör ihop.
-
-En tråd kan också arbeta på min dator, antingen med tillgång till en mapp eller genom att starta en session på datorn med mina egna verktyg och inloggningar. Det var så kursmappen för Matematiska metoder byggdes, se [kapitel 07](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
-
-### Granskningstrådar för det som går ut
-
-Det mesta Claude gör går att ångra. Ett meddelande som har skickats till någon gör det inte. När jag kontaktar personer i flera steg, till exempel ett första meddelande och sedan en påminnelse, får därför varje steg som kräver mitt godkännande en egen granskningstråd. Tråden som sköter schemat skickar inget själv. Den ber koordinatorn starta granskningstråden, och där läser jag texterna och godkänner dem uttryckligen.
-
-En regel som kom ur det: att godkänna vem som ska kontaktas är inte att godkänna vad som skrivs. Ett godkännande gäller bara det jag faktiskt har sagt ja till, och bara det steget.
-
-Frågor som kräver ett beslut av mig kommer som ett kort med några alternativ, där Claude rekommenderar ett och fortsätter med det medan jag inte har svarat, så länge steget går att ångra. Jag behöver alltså inte vara på plats för att arbetet ska gå framåt, men jag har sista ordet om allt som inte går att ta tillbaka.
+Det som inte går att ångra, som ett meddelande till någon, får jag godkänna uttryckligen. Att godkänna vem som kontaktas är inte att godkänna vad som skrivs.
 
 ## Det som inte är klart
 
-Alla åtta steg är genomförda, men allt är inte färdigt. Flera projektinstruktioner upprepar fortfarande vad som står i Second Brain, och självvärderingarna föreslår att de kortas till en pekare. Planen för plugget har två tänkbara hem, en fil i repot och en flik i arket, och jag har inte valt. Och hur jobbet ska fungera när alla på ett bolag har egna system har jag bara börjat skissa på.
-
-Det är meningen. Nästa varv börjar där det här slutade.
+Flera projektinstruktioner upprepar fortfarande arket, planen för plugget saknar ett bestämt hem och jobbet när alla har egna system är bara skissat. Nästa varv börjar där.
 
 ---
 
@@ -126,7 +84,7 @@ Det är meningen. Nästa varv börjar där det här slutade.
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som hans.
+    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
     Hjälp mig att göra en liten gapanalys: rita upp vilka projekt, ark och schemalagda uppgifter jag har och vem som skriver var.
     Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
     Ställ en fråga i taget.

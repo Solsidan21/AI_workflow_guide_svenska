@@ -1,13 +1,12 @@
 # Kapitel 04 — Hur systemet växer
 
-> *Ingen behöver bygga ett helt system på en gång. Ett system som fungerar växer fram ur ett mindre som fungerade, och varje nytt steg tas först när det förra börjar skava. Här beskriver jag de tre stegen, hur du märker att det är dags för nästa och hur det gick till hos mig.*
+*Ingen bygger allt på en gång. Varje steg tas först när det förra skaver.*
 
 !!! abstract "Kort version"
-    - Alla börjar med **ett projekt**. Regler, material, resultat och minne ligger inuti, och det räcker länge.
-    - När samma sak behövs i två projekt flyttar den ut till ett gemensamt **second brain**: profilen, de gemensamma reglerna, uppgifterna och läget. Projekten läser därifrån och skriver bara sina egna rader.
-    - Så fort det finns ett second brain behöver det **en förvaltare**: ett projekt som äger strukturen, tar emot förslag från de andra och städar.
-    - Ett fjärde steg är valfritt: **ett eget projekt för större ombyggnader**, när förvaltaren både sköter driften och bygger om.
-    - Ta inte ett steg för att guiden har det. Ta det när du märker att du upprepar dig mellan projekt, eller att samma sak står på två ställen.
+    - Alla börjar med **ett projekt**. Det räcker länge.
+    - När samma sak behövs i två projekt flyttar den till ett gemensamt **second brain**.
+    - Så fort det finns ett second brain behöver det **en förvaltare** som äger det.
+    - Valfritt: **ett eget projekt för ombyggnader**, när förvaltaren gör för mycket.
 
 ---
 
@@ -72,24 +71,11 @@
 
 <p class="diagram-kalla">Grön linje: läser. Tjock svart linje: äger och skriver. Streckad linje: lämnar förslag.</p>
 
-## Ingen börjar med ett fullt system
-
-Det är lätt att se ett utbyggt upplägg, med många projekt, ett gemensamt ark och schemalagda uppgifter, och tro att man måste bygga allt det för att få ut något. Det är tvärtom. Ett stort upplägg som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan man vet hur man faktiskt arbetar.
-
-Inom systemteori kallas det Galls lag: ett komplext system som fungerar har nästan alltid vuxit fram ur ett enkelt system som fungerade. Ett komplext system som byggs från grunden fungerar sällan, och går inte att laga i efterhand. För ett AI-system betyder det att varje steg ska lösa ett problem du redan har, inte ett du tror att du kommer att få.
+Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
 ## Steg 1: ett projekt
 
-Alla börjar här, och många behöver aldrig mer. Ett projekt i Claude-appen, eller en mapp med en CLAUDE.md, har allt inuti:
-
-- **Regler** för hur Claude ska arbeta, i projektinstruktionerna eller CLAUDE.md.
-- **Material** att arbeta med, helst omgjort till Markdown så att Claude läser det billigt och rätt.
-- **Resultat**, alltså det som produceras: en plan, en text, en sammanställning.
-- **Minne**, som Claude själv för mellan chattarna.
-
-Om det är ditt enda projekt finns inget gemensamt ställe att hämta en beskrivning av dig från. Det gör inget. Det Claude behöver veta om dig står i projektets regler eller växer fram i minnet.
-
-Ett enda projekt med bra material och tydliga regler ersätter mycket av det som annars bor i långa prompter och lösa lappar. Hur du sätter upp det står i [kapitel 07](07-satta-upp-ett-projekt.md).
+Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler, material, resultat och minne. Många behöver aldrig mer. Hur du sätter upp det står i [kapitel 07](07-satta-upp-ett-projekt.md).
 
 ??? begrepp "Begrepp: Projekt"
     --8<-- "projekt.md"
@@ -98,21 +84,9 @@ Ett enda projekt med bra material och tydliga regler ersätter mycket av det som
 
 ## Steg 2: ett second brain
 
-Nästa steg kommer när du har två projekt och märker att samma sak behövs i båda. Det kan vara hur du vill ha förklaringar, vad du arbetar med just nu eller en lista över vad som ska göras. Antingen skriver du då samma sak två gånger, och de två versionerna glider isär, eller så flyttar du ut det till ett gemensamt ställe.
+Med två projekt märker du att samma sak behövs i båda: hur du vill ha förklaringar, vad du håller på med, vad som ska göras. Skriver du det två gånger glider versionerna isär. Flytta det i stället till ett gemensamt ställe, ett second brain (efter Tiago Forte), med profil, gemensamma regler, uppgifter, läge och anteckningar.
 
-Det gemensamma stället kallar jag ett second brain, efter Tiago Forte. Det har en del per sort av information:
-
-- **Profil**: vem du är, hur du lär dig, vad du har gjort.
-- **Gemensamma regler**: det som ska gälla i alla projekt.
-- **Uppgifter**: vad som ska göras, med en kolumn för område.
-- **Läge och logg**: varje områdes senaste läge, och vad som har hänt.
-- **Anteckningar och idéer**: tankar som inte är uppgifter eller resultat än.
-
-Projekten läser därifrån, och varje projekt skriver bara sina egna rader. Kursprojektet skriver sin kurs läge, inte de andras. Det är principen en skrivare per dokument, som [kapitel 03](03-tio-sorters-information.md#en-skrivare-per-dokument-manga-lasare) går igenom.
-
-Profilen och de gemensamma reglerna behöver inte skrivas för hand från början. De växer när projekten använder dem och föreslår tillägg.
-
-Var second brain ska ligga bestämmer du. Kraven är att Claude når det från alla projekt, att schemalagda uppgifter når det om du vill ha sådana och att du själv kan läsa det. [Kapitel 06](06-var-saker-ligger.md) går igenom alternativen.
+Projekten läser därifrån och skriver bara sina egna rader. Var det ligger väljer du i [kapitel 06](06-var-saker-ligger.md).
 
 ??? begrepp "Begrepp: Second brain"
     --8<-- "second-brain.md"
@@ -121,22 +95,11 @@ Var second brain ska ligga bestämmer du. Kraven är att Claude når det från a
 
 ## Steg 3: en förvaltare
 
-Så fort det finns ett second brain behöver någon äga det. Annars lägger varje projekt till det det behöver, i sin egen form, och efter några veckor finns samma sak på tre ställen med tre olika namn.
-
-Förvaltaren är ett vanligt projekt som har det som uppgift. Det äger strukturen i second brain och reglerna för hur det används, och det städar: tar bort dubbletter, markerar det gamla som upphävt och gallrar minnet. De andra projekten ändrar inte i profilen eller de gemensamma reglerna själva. De lägger ett förslag, som en ny rad med status förslag, och förvaltaren fastställer det, avvisar det eller ändrar formen. Det fungerar ungefär som en pull request i programmering.
-
-Inom datahantering kallas rollen dataförvaltare, data steward på engelska. Poängen är densamma där: varje del av den gemensamma informationen har en ägare, och alla andra läser.
-
-??? info "Varför inte låta alla skriva fritt?"
-    Det går så länge projekten är få. Men en ändring i en gemensam regel slår igenom i alla projekt, och Claude i ett kursprojekt ser inte hur regeln används i jobbsöket. Med förslag och en förvaltare blir varje ändring av det gemensamma ett medvetet beslut, och du ser vad som föreslogs och varför.
+Utan en ägare lägger varje projekt till det det behöver, och snart står samma sak på tre ställen. Förvaltaren är ett vanligt projekt som äger strukturen och städar. De andra projekten lägger förslag, och förvaltaren fastställer eller avvisar, ungefär som en pull request. Inom datahantering heter rollen data steward.
 
 ## Ett valfritt fjärde steg: ett projekt för ombyggnader
 
-Förvaltaren sköter driften: arket, städningen, förslagen. Med tiden kan det också bli där du bygger om, till exempel när ett område ska bli ett eget projekt eller när du vill ändra hur alla projekt hänger ihop. Då blandas två sorters arbete i samma projekt. Driften behöver vara förutsägbar, och ombyggnaden behöver utrymme att pröva saker.
-
-Märker du att förvaltaren gör för mycket kan du skapa ett eget projekt för större ombyggnader. Det äger metoderna för hur du bygger, och lämnar ändringar i de andra projekten som förslag eller som färdiga prompter att klistra in.
-
-Det här steget behövs inte för de flesta. Låt förvaltaren göra båda tills det skaver.
+Drift ska vara förutsägbar, ombyggnad behöver pröva saker. Märker du att förvaltaren mest bygger om kan ombyggnaderna få ett eget projekt, som lämnar ändringar i andra projekt som förslag eller prompter att klistra in. De flesta behöver det inte.
 
 ## Hur du vet att det är dags
 
@@ -148,18 +111,16 @@ Det här steget behövs inte för de flesta. Låt förvaltaren göra båda tills
 | Samma sak står på flera ställen i second brain, eller projekten skriver i varandras delar | En förvaltare |
 | Förvaltarens chattar handlar mer om att bygga om än om att sköta | Ett projekt för ombyggnader |
 
-Inget av det är bråttom. Ett steg som tas för tidigt blir en struktur som ingen använder, och den kostar mer att underhålla än den ger.
+Ett steg som tas för tidigt blir en struktur som ingen använder.
 
 ## Så växte mitt fram
 
-Mitt eget system har gått igenom alla stegen, men inte i den ordning jag hade planerat.
+1. **Ett projekt per kurs.** Där kom det mesta av nyttan.
+2. **Ett projekt för helheten**, med att göra-lista och morgonbrev. Det gjorde snart för mycket.
+3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
+4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 
-1. **Ett projekt per kurs.** Varje kurs fick en mapp med materialet i Markdown och en CLAUDE.md. Det var där det mesta av nyttan kom.
-2. **Ett projekt som höll koll på helheten.** När jag hade flera kurser, ett jobbsök och en vardag som behövde ordning fick ett projekt en att göra-lista och läsa kursernas lägesrapporter. Projektet hette Hjärnan, och ett morgonbrev började sammanfatta dagen.
-3. **Hjärnan gjorde för mycket.** Det var både förvaltare, jobbsök, idéverkstad och ombyggnadsprojekt. Jobbet bröts ut till ett eget projekt, och ombyggnaderna av setupen fick ett eget projekt.
-4. **Ett riktigt second brain.** I december 2026 slog jag ihop mina två ark till ett, Second Brain, med en flik per sort: uppgifter, plugg, profil, regler och anteckningar. Hjärnan bytte namn till Second Brain Admin och blev bara förvaltare. De andra projekten lägger förslag som rader med status förslag.
-
-Jag hade kunnat stanna efter första steget. Det jag lärde mig av att inte göra det är att varje steg blev rätt först när jag hade märkt problemet själv. Steg 3 visar vad som händer när en roll växer utan att någon säger stopp, och det är därför varven i [kapitel 05](05-varven.md) finns.
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapitel 09](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.

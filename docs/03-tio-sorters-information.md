@@ -1,12 +1,11 @@
 # Kapitel 03 — Tio sorters information
 
-*När ett upplägg växer blir den svåraste frågan var saker ska ligga. Den blir lättare om man först frågar vad för sorts information det är. Här är de tio sorterna jag delar in allt i, och de tre frågor som avgör var var och en passar.*
+*Var ska saker ligga? Fråga först vad för sorts information det är.*
 
 !!! abstract "Kort version"
-    - Allt i ett AI-system är någon av tio sorter: original, regler, profil, bearbetat material, anteckningar och idéer, resultat, läge, uppgifter, logg och vy. Minnet är en restlåda vid sidan av.
-    - Tre frågor avgör var en sort passar: **vem skriver**, **hur ändras den** och **vem läser**.
-    - Det som är stabilt och delat ligger högt upp. Det som ändras varje dag och bara är ditt ligger längre ner.
-    - Mellan områden delar du resultat, inte innehåll. Området du arbetar på skriver en kort lägesrapport, och områden som arbetar utifrån det läser bara den.
+    - Allt i ett AI-system är någon av tio sorter, från original som aldrig ändras till uppgifter som ändras hela tiden.
+    - Tre frågor avgör var en sort ligger: **vem skriver**, **hur ändras den**, **vem läser**.
+    - Mellan områden delar du resultat, inte innehåll.
     - Varje dokument har en skrivare och många läsare.
 
 ---
@@ -18,13 +17,9 @@
 </figure>
 </div>
 
-## Varför sorter och inte platser
-
-De flesta delar upp sitt material efter var det ligger: ett dokument här, ett ark där, några filer i ett projekt. Det fungerar tills samma dokument börjar rymma flera sorters information. Ett ark om dig kan innehålla både fakta om dig och regler för hur Claude ska arbeta. En att göra-lista kan också vara en logg och en översikt. Då blir namnen otydliga, eftersom ett namn inte kan beskriva fyra saker på en gång, och det blir svårt att säga vem som får ändra vad.
-
-Om du i stället börjar med att fråga vad för sorts information något är, faller platsen nästan ut av sig själv. Inom datahantering är det här en vedertagen indelning. Stamdata, transaktionsdata och härledd data är olika sorter som hanteras på olika sätt, även om de ligger i samma system.
-
 ## De tio sorterna
+
+Ett dokument som rymmer flera sorter blir svårt att namnge och svårt att säga vem som får ändra. Börjar du i stället med sorten faller platsen nästan ut av sig själv. Inom datahantering är det en vedertagen tanke: stamdata, transaktioner och härledd data hanteras olika.
 
 | Sort | Vad det är | Vem skriver | Hur den ändras | Vem läser | Hos mig |
 |---|---|---|---|---|---|
@@ -39,45 +34,31 @@ Om du i stället börjar med att fråga vad för sorts information något är, f
 | **Logg** | Vad som har hänt, en rad per händelse | Den som gjorde det | Växer, men gamla rader rörs aldrig | Den som vill se historik | Fliken Plugglogg |
 | **Vy** | Ett sätt att visa det andra | Ingen, räknas fram | Följer med det den visar | Du | Översikten, morgonbrevet |
 
-Minnet passar inte i någon av lådorna. Claude sparar det som verkar viktigt, och då blandas regler, profil och läge. Min regel är att minnet bara får innehålla det som saknar ett annat hem, plus pekare dit resten finns. Det är en regel jag prövar, inte en etablerad standard.
+Minnet passar inte i någon låda. Hos mig får det bara innehålla det som saknar annat hem, plus pekare.
 
 ## Tre frågor som avgör var något ligger
 
-För varje sort ställer jag samma tre frågor.
-
-**Vem skriver?** Har en sort bara en skrivare kan den ligga där skrivaren arbetar. Kursens läge skrivs av kursprojektet och kan därför ligga i ett gemensamt ark, men bara på kursens rad. Har en sort många skrivare, som uppgifter, behövs regler för vem som får skriva vad.
-
-**Hur ändras den?** Original ändras aldrig och kan ligga var som helst där de är säkra. Regler ändras sällan och med avsikt, så de ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och behöver ett format där en rad i taget kan ändras utan att resten påverkas, som ett kalkylark.
-
-**Vem läser?** Det är den viktigaste frågan. Det som bara Claude läser ska ligga där det är billigast och tydligast för Claude. Det som människor läser ska ligga där det går att öppna och dela. Det som flera projekt läser ska ligga på ett gemensamt ställe som alla når. Det är den frågan som leder till ett second brain i [kapitel 04](04-hur-systemet-vaxer.md).
+- **Vem skriver?** En skrivare: sorten kan ligga där skrivaren arbetar. Flera: det behövs regler för vem som skriver vad.
+- **Hur ändras den?** Regler ändras sällan och ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och passar i ett ark, en rad i taget.
+- **Vem läser?** Den viktigaste. Bara Claude: där det är billigast för Claude. Människor: där det går att öppna och dela. Flera projekt: på ett gemensamt ställe. Det är den frågan som leder till ett second brain i [kapitel 04](04-hur-systemet-vaxer.md).
 
 ## Dela resultat, inte innehåll
 
-Områden behöver ibland något från varandra. Där är min tanke att ett område delar sitt resultat, inte sitt innehåll.
-
-Ta privatekonomin. Det är ett område jag arbetar *på*: jag går igenom utgifter, letar efter mönster och försöker göra det bättre. Där behöver Claude hela underlaget. Säg sedan att jag planerar en resa. Resplaneringen behöver också veta något om ekonomin, men bara vad jag har råd med. Den arbetar *utifrån* ekonomin. Man ber inte resebyrån gå igenom hushållets utgiftsvanor.
-
-Samma information har alltså olika roll beroende på vem som tittar. Därför låter jag området jag arbetar på ta fram en kort **lägesrapport**: det andra behöver veta, med ett datum. Områden som arbetar utifrån läser bara den och ser aldrig resten. I tabellen ovan är det sorten läge.
+Privatekonomin är ett område jag arbetar *på*, med hela underlaget. Resplaneringen arbetar *utifrån* ekonomin och behöver bara veta vad jag har råd med. Därför skriver området jag arbetar på en kort **lägesrapport** med datum, och andra områden läser bara den.
 
 ??? begrepp "Begrepp: Lägesrapport"
     --8<-- "lagesrapport.md"
 
     [Se alla begrepp i ordlistan](ordlista.md#lagesrapport)
 
-Hos mig syns det tydligast i plugget. Varje kursprojekt arbetar på sin kurs, med hela studieplanen, alla gamla tentor och allt jag har varit osäker på. När ett pass är klart skriver kursprojektet sin rad i fliken Plugg: nästa examination, läget och nästa steg, plus en loggrad. Morgonbrevet arbetar utifrån plugget. Det läser raderna för att kunna föreslå vad som är rimligt att göra en viss dag, och ser aldrig resten av kursen.
+Hos mig skriver varje kursprojekt sin rad i fliken Plugg efter ett pass. Morgonbrevet läser raderna och ser aldrig resten av kursen.
 
 ## En skrivare per dokument, många läsare
 
-Det som håller ihop det hela är en regel. Varje dokument, eller varje del av ett dokument, har exakt en skrivare. Alla andra får läsa.
-
-Regeln löser ett problem som annars dyker upp snabbt. Om två projekt kan skriva i samma dokument skriver de över varandra, eller så uppstår två versioner av sanningen och ingen vet vilken som gäller. Med en skrivare finns alltid ett svar på frågan "var ska jag titta?", och ett fel går att spåra till en enda källa.
-
-Det betyder också att den som läser flaggar men inte ändrar. Ser ett projekt att något verkar fel i ett annat projekts rad säger det till mig, eller lägger ett förslag, i stället för att rätta själv. Hur förslag fungerar när flera projekt delar ett second brain står i [kapitel 04](04-hur-systemet-vaxer.md#steg-3-en-forvaltare).
-
-Varje rad har dessutom ett datum. Då kan den som läser se hur gammal uppgiften är, och morgonbrevet kan skriva att en kursrad inte har uppdaterats på länge i stället för att behandla den som aktuell.
+Varje dokument, eller del av ett dokument, har exakt en skrivare. Då skriver ingen över någon annan, och ett fel går att spåra till en källa. Den som läser och ser något fel flaggar i stället för att rätta. Varje rad har ett datum, så att det syns hur gammal den är. Hur förslag fungerar står i [kapitel 04](04-hur-systemet-vaxer.md#steg-3-en-forvaltare).
 
 ??? info "Undantag som hålls smala"
-    Alla regler har undantag. Hos mig skriver både projekten och en schemalagd mejlkoll i uppgiftslistan, eftersom mejlkollen ser inkorgen först. Undantaget hålls smalt: mejlkollen läser om en rad precis innan den ändrar den, ändrar bara status, datum och kommentar, och tar aldrig bort något. Ett undantag som inte har skrivna gränser blir snabbt en ny regel som ingen bestämt.
+    Hos mig skriver också en schemalagd mejlkoll i uppgiftslistan. Den läser om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något. Ett undantag utan skrivna gränser blir snabbt en regel som ingen bestämt.
 
 ---
 

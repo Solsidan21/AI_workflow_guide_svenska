@@ -1,13 +1,12 @@
 # Kapitel 06 — Var saker ligger
 
-*När du vet vilken sort något är återstår frågan var det ska ligga. Svaret förgrenar sig på en enda fråga: vill du bara arbeta vid datorn, eller även i mobilen? Här är båda grenarna, platserna jag använder och varför.*
+*En fråga avgör det mesta: vill du nå systemet från mobilen?*
 
 !!! abstract "Kort version"
-    - Grundregeln: varje sort har ett original på ett ställe, och allt annat pekar dit.
-    - Det som bara ett projekt behöver ligger i projektet. Det som flera behöver ligger i second brain. Det som är stort och ska bearbetas ligger på datorn.
-    - Valet som avgör resten är om du vill nå systemet från mobilen. Då måste second brain och reglerna ligga i molnet.
-    - Formatet spelar lika stor roll som platsen. Ett kalkylark är billigare och säkrare för Claude att skriva i än ett textdokument.
-    - Ta det du redan har. Har du ett Google- eller Microsoft-konto ligger Drive eller OneDrive nära till hands.
+    - Varje sort har ett original på ett ställe. Allt annat pekar dit.
+    - Ett projekt behöver det: i projektet. Flera behöver det: i second brain. Stort och ska bearbetas: på datorn.
+    - Vill du nå det från mobilen måste second brain och reglerna ligga i molnet.
+    - Ta det du redan har, till exempel Drive eller OneDrive.
 
 ---
 
@@ -39,13 +38,7 @@
 
 ## Grundregeln
 
-Varje sort har ett original på ett ställe, och allt annat pekar dit. Står samma regel i projektinstruktionerna, i minnet och i ett gemensamt ark kommer de tre versionerna förr eller senare att säga olika saker, och då vet varken du eller Claude vilken som gäller.
-
-Utöver det räcker tre tumregler:
-
-- Det som bara ett projekt behöver ligger i projektet.
-- Det som flera projekt behöver ligger i second brain.
-- Det som är stort och ska bearbetas med verktyg ligger på datorn.
+Står samma regel på tre ställen kommer de förr eller senare att säga olika saker. Ge därför varje sort ett original och låt resten peka dit.
 
 ## Platstabellen
 
@@ -61,50 +54,21 @@ Utöver det räcker tre tumregler:
 | Vy | Morgonbrev och liknande ligger utanför projekten. Dashboards tas fram i projekt | Samma |
 | Minne | Claude, som restlåda med pekare. Gallras i städsteget | Samma |
 
-Var ditt second brain ska ligga i molnet bestämmer du. Tabellen ger kraven, inte svaret.
-
 ## Platserna och vad de är bra på
 
-Tumregeln om vem som läser säger vem något är till för. Här är platserna jag använder, och vad var och en är bra på.
+- **Claude-kontot**: projektinstruktioner (läses varje gång), projektets kontext (referensmaterial, kopplade källor följer med när de ändras), minne och artifacts.
+- **Drive, OneDrive eller liknande**: det människor ska läsa och dela, och listor som Claude skriver och du vill kunna öppna. Når även schemalagda uppgifter i molnet.
+- **Datorn**: det som är stort, ska bearbetas med verktyg eller versionshanteras, som mitt kursrepo.
 
-**I ditt Claude-konto** ligger fyra saker som ofta blandas ihop:
-
-- *Projektinstruktioner* är reglerna för hur Claude ska arbeta i projektet. De läses i början av varje chatt, så det som måste gälla varje gång hör hemma här.
-- *Projektets kontext* är referensmaterial som Claude kan läsa i alla chattar i projektet: en kursplan, riktlinjer, en mall, en beskrivning av mig. En uppladdad fil är en ögonblicksbild och uppdateras inte av sig själv. En kopplad källa, som mina GitHub-repon, följer med när källan ändras.
-- *Minne* är det Claude själv väljer att spara om mig mellan chattar. Det är bra för bestående fakta men går inte att styra exakt, vilket [kapitel 02](02-byggstenarna.md#minne-vad-claude-kommer-ihag-mellan-samtal) går igenom.
-- *Chatthistorik och artifacts* är samtalen och de dokument eller sidor Claude har gjort, som jag kan gå tillbaka till.
-
-**Google Drive** (eller OneDrive, Notion och liknande, via en connector) är platsen för det som människor ska läsa och dela, och för det Claude skriver som jag också vill kunna öppna, som min att göra-lista. Schemalagda uppgifter i molnet når det som ligger där, men inte filer på datorn.
-
-**Lokalt på datorn** når jag med Claude-appen på datorn och en lokal mapp, eller med Claude Code. Här ligger det som är stort, det som ska bearbetas med verktyg och det som ska versionshanteras: mitt kursrepo med fulltext och skript, regelfiler som CLAUDE.md och material som jag gör om från PDF till Markdown.
-
-| Vad det är | Var jag lägger det |
-|---|---|
-| Regler för hur Claude ska arbeta i ett område | Projektinstruktioner, eller CLAUDE.md i en mapp |
-| Stabilt material som ska läsas, till exempel en kursplan | Projektets kontext, eller filer i mappen |
-| Fakta om mig som är bra att Claude minns | Minne |
-| Listor och lägesrapporter som Claude skriver och jag vill kunna läsa | Ett ark i Drive |
-| Det som bara Claude läser | Där det är billigast för Claude, till exempel ett repo eller en fil i projektet |
-| Det jag delar med andra människor | Drive, i en delad mapp |
-| Stora mängder rådata, skript och sådant som versionshanteras | Lokalt, och vid behov GitHub |
-
-Jag började inte med alla tre. Med bara projekt och Drive kom jag långt, och det fungerar på alla enheter. Den lokala delen blev intressant för mig först när jag ville att Claude skulle arbeta med många filer på en gång eller bygga saker åt mig. Setup-sessionen på sidan [Kom igång](kom-igang.md) går igenom fördelningen utifrån vad du har.
+Jag kom långt med bara projekt och Drive. Datorn blev intressant först när Claude skulle arbeta med många filer på en gång.
 
 ## Varför ett ark och inte ett dokument
 
-Jag började med vanliga Google-dokument: en att göra-lista med rubriker och ett statusdokument per kurs. Det fungerade, men det var dyrt och klumpigt för Claude. Att göra-listan var drygt 5 kB text, men när Claude läste den via kopplingen till Google Docs blev det ungefär 186 000 tecken, eftersom hela dokumentets struktur och formatering följer med. För att ändra en rad behövde Claude dessutom räkna ut var i dokumentet texten stod. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Det blir snabbare, billigare och svårare att göra fel, och det är ett bra exempel på att formatet spelar lika stor roll som platsen.
-
-## Varför inte GitHub för listorna
-
-Att slippa pusha är inget bra argument, eftersom Claude kan pusha själv. Skälet är ett annat. GitHub är byggt för filer och versionshantering, inte för en lista som en människa vill öppna och överblicka. Jag vill kunna gå in i listan i mobilen och se varje sak, och det är enkelt i ett ark men inte i en datafil i ett repo. Till det kommer att varje session måste klona repot innan den kan läsa, och att två som skriver samtidigt kan krocka.
+Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen. GitHub passar för material som versionshanteras, inte för listor du vill överblicka i mobilen.
 
 ## Om du börjar från noll
 
-Drive är inte det enda svaret. Jag skulle i första hand ta det man redan har. Nästan alla har ett Google- eller Microsoft-konto genom sin mejl, och då ligger Google Drive eller OneDrive nära till hands. Den som redan använder Notion kan använda det, eftersom Notion har en connector där Claude kan läsa och skriva sidor och databaser. GitHub passar enligt mig bättre för material som ska versionshanteras än för listor man vill överblicka.
-
-Det viktiga för mig är att listan finns där Claude, de schemalagda uppgifterna och jag själv når den. Notion tillför inget i mitt fall, eftersom Drive, GitHub och mina lokala filer redan täcker samma behov. Det säger mer om mitt upplägg än om Notion. För den som jobbar i ett team ser frågan annorlunda ut, vilket [bilagan om arbetslivet](bilaga-arbetsliv.md#nar-hjarnorna-ska-prata-med-varandra) tar upp.
-
-Allt som har en fast tid ligger i kalendern. Det som saknar tid ligger i arket. Det är en liten regel, men den gör att jag aldrig behöver fundera på var en uppgift hör hemma.
+Ta det du redan har: Google Drive eller OneDrive genom din mejl, eller Notion om du använder det. Det viktiga är att Claude, de schemalagda uppgifterna och du själv når det. Det som har en fast tid ligger i kalendern, resten i arket.
 
 ---
 
