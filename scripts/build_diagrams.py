@@ -102,10 +102,13 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Uppdragsmappen"],
         **{"in": [("Bolagets filer", "SharePoint eller Drive", False), ("Company brain", "om arbetsgivaren har ett", True)]},
         ut=[("Leveranser", "rapporter och utkast"), ("Svar", "på en kort fråga")],
-        vinster=[(588, 90, "Slipper förklara bakgrunden", "projektet kan redan uppdraget"),
-                 (838, 130, "Svar i ert format", "med era begrepp"),
-                 (32, 498, "Hela uppdraget på ett ställe", "en ny chatt per uppgift"),
-                 (588, 498, "Jobbets data stannar på jobbet", "allt ligger på jobbets konto")])),
+        klistras=["bakgrunden", "riktlinjerna", "förra rapporten"],
+        utan_rubrik="Utan projekt: varje chatt börjar från noll",
+        ut_utan=[("Svar", "gäller bara där")],
+        vinster=[("Slipper förklara bakgrunden", ["i stället för att klistra in", "den i varje chatt"], ["Bakgrunden klistras", "in i varje chatt"], [1, 3]),
+                 ("Svar i ert format", ["i stället för allmänna svar", "som du skriver om"], ["Allmänna svar som", "du skriver om"], 0),
+                 ("Jobbets data på jobbet", ["allt ligger på jobbets konto,", "inget i ditt privata"], ["Lätt att jobbet hamnar", "i ditt privata konto"], "konto"),
+                 ("Hela uppdraget samlat", ["en chatt per uppgift i stället", "för lösa chattar överallt"], ["Uppdraget utspritt", "i lösa chattar"], 2)])),
     "student": ("student-oversikt", dict(
         aria="Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.",
         du="pluggar", konto="Claude-appen", nasta="student-projekt",
@@ -141,4 +144,16 @@ OVERSIKT = {
                  (588, 498, "Privat i ditt eget konto", "inga bankinloggningar")])),
 }
 for persona, (namn, d) in OVERSIKT.items():
-    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(fig(lib.oversikt(d), legend=False))
+    if "klistras" not in d:
+        continue
+    svg = (lib.oversikt(d).replace('<svg ', '<svg class="ov-bred" ', 1)
+           + lib.oversikt(d, smal=True).replace('<svg ', '<svg class="ov-smal" ', 1))
+    vaxel = ('<div class="ov-vaxel" role="group" aria-label="Jämför">'
+             '<button type="button" data-lage="utan">Utan projekt</button>'
+             '<button type="button" data-lage="med" aria-pressed="true">Med projekt</button></div>')
+    # Korten som HTML för mobilen, där bilden är för smal för dem.
+    kort = "".join(f'<li><span class="ov-nr">{n}</span><span class="ov-med"><b>{lib.esc(r)}</b> {lib.esc(" ".join(ist))}</span>'
+                   f'<span class="ov-utan">{lib.esc(" ".join(ut))}</span></li>'
+                   for n, (r, ist, ut, mal) in enumerate(d["vinster"], 1))
+    html = fig(vaxel + svg + f'<ol class="ov-kort">{kort}</ol>', cls="kd ov", legend=False)
+    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(html)

@@ -119,7 +119,30 @@
     });
   }
 
+  // Översikten: växla mellan utan och med projekt. Första gången bilden syns visas
+  // utan-läget en stund och går sedan över till med-läget, om läsaren inte vill ha minskad rörelse.
+  function initOv(f) {
+    if (f.dataset.ovKlar) return; f.dataset.ovKlar = "1";
+    f.classList.add("ov-js");
+    var knappar = Array.prototype.slice.call(f.querySelectorAll(".ov-vaxel button"));
+    var styrd = false;
+    function lage(l) {
+      f.classList.toggle("lage-utan", l === "utan");
+      knappar.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lage === l ? "true" : "false"); });
+    }
+    knappar.forEach(function (b) { b.addEventListener("click", function (e) { e.stopPropagation(); styrd = true; lage(b.dataset.lage); }); });
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+    lage("utan");
+    var io = new IntersectionObserver(function (poster) {
+      if (!poster.some(function (p) { return p.isIntersecting; })) return;
+      io.disconnect();
+      setTimeout(function () { if (!styrd) lage("med"); }, 2600);
+    }, { threshold: 0.2 });
+    io.observe(f);
+  }
+
   function start() {
+    document.querySelectorAll("figure.kd.ov").forEach(initOv);
     document.querySelectorAll(".zoom").forEach(init);
     document.querySelectorAll(".moment-val").forEach(initVal);
     // En länk till ett hopfällt avsnitt öppnar det.
