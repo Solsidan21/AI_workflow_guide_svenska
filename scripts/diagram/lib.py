@@ -512,16 +512,29 @@ def oversikt(d, smal=False):
         kort = [(0 if i % 2 == 0 else W, 0, 0, 0) for i in range(4)]
     else:
         kort = [(10, 330, 316, 108), (774, 330, 316, 108), (10, 466, 316, 108), (774, 466, 316, 108)]
+    # vilket kort som står var: platser[i] = kortplats för vinst i (vänster uppe, höger uppe, vänster nere, höger nere)
+    plats = d.get("platser", [0, 1, 2, 3])
+    kort = [kort[plats[i]] for i in range(4)]
     # siffror på delarna i med-läget
     D_.a('<g class="ov-med">')
+    tagna = []
     for n, (rubrik, ist, utan, mal) in enumerate(v, 1):
         x, y, w, h = kort[n - 1]
+        vanster = x < C and not smal
         malen = mal if isinstance(mal, list) else [mal]
         for m in malen:
             if m == "konto":
-                bx, by = (KX + 26, KY + KH - 22)
+                bx, by = (KX + 26 if vanster or smal else KX + KW - 26), KY + KH - 22
+            elif m == "projekt":
+                bx, by = (PX + 4 if vanster else PX + PW - 4), PY + 4
+            elif isinstance(m, tuple):  # ("in", i): en ruta som går in
+                ix, iy = inpos[m[1]]
+                bx, by = (ix + BW - 22, iy + BH - 4) if not smal else (ix + BW - 22, iy + 18)
             else:
-                bx, by = (PX + 44 if x < C and not smal else PX + PW - 44), rader[m]
+                bx, by = (PX + 44 if vanster else PX + PW - 44), rader[m]
+            while any(abs(bx - tx) < 30 and abs(by - ty) < 30 for tx, ty in tagna):
+                bx += 34 if bx < C else -34
+            tagna.append((bx, by))
             if not smal:
                 ex = x + w if x < C else x
                 D_.a(f'<path d="M{ex} {y + 36} L {bx + (-15 if x < C else 15)} {by}" fill="none" stroke="{P}" stroke-opacity=".45" stroke-width="1.6"/>')
@@ -540,7 +553,7 @@ def oversikt(d, smal=False):
         D_.a(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="#ffffff" stroke="{P}" stroke-opacity=".5" stroke-width="2"/>')
         D_.a(f'<circle cx="{x + 30}" cy="{y + 36}" r="15" fill="{P}"/>')
         D_.t(x + 30, y + 41.5, str(n), 15, "700", fill="#ffffff", anchor="middle")
-        D_.t(x + 56, y + 42, rubrik, 18, "700", fill="#141a26")
+        D_.t(x + 56, y + 42, rubrik, min(18, round((w - 66) / (len(rubrik) * 0.55), 1)), "700", fill="#141a26")
         for k, rad in enumerate(ist):
             D_.t(x + 56, y + 67 + k * 20, rad, 15, fill="#535c6e")
         D_.a('</g>')
