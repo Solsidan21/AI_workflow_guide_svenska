@@ -219,6 +219,6 @@
 .md-typeset .vem .exempel-val{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:60em){.md-typeset .vem .exempel-val{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:30em){.md-typeset .vem .exempel-val{grid-template-columns:minmax(0,1fr)}}
-.md-typeset .vem .exempel-val a{padding:.85em 1em .95em;gap:.35em;justify-content:flex-start}
-.md-typeset .vem .exempel-val b{font-size:1rem;line-height:1.2}
-.md-typeset .vem .exempel-val span{font-size:.68rem;line-height:1.45}
+.md-typeset .vem .exempel-val a{padding:.75em .95em .8em;gap:.2em;justify-content:flex-start}
+.md-typeset .vem .exempel-val b{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:.86rem;line-height:1.25}
+.md-typeset .vem .exempel-val span{font-size:.64rem;line-height:1.4}
