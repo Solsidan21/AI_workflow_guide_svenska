@@ -4,7 +4,7 @@
    blir aktivt zoomar diagrammet in mot den ruta som länkar till stegets id
    (<a href="#id"> i SVG:n) och nästa nivå växer fram ur rutan. */
 (function () {
-  var mq = window.matchMedia("(min-width: 60em) and (prefers-reduced-motion: no-preference)");
+  var mq = window.matchMedia("(min-width: 64em) and (prefers-reduced-motion: no-preference)");
 
   function init(root) {
     if (root.dataset.zoomKlar || !mq.matches) return;
@@ -24,6 +24,8 @@
     });
     root.classList.add("zoom--pa");
     root.insertBefore(scen, steg[0]);
+    scen.style.gridRow = "1 / span " + steg.length;
+    steg.forEach(function (s, i) { s.style.gridRow = String(i + 1); });
 
     // Rutan i lager i som leder till steg i+1, som bråkdelar av ramen.
     var rutor = [];
@@ -70,8 +72,8 @@
       if (vantar) return; vantar = true;
       requestAnimationFrame(function () {
         vantar = false;
-        var linje = window.innerHeight * 0.7, n = 0;
-        steg.forEach(function (s, i) { if (s.getBoundingClientRect().top < linje) n = i; });
+        var linje = window.innerHeight * 0.55, n = 0;
+        steg.forEach(function (s, i) { var r = s.getBoundingClientRect(); if (r.top + r.height / 2 < linje + r.height / 2 - 1 && r.top < linje) n = i; });
         visa(n);
       });
     }

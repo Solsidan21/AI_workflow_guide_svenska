@@ -1,5 +1,6 @@
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -67,7 +68,7 @@ Det här är det enda du sätter upp från början, och projektet slutar när up
 
 <div class="zoom-steg" id="anstalld-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 

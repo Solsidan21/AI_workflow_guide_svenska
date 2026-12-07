@@ -1,5 +1,6 @@
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -57,7 +58,7 @@ Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarn
 
 <div class="zoom-steg" id="privat-karriar-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 

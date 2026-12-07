@@ -1,5 +1,6 @@
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -59,7 +60,7 @@ Det här är det enda du sätter upp från början, för det arbetsflöde som ta
 
 <div class="zoom-steg" id="smaforetagare-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 

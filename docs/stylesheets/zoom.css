@@ -30,20 +30,23 @@
 .md-typeset .exempel-val b{font-size:.9rem}
 .md-typeset .exempel-val span{font-size:.7rem;color:var(--mute);line-height:1.4}
 
-/* Scroll-zoom, bara när skriptet har slagit på den */
-.zoom.zoom--pa{position:relative}
-.zoom--pa .zoom-scen{position:sticky;top:3.6rem;z-index:2;height:min(62vh,40rem);background:var(--md-default-bg-color);padding:.6rem 0;box-sizing:border-box;margin:0 0 1rem}
-.zoom--pa .zoom-ram{position:relative;height:100%;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--r-card,20px)}
-.zoom--pa .zoom-lager{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:12px 14px;box-sizing:border-box;opacity:0;pointer-events:none;transform-origin:0 0;transition:transform .9s cubic-bezier(.65,0,.25,1),opacity .6s ease}
+/* Scroll-zoom, bara när skriptet har slagit på den.
+   Som en produktsida: diagrammet står still till höger, texten går i en egen spalt
+   till vänster, ett steg per skärm. Texten ligger aldrig ovanpå diagrammet. */
+.md-typeset .zoom.zoom--pa{--zw:min(calc(100vw - 4rem),90rem);width:var(--zw);margin-left:calc((100% - var(--zw)) / 2);display:grid;grid-template-columns:minmax(17rem,1fr) minmax(0,2.3fr);column-gap:clamp(2rem,4vw,4rem);align-items:start}
+.zoom--pa .zoom-scen{grid-column:2;position:sticky;top:max(5rem,calc(50vh - 18rem));aspect-ratio:16/10;max-height:calc(100vh - 7rem);width:100%;justify-self:center;z-index:1}
+.zoom--pa .zoom-ram{position:relative;height:100%;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--r-card,20px);box-shadow:0 8px 30px rgba(20,26,38,.06)}
+.zoom--pa .zoom-lager{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:18px 22px;box-sizing:border-box;opacity:0;pointer-events:none;transform-origin:0 0;transition:transform .9s cubic-bezier(.65,0,.25,1),opacity .6s ease}
 .zoom--pa .zoom-lager.pa{opacity:1;pointer-events:auto}
 .md-typeset .zoom--pa .zoom-lager figure.kd{margin:0;border:0;padding:0;height:100%;display:flex;flex-direction:column;justify-content:center}
 .md-typeset .zoom--pa .zoom-lager figure.kd svg{flex:1 1 auto;min-height:0;height:100%;width:100%}
-.zoom--pa .zoom-prickar{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;z-index:3}
+.zoom--pa .zoom-prickar{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
 .zoom--pa .zoom-prickar span{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s}
 .zoom--pa .zoom-prickar span.pa{background:var(--proj)}
-.zoom--pa .zoom-steg{min-height:62vh;padding-bottom:12vh;opacity:.35;transition:opacity .4s}
+.zoom--pa .zoom-steg{grid-column:1;min-height:calc(100vh - 6rem);display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .5s ease}
 .zoom--pa .zoom-steg.pa{opacity:1}
-.zoom--pa .zoom-steg:last-child{min-height:40vh}
+.md-typeset .zoom--pa .zoom-steg h3{font-size:1.35rem;line-height:1.2;margin:.3em 0 .5em}
+.md-typeset .zoom--pa .zoom-steg p{font-size:.85rem;line-height:1.6}
 
 /* Valet överst på startsidan */
 .md-typeset .vem{background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1.4rem 1.4rem 1.2rem;margin:1.2rem 0 2rem}

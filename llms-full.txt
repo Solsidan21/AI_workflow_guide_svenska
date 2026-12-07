@@ -195,6 +195,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -252,7 +253,7 @@ Det här är det enda du sätter upp från början. Delarna förklaras i [Byggst
 
 <div class="zoom-steg" id="student-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 
@@ -390,6 +391,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -457,7 +459,7 @@ Det här är det enda du sätter upp från början, och projektet slutar när up
 
 <div class="zoom-steg" id="anstalld-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 
@@ -560,6 +562,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -619,7 +622,7 @@ Det här är det enda du sätter upp från början, för det arbetsflöde som ta
 
 <div class="zoom-steg" id="smaforetagare-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 
@@ -730,6 +733,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 hide:
+  - navigation
   - toc
 ---
 
@@ -787,7 +791,7 @@ Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarn
 
 <div class="zoom-steg" id="privat-karriar-yta" markdown>
 
-<p class="niva">Nivå 3 · där arbetet sker</p>
+<p class="niva">Nivå 3 · inuti projektet</p>
 
 ### Var arbetet sker
 
@@ -2251,6 +2255,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 hide:
+  - navigation
   - toc
 ---
 
