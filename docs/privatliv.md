@@ -82,13 +82,13 @@ Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till 
 
 ## Så bevakas annonserna
 
-Diagrammen ovan visar vad som finns. Simbanan visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 --8<-- "privatliv/privat-karriar-flode-sa-bevakas-jobbannonser.html"
 
 ## Vardag och Privatekonomi
 
-Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och en simbana.
+Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och ett flödesdiagram.
 
 === "Vardag"
 

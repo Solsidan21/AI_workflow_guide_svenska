@@ -5,7 +5,7 @@
 .md-typeset figure.kd svg{display:block;width:100%;height:auto}
 .md-typeset figure.kd svg a{cursor:pointer}
 /* Smal skärm: diagrammet behåller läsbar textstorlek och scrollas i sidled */
-@media (max-width:59.9375em){
+@media (max-width:74.9375em){
 .md-typeset figure.kd{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .md-typeset figure.kd>svg{min-width:880px}
 .md-typeset figure.kd .legend{position:sticky;left:0;max-width:calc(100vw - 4.5rem)}
@@ -41,12 +41,13 @@
 .md-typeset .zoom--pa .zoom-lager figure.kd{margin:0;border:0;padding:0;height:100%;display:flex;flex-direction:column;justify-content:center}
 .md-typeset .zoom--pa .zoom-lager figure.kd svg{flex:1 1 auto;min-height:0;height:100%;width:100%}
 .zoom--pa .zoom-prickar{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
-.zoom--pa .zoom-prickar span{width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s}
+.zoom--pa .zoom-prickar span{width:8px;height:8px;border-radius:50%;background:#d5dae3;transition:background .3s}
 .zoom--pa .zoom-prickar span.pa{background:var(--proj)}
 .zoom--pa .zoom-steg{grid-column:1;min-height:calc(100vh - 6rem);display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .5s ease}
 .zoom--pa .zoom-steg.pa{opacity:1}
 .md-typeset .zoom--pa .zoom-steg h3{font-size:1.35rem;line-height:1.2;margin:.3em 0 .5em}
 .md-typeset .zoom--pa .zoom-steg p{font-size:.85rem;line-height:1.6}
+@media (max-height:760px){.md-typeset .zoom--pa .zoom-steg p{font-size:.8rem;line-height:1.5;margin:.6em 0}.md-typeset .zoom--pa .zoom-steg h3{font-size:1.2rem}}
 
 /* Valet överst på startsidan */
 .md-typeset .vem{background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1.4rem 1.4rem 1.2rem;margin:1.2rem 0 2rem}

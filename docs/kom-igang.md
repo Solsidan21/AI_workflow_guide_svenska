@@ -15,7 +15,7 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett kontextdiagram som du kan titta på först: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
+Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett diagram över upplägget som du kan titta på först: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
 
 ## Vad som händer
 

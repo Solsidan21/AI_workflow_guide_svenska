@@ -143,7 +143,7 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett kontextdiagram som du kan titta på först: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
+Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett diagram över upplägget som du kan titta på först: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
 
 ## Vad som händer
 
@@ -229,7 +229,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men b
 
 ### Efter en termin
 
-Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain** som alla läser, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna.
+Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain**, en gemensam plats med din profil och studieplan som alla projekt läser, och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender och kursmapparna.
 
 Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
 
@@ -284,7 +284,7 @@ Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så fylls kursmappen)
 
@@ -358,7 +358,7 @@ Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs p�
 
 ## Kursmappen är ett project brain
 
-Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
+Mappen är allt projektet arbetar utifrån: originalen orörda, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
 
 ??? begrepp "Begrepp: Project brain"
     **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
@@ -485,7 +485,7 @@ Tre återkommande uppgifter. Varje uppgift är ett spår från underlag till slu
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så startar ett uppdrag)
 
@@ -537,7 +537,7 @@ Claude frågar vad som är tillåtet innan den rör något, säger vad du ska sa
 
 ## Uppdragsmappen är ett project brain
 
-Mappen är allt projektet arbetar utifrån: originalen som kvitton och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
+Mappen är allt projektet arbetar utifrån: originalen orörda och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
@@ -572,7 +572,7 @@ hide:
 
 !!! abstract "Kort version"
     - Välj **ett arbetsflöde** som tar mycket tid, till exempel ekonomin, offerter eller kundfrågor.
-    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar som kvitton.
+    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar orörda.
     - När fler delar av bolaget behöver samma regler och underlag blir det bolagets **company brain**.
     - Varje person har kvar sitt eget system. Bolaget äger bara det gemensamma.
 
@@ -596,7 +596,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är ett påhittat l
 
 ### Ett litet bolag
 
-Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
+Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i (en gemensam plats för regler, kunder och priser), och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
 
 Det är samma tre regler som för en person: **läs därifrån, skriv där du äger, kopiera aldrig.** Varje del av bolaget skriver bara det den äger, så att det finns en skrivare per dokument. Bolaget äger det gemensamma. Varje person har kvar sitt eget system, och det du som ägare vill ha för egen del hör dit.
 
@@ -651,7 +651,7 @@ Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger va
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så bokförs ett kvitto)
 
@@ -661,7 +661,7 @@ Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vi
 
 Det som inte syns i diagrammen:
 
-- **Originalen är kvitton.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det agenterna arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
+- **Originalen sparas orörda.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det Claude arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
 - **Samma struktur överallt.** Varje kund och varje arbetsflöde har samma upplägg, så att alla, och alla Claude, hittar rätt. Den som kan mest om en sak äger den.
 - **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och kunskapen har en förvaltare som tar emot förslag. Det är så en gemensam resurs hålls i ordning.
 - **Var det ligger beror på vem som läser.** Kvitton och färdiga resultat hör hemma där människor redan är, som Drive eller SharePoint. Regler och kunskap som Claude ändrar fungerar bäst som Markdown med historik, och data som ska räknas på i ett ark eller en databas. Se [platstabellen](06-var-saker-ligger.md).
@@ -679,7 +679,7 @@ Det som inte syns i diagrammen:
 
 | Steg | Vad som händer |
 |---|---|
-| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen som kvitton och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
+| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen orörda och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
 | **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och priserna. De flyttar till en gemensam plats. |
 | **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
 
@@ -815,13 +815,13 @@ Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till 
 
 ## Så bevakas annonserna
 
-Diagrammen ovan visar vad som finns. Simbanan visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så bevakas jobbannonser)
 
 ## Vardag och Privatekonomi
 
-Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och en simbana.
+Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och ett flödesdiagram.
 
 === "Vardag"
 

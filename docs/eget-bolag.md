@@ -10,7 +10,7 @@ hide:
 
 !!! abstract "Kort version"
     - Välj **ett arbetsflöde** som tar mycket tid, till exempel ekonomin, offerter eller kundfrågor.
-    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar som kvitton.
+    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar orörda.
     - När fler delar av bolaget behöver samma regler och underlag blir det bolagets **company brain**.
     - Varje person har kvar sitt eget system. Bolaget äger bara det gemensamma.
 
@@ -34,7 +34,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är ett påhittat l
 
 ### Ett litet bolag
 
-Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
+Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i (en gemensam plats för regler, kunder och priser), och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
 
 Det är samma tre regler som för en person: **läs därifrån, skriv där du äger, kopiera aldrig.** Varje del av bolaget skriver bara det den äger, så att det finns en skrivare per dokument. Bolaget äger det gemensamma. Varje person har kvar sitt eget system, och det du som ägare vill ha för egen del hör dit.
 
@@ -89,7 +89,7 @@ Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger va
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 --8<-- "smaforetagare/smaforetagare-projekt-flode-sa-bokfors-ett-kvitto.html"
 
@@ -99,7 +99,7 @@ Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vi
 
 Det som inte syns i diagrammen:
 
-- **Originalen är kvitton.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det agenterna arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
+- **Originalen sparas orörda.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det Claude arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
 - **Samma struktur överallt.** Varje kund och varje arbetsflöde har samma upplägg, så att alla, och alla Claude, hittar rätt. Den som kan mest om en sak äger den.
 - **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och kunskapen har en förvaltare som tar emot förslag. Det är så en gemensam resurs hålls i ordning.
 - **Var det ligger beror på vem som läser.** Kvitton och färdiga resultat hör hemma där människor redan är, som Drive eller SharePoint. Regler och kunskap som Claude ändrar fungerar bäst som Markdown med historik, och data som ska räknas på i ett ark eller en databas. Se [platstabellen](06-var-saker-ligger.md).
@@ -117,7 +117,7 @@ Det som inte syns i diagrammen:
 
 | Steg | Vad som händer |
 |---|---|
-| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen som kvitton och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
+| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen orörda och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
 | **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och priserna. De flyttar till en gemensam plats. |
 | **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
 

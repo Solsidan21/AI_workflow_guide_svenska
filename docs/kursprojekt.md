@@ -34,7 +34,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men b
 
 ### Efter en termin
 
-Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain** som alla läser, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna.
+Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain**, en gemensam plats med din profil och studieplan som alla projekt läser, och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender och kursmapparna.
 
 Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
 
@@ -89,7 +89,7 @@ Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 --8<-- "student/student-projekt-flode-sa-fylls-kursmappen.html"
 
@@ -163,7 +163,7 @@ Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs p�
 
 ## Kursmappen är ett project brain
 
-Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
+Mappen är allt projektet arbetar utifrån: originalen orörda, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
 
 ??? begrepp "Begrepp: Project brain"
     --8<-- "project-brain.md"

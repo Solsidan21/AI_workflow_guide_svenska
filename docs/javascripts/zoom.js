@@ -4,7 +4,7 @@
    blir aktivt zoomar diagrammet in mot den ruta som länkar till stegets id
    (<a href="#id"> i SVG:n) och nästa nivå växer fram ur rutan. */
 (function () {
-  var mq = window.matchMedia("(min-width: 64em) and (prefers-reduced-motion: no-preference)");
+  var mq = window.matchMedia("(min-width: 75em) and (prefers-reduced-motion: no-preference)");
 
   function init(root) {
     if (root.dataset.zoomKlar || !mq.matches) return;

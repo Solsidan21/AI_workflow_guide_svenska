@@ -94,7 +94,7 @@ Tre återkommande uppgifter. Varje uppgift är ett spår från underlag till slu
 
 ## Vem gör vad, steg för steg
 
-Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 --8<-- "anstalld/anstalld-projekt-flode-sa-startar-ett-uppdrag.html"
 
@@ -146,7 +146,7 @@ Claude frågar vad som är tillåtet innan den rör något, säger vad du ska sa
 
 ## Uppdragsmappen är ett project brain
 
-Mappen är allt projektet arbetar utifrån: originalen som kvitton och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
+Mappen är allt projektet arbetar utifrån: originalen orörda och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
