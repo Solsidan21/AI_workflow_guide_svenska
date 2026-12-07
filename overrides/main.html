@@ -14,7 +14,7 @@
     {% set og_title = page.title | striptags ~ " - " ~ config.site_name %}
   {% endif %}
   {% set og_description = page.meta.description if page.meta and page.meta.description else config.site_description %}
-  {% set og_image = config.site_url ~ "assets/og-image.png" %}
+  {% set og_image = config.site_url ~ "assets/og-image.png?v=2" %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name }}">
   <meta property="og:locale" content="sv_SE">
