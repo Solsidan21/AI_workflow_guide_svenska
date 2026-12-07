@@ -22,9 +22,34 @@ hide:
 
 Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för ögon: för att hitta tre rader måste Claude ta in hela filen. Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
 
+## Så kommer du igång
+
+Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen och examinationen, och du behöver bara logga in.
+
+1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
+3. **Logga in** på lärplattformen när Claude ber om det. Sedan hämtar och sorterar Claude materialet medan du gör annat.
+
+<div class="startprompt" markdown>
+
+```text
+Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
+
+Kursen:
+Lärosäte:
+- Examinerande moment: (valfritt, Claude hittar dem annars)
+```
+
+</div>
+
+När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där. Använder du bara webbläsaren går det också, men då laddar du själv ned filerna från lärplattformen och upp dem i projektet.
+
+**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
+
 ## Så ser det ut
 
-Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg.
+Vill du se hur det hänger ihop? Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg.
 
 <div class="zoom" markdown>
 
@@ -126,31 +151,6 @@ Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma
 | Momenten | Ett spår per examination | Väljer dina moment ovan |
 
 **Det här får du efter första chatten:** en mapp per kurs med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar, ett **tentaindex** som visar vilka ämnen som återkommer, instruktioner som säger var allt ligger och en prompt för din första riktiga pluggchatt.
-
-## Så kommer du igång
-
-Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen och examinationen, och du behöver bara logga in.
-
-1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
-2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det. Sedan hämtar och sorterar Claude materialet medan du gör annat.
-
-<div class="startprompt" markdown>
-
-```text
-Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
-https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
-
-Kursen:
-Lärosäte:
-- Examinerande moment: (valfritt, Claude hittar dem annars)
-```
-
-</div>
-
-När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där. Använder du bara webbläsaren går det också, men då laddar du själv ned filerna från lärplattformen och upp dem i projektet.
-
-**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
 
 Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
