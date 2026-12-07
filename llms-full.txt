@@ -20,7 +20,7 @@ hide:
 
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
-- Du laddar upp **samma filer om och om igen**.
+- Du laddar upp **samma PDF:er om och om igen**, i chatten eller i ett projekt.
 
 Då saknar du ett system. Det är enklare än det låter.
 
@@ -76,7 +76,11 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 ## Börja här
 
-Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+**Pluggar du?** Börja med en kurs. Du får en färdig prompt.
+
+[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary }
+
+**Allt annat:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:
@@ -132,6 +136,8 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
+Pluggar du och vill börja med en kurs? Då finns en kortare väg: [Skapa ett kursprojekt](kursprojekt.md).
+
 ## Vad som händer
 
 1. **Claude tar reda på var du står**: hur du arbetar, vilka projekt eller mappar du har och vilken app du ser.
@@ -175,6 +181,103 @@ Samma prompt finns på startsidan.
     ````text
     (Setup-instruktionen finns på https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md)
     ````
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kursprojekt.md
+
+# Skapa ett kursprojekt
+
+*En kurs, ett projekt och materialet i en form som Claude läser bra. Det tar en eftermiddag och håller hela terminen.*
+
+!!! abstract "Kort version"
+    - Skapa ett projekt med kursens namn. Inget mer.
+    - Klistra in prompten nedan i en ny chatt i projektet. Claude tar dig igenom resten.
+    - Kursens PDF:er görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp dem igen.
+
+---
+
+## Känner du igen dig?
+
+- Du laddar upp **föreläsningsbilderna eller kursboken** i chatten inför varje pluggpass.
+- Du har gjort ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
+- Du klistrar in en tentauppgift och Claude räknar med **andra beteckningar än boken**.
+- Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
+- **Användningsgränsen tar slut** mitt i tentaveckan.
+
+Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång.
+
+## Varför PDF:en är problemet
+
+En PDF är gjord för ögon. För att hitta tre rader måste Claude ta in hela filen, varje gång, och formler och tabeller blir ofta fel. Det gäller också PDF:er som ligger i ett projekt: de är samma tunga filer, bara på ett annat ställe.
+
+Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Svaren blir bättre och gränsen räcker längre. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
+
+??? begrepp "Begrepp: Markdown"
+    **Vad det är:** Ett sätt att formatera text med vanliga tecken. Rubriker skrivs med brädgård, listor med bindestreck och fetstil med stjärnor. Filerna får ändelsen .md.
+
+    **Liknelse:** I Word klickar du på knappar för att formatera. I Markdown skriver du formateringen rakt i texten, så att den syns även utan program.
+
+    **Varför det spelar roll här:** Markdown är lättläst för både människor och modeller och kostar få tokens. Därför gör jag om PDF:er och anteckningar till Markdown, och därför skrivs regelfiler som CLAUDE.md i samma format.
+
+    [Se alla begrepp i ordlistan](ordlista.md#markdown)
+
+## Så gör du
+
+1. **Skapa ett projekt** i Claude och döp det efter kursen. Lägg inte in några filer eller instruktioner än.
+2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
+
+<div class="startprompt" markdown>
+
+```text
+Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
+Guiden beskriver en persons upplägg och är inget facit.
+Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
+Ställ en fråga i taget.
+
+Det här vill jag göra:
+Sätta upp ett projekt för en kurs. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: kursprojekt som i guiden
+- Projektet är: nytt och tomt / redan i bruk, med PDF:er uppladdade
+- Kursen och när examinationen är:
+```
+
+</div>
+
+Claude säger vad du ska ladda ned från lärplattformen, skriver om allt till Markdown och skriver projektets instruktioner sist. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
+
+## Om du redan har ett projekt för kursen
+
+Använd samma prompt i det projektet och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna ur projektet.
+
+## Det här får du
+
+- **En mapp per kurs** med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar.
+- **Ett tentaindex** som visar vilka ämnen som återkommer. Ofta det mest använda i hela mappen.
+- **Instruktioner** som säger var allt ligger, så att en kort fråga räcker.
+- **En prompt** för din första riktiga pluggchatt.
+
+Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
+
+??? begrepp "Begrepp: Projekt"
+    **Vad det är:** Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.
+
+    **Liknelse:** En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.
+
+    **Varför det spelar roll här:** Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.
+
+    [Se alla begrepp i ordlistan](ordlista.md#projekt)
+
+??? note "Behöver jag GitHub?"
+    Nej. En mapp på datorn räcker om du pluggar vid datorn. Ett repo behövs bara om du vill nå materialet från mobilen utan att datorn är igång. Gör du ett, gör det privat. Ett publikt kursrepo innehåller bara rå kursinformation, aldrig inlämningar eller uppgiftsinstruktioner.
+
+---
+
+Nästa steg när kursen är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md), om hur Claude lär sig hur du lär dig. Har du fler kurser, gör samma sak i var och en.
 
 
 ---
@@ -660,13 +763,39 @@ Drift ska vara förutsägbar, ombyggnad behöver pröva saker. Märker du att f�
 
 ## Hur du vet att det är dags
 
-| Det här händer | Det kan vara dags för |
-|---|---|
-| Du förklarar samma sak om dig själv i flera projekt | Ett second brain med en profil |
-| Du för samma regel i flera projekts instruktioner, och de har börjat skilja sig åt | Gemensamma regler i second brain |
-| Du har att göra-punkter i flera projekt och ingen överblick | En gemensam uppgiftslista |
-| Samma sak står på flera ställen i second brain, eller projekten skriver i varandras delar | En förvaltare |
-| Förvaltarens chattar handlar mer om att bygga om än om att sköta | Ett projekt för ombyggnader |
+Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget. Känner du inte igen något kan du stanna där du är.
+
+### Dags för ett första projekt
+
+- Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
+- Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
+- Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
+- Du letar efter "den där chatten" där det bra svaret fanns.
+- Du stannar i samma chatt i veckor, och användningsgränsen tar slut tidigare än förr.
+
+**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Pluggar du: [skapa ett kursprojekt](kursprojekt.md).
+
+### Dags för ett second brain
+
+- Du har ett projekt per kurs eller kund och skriver hur du vill ha hjälp i vart och ett.
+- Samma regel, till exempel "skriv aldrig text åt mig", står i flera projekts instruktioner, och de har börjat skilja sig åt.
+- Tentor, inlämningar, jobbpass och privata ärenden ligger i olika projekt, och ingen ser hela veckan.
+
+**Steget:** ett gemensamt second brain med en profil, gemensamma regler och en uppgiftslista.
+
+### Dags för en förvaltare
+
+- Samma sak står på flera ställen i second brain.
+- Projekten skriver i varandras delar, och du vet inte vilken version som gäller.
+- Listan växer men ingen städar.
+
+**Steget:** en förvaltare som äger second brain.
+
+### Dags för ett projekt för ombyggnader
+
+- Förvaltarens chattar handlar mer om att bygga om än om att sköta.
+
+**Steget:** ett eget projekt för ombyggnader.
 
 Ett steg som tas för tidigt blir en struktur som ingen använder.
 
@@ -686,7 +815,7 @@ Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapit
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
     Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
-    Säg vilket steg jag är på, och om något av tecknen i tabellen "Hur du vet att det är dags" stämmer på mig.
+    Säg vilket steg jag är på, och om något av tecknen under "Hur du vet att det är dags" stämmer på mig.
     Föreslå ett nästa steg bara om det löser ett problem jag redan har. Annars säg att jag kan stanna här.
     Ställ en fråga i taget.
     ```
@@ -945,6 +1074,8 @@ Matematiska metoder blev en mapp med Markdown på drygt tjugo minuter. Det som g
 - **Claude märker sitt eget.** Egna lösningar där facit saknades fick etiketten "Kommentar (Claude)".
 - **Instruktionerna kartlägger.** Jag strök arbetssättet ur första versionen. Hur jag ska plugga kommer jag fram till i projektet, och för hur jag lär mig pekar instruktionerna på min profil i stället för att kopiera den.
 - **Det som inte går att ångra** fick jag säga ja till själv.
+
+Vill du göra samma sak med din kurs finns en färdig prompt på sidan [Skapa ett kursprojekt](kursprojekt.md).
 
 ??? begrepp "Begrepp: Subagent"
     **Vad det är:** En hjälpagent som en huvudagent startar för att sköta en avgränsad deluppgift. Den arbetar med egen kontext och lämnar tillbaka ett resultat.

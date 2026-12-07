@@ -103,13 +103,39 @@ Drift ska vara förutsägbar, ombyggnad behöver pröva saker. Märker du att f�
 
 ## Hur du vet att det är dags
 
-| Det här händer | Det kan vara dags för |
-|---|---|
-| Du förklarar samma sak om dig själv i flera projekt | Ett second brain med en profil |
-| Du för samma regel i flera projekts instruktioner, och de har börjat skilja sig åt | Gemensamma regler i second brain |
-| Du har att göra-punkter i flera projekt och ingen överblick | En gemensam uppgiftslista |
-| Samma sak står på flera ställen i second brain, eller projekten skriver i varandras delar | En förvaltare |
-| Förvaltarens chattar handlar mer om att bygga om än om att sköta | Ett projekt för ombyggnader |
+Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget. Känner du inte igen något kan du stanna där du är.
+
+### Dags för ett första projekt
+
+- Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
+- Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
+- Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
+- Du letar efter "den där chatten" där det bra svaret fanns.
+- Du stannar i samma chatt i veckor, och användningsgränsen tar slut tidigare än förr.
+
+**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Pluggar du: [skapa ett kursprojekt](kursprojekt.md).
+
+### Dags för ett second brain
+
+- Du har ett projekt per kurs eller kund och skriver hur du vill ha hjälp i vart och ett.
+- Samma regel, till exempel "skriv aldrig text åt mig", står i flera projekts instruktioner, och de har börjat skilja sig åt.
+- Tentor, inlämningar, jobbpass och privata ärenden ligger i olika projekt, och ingen ser hela veckan.
+
+**Steget:** ett gemensamt second brain med en profil, gemensamma regler och en uppgiftslista.
+
+### Dags för en förvaltare
+
+- Samma sak står på flera ställen i second brain.
+- Projekten skriver i varandras delar, och du vet inte vilken version som gäller.
+- Listan växer men ingen städar.
+
+**Steget:** en förvaltare som äger second brain.
+
+### Dags för ett projekt för ombyggnader
+
+- Förvaltarens chattar handlar mer om att bygga om än om att sköta.
+
+**Steget:** ett eget projekt för ombyggnader.
 
 Ett steg som tas för tidigt blir en struktur som ingen använder.
 
@@ -129,7 +155,7 @@ Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapit
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
     Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
-    Säg vilket steg jag är på, och om något av tecknen i tabellen "Hur du vet att det är dags" stämmer på mig.
+    Säg vilket steg jag är på, och om något av tecknen under "Hur du vet att det är dags" stämmer på mig.
     Föreslå ett nästa steg bara om det löser ett problem jag redan har. Annars säg att jag kan stanna här.
     Ställ en fråga i taget.
     ```

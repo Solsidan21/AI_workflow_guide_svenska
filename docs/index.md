@@ -12,7 +12,7 @@ hide:
 
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
-- Du laddar upp **samma filer om och om igen**.
+- Du laddar upp **samma PDF:er om och om igen**, i chatten eller i ett projekt.
 
 Då saknar du ett system. Det är enklare än det låter.
 
@@ -68,7 +68,11 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 ## Börja här
 
-Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+**Pluggar du?** Börja med en kurs. Du får en färdig prompt.
+
+[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary }
+
+**Allt annat:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:

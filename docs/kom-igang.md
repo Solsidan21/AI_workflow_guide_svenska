@@ -15,6 +15,8 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
+Pluggar du och vill börja med en kurs? Då finns en kortare väg: [Skapa ett kursprojekt](kursprojekt.md).
+
 ## Vad som händer
 
 1. **Claude tar reda på var du står**: hur du arbetar, vilka projekt eller mappar du har och vilken app du ser.

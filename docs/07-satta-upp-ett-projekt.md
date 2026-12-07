@@ -65,6 +65,8 @@ Matematiska metoder blev en mapp med Markdown på drygt tjugo minuter. Det som g
 - **Instruktionerna kartlägger.** Jag strök arbetssättet ur första versionen. Hur jag ska plugga kommer jag fram till i projektet, och för hur jag lär mig pekar instruktionerna på min profil i stället för att kopiera den.
 - **Det som inte går att ångra** fick jag säga ja till själv.
 
+Vill du göra samma sak med din kurs finns en färdig prompt på sidan [Skapa ett kursprojekt](kursprojekt.md).
+
 ??? begrepp "Begrepp: Subagent"
     --8<-- "subagent.md"
 
