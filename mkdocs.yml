@@ -29,6 +29,7 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.footer
     - search.highlight
     - content.code.copy
     - toc.follow
@@ -39,6 +40,7 @@ extra_css:
   - stylesheets/diagram.css
   - stylesheets/stil.css
   - stylesheets/zoom.css
+  - stylesheets/navigering.css
 
 extra_javascript:
   - javascripts/zoom.js
