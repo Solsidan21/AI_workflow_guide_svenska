@@ -6,65 +6,43 @@ hide:
 
 # Privatperson: jobbsök, mat och pengar
 
-*Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
+*Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.*
 
-!!! abstract "Kort version"
-    - Ett projekt per område: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
-    - Claude förbereder och föreslår. Utskick, beställningar och allt som kostar pengar kräver ditt ja.
-    - Privata uppgifter stannar i ditt eget konto. Ge aldrig Claude inloggningar till banken.
+<p class="fakta"><span><b>Ett område</b> i taget</span><span><b>Inget skickas</b> utan ditt ja</span><span><b>Privat</b> i ditt eget konto</span></p>
 
-## Känner du igen dig?
+För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.
 
-- Du **skriver om samma ansökan** från noll varje gång, och minns inte vad du skickade vart.
-- Du **tänker ut middag varje dag**, och beställningen hem blir densamma som förra veckan.
-- Du **öppnar kontoutdraget** den 25:e, tittar en stund och stänger igen.
-- Allt ligger i **lösa chattar** där ingen vet vad den andra har sagt.
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-Då saknar Claude samma sak i alla tre: ett ställe att minnas på och regler för vad den får göra själv. Det byggs i [Byggstenarna](02-byggstenarna.md).
+<div class="sidordning" markdown>
 
-## Så ser det ut
+<div class="sek-diagram" markdown>
 
-Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg. Vi följer Karriär hela vägen.
+## Så fungerar det
+
+Ett projekt är en plats i Claude-appen där ett område av ditt liv redan finns, så att du slipper förklara det i varje chatt. Exemplet här är Karriär. Vardag och Privatekonomi har samma form. Scrolla, så visar diagrammet vad som finns i projektet. Claude sätter upp det åt dig.
 
 <div class="zoom" markdown>
 
-<div class="zoom-steg" id="privatliv" markdown>
-
-<p class="niva">Nivå 1 · hela upplägget</p>
-
-### Privatlivet i ett diagram
-
-I mitten ligger ett **second brain**: ett ark med en flik per sort, som alla projekt läser och skriver i. Runt det tre projekt (Karriär, Vardag, Privatekonomi), en **förvaltare** som äger arket och några schemalagda uppgifter, till exempel morgonbrevet och månadskollen den 25:e. Till höger kopplingarna till mejl, kalender, matbutik och bank.
-
-Du börjar inte här. Du börjar med ett projekt: [Hur systemet växer](04-hur-systemet-vaxer.md). Det mesta går att nå från mobilen, men stegen i webbläsaren kräver datorn.
-
---8<-- "privatliv/n1.html"
-
-</div>
-
 <div class="zoom-steg" id="privat-karriar" markdown>
 
-<p class="niva">Nivå 2 · ett projekt</p>
+<p class="niva">Steg 1 · ditt projekt</p>
 
-### Karriär
+### Fyra delar, samma i alla områden
 
-Fyra delar: **instruktioner** med regeln att inget skickas utan ditt ja och att inget får autosvar, ett **minne** med bolag, kontakter och vad som skickats, **arbetsytan** för jobbsök och nätverk och **dokumenten** med CV, brev och mallar. Projektet läser din erfarenhet från second brain och skriver jobbannonser, att göra och läget tillbaka.
+**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det kan vara ett ark eller några filer i en mapp på datorn.
 
-Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
-
---8<-- "privatliv/privat-karriar-n2.html"
+--8<-- "privatliv/privat-karriar-n2-start.html"
 
 </div>
 
 <div class="zoom-steg" id="privat-karriar-yta" markdown>
 
-<p class="niva">Nivå 3 · inuti projektet</p>
+<p class="niva">Steg 2 · där du arbetar</p>
 
-### Var arbetet sker
+### Prata i trådar, spara det som blir kvar
 
-Tre platser. I **trådarna** pratar du med Claude om bolaget och rollen, brevutkasten och intervjuträningen. I **arken** ligger bolag, kontakter och vad som skickats. I **dokumenten** ligger det som blir kvar: CV per roll, skickade brev och mallar för utskick.
-
-Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller som mejl och LinkedIn-meddelanden efter ditt godkännande av exakt den texten. Mer i [Var saker ligger](06-var-saker-ligger.md).
+I trådarna pratar du med Claude om bolaget, brevet eller intervjun. Bolag och kontakter hålls i ett ark. Det som skickas sparas som dokument, så nästa ansökan börjar från förra. Inget lämnar projektet förrän du har godkänt exakt den texten.
 
 --8<-- "privatliv/privat-karriar-n3.html"
 
@@ -72,80 +50,36 @@ Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller s
 
 </div>
 
-## Uppgifter i Karriär
+</div>
 
-Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
+<div class="sek-vinster" markdown>
 
---8<-- "privatliv/privat-karriar-moment-ansokan.html"
---8<-- "privatliv/privat-karriar-moment-natverksutskick.html"
---8<-- "privatliv/privat-karriar-moment-intervju.html"
+## Varför det lönar sig
 
-## Så bevakas annonserna
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Lösa brev från noll blir en lista över bolag med vad som skickats"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">Brev</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="146" y="16" width="104" height="18" rx="5" class="ill-vit"/><rect x="146" y="40" width="104" height="18" rx="5" class="ill-bla"/><rect x="146" y="64" width="104" height="18" rx="5" class="ill-vit"/><rect x="146" y="88" width="104" height="18" rx="5" class="ill-vit"/><text x="154" y="29" class="ill-txt">CV per roll</text><text x="154" y="53" class="ill-txt-v">Skickat: bolag A</text><text x="154" y="77" class="ill-txt">Intervju: bolag B</text><text x="154" y="101" class="ill-txt">Mall för utskick</text></svg></div><h3>Nästa ansökan börjar från förra</h3><p>Claude minns vilka bolag du har sökt, vad du skickade och vilket CV som passade. Du skriver inte om från noll, och du tappar inte bort en kontakt.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Frågan vad blir det till middag blir en veckomeny och en inköpslista"><g opacity=".55"><rect x="14" y="20" width="76" height="22" rx="11" class="ill-gra"/><text x="52" y="35" text-anchor="middle" class="ill-txt-m">Middag?</text><rect x="22" y="50" width="76" height="22" rx="11" class="ill-gra2"/><text x="60" y="65" text-anchor="middle" class="ill-txt-m">Middag?</text><rect x="14" y="80" width="76" height="22" rx="11" class="ill-gra"/><text x="52" y="95" text-anchor="middle" class="ill-txt-m">Middag?</text></g><path d="M108 60h26" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="150" y="14" width="96" height="58" rx="8" class="ill-vit"/><text x="158" y="28" class="ill-txt-b">Veckomeny</text><rect x="158" y="36" width="70" height="6" rx="3" class="ill-gra"/><rect x="158" y="48" width="80" height="6" rx="3" class="ill-gra"/><rect x="158" y="60" width="58" height="6" rx="3" class="ill-gra"/><rect x="150" y="80" width="96" height="24" rx="12" class="ill-bla"/><text x="198" y="96" text-anchor="middle" class="ill-txt-v">Inköpslista klar</text></svg></div><h3>Middagen är redan tänkt</h3><p>Claude vet vad du gillar och vad som brukar ta slut. På söndagen får du en meny och en lista, och veckan kräver färre beslut.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett kontoutdrag med rader blir en översikt per kategori"><rect x="14" y="16" width="76" height="90" rx="8" class="ill-vit"/><text x="52" y="32" text-anchor="middle" class="ill-txt-m">Kontoutdrag</text><g opacity=".7"><rect x="24" y="42" width="56" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="53" width="48" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="64" width="56" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="75" width="40" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="86" width="52" height="5" rx="2.5" class="ill-gra"/></g><path d="M102 60h26" class="ill-pil"/><path d="M122 54l7 6-7 6" class="ill-pil" fill="none"/><text x="144" y="26" class="ill-txt">Mat</text><rect x="208" y="18" width="38" height="10" rx="5" class="ill-bla"/><text x="144" y="48" class="ill-txt">Boende</text><rect x="208" y="40" width="30" height="10" rx="5" class="ill-bla"/><text x="144" y="70" class="ill-txt">Abonnemang</text><rect x="208" y="62" width="16" height="10" rx="5" class="ill-bla"/><text x="144" y="96" class="ill-txt-b">Avvikelse?</text><rect x="208" y="88" width="38" height="10" rx="5" class="ill-spar"/></svg></div><h3>Kontoutdraget blir en översikt</h3><p>Du laddar ner utdraget som fil. Claude sorterar i kategorier, jämför med budgeten och visar det som sticker ut.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Claude gör ett utkast, du säger ja, och först då skickas det"><rect x="14" y="30" width="64" height="60" rx="8" class="ill-vit"/><text x="46" y="48" text-anchor="middle" class="ill-txt-m">Utkast</text><rect x="24" y="58" width="44" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="68" width="34" height="5" rx="2.5" class="ill-gra"/><path d="M86 60h20" class="ill-pil"/><path d="M100 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="114" y="44" width="56" height="32" rx="16" class="ill-bla"/><text x="142" y="64" text-anchor="middle" class="ill-txt-v">Ditt ja</text><path d="M178 60h20" class="ill-pil"/><path d="M192 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="204" y="44" width="44" height="32" rx="8" class="ill-vit"/><text x="226" y="64" text-anchor="middle" class="ill-txt">Skickat</text></svg></div><h3>Claude förbereder, du bestämmer</h3><p>Brev, varukorg och budget görs klara åt dig. Men inget skickas, beställs eller betalas förrän du har sagt ja.</p></div>
+</div>
 
-Diagrammen ovan visar vad som finns. Flödesdiagrammet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+</div>
 
---8<-- "privatliv/privat-karriar-flode-sa-bevakas-jobbannonser.html"
+<div class="sek-start" markdown>
 
-## Vardag och Privatekonomi
+<div class="sa-gar" markdown>
 
-Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och ett flödesdiagram.
-
-=== "Vardag"
-
-    Mat, inköp och det som dyker upp. **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** på Drive visar vad som finns hemma, så att mobilen når det. Matbutiken online och recept på webben används, och kalendern visar vem som äter hemma.
-
-    --8<-- "privatliv/privat-vardag-n2.html"
-
-    Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt som helst får säga att något är slut, men Vardag äger lagerarket och gör listan. Varukorgen fylls i den inbyggda webbläsaren och beställningen läggs först när du har sagt ja i tråden.
-
-    --8<-- "privatliv/privat-vardag-n3.html"
-
-    Tre uppgifter: veckomeny varje söndag, matbeställning när listan är klar och "något är slut" när som helst från mobilen.
-
-    --8<-- "privatliv/privat-vardag-moment-veckomeny.html"
-    --8<-- "privatliv/privat-vardag-moment-matbestallning.html"
-    --8<-- "privatliv/privat-vardag-moment-nagot-ar-slut.html"
-
-    --8<-- "privatliv/privat-vardag-flode-sa-bestalls-maten-hem.html"
-
-=== "Privatekonomi"
-
-    Kontoutdrag, budget och sparande. **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** på Drive har transaktioner och budget. Bankens kontoutdrag laddar du ner själv som fil och Claude läser dem. Kvitton och fakturor kommer från mejlen.
-
-    --8<-- "privatliv/privat-ekonomi-n2.html"
-
-    Arbetsytan har två spår: månadskoll och budget. Kontoutdragen sparas som original och ändras aldrig. Claude skriver i ekonomiarket och flyttar inga pengar. Ändringar i banken gör du.
-
-    --8<-- "privatliv/privat-ekonomi-n3.html"
-
-    Två uppgifter: månadskollen den 25:e och budgeten en gång per år. Matbudgeten läses av Vardag.
-
-    --8<-- "privatliv/privat-ekonomi-moment-manadskoll.html"
-    --8<-- "privatliv/privat-ekonomi-moment-budget.html"
-
-    --8<-- "privatliv/privat-ekonomi-flode-sa-gar-manadskollen.html"
-
-## Samma flöde för stora beslut
-
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
-
-## Sammanfattning
-
-| Projekt | Det du ger Claude | Det Claude gör | Det du bestämmer |
-|---|---|---|---|
-| Karriär | Annonser, CV, kontakter | Bevakar annonser, skriver utkast, tränar intervju | Vad som skickas, och exakt vilken text |
-| Vardag | Vad som är slut, vad du vill äta | Gör meny och lista, fyller varukorgen | Köpet: beställningen läggs efter ditt ja |
-| Privatekonomi | Kontoutdraget som fil | Kategoriserar, hittar avvikelser, föreslår budget | Budgeten och alla ändringar i banken |
-
-## Integritet och ekonomi
-
-Privata uppgifter som ekonomi stannar i ditt eget konto, i ditt eget ark på din Drive. Claude får aldrig dina bankinloggningar: du laddar ner kontoutdraget själv och lägger upp filen. Läs [Integritet](integritet.md) innan du lägger in något känsligt.
+<div markdown>
 
 ## Så kommer du igång
 
-1. **Välj ett projekt**: Karriär, Vardag eller Privatekonomi. Ta det som skaver mest.
-2. **Skapa ett projekt** i Claude och döp det efter området. Lägg inte in några filer eller instruktioner än.
-3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i vad du vill ha hjälp med på sista raden.
+1. **Välj ett område**: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
+2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter området. Inga filer eller instruktioner.
+3. **Klistra in prompten** i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.
+
+Har du redan ett projekt för området? Använd samma prompt där. Claude frågar innan den ändrar något.
+
+</div>
 
 <div class="startprompt" markdown>
 
@@ -154,18 +88,102 @@ Hjälp mig sätta upp det här projektet för något privat. Läs och följ inst
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
 Bakgrund:
-- Mall: privat projekt som i guiden (Karriär / Vardag / Privatekonomi)
-- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
+- Mall: privat projekt som i guiden
+- Området: (Karriär, Vardag eller Privatekonomi)
 - Det jag vill ha hjälp med:
 ```
 
 </div>
 
-Claude frågar först hur du gör det i dag, skriver om det du har till Markdown i en mapp och skriver projektets instruktioner sist. Har du redan ett projekt: skriv "redan i bruk", så går Claude igenom det som finns och frågar innan något ändras. Ge ingen bankinloggning. Ladda upp kontoutdrag som filer, och bara i ditt eget konto.
+</div>
 
----
+!!! warning "Du säger ja, Claude förbereder"
+    Utskick, beställningar och allt som kostar pengar kräver ditt ja. Ge aldrig Claude inloggningar till banken: ladda ner kontoutdraget själv och lägg upp filen. Privata uppgifter stannar i ditt eget konto. Mer i [Integritet](integritet.md).
 
-Nästa steg när projektet är igång: [Hur systemet växer](04-hur-systemet-vaxer.md). Vill du ha fler områden, gör samma sak för nästa.
+</div>
+
+</div>
+
+## Det här får du
+
+Ett projekt som vet vad området gäller och var allt ligger. Claude skriver om det du har till Markdown i en mapp och skriver projektets instruktioner sist. Sedan kan du fråga kort:
+
+- "Skriv ett brev till den här annonsen, utgå från CV:t för liknande roller."
+- "Gör veckans meny, det finns ris och linser hemma."
+- "Vad stack ut i månadens kontoutdrag?"
+
+<details class="note" markdown>
+<summary>Karriär: uppgifterna och hur annonserna bevakas</summary>
+
+Tre uppgifter återkommer i jobbsöket: ansökan, nätverksutskick och intervju. Varje rad är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
+
+--8<-- "privatliv/privat-karriar-moment-ansokan.html"
+
+--8<-- "privatliv/privat-karriar-moment-natverksutskick.html"
+
+--8<-- "privatliv/privat-karriar-moment-intervju.html"
+
+Flödet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+--8<-- "privatliv/privat-karriar-flode-sa-bevakas-jobbannonser.html"
+
+</details>
+
+<details class="note" markdown>
+<summary>Vardag: maten och inköpen</summary>
+
+**Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** visar vad som finns hemma, så att mobilen når det.
+
+--8<-- "privatliv/privat-vardag-n2.html"
+
+Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt som helst får säga att något är slut, men Vardag äger lagerarket och gör listan. Beställningen läggs först när du har sagt ja.
+
+--8<-- "privatliv/privat-vardag-n3.html"
+
+--8<-- "privatliv/privat-vardag-moment-veckomeny.html"
+
+--8<-- "privatliv/privat-vardag-moment-matbestallning.html"
+
+--8<-- "privatliv/privat-vardag-moment-nagot-ar-slut.html"
+
+--8<-- "privatliv/privat-vardag-flode-sa-bestalls-maten-hem.html"
+
+</details>
+
+<details class="note" markdown>
+<summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
+
+**Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.
+
+--8<-- "privatliv/privat-ekonomi-n2.html"
+
+Två spår: månadskollen den 25:e och budgeten en gång per år. Kontoutdragen sparas som original och ändras aldrig. Claude flyttar inga pengar. Ändringar i banken gör du.
+
+--8<-- "privatliv/privat-ekonomi-n3.html"
+
+--8<-- "privatliv/privat-ekonomi-moment-manadskoll.html"
+
+--8<-- "privatliv/privat-ekonomi-moment-budget.html"
+
+--8<-- "privatliv/privat-ekonomi-flode-sa-gar-manadskollen.html"
+
+</details>
+
+<details class="note" markdown>
+<summary>Samma flöde för stora beslut</summary>
+
+Inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+
+</details>
+
+<details class="note" markdown>
+<summary>Så kan det se ut när det har vuxit</summary>
+
+Tre projekt, ett second brain i mitten som alla läser, en förvaltare som håller ordning på det och några schemalagda uppgifter, till exempel månadskollen den 25:e. Det växer ett steg i taget, när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+--8<-- "privatliv/n1.html"
+
+</details>
 
 ## Nästa varv
 

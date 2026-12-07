@@ -450,75 +450,48 @@ hide:
 
 # Anställd: ett projekt per uppdrag
 
-*Ett uppdrag, ett projekt och underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
+*Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.*
 
-!!! abstract "Kort version"
-    - Kolla först vad din arbetsgivare tillåter, och använd jobbets konto om det finns ett.
-    - Skapa ett projekt för uppdraget, kunden eller rollen och klistra in prompten längst ner i en ny chatt i projektet.
-    - Underlaget görs om till Markdown en gång. Originalen ligger kvar där de ligger.
-    - Ditt eget system hålls skilt från jobbets.
+<p class="fakta"><span><b>En chatt</b> för att sätta upp</span><span><b>Hela uppdraget</b> i samma projekt</span><span><b>Jobbets data</b> stannar på jobbet</span></p>
 
-## Känner du igen dig?
+För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.
 
-- Du klistrar in **samma bakgrund om kunden eller uppdraget** i början av varje chatt.
-- Du laddar upp **PDF:er**, som riktlinjerna, mallen eller förra rapporten, om och om igen.
-- Claude skriver bra, men **inte i ert format eller med era begrepp**.
-- Underlaget ligger i **mejl, OneDrive och tre olika mappar**, och du klistrar in det bit för bit.
-- Du är den enda i teamet som använder AI på riktigt, och **ingen annan kan ta över** det du byggt.
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-Det är samma problem som för en student med PDF:er: Claude får underlaget på nytt varje gång, i en form som inte är gjord för den. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
+!!! warning "Först: vad får du göra?"
+    Kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto.
 
-## Först: vad får du göra?
+<div class="sidordning" markdown>
 
-| Fråga | Varför |
-|---|---|
-| Har arbetsplatsen regler för AI? | De gäller före allt i den här guiden. Fråga din chef om du inte vet. |
-| Har jobbet ett eget konto, till exempel Claude Team eller Enterprise? | Använd det för jobbet. Lägg inte kunders eller kollegors uppgifter i ditt privata konto. |
-| Vilket underlag får du kopiera till en mapp på datorn? | Det som inte får flyttas läser Claude där det ligger, om det går, eller inte alls. |
+<div class="sek-diagram" markdown>
 
-## Så ser det ut
+## Så fungerar det
 
-Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat: en analytiker med ett kunduppdrag.
+Ett projekt är en plats i Claude-appen där uppdraget redan finns. Scrolla, så visar diagrammet vad det innehåller. Exemplet är påhittat: en analytiker med ett kunduppdrag.
 
 <div class="zoom" markdown>
 
-<div class="zoom-steg" id="anstalld" markdown>
-
-<p class="niva">Nivå 1 · hela upplägget</p>
-
-### På jobbet
-
-Så kan det se ut när upplägget har vuxit: ett projekt per uppdrag, ett för möten och uppföljning och ett för din egen utveckling, plus schemalagda uppgifter som morgonbrevet och veckorapporten. I mitten ligger **arbetsanteckningar** i OneDrive som bara du läser, och en **förvaltare** som håller ordning på dem. Till höger kopplingarna till Outlook, kalender, SharePoint, Teams och bolagets system.
-
-Gränsen går vid din setup på jobbet. Bolagets material stannar i bolagets verktyg, och ingenting lämnar bolaget utan dig. Du börjar inte här. Du börjar med ett uppdrag: [Hur systemet växer](04-hur-systemet-vaxer.md).
-
-(Diagram: Översikt för en anställd: arbetsanteckningar i mitten, uppdrag och schemalagda uppgifter, kopplingar till Microsoft 365 och bolagets system.)
-
-</div>
-
 <div class="zoom-steg" id="anstalld-projekt" markdown>
 
-<p class="niva">Nivå 2 · ett projekt</p>
+<p class="niva">Steg 1 · ditt uppdragsprojekt</p>
 
-### Ett uppdrag
+### Fyra delar, och en tydlig gräns
 
-Ett projekt har fyra delar: **instruktioner** med bolagets format och dina regler, ett **minne** med kunden, frågan och vem som granskar, **arbetsytan** där analysen och mötena sker och **uppdragsmappen** i SharePoint med originalen. Projektet läser bolagets mallar och läget från arbetsanteckningarna, och skriver tillbaka läget och att göra-listan.
+**Instruktionerna** säger hur Claude ska arbeta, med bolagets format och dina regler. **Minnet** håller kunden, frågan och vem som granskar. **Arbetsytan** är där du arbetar. **Uppdragsmappen** har underlaget som text. Den är uppdragets project brain.
 
-Det här är det enda du sätter upp från början, och projektet slutar när uppdraget är levererat. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+Till höger bolagets eget company brain, om arbetsgivaren har ett. Projektet läser det men ändrar inget. Till vänster, streckat, ditt eget second brain om du vill ha ett: hur du jobbar, aldrig bolagets data. Har du inget av dem är uppdragsmappen allt projektet behöver.
 
-(Diagram: Ett uppdrag på jobbet i stora drag.)
+(Diagram: Ett uppdrag på jobbet: instruktioner, minne, arbetsytan och uppdragsmappen, som är uppdragets project brain. Till höger bolagets company brain, om arbetsgivaren har ett, som projektet bara läser. Streckat till vänster ditt eget second brain, valfritt, med hur du jobbar men aldrig bolagets data.)
 
 </div>
 
 <div class="zoom-steg" id="anstalld-yta" markdown>
 
-<p class="niva">Nivå 3 · inuti projektet</p>
+<p class="niva">Steg 2 · där du arbetar</p>
 
-### Var arbetet sker
+### En chatt per uppgift
 
-Tre platser, samma för alla uppgifter. I **trådarna** pratar du med Claude. I **artefakterna** ligger det du tittar på, som arbetsplanen och sammanfattningarna. I **uppdragsmappen** sparas det som ska finnas kvar, med historik, så att kollegorna når det.
-
-Chefen granskar och du lämnar över till kunden. Kollegorna läser det färdiga i SharePoint. Hur uppgifterna går till visas längre ner. Mer i [Var saker ligger](06-var-saker-ligger.md).
+Du arbetar i chattar, en uppgift i taget. Arbetsplanen och sammanfattningarna öppnas bredvid chatten. Det som ska finnas kvar sparas i uppdragsmappen, så att nästa chatt och dina kollegor vet var arbetet står.
 
 (Diagram: Arbetsytan i ett uppdrag som platser.)
 
@@ -526,41 +499,47 @@ Chefen granskar och du lämnar över till kunden. Kollegorna läser det färdiga
 
 </div>
 
-## Vilka arbetsuppgifter har uppdraget?
+<details class="note" markdown>
+<summary>Vem gör vad, steg för steg</summary>
 
-Tre återkommande uppgifter. Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
-
-(Diagram: Analys)
-
-(Diagram: Presentation)
-
-(Diagram: Möte)
-
-## Vem gör vad, steg för steg
-
-Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så startar ett uppdrag)
 
 (Diagram: Så levereras det)
 
-Arbetet går i faser, och alla behövs inte alltid. Först uppdraget: vad som ska fram och för vem, bekräftat av chefen eller kunden. Sedan underlaget: siffror från systemen, rapporter och intervjuer, där en kollega kan säga om det räcker. Därefter bearbetning och slutsats, en kalkyl eller jämförelse och en rekommendation som chefen prövar. Sist utformning och leverans: rapport, presentation eller mejl, och mötet eller beslutet. I varje fas bestämmer du och Claude föreslår, förklarar och gör utkast. Ni bollar tills du är nöjd, sedan får någon annan titta innan du går vidare.
+</details>
 
-## Sammanfattning
+</div>
 
-| Nivå | Det du ser | Det du gör |
-|---|---|---|
-| Hela upplägget | Projekt, arbetsanteckningar, förvaltare, kopplingar | Inget än. Det växer fram. |
-| Ett projekt | Instruktioner, minne, arbetsyta, uppdragsmapp | Skapar projektet och kör prompten |
-| Arbetsytan | Trådar, artefakter, uppdragsmappen | Arbetar i trådar, sparar i mappen |
-| Arbetsuppgifterna | Ett spår per uppgift | Analyserar, presenterar och håller möten |
+<div class="sek-vinster" markdown>
 
-**Det här får du efter första chatten:** underlaget som Markdown (riktlinjer, mallar och det uppdraget bygger på), instruktioner med era begrepp, ert format och vad Claude inte får göra, och en prompt för din första riktiga arbetschatt.
+## Varför det lönar sig
+
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Riktlinjer, mallar och rapporter som PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">uppdraget.md</text><text x="158" y="53" class="ill-txt-v">riktlinjer.md</text><text x="158" y="77" class="ill-txt">mall-rapport.md</text><text x="158" y="101" class="ill-txt">forra-rapporten.md</text></g></svg></div><h3>Underlaget en gång, inte varje chatt</h3><p>Riktlinjer, mallar och tidigare leveranser görs om till text en gång. Sedan hittar Claude rätt avsnitt själv, och du slutar ladda upp samma filer.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett allmänt utkast blir ett utkast i bolagets mall"><g opacity=".55"><rect x="14" y="20" width="76" height="84" rx="6" class="ill-vit"/><rect x="24" y="32" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="46" width="48" height="6" rx="3" class="ill-gra"/><rect x="24" y="60" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="74" width="40" height="6" rx="3" class="ill-gra"/><rect x="24" y="88" width="52" height="6" rx="3" class="ill-gra"/></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="150" y="14" width="96" height="92" rx="6" class="ill-vit"/><rect x="150" y="14" width="96" height="22" rx="6" class="ill-bla"/><text x="198" y="29" text-anchor="middle" class="ill-txt-v">Bolagets mall</text><text x="160" y="52" class="ill-txt-b">Sammanfattning</text><rect x="160" y="58" width="70" height="5" rx="2.5" class="ill-gra"/><text x="160" y="78" class="ill-txt-b">Rekommendation</text><rect x="160" y="84" width="60" height="5" rx="2.5" class="ill-gra"/><rect x="160" y="94" width="48" height="5" rx="2.5" class="ill-gra"/></svg></div><h3>Ert format och era begrepp</h3><p>Instruktionerna har bolagets mallar, ord och tonläge. Utkasten ser ut som era dokument från början, så du lägger tiden på innehållet.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ditt eget till vänster och jobbets konto till höger, med en gräns emellan"><rect x="14" y="24" width="92" height="72" rx="8" class="ill-spar"/><text x="60" y="52" text-anchor="middle" class="ill-txt-m">Ditt eget</text><text x="60" y="68" text-anchor="middle" class="ill-txt-m">hur du jobbar</text><rect x="128" y="12" width="4" height="96" rx="2" class="ill-gra2"/><rect x="154" y="24" width="92" height="72" rx="8" class="ill-vit"/><rect x="154" y="24" width="92" height="22" rx="8" class="ill-bla"/><text x="200" y="39" text-anchor="middle" class="ill-txt-v">Jobbets konto</text><rect x="166" y="56" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="66" text-anchor="middle" class="ill-txt">Uppdraget</text><rect x="166" y="76" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="86" text-anchor="middle" class="ill-txt">Kunden</text></svg></div><h3>Jobbet stannar på jobbet</h3><p>Kunduppgifter och interna dokument ligger i jobbets projekt och inget annat ställe. Ditt eget får gärna veta hur du jobbar, men aldrig något om bolaget.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Uppdragsmappen läses av en kollega och av chefen"><rect x="14" y="36" width="104" height="48" rx="8" class="ill-bla"/><text x="66" y="56" text-anchor="middle" class="ill-txt-v">Uppdragsmappen</text><text x="66" y="71" text-anchor="middle" class="ill-txt-v">med historik</text><path d="M128 50l40-18" class="ill-pil"/><path d="M128 70l40 18" class="ill-pil"/><circle cx="192" cy="24" r="9" class="ill-gra2"/><rect x="178" y="36" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="36" class="ill-txt">Kollega</text><circle cx="192" cy="80" r="9" class="ill-gra2"/><rect x="178" y="92" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="92" class="ill-txt">Chefen</text></svg></div><h3>Någon annan kan ta över</h3><p>Det du bygger ligger i uppdragsmappen, inte bara i dina chattar. En kollega kan ta över, och chefen ser vad slutsatserna bygger på.</p></div>
+</div>
+
+</div>
+
+<div class="sek-start" markdown>
+
+<div class="sa-gar" markdown>
+
+<div markdown>
 
 ## Så kommer du igång
 
-1. **Skapa ett projekt** och döp det efter uppdraget, kunden eller rollen. Lägg inte in några filer eller instruktioner än.
-2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
+1. **Skapa ett projekt** i Claude-appen, på jobbets konto om det finns, och döp det efter uppdraget, kunden eller rollen. Inga filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet. Fyll i uppdraget och det du vet om reglerna.
+3. **Svara på frågorna.** Claude frågar vad du får kopiera, säger vad du ska samla och skriver instruktionerna sist.
+
+Har du redan ett projekt för uppdraget? Använd samma prompt där. Claude går först igenom det som finns och frågar innan den ändrar något.
+
+</div>
 
 <div class="startprompt" markdown>
 
@@ -570,37 +549,73 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 
 Bakgrund:
 - Mall: jobbprojekt
-- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
 - Uppdraget, kunden eller rollen:
 - Arbetsplatsens regler för AI, om jag vet dem:
 ```
 
 </div>
 
-Claude frågar vad som är tillåtet innan den rör något, säger vad du ska samla och skriver projektets instruktioner sist.
+</div>
 
-**Har du redan ett projekt för uppdraget?** Använd samma prompt och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något.
+</div>
 
-## Uppdragsmappen är ett project brain
+</div>
 
-Mappen är allt projektet arbetar utifrån: originalen orörda och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
+## Jobbet och det privata
 
-Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
+Tre saker kan kallas hjärnor. Bara den första behövs.
 
-I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
+| | Vem äger den | Vad finns där | Vem läser |
+|---|---|---|---|
+| **Project brain**, uppdragsmappen | Uppdraget, alltså bolaget | Underlaget som text, originalen orörda | Projektet, kollegor och chefen |
+| **Company brain**, om det finns | Bolaget | Gemensamma mallar, rutiner och läget i bolaget | Projektet läser, men ändrar inget |
+| **Second brain**, valfritt | Du | Hur du jobbar och vill ha hjälp | Dina egna projekt |
 
-??? begrepp "Begrepp: Project brain"
-    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+Inget kopieras från jobbet till ditt eget. De flesta arbetsgivare har inget company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
 
-    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+## Det här får du
 
-    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
+En mapp med uppdragets underlag som text som Claude läser snabbt, och instruktioner med era begrepp, ert format och vad Claude inte får göra. Till exempel:
 
-    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+```text
+Kundanalys/
+├── 00_uppdraget/     vad som ska fram, för vem och vem som granskar
+├── 01_underlag/      rapporter, siffror och intervjuer
+├── 02_riktlinjer/    bolagets mallar, format och begrepp
+├── 03_leveranser/    utkast och det som har lämnats
+├── _original/        filerna du fick kopiera, orörda
+└── CLAUDE.md         vad som ligger var
+```
 
----
+Originalen i SharePoint eller Drive ligger kvar där de ligger. Sedan kan du fråga kort:
 
-Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Nästa steg när uppdraget är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md).
+- "Gör ett utkast till sammanfattningen enligt vår mall."
+- "Vad säger underlaget om kostnaderna, och var står det?"
+- "Förbered mig inför mötet med kunden på torsdag."
+
+<details class="note" markdown>
+<summary>Vilka arbetsuppgifter har ett uppdrag?</summary>
+
+Tre uppgifter i exemplet, var och en ett spår från underlag till leverans. Claude tar själv reda på vilka uppgifter ditt uppdrag har.
+
+(Diagram: Analys)
+
+(Diagram: Presentation)
+
+(Diagram: Möte)
+
+</details>
+
+<details class="note" markdown>
+<summary>Så kan det se ut när det har vuxit</summary>
+
+Flera projekt, arbetsanteckningar som bara du läser och schemalagda uppgifter som veckorapporten. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för en anställd: arbetsanteckningar i mitten, uppdrag och schemalagda uppgifter, kopplingar till Microsoft 365 och bolagets system.)
+
+</details>
+
+Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
 ## Nästa varv
 
@@ -630,67 +645,43 @@ hide:
 
 # Företagare: eget företag eller ledning
 
-*Ett arbetsflöde i taget, och ett company brain som växer fram när fler delar behöver samma sak.*
+*Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.*
 
-!!! abstract "Kort version"
-    - Välj **ett arbetsflöde** som tar mycket tid, till exempel ekonomin, offerter eller kundfrågor.
-    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar orörda.
-    - När fler delar av bolaget behöver samma regler och underlag blir det bolagets **company brain**.
-    - Varje person har kvar sitt eget system. Bolaget äger bara det gemensamma.
+<p class="fakta"><span><b>Ett arbetsflöde</b> att börja med</span><span><b>Originalen orörda</b>, underlaget som text</span><span><b>Ditt company brain</b> när fler delar behöver det</span></p>
 
-## Känner du igen dig?
+För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.
 
-- Du laddar upp **PDF:er** eller klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång.
-- Det viktigaste om hur ni gör sitter **i ditt huvud och i din mejl**.
-- De anställda använder AI **var för sig**, med olika verktyg och olika resultat.
-- Ni betalar för **flera AI-tjänster** som gör ungefär samma sak.
-- Ett svar från Claude är bra, men **ingen vet vilket underlag det bygger på**.
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-## Så ser det ut
+<div class="sidordning" markdown>
 
-Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är ett påhittat litet bolag, byggt som mitt eget upplägg.
+<div class="sek-diagram" markdown>
+
+## Så fungerar det
+
+Ett projekt är en plats i Claude-appen där ett arbetsflöde redan finns. Exemplet är ekonomin i ett påhittat bolag. Scrolla, så visar diagrammet vad som finns. Claude sätter upp allt åt dig.
 
 <div class="zoom" markdown>
 
-<div class="zoom-steg" id="smaforetagare" markdown>
-
-<p class="niva">Nivå 1 · hela upplägget</p>
-
-### Ett litet bolag
-
-Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i (en gemensam plats för regler, kunder och priser), och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
-
-Det är samma tre regler som för en person: **läs därifrån, skriv där du äger, kopiera aldrig.** Varje del av bolaget skriver bara det den äger, så att det finns en skrivare per dokument. Bolaget äger det gemensamma. Varje person har kvar sitt eget system, och det du som ägare vill ha för egen del hör dit.
-
-Du börjar inte här. Du börjar med ett arbetsflöde, och resten kommer när fler behöver samma sak: [Hur systemet växer](04-hur-systemet-vaxer.md).
-
-(Diagram: Översikt för en småföretagare: company brain i mitten, projekt per del av bolaget, kopplingar till mejl, bokföring, betalningar och webb.)
-
-</div>
-
 <div class="zoom-steg" id="smaforetagare-projekt" markdown>
 
-<p class="niva">Nivå 2 · ett projekt</p>
+<p class="niva">Steg 1 · ditt första projekt</p>
 
-### Ekonomiprojektet
+### Fyra delar för ett arbetsflöde
 
-Ett projekt har fyra delar: **instruktioner** för hur bolaget bokförs, ett **minne** med leverantörer och återkommande poster, **arbetsytan** där bokföring och fakturering sker och **underlaget** med kvitton och fakturor som filer. Projektet läser regler, kunder och priser från company brain och skriver tillbaka månadens siffror och vad som ska göras.
+**Instruktionerna** säger hur bolaget bokförs. **Minnet** håller kunder, priser och vem som gör vad. **Underlaget** är kvitton och fakturor som text, med originalen kvar orörda. **Arbetsytan** är där arbetet görs. Det streckade till vänster kommer senare: bolagets company brain, som du äger.
 
-Det här är det enda du sätter upp från början, för det arbetsflöde som tar mest tid. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
-
-(Diagram: Projektet Ekonomi i ett litet bolag.)
+(Diagram: Ett arbetsflöde i bolaget: instruktioner, minne, arbetsytan och underlaget. Streckat till vänster bolagets company brain, som du äger och som kommer när fler delar behöver samma sak.)
 
 </div>
 
 <div class="zoom-steg" id="smaforetagare-yta" markdown>
 
-<p class="niva">Nivå 3 · inuti projektet</p>
+<p class="niva">Steg 2 · där arbetet sker</p>
 
-### Var arbetet sker
+### Inget skickas utan ditt ja
 
-Tre platser, samma för alla uppgifter. I **trådarna** pratar du med Claude, och där tas avvikelser, frågor om konton och påminnelser upp. Som **förslag** ligger konteringar och fakturautkast i bokföringssystemet och väntar på ditt ja. I **bokföringen**, huvudboken, ligger det som är klart: verifikat, skickade fakturor och momsdeklarationer.
-
-Inget bokförs eller skickas förrän du har godkänt. Betalningar via banken och momsen går genom dig. Mer i [Var saker ligger](06-var-saker-ligger.md).
+Du pratar med Claude i chattar. Konteringar och fakturautkast väntar som förslag tills du godkänner dem. Det som är klart hamnar i bokföringen.
 
 (Diagram: Arbetsytan i projektet Ekonomi som platser.)
 
@@ -698,58 +689,47 @@ Inget bokförs eller skickas förrän du har godkänt. Betalningar via banken oc
 
 </div>
 
-## Vilka uppgifter återkommer?
+<details class="note" markdown>
+<summary>Vem gör vad, steg för steg</summary>
 
-Ekonomin är samma uppgifter varje månad. Välj de du vill se. Diagrammen nedan visar bara dem, och valet skrivs in i prompten längst ner.
-
-<div class="moment-val" data-rad="- Uppgifter:" markdown="0"><button type="button" data-moment="lopande-bokforing" aria-pressed="false">Löpande bokföring</button><button type="button" data-moment="fakturering" aria-pressed="false">Fakturering</button><button type="button" data-moment="moms" aria-pressed="false">Moms</button><button type="button" data-moment="manadens-siffror" aria-pressed="false">Månadens siffror</button></div>
-
-Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
-
-(Diagram: Löpande bokföring)
-(Diagram: Fakturering)
-(Diagram: Moms)
-(Diagram: Månadens siffror)
-
-## Vem gör vad, steg för steg
-
-Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 (Diagram: Så bokförs ett kvitto)
 
 (Diagram: Så skickas en faktura)
 
-## Hur ett bolag med company brain hänger ihop
+</details>
 
-Det som inte syns i diagrammen:
+</div>
 
-- **Originalen sparas orörda.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det Claude arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
-- **Samma struktur överallt.** Varje kund och varje arbetsflöde har samma upplägg, så att alla, och alla Claude, hittar rätt. Den som kan mest om en sak äger den.
-- **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och kunskapen har en förvaltare som tar emot förslag. Det är så en gemensam resurs hålls i ordning.
-- **Var det ligger beror på vem som läser.** Kvitton och färdiga resultat hör hemma där människor redan är, som Drive eller SharePoint. Regler och kunskap som Claude ändrar fungerar bäst som Markdown med historik, och data som ska räknas på i ett ark eller en databas. Se [platstabellen](06-var-saker-ligger.md).
+<div class="sek-vinster" markdown>
 
-## Sammanfattning
+## Varför det lönar sig
 
-| Nivå | Det du ser | Det du gör |
-|---|---|---|
-| Hela upplägget | Projekt per del av bolaget, company brain, förvaltare, kopplingar | Inget än. Det växer fram. |
-| Ett projekt | Instruktioner, minne, arbetsyta, underlag | Skapar projektet och kör prompten |
-| Arbetsytan | Trådar, förslag, bokföringen | Godkänner i trådarna |
-| Uppgifterna | Ett spår per återkommande uppgift | Väljer dina uppgifter ovan |
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Samma mall inklistrad i varje chatt blir en kort fråga i ett projekt som redan har mallen"><g opacity=".55"><rect x="14" y="14" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="31" text-anchor="middle" class="ill-txt-m">offertmall</text><rect x="14" y="47" width="78" height="26" rx="6" class="ill-gra2"/><text x="53" y="64" text-anchor="middle" class="ill-txt-m">prislista</text><rect x="14" y="80" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="97" text-anchor="middle" class="ill-txt-m">kundinfo</text></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="148" y="22" width="100" height="22" rx="11" class="ill-bla"/><text x="198" y="37" text-anchor="middle" class="ill-txt-v">Offert, kund X</text><rect x="148" y="54" width="100" height="48" rx="10" class="ill-vit"/><rect x="158" y="65" width="70" height="6" rx="3" class="ill-gra"/><rect x="158" y="77" width="80" height="6" rx="3" class="ill-gra"/><rect x="158" y="89" width="52" height="6" rx="3" class="ill-gra"/></svg></div><h3>Du slipper klistra in samma sak</h3><p>Mallen, priserna och hur ni brukar göra finns redan i projektet. En kort fråga räcker.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett svar pekar tillbaka på filen det bygger på, och originalet ligger kvar orört"><rect x="14" y="30" width="96" height="60" rx="10" class="ill-bla"/><text x="62" y="54" text-anchor="middle" class="ill-txt-v">Svar från Claude</text><text x="62" y="72" text-anchor="middle" class="ill-txt-v">enligt hyra.md</text><path d="M122 60h22" class="ill-pil"/><path d="M138 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="156" y="22" width="90" height="26" rx="6" class="ill-vit"/><text x="201" y="39" text-anchor="middle" class="ill-txt">avtal/hyra.md</text><rect x="156" y="72" width="90" height="26" rx="6" class="ill-spar"/><text x="201" y="89" text-anchor="middle" class="ill-txt-m">original, orört</text><path d="M201 50v20" stroke="#c3cad8" stroke-width="2" stroke-dasharray="3 3"/></svg></div><h3>Svar som går att följa tillbaka</h3><p>Underlaget blir text, och originalen ligger kvar. Du ser vilket kvitto eller avtal ett svar bygger på.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Claude lägger fram förslag, och först när du säger ja blir det bokfört eller skickat"><rect x="14" y="40" width="72" height="40" rx="8" class="ill-vit"/><text x="50" y="64" text-anchor="middle" class="ill-txt">Förslag</text><path d="M94 60h20" class="ill-pil"/><path d="M108 54l7 6-7 6" class="ill-pil" fill="none"/><circle cx="140" cy="60" r="18" class="ill-bla"/><text x="140" y="64" text-anchor="middle" class="ill-txt-v">Ja</text><path d="M166 60h20" class="ill-pil"/><path d="M180 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="194" y="40" width="54" height="40" rx="8" class="ill-vit"/><text x="221" y="64" text-anchor="middle" class="ill-txt">Klart</text><text x="140" y="104" text-anchor="middle" class="ill-txt-b">Du godkänner alltid</text></svg></div><h3>Du har kvar kontrollen</h3><p>Konteringar, fakturor och kundsvar läggs fram som förslag. Inget bokförs eller skickas utan ditt ja.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Tre arbetsflöden läser samma regler och priser från bolagets company brain"><rect x="14" y="12" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="28" text-anchor="middle" class="ill-txt">Ekonomi</text><rect x="14" y="48" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="64" text-anchor="middle" class="ill-txt">Offerter</text><rect x="14" y="84" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="100" text-anchor="middle" class="ill-txt">Kundfrågor</text><path d="M104 24L150 52M104 60H150M104 96L150 68" class="ill-pil" fill="none"/><rect x="156" y="30" width="92" height="60" rx="10" class="ill-bla"/><text x="202" y="55" text-anchor="middle" class="ill-txt-v">Company brain</text><text x="202" y="71" text-anchor="middle" class="ill-txt-v">regler, priser</text></svg></div><h3>Ett company brain som du äger</h3><p>När fler delar behöver samma regler, priser och mallar flyttar de till en gemensam plats. Alla läser samma sak.</p></div>
+</div>
 
-**Från ett projekt till ett company brain:**
+</div>
 
-| Steg | Vad som händer |
-|---|---|
-| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen orörda och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
-| **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och priserna. De flyttar till en gemensam plats. |
-| **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
+<div class="sek-start" markdown>
+
+<div class="sa-gar" markdown>
+
+<div markdown>
 
 ## Så kommer du igång
 
 1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
-2. **Skapa ett projekt** och döp det efter arbetsflödet. Lägg inte in några filer eller instruktioner än.
+2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter arbetsflödet. Inga filer eller instruktioner.
 3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
+
+Har du redan ett projekt? Skriv "redan i bruk". Claude frågar innan den ändrar något.
+
+</div>
 
 <div class="startprompt" markdown>
 
@@ -759,7 +739,6 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 
 Bakgrund:
 - Mall: bolagsprojekt
-- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
 - Bolaget, hur många vi är och vilket konto vi har:
 - Uppgifter: (till exempel löpande bokföring, fakturering, moms)
 - Arbetsflödet:
@@ -767,20 +746,67 @@ Bakgrund:
 
 </div>
 
-Har du redan ett projekt för arbetsflödet? Skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något.
+</div>
 
-??? begrepp "Begrepp: Project brain"
-    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+</div>
 
-    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+</div>
 
-    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
+## Det här får du
 
-    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+Underlaget som text i en mapp på datorn, och instruktioner som säger var allt ligger.
 
----
+```text
+Ekonomi/
+├── 00_index/      översikt: vad som finns och var
+├── 01_regler/     hur bolaget bokförs och fakturerar
+├── 02_underlag/   kvitton, fakturor och avtal som text
+├── _original/     filerna som de kom in, orörda
+└── CLAUDE.md      vad som ligger var
+```
 
-Du är också en person. Det du som ägare vill ha för egen del, som din kalender och dina privata projekt, hör till ditt eget system. Börja gärna med [setup-prompten](kom-igang.md). Om du vill se hur en kurs läggs upp: [Student: ett kursprojekt](kursprojekt.md).
+Det är arbetsflödets [project brain](ordlista.md#project-brain). Sedan kan du fråga kort:
+
+- "Kontera kvittona från förra veckan."
+- "Vad skiljer den här månaden från förra?"
+
+<details class="note" markdown>
+<summary>Uppgifterna som återkommer varje månad</summary>
+
+(Diagram: Löpande bokföring)
+
+(Diagram: Fakturering)
+
+(Diagram: Moms)
+
+(Diagram: Månadens siffror)
+
+</details>
+
+## Hur ett bolag med company brain hänger ihop
+
+När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de till en gemensam plats: bolagets **company brain**. Till skillnad från en anställd äger du den själv.
+
+Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [setup-prompten](kom-igang.md).
+
+<details class="note" markdown>
+<summary>Reglerna som håller det i ordning</summary>
+
+- **Originalen sparas orörda.** Claude arbetar i texten som tagits ur dem.
+- **Samma struktur överallt,** så att alla hittar rätt.
+- **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och en förvaltare tar emot förslag.
+- **Var det ligger beror på vem som läser:** [platstabellen](06-var-saker-ligger.md).
+
+</details>
+
+<details class="note" markdown>
+<summary>Så kan det se ut när det har vuxit</summary>
+
+Ett projekt per del av bolaget, och i mitten ett company brain med en förvaltare. Du börjar inte här. Det växer ett steg i taget: [kapitel 04](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för en småföretagare: company brain i mitten, projekt per del av bolaget, kopplingar till mejl, bokföring, betalningar och webb.)
+
+</details>
 
 ## Nästa varv
 
@@ -810,65 +836,43 @@ hide:
 
 # Privatperson: jobbsök, mat och pengar
 
-*Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
+*Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.*
 
-!!! abstract "Kort version"
-    - Ett projekt per område: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
-    - Claude förbereder och föreslår. Utskick, beställningar och allt som kostar pengar kräver ditt ja.
-    - Privata uppgifter stannar i ditt eget konto. Ge aldrig Claude inloggningar till banken.
+<p class="fakta"><span><b>Ett område</b> i taget</span><span><b>Inget skickas</b> utan ditt ja</span><span><b>Privat</b> i ditt eget konto</span></p>
 
-## Känner du igen dig?
+För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.
 
-- Du **skriver om samma ansökan** från noll varje gång, och minns inte vad du skickade vart.
-- Du **tänker ut middag varje dag**, och beställningen hem blir densamma som förra veckan.
-- Du **öppnar kontoutdraget** den 25:e, tittar en stund och stänger igen.
-- Allt ligger i **lösa chattar** där ingen vet vad den andra har sagt.
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-Då saknar Claude samma sak i alla tre: ett ställe att minnas på och regler för vad den får göra själv. Det byggs i [Byggstenarna](02-byggstenarna.md).
+<div class="sidordning" markdown>
 
-## Så ser det ut
+<div class="sek-diagram" markdown>
 
-Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg. Vi följer Karriär hela vägen.
+## Så fungerar det
+
+Ett projekt är en plats i Claude-appen där ett område av ditt liv redan finns, så att du slipper förklara det i varje chatt. Exemplet här är Karriär. Vardag och Privatekonomi har samma form. Scrolla, så visar diagrammet vad som finns i projektet. Claude sätter upp det åt dig.
 
 <div class="zoom" markdown>
 
-<div class="zoom-steg" id="privatliv" markdown>
-
-<p class="niva">Nivå 1 · hela upplägget</p>
-
-### Privatlivet i ett diagram
-
-I mitten ligger ett **second brain**: ett ark med en flik per sort, som alla projekt läser och skriver i. Runt det tre projekt (Karriär, Vardag, Privatekonomi), en **förvaltare** som äger arket och några schemalagda uppgifter, till exempel morgonbrevet och månadskollen den 25:e. Till höger kopplingarna till mejl, kalender, matbutik och bank.
-
-Du börjar inte här. Du börjar med ett projekt: [Hur systemet växer](04-hur-systemet-vaxer.md). Det mesta går att nå från mobilen, men stegen i webbläsaren kräver datorn.
-
-(Diagram: Översikt för privatlivet: second brain i mitten, projekten Karriär, Vardag och Privatekonomi, kopplingar till mejl, kalender, matbutik och bank.)
-
-</div>
-
 <div class="zoom-steg" id="privat-karriar" markdown>
 
-<p class="niva">Nivå 2 · ett projekt</p>
+<p class="niva">Steg 1 · ditt projekt</p>
 
-### Karriär
+### Fyra delar, samma i alla områden
 
-Fyra delar: **instruktioner** med regeln att inget skickas utan ditt ja och att inget får autosvar, ett **minne** med bolag, kontakter och vad som skickats, **arbetsytan** för jobbsök och nätverk och **dokumenten** med CV, brev och mallar. Projektet läser din erfarenhet från second brain och skriver jobbannonser, att göra och läget tillbaka.
+**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det kan vara ett ark eller några filer i en mapp på datorn.
 
-Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
-
-(Diagram: Projektet Karriär i stora drag.)
+(Diagram: Ett område i privatlivet, här Karriär: instruktioner, minne, arbetsytan och mappen. Streckat till vänster ett valfritt second brain för när flera områden behöver samma sak.)
 
 </div>
 
 <div class="zoom-steg" id="privat-karriar-yta" markdown>
 
-<p class="niva">Nivå 3 · inuti projektet</p>
+<p class="niva">Steg 2 · där du arbetar</p>
 
-### Var arbetet sker
+### Prata i trådar, spara det som blir kvar
 
-Tre platser. I **trådarna** pratar du med Claude om bolaget och rollen, brevutkasten och intervjuträningen. I **arken** ligger bolag, kontakter och vad som skickats. I **dokumenten** ligger det som blir kvar: CV per roll, skickade brev och mallar för utskick.
-
-Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller som mejl och LinkedIn-meddelanden efter ditt godkännande av exakt den texten. Mer i [Var saker ligger](06-var-saker-ligger.md).
+I trådarna pratar du med Claude om bolaget, brevet eller intervjun. Bolag och kontakter hålls i ett ark. Det som skickas sparas som dokument, så nästa ansökan börjar från förra. Inget lämnar projektet förrän du har godkänt exakt den texten.
 
 (Diagram: Arbetsytan i projektet Karriär som platser.)
 
@@ -876,80 +880,36 @@ Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller s
 
 </div>
 
-## Uppgifter i Karriär
+</div>
 
-Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
+<div class="sek-vinster" markdown>
 
-(Diagram: Ansökan)
-(Diagram: Nätverksutskick)
-(Diagram: Intervju)
+## Varför det lönar sig
 
-## Så bevakas annonserna
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Lösa brev från noll blir en lista över bolag med vad som skickats"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">Brev</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="146" y="16" width="104" height="18" rx="5" class="ill-vit"/><rect x="146" y="40" width="104" height="18" rx="5" class="ill-bla"/><rect x="146" y="64" width="104" height="18" rx="5" class="ill-vit"/><rect x="146" y="88" width="104" height="18" rx="5" class="ill-vit"/><text x="154" y="29" class="ill-txt">CV per roll</text><text x="154" y="53" class="ill-txt-v">Skickat: bolag A</text><text x="154" y="77" class="ill-txt">Intervju: bolag B</text><text x="154" y="101" class="ill-txt">Mall för utskick</text></svg></div><h3>Nästa ansökan börjar från förra</h3><p>Claude minns vilka bolag du har sökt, vad du skickade och vilket CV som passade. Du skriver inte om från noll, och du tappar inte bort en kontakt.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Frågan vad blir det till middag blir en veckomeny och en inköpslista"><g opacity=".55"><rect x="14" y="20" width="76" height="22" rx="11" class="ill-gra"/><text x="52" y="35" text-anchor="middle" class="ill-txt-m">Middag?</text><rect x="22" y="50" width="76" height="22" rx="11" class="ill-gra2"/><text x="60" y="65" text-anchor="middle" class="ill-txt-m">Middag?</text><rect x="14" y="80" width="76" height="22" rx="11" class="ill-gra"/><text x="52" y="95" text-anchor="middle" class="ill-txt-m">Middag?</text></g><path d="M108 60h26" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="150" y="14" width="96" height="58" rx="8" class="ill-vit"/><text x="158" y="28" class="ill-txt-b">Veckomeny</text><rect x="158" y="36" width="70" height="6" rx="3" class="ill-gra"/><rect x="158" y="48" width="80" height="6" rx="3" class="ill-gra"/><rect x="158" y="60" width="58" height="6" rx="3" class="ill-gra"/><rect x="150" y="80" width="96" height="24" rx="12" class="ill-bla"/><text x="198" y="96" text-anchor="middle" class="ill-txt-v">Inköpslista klar</text></svg></div><h3>Middagen är redan tänkt</h3><p>Claude vet vad du gillar och vad som brukar ta slut. På söndagen får du en meny och en lista, och veckan kräver färre beslut.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett kontoutdrag med rader blir en översikt per kategori"><rect x="14" y="16" width="76" height="90" rx="8" class="ill-vit"/><text x="52" y="32" text-anchor="middle" class="ill-txt-m">Kontoutdrag</text><g opacity=".7"><rect x="24" y="42" width="56" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="53" width="48" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="64" width="56" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="75" width="40" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="86" width="52" height="5" rx="2.5" class="ill-gra"/></g><path d="M102 60h26" class="ill-pil"/><path d="M122 54l7 6-7 6" class="ill-pil" fill="none"/><text x="144" y="26" class="ill-txt">Mat</text><rect x="208" y="18" width="38" height="10" rx="5" class="ill-bla"/><text x="144" y="48" class="ill-txt">Boende</text><rect x="208" y="40" width="30" height="10" rx="5" class="ill-bla"/><text x="144" y="70" class="ill-txt">Abonnemang</text><rect x="208" y="62" width="16" height="10" rx="5" class="ill-bla"/><text x="144" y="96" class="ill-txt-b">Avvikelse?</text><rect x="208" y="88" width="38" height="10" rx="5" class="ill-spar"/></svg></div><h3>Kontoutdraget blir en översikt</h3><p>Du laddar ner utdraget som fil. Claude sorterar i kategorier, jämför med budgeten och visar det som sticker ut.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Claude gör ett utkast, du säger ja, och först då skickas det"><rect x="14" y="30" width="64" height="60" rx="8" class="ill-vit"/><text x="46" y="48" text-anchor="middle" class="ill-txt-m">Utkast</text><rect x="24" y="58" width="44" height="5" rx="2.5" class="ill-gra"/><rect x="24" y="68" width="34" height="5" rx="2.5" class="ill-gra"/><path d="M86 60h20" class="ill-pil"/><path d="M100 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="114" y="44" width="56" height="32" rx="16" class="ill-bla"/><text x="142" y="64" text-anchor="middle" class="ill-txt-v">Ditt ja</text><path d="M178 60h20" class="ill-pil"/><path d="M192 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="204" y="44" width="44" height="32" rx="8" class="ill-vit"/><text x="226" y="64" text-anchor="middle" class="ill-txt">Skickat</text></svg></div><h3>Claude förbereder, du bestämmer</h3><p>Brev, varukorg och budget görs klara åt dig. Men inget skickas, beställs eller betalas förrän du har sagt ja.</p></div>
+</div>
 
-Diagrammen ovan visar vad som finns. Flödesdiagrammet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+</div>
 
-(Diagram: Så bevakas jobbannonser)
+<div class="sek-start" markdown>
 
-## Vardag och Privatekonomi
+<div class="sa-gar" markdown>
 
-Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och ett flödesdiagram.
-
-=== "Vardag"
-
-    Mat, inköp och det som dyker upp. **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** på Drive visar vad som finns hemma, så att mobilen når det. Matbutiken online och recept på webben används, och kalendern visar vem som äter hemma.
-
-    (Diagram: Projektet Vardag i stora drag.)
-
-    Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt som helst får säga att något är slut, men Vardag äger lagerarket och gör listan. Varukorgen fylls i den inbyggda webbläsaren och beställningen läggs först när du har sagt ja i tråden.
-
-    (Diagram: Arbetsytan i projektet Vardag som platser.)
-
-    Tre uppgifter: veckomeny varje söndag, matbeställning när listan är klar och "något är slut" när som helst från mobilen.
-
-    (Diagram: Veckomeny)
-    (Diagram: Matbeställning)
-    (Diagram: Något är slut)
-
-    (Diagram: Så beställs maten hem)
-
-=== "Privatekonomi"
-
-    Kontoutdrag, budget och sparande. **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** på Drive har transaktioner och budget. Bankens kontoutdrag laddar du ner själv som fil och Claude läser dem. Kvitton och fakturor kommer från mejlen.
-
-    (Diagram: Projektet Privatekonomi i stora drag.)
-
-    Arbetsytan har två spår: månadskoll och budget. Kontoutdragen sparas som original och ändras aldrig. Claude skriver i ekonomiarket och flyttar inga pengar. Ändringar i banken gör du.
-
-    (Diagram: Arbetsytan i projektet Privatekonomi som platser.)
-
-    Två uppgifter: månadskollen den 25:e och budgeten en gång per år. Matbudgeten läses av Vardag.
-
-    (Diagram: Månadskoll)
-    (Diagram: Budget)
-
-    (Diagram: Så går månadskollen)
-
-## Samma flöde för stora beslut
-
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
-
-## Sammanfattning
-
-| Projekt | Det du ger Claude | Det Claude gör | Det du bestämmer |
-|---|---|---|---|
-| Karriär | Annonser, CV, kontakter | Bevakar annonser, skriver utkast, tränar intervju | Vad som skickas, och exakt vilken text |
-| Vardag | Vad som är slut, vad du vill äta | Gör meny och lista, fyller varukorgen | Köpet: beställningen läggs efter ditt ja |
-| Privatekonomi | Kontoutdraget som fil | Kategoriserar, hittar avvikelser, föreslår budget | Budgeten och alla ändringar i banken |
-
-## Integritet och ekonomi
-
-Privata uppgifter som ekonomi stannar i ditt eget konto, i ditt eget ark på din Drive. Claude får aldrig dina bankinloggningar: du laddar ner kontoutdraget själv och lägger upp filen. Läs [Integritet](integritet.md) innan du lägger in något känsligt.
+<div markdown>
 
 ## Så kommer du igång
 
-1. **Välj ett projekt**: Karriär, Vardag eller Privatekonomi. Ta det som skaver mest.
-2. **Skapa ett projekt** i Claude och döp det efter området. Lägg inte in några filer eller instruktioner än.
-3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i vad du vill ha hjälp med på sista raden.
+1. **Välj ett område**: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
+2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter området. Inga filer eller instruktioner.
+3. **Klistra in prompten** i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.
+
+Har du redan ett projekt för området? Använd samma prompt där. Claude frågar innan den ändrar något.
+
+</div>
 
 <div class="startprompt" markdown>
 
@@ -958,18 +918,102 @@ Hjälp mig sätta upp det här projektet för något privat. Läs och följ inst
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
 Bakgrund:
-- Mall: privat projekt som i guiden (Karriär / Vardag / Privatekonomi)
-- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
+- Mall: privat projekt som i guiden
+- Området: (Karriär, Vardag eller Privatekonomi)
 - Det jag vill ha hjälp med:
 ```
 
 </div>
 
-Claude frågar först hur du gör det i dag, skriver om det du har till Markdown i en mapp och skriver projektets instruktioner sist. Har du redan ett projekt: skriv "redan i bruk", så går Claude igenom det som finns och frågar innan något ändras. Ge ingen bankinloggning. Ladda upp kontoutdrag som filer, och bara i ditt eget konto.
+</div>
 
----
+!!! warning "Du säger ja, Claude förbereder"
+    Utskick, beställningar och allt som kostar pengar kräver ditt ja. Ge aldrig Claude inloggningar till banken: ladda ner kontoutdraget själv och lägg upp filen. Privata uppgifter stannar i ditt eget konto. Mer i [Integritet](integritet.md).
 
-Nästa steg när projektet är igång: [Hur systemet växer](04-hur-systemet-vaxer.md). Vill du ha fler områden, gör samma sak för nästa.
+</div>
+
+</div>
+
+## Det här får du
+
+Ett projekt som vet vad området gäller och var allt ligger. Claude skriver om det du har till Markdown i en mapp och skriver projektets instruktioner sist. Sedan kan du fråga kort:
+
+- "Skriv ett brev till den här annonsen, utgå från CV:t för liknande roller."
+- "Gör veckans meny, det finns ris och linser hemma."
+- "Vad stack ut i månadens kontoutdrag?"
+
+<details class="note" markdown>
+<summary>Karriär: uppgifterna och hur annonserna bevakas</summary>
+
+Tre uppgifter återkommer i jobbsöket: ansökan, nätverksutskick och intervju. Varje rad är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
+
+(Diagram: Ansökan)
+
+(Diagram: Nätverksutskick)
+
+(Diagram: Intervju)
+
+Flödet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så bevakas jobbannonser)
+
+</details>
+
+<details class="note" markdown>
+<summary>Vardag: maten och inköpen</summary>
+
+**Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** visar vad som finns hemma, så att mobilen når det.
+
+(Diagram: Projektet Vardag i stora drag.)
+
+Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt som helst får säga att något är slut, men Vardag äger lagerarket och gör listan. Beställningen läggs först när du har sagt ja.
+
+(Diagram: Arbetsytan i projektet Vardag som platser.)
+
+(Diagram: Veckomeny)
+
+(Diagram: Matbeställning)
+
+(Diagram: Något är slut)
+
+(Diagram: Så beställs maten hem)
+
+</details>
+
+<details class="note" markdown>
+<summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
+
+**Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.
+
+(Diagram: Projektet Privatekonomi i stora drag.)
+
+Två spår: månadskollen den 25:e och budgeten en gång per år. Kontoutdragen sparas som original och ändras aldrig. Claude flyttar inga pengar. Ändringar i banken gör du.
+
+(Diagram: Arbetsytan i projektet Privatekonomi som platser.)
+
+(Diagram: Månadskoll)
+
+(Diagram: Budget)
+
+(Diagram: Så går månadskollen)
+
+</details>
+
+<details class="note" markdown>
+<summary>Samma flöde för stora beslut</summary>
+
+Inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+
+</details>
+
+<details class="note" markdown>
+<summary>Så kan det se ut när det har vuxit</summary>
+
+Tre projekt, ett second brain i mitten som alla läser, en förvaltare som håller ordning på det och några schemalagda uppgifter, till exempel månadskollen den 25:e. Det växer ett steg i taget, när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för privatlivet: second brain i mitten, projekten Karriär, Vardag och Privatekonomi, kopplingar till mejl, kalender, matbutik och bank.)
+
+</details>
 
 ## Nästa varv
 

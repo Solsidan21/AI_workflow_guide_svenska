@@ -68,6 +68,28 @@ START.update(aria="Ett kursprojekt: instruktioner, minne, arbetsytan och kursmap
                     ("Arbetsytan", "där du pluggar,", "en chatt per pass"), ("Kursmappen", "hela kursen som text,", "på din dator")],
              sb=[], sb_valfritt=["när du har flera kurser:", "din profil och terminens", "datum, som ett ark eller", "två filer i en mapp"], ext=[("Lärplattformen", "till exempel Canvas", None, "läser")])
 open(os.path.join(OUT, "student", "student-projekt-n2-start.html"), "w").write(fig(lib.level2(START), legend=False))
+# Nybörjarvarianter för de andra exempelsidorna, samma form som studentens.
+def start(persona, idx, namn, **kw):
+    pr = [p for p in PERSONAS if p["id"] == persona][0]["projects"][idx]
+    d = dict(pr["l2"]); d.update(sb=[], **kw)
+    open(os.path.join(OUT, persona, f"{namn}-n2-start.html"), "w").write(fig(lib.level2(d), legend=False))
+
+start("anstalld", 0, "anstalld-projekt",
+      aria="Ett uppdrag på jobbet: instruktioner, minne, arbetsytan och uppdragsmappen, som är uppdragets project brain. Till höger bolagets company brain, om arbetsgivaren har ett, som projektet bara läser. Streckat till vänster ditt eget second brain, valfritt, med hur du jobbar men aldrig bolagets data.",
+      du="arbetar", sub="ett projekt på jobbets konto",
+      boxes=[("Instruktioner", "bolagets format", "och dina regler"), ("Minne", "kunden, frågan,", "vem som granskar"), ("Arbetsytan", "där du arbetar,", "en chatt per uppgift"), ("Uppdragsmappen", "uppdragets", "project brain")],
+      sb_valfritt=["ditt eget: hur du", "jobbar och", "vill ha hjälp. Aldrig", "bolagets data."],
+      ext=[("Company brain", "om arbetsgivaren har ett", "läser", "läser"), ("Bolagets filer", "SharePoint eller Drive", "koppling", "båda")])
+start("smaforetagare", 0, "smaforetagare-projekt",
+      aria="Ett arbetsflöde i bolaget: instruktioner, minne, arbetsytan och underlaget. Streckat till vänster bolagets company brain, som du äger och som kommer när fler delar behöver samma sak.",
+      du="driver bolaget", sub="ett projekt för ett arbetsflöde",
+      boxes=[("Instruktioner", "hur bolaget", "gör det här"), ("Minne", "kunder, priser,", "vem gör vad"), ("Arbetsytan", "där arbetet görs,", "en chatt per uppgift"), ("Underlaget", "flödets", "project brain")],
+      sb_titel="Company brain", sb_etikett="senare, du äger det",
+      sb_valfritt=["när fler delar behöver", "samma regler, priser", "och mallar. Ett ark", "eller filer i en mapp."])
+start("privatliv", 0, "privat-karriar",
+      aria="Ett område i privatlivet, här Karriär: instruktioner, minne, arbetsytan och mappen. Streckat till vänster ett valfritt second brain för när flera områden behöver samma sak.",
+      sub="ett projekt för ett område",
+      sb_valfritt=["när flera områden", "behöver samma sak:", "din profil och dina", "regler, ett ark eller", "filer i en mapp."])
 print("klart:", sorted(os.listdir(OUT)))
 for p in sorted(os.listdir(OUT)):
     print(p, sorted(os.listdir(os.path.join(OUT, p))))
