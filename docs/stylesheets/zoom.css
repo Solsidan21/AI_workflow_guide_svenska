@@ -103,3 +103,15 @@
 .md-typeset ul.mom-rader{list-style:none;margin-left:0;padding-left:0}
 .md-typeset ul.mom-rader li{margin-left:0;padding:.35rem 0;border-bottom:1px solid var(--line)}
 .md-typeset .mom-rad[hidden]{display:none}
+
+/* Studentsidan: vinster som illustrerade kort */
+.md-typeset .vinster{display:grid;gap:1rem;margin:1rem 0 1.2rem}
+@media(min-width:60em){.md-typeset .vinster{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.md-typeset .vinst h3{margin:.8em 0 .3em;font-size:.95rem}
+.md-typeset .vinst p{margin:0;font-size:.74rem;color:var(--mute);line-height:1.55}
+.md-typeset .vinst .ill{background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1rem .8rem}
+.md-typeset .vinst .ill svg{display:block;width:100%;height:auto}
+.ill-gra{fill:#d5dae4}.ill-gra2{fill:#c3cad8}.ill-vit{fill:#fff;stroke:#d5dae4}.ill-bla{fill:var(--proj)}.ill-spar{fill:#fff;stroke:#d5dae4;stroke-dasharray:4 3}
+.ill-pil{stroke:var(--proj);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.ill-txt,.ill-txt-v,.ill-txt-m,.ill-txt-b{font:600 9.5px Inter,system-ui,sans-serif}
+.ill-txt{fill:#3a4252}.ill-txt-v{fill:#fff}.ill-txt-m{fill:#6b7385}.ill-txt-b{fill:var(--proj-t)}

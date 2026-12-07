@@ -12,6 +12,66 @@ hide:
 
 För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.
 
+## Så fungerar det
+
+Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slipper förklara den. Scrolla, så visar diagrammet vad som finns i ett kursprojekt. Claude sätter upp allt åt dig.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="student-projekt" markdown>
+
+<p class="niva">Steg 1 · ditt kursprojekt</p>
+
+### Fyra delar, samma i alla kurser
+
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det gröna till vänster är för senare, om du får fler kurser.
+
+--8<-- "student/student-projekt-n2.html"
+
+</div>
+
+<div class="zoom-steg" id="student-yta" markdown>
+
+<p class="niva">Steg 2 · där du pluggar</p>
+
+### En chatt per pass
+
+Du pluggar i chattar, ett pass i taget. Studieplanen och övningsfrågorna öppnas bredvid chatten. Det som ska finnas kvar sparas i kursmappen, så nästa chatt vet var du är.
+
+--8<-- "student/student-projekt-n3.html"
+
+</div>
+
+</div>
+
+<details class="note" markdown>
+<summary>Vem gör vad, steg för steg</summary>
+
+Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+--8<-- "student/student-projekt-flode-sa-fylls-kursmappen.html"
+
+--8<-- "student/student-projekt-flode-sa-tas-studieplanen-fram.html"
+
+--8<-- "student/student-projekt-flode-sa-gar-ett-pass.html"
+
+</details>
+
+## Varför det lönar sig
+
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Högar av PDF:er blir en ordnad lista med filer"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">kap-03.md</text><text x="158" y="53" class="ill-txt-v">kap-04.md</text><text x="158" y="77" class="ill-txt">tenta-juni.md</text><text x="158" y="101" class="ill-txt">tentaindex.md</text></g></svg></div><h3>Svar som följer din kurs</h3><p>PDF:er läser Claude bara delvis. Som text, en fil per kapitel och tenta, hittar Claude rätt sida och följer bokens beteckningar.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Många meddelanden fram och tillbaka blir en kort fråga och ett svar"><g opacity=".55"><rect x="14" y="12" width="56" height="12" rx="6" class="ill-gra"/><rect x="36" y="30" width="56" height="12" rx="6" class="ill-gra2"/><rect x="14" y="48" width="64" height="12" rx="6" class="ill-gra"/><rect x="30" y="66" width="62" height="12" rx="6" class="ill-gra2"/><rect x="14" y="84" width="50" height="12" rx="6" class="ill-gra"/><rect x="40" y="102" width="52" height="12" rx="6" class="ill-gra2"/></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="160" y="22" width="88" height="22" rx="11" class="ill-bla"/><text x="204" y="37" text-anchor="middle" class="ill-txt-v">Vad återkommer?</text><rect x="146" y="54" width="102" height="48" rx="10" class="ill-vit"/><rect x="156" y="65" width="70" height="6" rx="3" class="ill-gra"/><rect x="156" y="77" width="82" height="6" rx="3" class="ill-gra"/><rect x="156" y="89" width="54" height="6" rx="3" class="ill-gra"/></svg></div><h3>En kort fråga räcker</h3><p>Claude vet redan vilken kurs det är, vad som examineras och var allt ligger. Mindre fram och tillbaka, mer tid till själva pluggandet.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan kursprojekt läses hela PDF:en vid varje fråga, med kursprojekt bara några filer"><text x="14" y="30" class="ill-txt-m">Hela PDF:en, varje fråga</text><rect x="14" y="38" width="232" height="16" rx="8" class="ill-gra"/><text x="14" y="80" class="ill-txt-b">Bara filerna frågan gäller</text><rect x="14" y="88" width="232" height="16" rx="8" class="ill-spar"/><rect x="14" y="88" width="46" height="16" rx="8" class="ill-bla"/></svg></div><h3>Mindre användning per fråga</h3><p>Claude läser bara filerna frågan gäller, i stället för hela PDF:en varje gång. Då räcker gränsen längre när du pluggar som mest.</p></div>
+</div>
+
+<details class="note" markdown>
+<summary>Setupen är en investering i användning</summary>
+
+Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen.
+
+</details>
+
 <div class="sa-gar" markdown>
 
 <div markdown>
@@ -34,14 +94,13 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 
 Kursen:
 Lärosäte:
-- Examinerande moment: (valfritt, Claude hittar dem annars)
 ```
 
 </div>
 
 </div>
 
-<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet.</p>
+<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet. Claude tar själv reda på hur kursen examineras.</p>
 
 ## Det här får du
 
@@ -64,63 +123,6 @@ Sedan kan du fråga kort:
 - "Rätta min lösning på uppgift 3 mot facit."
 
 Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
-
-## Varför det lönar sig
-
-| | Utan kursprojekt | Med kursprojekt |
-|---|---|---|
-| **Svaren** | Bygger på PDF:er som Claude bara delvis har läst | Följer kursens bok, beteckningar och gamla tentor |
-| **Din tid** | Du förklarar kursen och ni går fram och tillbaka | En kort fråga räcker, och tiden går till att plugga |
-| **Användningen** | Hela PDF:en läses om vid varje fråga | Claude läser bara de filer frågan gäller |
-
-<details class="note" markdown>
-<summary>Setupen är en investering i användning</summary>
-
-Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen, så risken att slå i taket när du pluggar blir mycket mindre.
-
-</details>
-
-## Hur examineras kursen?
-
-Välj det som stämmer. Claude läser också ut det ur kursplanen, så valet behövs inte, men det skrivs in i prompten ovan.
-
-<div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
-
-<ul class="mom-rader">
-<li class="mom-rad" data-moment="skriftlig-tenta"><b>Skriftlig tenta:</b> Claude gör ett tentaindex av gamla tentor, övar med frågor i tentans stil och rättar mot facit.</li>
-<li class="mom-rad" data-moment="hemtenta-eller-essa"><b>Hemtenta eller essä:</b> Claude granskar dina utkast mot bedömningskriterierna. Texten skriver du.</li>
-<li class="mom-rad" data-moment="inlamningsuppgift"><b>Inlämningsuppgift:</b> Claude går igenom instruktionen och kriterierna med dig och ger respons, utan att lösa uppgiften åt dig.</li>
-<li class="mom-rad" data-moment="presentation"><b>Presentation:</b> Claude hjälper dig hitta budskapet och övar med frågor från publiken.</li>
-<li class="mom-rad" data-moment="muntlig-tenta"><b>Muntlig tenta:</b> Claude låter dig förklara och ställer följdfrågor.</li>
-<li class="mom-rad" data-moment="laboration"><b>Laboration:</b> Claude går igenom instruktionen i förväg och hjälper dig felsöka data och resonemang.</li>
-</ul>
-
-<details class="note" markdown>
-<summary>Se varje moment som diagram</summary>
-
-Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
-
---8<-- "student/student-projekt-moment-skriftlig-tenta.html"
---8<-- "student/student-projekt-moment-hemtenta-eller-essa.html"
---8<-- "student/student-projekt-moment-inlamningsuppgift.html"
---8<-- "student/student-projekt-moment-presentation.html"
---8<-- "student/student-projekt-moment-muntlig-tenta.html"
---8<-- "student/student-projekt-moment-laboration.html"
-
-</details>
-
-<details class="note" markdown>
-<summary>Vem gör vad, steg för steg</summary>
-
-Samma varv återkommer i alla projekt: [Varven](05-varven.md).
-
---8<-- "student/student-projekt-flode-sa-fylls-kursmappen.html"
-
---8<-- "student/student-projekt-flode-sa-tas-studieplanen-fram.html"
-
---8<-- "student/student-projekt-flode-sa-gar-ett-pass.html"
-
-</details>
 
 ## Har du flera kurser?
 
@@ -146,49 +148,14 @@ Du får `profil.md` och `terminen.md` i en gemensam mapp, och en rad att lägga 
 
 </details>
 
-## Så kan det se ut efter en termin
+<details class="note" markdown>
+<summary>Så kan det se ut efter en termin</summary>
 
-Scrolla, så zoomar diagrammet in från helheten till ett kursprojekt. Du börjar med nivå 2, ett projekt. Resten kommer när du behöver det.
-
-<div class="zoom" markdown>
-
-<div class="zoom-steg" id="student" markdown>
-
-<p class="niva">Nivå 1 · hela upplägget</p>
-
-### Efter en termin
-
-Ett projekt per kurs och några till, till exempel för sommarjobbet. I mitten ett second brain som alla läser, och en förvaltare som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna. Så växer det: [kapitel 04](04-hur-systemet-vaxer.md).
+Ett projekt per kurs och några till, till exempel för sommarjobbet. I mitten ett second brain som alla läser, och en förvaltare som håller ordning på det. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
 
 --8<-- "student/n1.html"
 
-</div>
-
-<div class="zoom-steg" id="student-projekt" markdown>
-
-<p class="niva">Nivå 2 · ett projekt</p>
-
-### Ett kursprojekt
-
-Det enda du sätter upp från början: instruktioner, ett minne med kursfakta, platsen där du pluggar och kursmappen. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
-
---8<-- "student/student-projekt-n2.html"
-
-</div>
-
-<div class="zoom-steg" id="student-yta" markdown>
-
-<p class="niva">Nivå 3 · inuti projektet</p>
-
-### Var arbetet sker
-
-Du pluggar i chattar, ett pass i taget. Det du tittar på, som studieplanen, ligger bredvid chatten. Det som ska finnas kvar sparas i kursmappen. Mer i [Var saker ligger](06-var-saker-ligger.md).
-
---8<-- "student/student-projekt-n3.html"
-
-</div>
-
-</div>
+</details>
 
 ## Ett större arbete
 
