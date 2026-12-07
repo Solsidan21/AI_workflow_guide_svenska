@@ -11,7 +11,8 @@ hide:
 !!! abstract "Kort version"
     - Skapa ett projekt med kursens namn. Inget mer.
     - Klistra in prompten i [Så kommer du igång](#sa-kommer-du-igang) i en ny chatt i projektet. Du behöver bara skriva kurs och lärosäte. Claude hittar resten, och du loggar in på lärplattformen.
-    - Kursens material görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp PDF:er igen.
+    - Kursens material görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp PDF:er igen. Det kostar användning en gång och sparar den sedan, se [Varför det lönar sig](#varfor-det-lonar-sig).
+    - Har du flera kurser kan de dela ett second brain med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
 
 ## Känner du igen dig?
 
@@ -21,6 +22,17 @@ hide:
 - **Användningsgränsen tar slut** mitt i tentaveckan.
 
 Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för ögon: för att hitta tre rader måste Claude ta in hela filen. Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
+
+## Varför det lönar sig
+
+| | Utan kursprojekt | Med kursprojekt |
+|---|---|---|
+| **Svaren** | Bygger på PDF:er som Claude bara delvis har läst | Följer kursens bok, beteckningar och gamla tentor |
+| **Din tid** | Du förklarar kursen i varje chatt, och det blir mycket fram och tillbaka | Claude kan kursen redan, och en kort fråga räcker |
+| **Pluggandet** | Mycket tid går åt till att leta och förklara | Mer tid till själva pluggandet, och tentaindexet visar vad som återkommer |
+| **Användningen** | Hela PDF:en läses om vid varje fråga | Claude läser bara de filer frågan gäller |
+
+**Se setupen som en investering.** Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den därför när du inte behöver Claude till annat de närmaste timmarna. Den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Efter det läser varje pluggchatt några små filer i stället för hela kursen, så risken att slå i taket när du väl pluggar blir mycket mindre.
 
 ## Så kommer du igång
 
@@ -46,6 +58,38 @@ Lärosäte:
 När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där. Använder du bara webbläsaren går det också, men då laddar du själv ned filerna från lärplattformen och upp dem i projektet.
 
 **Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
+
+## Har du flera kurser?
+
+Med ett projekt per kurs märker du snart att samma sak behövs i alla: hur du lär dig bäst, hur du vill ha förklaringar och vad som händer i de andra kurserna. Skriver du det i varje projekt glider versionerna isär, och inget projekt ser hela terminen. Ett **second brain för plugget** samlar det på ett ställe som alla kursprojekt läser.
+
+Pluggar du bara en kurs behöver du det inte än. Börja med kursprojektet.
+
+| Det du får | Varför det hjälper |
+|---|---|
+| `profil.md`: hur du lär dig och vill ha hjälp | Varje kurs förklarar på det sätt som fungerar för dig, utan att du säger det igen |
+| `terminen.md`: alla kurser, moment och datum | Claude ser hela terminen när du planerar veckan |
+| En rad i varje kursprojekts instruktioner | En regel ändras på ett ställe och gäller i alla kurser |
+
+Den lätta versionen tar några minuter. Klistra in prompten i en ny chatt i det kursprojekt du använder mest.
+
+<div class="startprompt" markdown>
+
+```text
+Hjälp mig skapa ett second brain för plugget, den lätta versionen. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md
+
+Mina kurser: (valfritt, Claude hittar kursmapparna annars)
+```
+
+</div>
+
+Det kan växa senare, med en uppgiftslista eller ett projekt som håller ordning på det, men först när det skaver. Tecknen står i [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
+
+??? begrepp "Begrepp: Second brain"
+    --8<-- "second-brain.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#second-brain)
 
 ## Så ser det ut
 
@@ -145,7 +189,7 @@ Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma
 
 | Nivå | Det du ser | Det du gör |
 |---|---|---|
-| Hela upplägget | Projekt, second brain, förvaltare, kopplingar | Inget än. Det växer fram. |
+| Hela upplägget | Projekt, second brain, förvaltare, kopplingar | Inget än. Med flera kurser: [second brain, lätt version](#har-du-flera-kurser). |
 | Ett projekt | Instruktioner, minne, arbetsyta, kursmapp | Skapar projektet och kör prompten |
 | Arbetsytan | Trådar, artefakter, kursmappen | Pluggar i trådar, sparar i mappen |
 | Momenten | Ett spår per examination | Väljer dina moment ovan |

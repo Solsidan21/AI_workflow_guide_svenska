@@ -206,6 +206,8 @@ Bygg inte om något härifrån. Det du kan se härifrån är bara det användare
 
 Säg att första delen är samma prompt som på startsidan, och att det är inne i projektet som analysen och förbättringarna görs, eftersom det är där Claude ser instruktionerna, materialet och hur projektet har använts. Säg också att det kan ta längre tid ju mer hen redan har, och att det brukar ge mer. Gå sedan till steg 4.
 
+Har användaren flera kursprojekt och inget gemensamt ställe för dem, erbjud ett second brain för plugget, den lätta versionen, som ett alternativ till att börja med ett enskilt projekt. Säg varför i två meningar: samma sak behövs i alla kurser (hur hen lär sig, regler, terminens datum), och står det i varje projekt glider versionerna isär och inget projekt ser hela terminen. Låt hen välja. Väljer hen det, ge prompten ovan med "Det här vill jag göra:" följt av "Skapa ett second brain för plugget, den lätta versionen. Läs och följ instruktionerna här: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md" och en bakgrund med kurserna och var deras material ligger. Den klistras in i det kursprojekt hen använder mest. Har användaren inga projekt, eller bara en kurs, ta inte upp det.
+
 Har användaren redan något som håller ihop flera projekt, till exempel ett centralt projekt, en lista eller schemalagda uppgifter, ta upp det kort i bakgrunden. Bygg inte om det. Det kan utvärderas på samma sätt som ett annat projekt, när hen vill.
 
 Är fokus en lokal mapp med regelfil och inte ett projekt i appen, ge samma prompt. Den klistras in i en ny chatt i Claude-appen på datorn med mappen kopplad, eller i Claude Code startat i mappen. Skriv i bakgrunden att det är en mapp och vad regelfilen heter. `setup/fokusprojekt.md` har ett eget avsnitt för det fallet.
@@ -326,6 +328,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Dela resultat, inte innehåll: lägesrapporter mellan områden | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#dela-resultat-inte-innehall |
 | En skrivare per dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#en-skrivare-per-dokument-manga-lasare |
 | Hur systemet växer: ett projekt, second brain, förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
+| Second brain för plugget, lätt version, och varför kursprojektet lönar sig | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#har-du-flera-kurser |
 | Hur du vet att det är dags för nästa steg | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#hur-du-vet-att-det-ar-dags |
 | Ett eget projekt för större ombyggnader | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader |
 | Varven: uppsättning, användning, utvärdering, städning | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/ |

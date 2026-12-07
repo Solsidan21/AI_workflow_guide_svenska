@@ -124,7 +124,7 @@ Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget.
 - Samma regel, till exempel "skriv aldrig text åt mig", står i flera projekts instruktioner, och de har börjat skilja sig åt.
 - Tentor, inlämningar, jobbpass och privata ärenden ligger i olika projekt, och ingen ser hela veckan.
 
-**Steget:** ett gemensamt second brain med en profil, gemensamma regler och en uppgiftslista.
+**Steget:** ett gemensamt second brain med en profil, gemensamma regler och en uppgiftslista. Pluggar du finns en lätt version för flera kurser, med prompt: [Har du flera kurser?](kursprojekt.md#har-du-flera-kurser)
 
 ### Dags för en förvaltare
 

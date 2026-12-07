@@ -79,3 +79,14 @@
 .md-typeset .topp-problem li,.md-typeset .topp-problem p{font-size:.78rem}
 .md-typeset .topp+.vem{margin-top:.6rem}
 .md-typeset .vem>p{font-size:.75rem}
+
+/* Startsidans två prompter, kompakt bredvid varandra */
+.md-typeset .prompter{display:grid;gap:1rem;margin:1.5rem 0 2rem}
+@media(min-width:60em){.md-typeset .prompter{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.md-typeset .prompter .startprompt{margin:0;padding:.2rem 1.1rem .8rem;display:flex;flex-direction:column}
+.md-typeset .prompter .startprompt h2{font-size:1.05rem;margin:.8em 0 .2em}
+.md-typeset .prompter .startprompt p{font-size:.72rem;margin:.4em 0}
+.md-typeset .prompter .startprompt p.for{color:#fff;font-weight:600;font-size:.75rem}
+.md-typeset .prompter .startprompt pre{margin:.5em 0}
+.md-typeset .prompter .startprompt pre>code{font-size:.62rem;line-height:1.55;max-height:11.5rem;overflow:auto}
+.md-typeset .prompter .startprompt>p:last-child{margin-top:auto}

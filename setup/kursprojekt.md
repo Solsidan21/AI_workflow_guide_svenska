@@ -17,7 +17,7 @@ Allt annat tar du reda på själv. Det tunga, att skriva om materialet, sköter 
 - **Fråga inte om det du kan ta reda på.** Lärplattform, kurskod, termin, schema, tentadatum, examinerande moment, kursbok och tillåtna hjälpmedel finns nästan alltid på lärplattformen eller lärosätets webbplats. Leta först och berätta sedan vad du hittade i en mening ("Jag hittade Canvas, kursen NEKG31 den här terminen och momenten X och Y. Säg till om något är fel."). Det är ett besked och inte en fråga: fortsätt direkt utan att vänta på svar. Fråga bara när du inte hittar något eller är osäker mellan flera kurser.
 - **Läs inte hela `fokusprojekt.md`.** Den filen hänvisas bara till för de punkter som anges i steg 4. Dess steg, frågor om repo, mobil och inlärning, och tidsangivelser gäller inte här.
 - **En fråga i taget**, kort, och bara när du inte kan gå vidare utan svar.
-- **Prata inte om system.** Nämn inte second brain, förvaltare, andra projekt eller resten av guiden om användaren inte frågar. Det här är ett kursprojekt och inget mer.
+- **Prata inte om system.** Nämn inte second brain, förvaltare, andra projekt eller resten av guiden om användaren inte frågar. Det här är ett kursprojekt och inget mer. Enda undantaget är den mening om second brain som steg 5 beskriver, och bara när användaren redan har andra kurser.
 - **Lösenord och inloggning sköter användaren själv.** Be aldrig om lösenord, BankID-koder eller åtkomstnycklar, och leta inte vägar runt en inloggning.
 - **Ändra aldrig originalen.** Du skriver bara nya filer i kursmappen och instruktionerna.
 - **Gör inte kursarbetet här.** Ingen pluggning, inga lösningar på inlämningar. Det blir första riktiga chatten.
@@ -72,5 +72,6 @@ Avsluta med:
 1. en kort sammanfattning av vad som finns i mappen (en mening per undermapp),
 2. en prompt för första pluggchatten, i ett kodblock, utifrån det moment som ligger närmast i tid, till exempel "Gå igenom tentaindexet och föreslå vad jag ska börja med inför tentan den 14 januari." Säg att den klistras in i en ny chatt i samma projekt,
 3. en mening om att samma prompt från guiden fungerar för nästa kurs, och en länk till sidan: https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/
+4. bara om användaren redan har andra kurser, till exempel för att du ser andra kursmappar bredvid den här eller för att hen har nämnt andra kursprojekt: en mening om att kurserna kan dela ett second brain med hens profil och terminens datum, så att hen slipper säga samma sak i varje kurs och Claude ser hela terminen, och att den lätta versionen tar några minuter med prompten under "Har du flera kurser?" på https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#har-du-flera-kurser. Det är ett erbjudande. Fråga inte och vänta inte på svar. Är det här användarens första kurs, nämn det inte.
 
 Mer behövs inte. Vill användaren veta mer om hur upplägget kan växa senare, hänvisa till https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/.

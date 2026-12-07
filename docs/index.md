@@ -87,11 +87,15 @@ Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det
 </div>
 
 
+<div class="prompter" markdown>
+
 <div class="startprompt" markdown>
 
 ## Vet du inte var du ska börja?
 
-Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+<p class="for">För dig som inte vet vad du vill ha, eller har flera projekt och vill få ordning på dem.</p>
+
+Klistra in i en **ny chatt utanför alla projekt**. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:
@@ -100,15 +104,17 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
 ```
 
-Claude frågar hur du arbetar i dag och tar det därifrån. Du behöver inte ha ett system och inte läsa något först. [Vad som händer, steg för steg](kom-igang.md).
+[Vad som händer, steg för steg](kom-igang.md)
 
 </div>
 
-<div class="wrap" markdown>
+<div class="startprompt" markdown>
 
 ## När du vill bygga vidare
 
-Har du redan ett projekt och vill ta nästa steg? Klistra in det här i en ny chatt i projektet och skriv vad du vill göra på sista raden.
+<p class="for">För dig som redan har ett projekt som fungerar och vill ta nästa steg.</p>
+
+Klistra in i en **ny chatt i projektet** och skriv vad du vill på sista raden, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".
 
 ```text
 Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
@@ -119,6 +125,10 @@ Ställ en fråga i taget.
 
 Det här vill jag göra:
 ```
+
+[Hur ett system växer](04-hur-systemet-vaxer.md)
+
+</div>
 
 </div>
 
