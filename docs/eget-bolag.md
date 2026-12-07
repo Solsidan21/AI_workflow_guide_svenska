@@ -74,19 +74,6 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 </div>
 
-<div class="sek-vinster" markdown>
-
-## Varför det lönar sig
-
-<div class="vinster" markdown="0">
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Samma mall inklistrad i varje chatt blir en kort fråga i ett projekt som redan har mallen"><g opacity=".55"><rect x="14" y="14" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="31" text-anchor="middle" class="ill-txt-m">offertmall</text><rect x="14" y="47" width="78" height="26" rx="6" class="ill-gra2"/><text x="53" y="64" text-anchor="middle" class="ill-txt-m">prislista</text><rect x="14" y="80" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="97" text-anchor="middle" class="ill-txt-m">kundinfo</text></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="148" y="22" width="100" height="22" rx="11" class="ill-bla"/><text x="198" y="37" text-anchor="middle" class="ill-txt-v">Offert, kund X</text><rect x="148" y="54" width="100" height="48" rx="10" class="ill-vit"/><rect x="158" y="65" width="70" height="6" rx="3" class="ill-gra"/><rect x="158" y="77" width="80" height="6" rx="3" class="ill-gra"/><rect x="158" y="89" width="52" height="6" rx="3" class="ill-gra"/></svg></div><h3>Du slipper klistra in samma sak</h3><p>Mallen, priserna och hur ni brukar göra finns redan i projektet. En kort fråga räcker.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett svar pekar tillbaka på filen det bygger på, och originalet ligger kvar orört"><rect x="14" y="30" width="96" height="60" rx="10" class="ill-bla"/><text x="62" y="54" text-anchor="middle" class="ill-txt-v">Svar från Claude</text><text x="62" y="72" text-anchor="middle" class="ill-txt-v">enligt hyra.md</text><path d="M122 60h22" class="ill-pil"/><path d="M138 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="156" y="22" width="90" height="26" rx="6" class="ill-vit"/><text x="201" y="39" text-anchor="middle" class="ill-txt">avtal/hyra.md</text><rect x="156" y="72" width="90" height="26" rx="6" class="ill-spar"/><text x="201" y="89" text-anchor="middle" class="ill-txt-m">original, orört</text><path d="M201 50v20" stroke="#c3cad8" stroke-width="2" stroke-dasharray="3 3"/></svg></div><h3>Svar som går att följa tillbaka</h3><p>Underlaget blir text, och originalen ligger kvar. Du ser vilket kvitto eller avtal ett svar bygger på.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Claude lägger fram förslag, och först när du säger ja blir det bokfört eller skickat"><rect x="14" y="40" width="72" height="40" rx="8" class="ill-vit"/><text x="50" y="64" text-anchor="middle" class="ill-txt">Förslag</text><path d="M94 60h20" class="ill-pil"/><path d="M108 54l7 6-7 6" class="ill-pil" fill="none"/><circle cx="140" cy="60" r="18" class="ill-bla"/><text x="140" y="64" text-anchor="middle" class="ill-txt-v">Ja</text><path d="M166 60h20" class="ill-pil"/><path d="M180 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="194" y="40" width="54" height="40" rx="8" class="ill-vit"/><text x="221" y="64" text-anchor="middle" class="ill-txt">Klart</text><text x="140" y="104" text-anchor="middle" class="ill-txt-b">Du godkänner alltid</text></svg></div><h3>Du har kvar kontrollen</h3><p>Konteringar, fakturor och kundsvar läggs fram som förslag. Inget bokförs eller skickas utan ditt ja.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Tre arbetsflöden läser samma regler och priser från bolagets company brain"><rect x="14" y="12" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="28" text-anchor="middle" class="ill-txt">Ekonomi</text><rect x="14" y="48" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="64" text-anchor="middle" class="ill-txt">Offerter</text><rect x="14" y="84" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="100" text-anchor="middle" class="ill-txt">Kundfrågor</text><path d="M104 24L150 52M104 60H150M104 96L150 68" class="ill-pil" fill="none"/><rect x="156" y="30" width="92" height="60" rx="10" class="ill-bla"/><text x="202" y="55" text-anchor="middle" class="ill-txt-v">Company brain</text><text x="202" y="71" text-anchor="middle" class="ill-txt-v">regler, priser</text></svg></div><h3>Ett company brain som du äger</h3><p>När fler delar behöver samma regler, priser och mallar flyttar de till en gemensam plats. Alla läser samma sak.</p></div>
-</div>
-
-</div>
-
 <div class="sek-start" markdown>
 
 <div class="sa-gar" markdown>
@@ -124,7 +111,22 @@ Bakgrund:
 
 </div>
 
-## Det här får du
+## Mer om det här
+
+<details class="note" id="varfor-det-lonar-sig" markdown>
+<summary>Varför det lönar sig</summary>
+
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Samma mall inklistrad i varje chatt blir en kort fråga i ett projekt som redan har mallen"><g opacity=".55"><rect x="14" y="14" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="31" text-anchor="middle" class="ill-txt-m">offertmall</text><rect x="14" y="47" width="78" height="26" rx="6" class="ill-gra2"/><text x="53" y="64" text-anchor="middle" class="ill-txt-m">prislista</text><rect x="14" y="80" width="78" height="26" rx="6" class="ill-gra"/><text x="53" y="97" text-anchor="middle" class="ill-txt-m">kundinfo</text></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="148" y="22" width="100" height="22" rx="11" class="ill-bla"/><text x="198" y="37" text-anchor="middle" class="ill-txt-v">Offert, kund X</text><rect x="148" y="54" width="100" height="48" rx="10" class="ill-vit"/><rect x="158" y="65" width="70" height="6" rx="3" class="ill-gra"/><rect x="158" y="77" width="80" height="6" rx="3" class="ill-gra"/><rect x="158" y="89" width="52" height="6" rx="3" class="ill-gra"/></svg></div><h3>Du slipper klistra in samma sak</h3><p>Mallen, priserna och hur ni brukar göra finns redan i projektet. En kort fråga räcker.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett svar pekar tillbaka på filen det bygger på, och originalet ligger kvar orört"><rect x="14" y="30" width="96" height="60" rx="10" class="ill-bla"/><text x="62" y="54" text-anchor="middle" class="ill-txt-v">Svar från Claude</text><text x="62" y="72" text-anchor="middle" class="ill-txt-v">enligt hyra.md</text><path d="M122 60h22" class="ill-pil"/><path d="M138 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="156" y="22" width="90" height="26" rx="6" class="ill-vit"/><text x="201" y="39" text-anchor="middle" class="ill-txt">avtal/hyra.md</text><rect x="156" y="72" width="90" height="26" rx="6" class="ill-spar"/><text x="201" y="89" text-anchor="middle" class="ill-txt-m">original, orört</text><path d="M201 50v20" stroke="#c3cad8" stroke-width="2" stroke-dasharray="3 3"/></svg></div><h3>Svar som går att följa tillbaka</h3><p>Underlaget blir text, och originalen ligger kvar. Du ser vilket kvitto eller avtal ett svar bygger på.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Claude lägger fram förslag, och först när du säger ja blir det bokfört eller skickat"><rect x="14" y="40" width="72" height="40" rx="8" class="ill-vit"/><text x="50" y="64" text-anchor="middle" class="ill-txt">Förslag</text><path d="M94 60h20" class="ill-pil"/><path d="M108 54l7 6-7 6" class="ill-pil" fill="none"/><circle cx="140" cy="60" r="18" class="ill-bla"/><text x="140" y="64" text-anchor="middle" class="ill-txt-v">Ja</text><path d="M166 60h20" class="ill-pil"/><path d="M180 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="194" y="40" width="54" height="40" rx="8" class="ill-vit"/><text x="221" y="64" text-anchor="middle" class="ill-txt">Klart</text><text x="140" y="104" text-anchor="middle" class="ill-txt-b">Du godkänner alltid</text></svg></div><h3>Du har kvar kontrollen</h3><p>Konteringar, fakturor och kundsvar läggs fram som förslag. Inget bokförs eller skickas utan ditt ja.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Tre arbetsflöden läser samma regler och priser från bolagets company brain"><rect x="14" y="12" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="28" text-anchor="middle" class="ill-txt">Ekonomi</text><rect x="14" y="48" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="64" text-anchor="middle" class="ill-txt">Offerter</text><rect x="14" y="84" width="84" height="24" rx="12" class="ill-vit"/><text x="56" y="100" text-anchor="middle" class="ill-txt">Kundfrågor</text><path d="M104 24L150 52M104 60H150M104 96L150 68" class="ill-pil" fill="none"/><rect x="156" y="30" width="92" height="60" rx="10" class="ill-bla"/><text x="202" y="55" text-anchor="middle" class="ill-txt-v">Company brain</text><text x="202" y="71" text-anchor="middle" class="ill-txt-v">regler, priser</text></svg></div><h3>Ett company brain som du äger</h3><p>När fler delar behöver samma regler, priser och mallar flyttar de till en gemensam plats. Alla läser samma sak.</p></div>
+</div>
+
+</details>
+
+<details class="note" id="det-har-far-du" markdown>
+<summary>Det här får du</summary>
 
 Underlaget som text i en mapp på datorn, och instruktioner som säger var allt ligger.
 
@@ -155,7 +157,10 @@ Det är arbetsflödets [project brain](ordlista.md#project-brain). Sedan kan du 
 
 </details>
 
-## Hur ett bolag med company brain hänger ihop
+</details>
+
+<details class="note" id="hur-ett-bolag-med-company-brain-hanger-ihop" markdown>
+<summary>Hur ett bolag med company brain hänger ihop</summary>
 
 När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de till en gemensam plats: bolagets **company brain**. Till skillnad från en anställd äger du den själv.
 
@@ -180,7 +185,10 @@ Ett projekt per del av bolaget, och i mitten ett company brain med en förvaltar
 
 </details>
 
-## Så växer det
+</details>
+
+<details class="note" id="sa-vaxer-det" markdown>
+<summary>Så växer det</summary>
 
 <div class="vaxer-sa" markdown>
 
@@ -195,3 +203,5 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 </div>
 
 </div>
+
+</details>

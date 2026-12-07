@@ -78,19 +78,6 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 </div>
 
-<div class="sek-vinster" markdown>
-
-## Varför det lönar sig
-
-<div class="vinster" markdown="0">
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Riktlinjer, mallar och rapporter som PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">uppdraget.md</text><text x="158" y="53" class="ill-txt-v">riktlinjer.md</text><text x="158" y="77" class="ill-txt">mall-rapport.md</text><text x="158" y="101" class="ill-txt">forra-rapporten.md</text></g></svg></div><h3>Underlaget en gång, inte varje chatt</h3><p>Riktlinjer, mallar och tidigare leveranser görs om till text en gång. Sedan hittar Claude rätt avsnitt själv, och du slutar ladda upp samma filer.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett allmänt utkast blir ett utkast i bolagets mall"><g opacity=".55"><rect x="14" y="20" width="76" height="84" rx="6" class="ill-vit"/><rect x="24" y="32" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="46" width="48" height="6" rx="3" class="ill-gra"/><rect x="24" y="60" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="74" width="40" height="6" rx="3" class="ill-gra"/><rect x="24" y="88" width="52" height="6" rx="3" class="ill-gra"/></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="150" y="14" width="96" height="92" rx="6" class="ill-vit"/><rect x="150" y="14" width="96" height="22" rx="6" class="ill-bla"/><text x="198" y="29" text-anchor="middle" class="ill-txt-v">Bolagets mall</text><text x="160" y="52" class="ill-txt-b">Sammanfattning</text><rect x="160" y="58" width="70" height="5" rx="2.5" class="ill-gra"/><text x="160" y="78" class="ill-txt-b">Rekommendation</text><rect x="160" y="84" width="60" height="5" rx="2.5" class="ill-gra"/><rect x="160" y="94" width="48" height="5" rx="2.5" class="ill-gra"/></svg></div><h3>Ert format och era begrepp</h3><p>Instruktionerna har bolagets mallar, ord och tonläge. Utkasten ser ut som era dokument från början, så du lägger tiden på innehållet.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ditt eget till vänster och jobbets konto till höger, med en gräns emellan"><rect x="14" y="24" width="92" height="72" rx="8" class="ill-spar"/><text x="60" y="52" text-anchor="middle" class="ill-txt-m">Ditt eget</text><text x="60" y="68" text-anchor="middle" class="ill-txt-m">hur du jobbar</text><rect x="128" y="12" width="4" height="96" rx="2" class="ill-gra2"/><rect x="154" y="24" width="92" height="72" rx="8" class="ill-vit"/><rect x="154" y="24" width="92" height="22" rx="8" class="ill-bla"/><text x="200" y="39" text-anchor="middle" class="ill-txt-v">Jobbets konto</text><rect x="166" y="56" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="66" text-anchor="middle" class="ill-txt">Uppdraget</text><rect x="166" y="76" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="86" text-anchor="middle" class="ill-txt">Kunden</text></svg></div><h3>Jobbet stannar på jobbet</h3><p>Kunduppgifter och interna dokument ligger i jobbets projekt och inget annat ställe. Ditt eget får gärna veta hur du jobbar, men aldrig något om bolaget.</p></div>
-<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Uppdragsmappen läses av en kollega och av chefen"><rect x="14" y="36" width="104" height="48" rx="8" class="ill-bla"/><text x="66" y="56" text-anchor="middle" class="ill-txt-v">Uppdragsmappen</text><text x="66" y="71" text-anchor="middle" class="ill-txt-v">med historik</text><path d="M128 50l40-18" class="ill-pil"/><path d="M128 70l40 18" class="ill-pil"/><circle cx="192" cy="24" r="9" class="ill-gra2"/><rect x="178" y="36" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="36" class="ill-txt">Kollega</text><circle cx="192" cy="80" r="9" class="ill-gra2"/><rect x="178" y="92" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="92" class="ill-txt">Chefen</text></svg></div><h3>Någon annan kan ta över</h3><p>Det du bygger ligger i uppdragsmappen, inte bara i dina chattar. En kollega kan ta över, och chefen ser vad slutsatserna bygger på.</p></div>
-</div>
-
-</div>
-
 <div class="sek-start" markdown>
 
 <div class="sa-gar" markdown>
@@ -127,7 +114,22 @@ Bakgrund:
 
 </div>
 
-## Jobbet och det privata
+## Mer om det här
+
+<details class="note" id="varfor-det-lonar-sig" markdown>
+<summary>Varför det lönar sig</summary>
+
+<div class="vinster" markdown="0">
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Riktlinjer, mallar och rapporter som PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">uppdraget.md</text><text x="158" y="53" class="ill-txt-v">riktlinjer.md</text><text x="158" y="77" class="ill-txt">mall-rapport.md</text><text x="158" y="101" class="ill-txt">forra-rapporten.md</text></g></svg></div><h3>Underlaget en gång, inte varje chatt</h3><p>Riktlinjer, mallar och tidigare leveranser görs om till text en gång. Sedan hittar Claude rätt avsnitt själv, och du slutar ladda upp samma filer.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ett allmänt utkast blir ett utkast i bolagets mall"><g opacity=".55"><rect x="14" y="20" width="76" height="84" rx="6" class="ill-vit"/><rect x="24" y="32" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="46" width="48" height="6" rx="3" class="ill-gra"/><rect x="24" y="60" width="56" height="6" rx="3" class="ill-gra"/><rect x="24" y="74" width="40" height="6" rx="3" class="ill-gra"/><rect x="24" y="88" width="52" height="6" rx="3" class="ill-gra"/></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="150" y="14" width="96" height="92" rx="6" class="ill-vit"/><rect x="150" y="14" width="96" height="22" rx="6" class="ill-bla"/><text x="198" y="29" text-anchor="middle" class="ill-txt-v">Bolagets mall</text><text x="160" y="52" class="ill-txt-b">Sammanfattning</text><rect x="160" y="58" width="70" height="5" rx="2.5" class="ill-gra"/><text x="160" y="78" class="ill-txt-b">Rekommendation</text><rect x="160" y="84" width="60" height="5" rx="2.5" class="ill-gra"/><rect x="160" y="94" width="48" height="5" rx="2.5" class="ill-gra"/></svg></div><h3>Ert format och era begrepp</h3><p>Instruktionerna har bolagets mallar, ord och tonläge. Utkasten ser ut som era dokument från början, så du lägger tiden på innehållet.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Ditt eget till vänster och jobbets konto till höger, med en gräns emellan"><rect x="14" y="24" width="92" height="72" rx="8" class="ill-spar"/><text x="60" y="52" text-anchor="middle" class="ill-txt-m">Ditt eget</text><text x="60" y="68" text-anchor="middle" class="ill-txt-m">hur du jobbar</text><rect x="128" y="12" width="4" height="96" rx="2" class="ill-gra2"/><rect x="154" y="24" width="92" height="72" rx="8" class="ill-vit"/><rect x="154" y="24" width="92" height="22" rx="8" class="ill-bla"/><text x="200" y="39" text-anchor="middle" class="ill-txt-v">Jobbets konto</text><rect x="166" y="56" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="66" text-anchor="middle" class="ill-txt">Uppdraget</text><rect x="166" y="76" width="68" height="14" rx="4" class="ill-gra"/><text x="200" y="86" text-anchor="middle" class="ill-txt">Kunden</text></svg></div><h3>Jobbet stannar på jobbet</h3><p>Kunduppgifter och interna dokument ligger i jobbets projekt och inget annat ställe. Ditt eget får gärna veta hur du jobbar, men aldrig något om bolaget.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Uppdragsmappen läses av en kollega och av chefen"><rect x="14" y="36" width="104" height="48" rx="8" class="ill-bla"/><text x="66" y="56" text-anchor="middle" class="ill-txt-v">Uppdragsmappen</text><text x="66" y="71" text-anchor="middle" class="ill-txt-v">med historik</text><path d="M128 50l40-18" class="ill-pil"/><path d="M128 70l40 18" class="ill-pil"/><circle cx="192" cy="24" r="9" class="ill-gra2"/><rect x="178" y="36" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="36" class="ill-txt">Kollega</text><circle cx="192" cy="80" r="9" class="ill-gra2"/><rect x="178" y="92" width="28" height="12" rx="6" class="ill-gra2"/><text x="214" y="92" class="ill-txt">Chefen</text></svg></div><h3>Någon annan kan ta över</h3><p>Det du bygger ligger i uppdragsmappen, inte bara i dina chattar. En kollega kan ta över, och chefen ser vad slutsatserna bygger på.</p></div>
+</div>
+
+</details>
+
+<details class="note" id="jobbet-och-det-privata" markdown>
+<summary>Jobbet och det privata</summary>
 
 Tre saker kan kallas hjärnor. Bara den första behövs.
 
@@ -139,7 +141,10 @@ Tre saker kan kallas hjärnor. Bara den första behövs.
 
 Inget kopieras från jobbet till ditt eget. Alla arbetsgivare har inte ett company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
 
-## Det här får du
+</details>
+
+<details class="note" id="det-har-far-du" markdown>
+<summary>Det här får du</summary>
 
 En mapp med uppdragets underlag som text som Claude läser snabbt, och instruktioner med era begrepp, ert format och vad Claude inte får göra. Till exempel:
 
@@ -183,7 +188,10 @@ Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som
 
 Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
-## Så växer det
+</details>
+
+<details class="note" id="sa-vaxer-det" markdown>
+<summary>Så växer det</summary>
 
 <div class="vaxer-sa" markdown>
 
@@ -198,3 +206,5 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 </div>
 
 </div>
+
+</details>
