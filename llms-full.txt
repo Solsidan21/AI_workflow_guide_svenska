@@ -241,7 +241,7 @@ Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar 
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>En kort fråga räcker.</b> Kursen är redan förklarad.</li>
@@ -705,7 +705,7 @@ Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar 
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Du slipper klistra in samma sak.</b> Priser och kunder finns redan.</li>
@@ -917,7 +917,7 @@ Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar 
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ett projekt för ett område i livet, här Karriär, i ditt eget konto. Ditt material och annonser går in. Ansökningar och förslag som du godkänner kommer ut. Vinsterna: 1 nästa ansökan börjar från förra, 2 du bestämmer, Claude förbereder, 3 samma form för mat och pengar, 4 privat i ditt eget konto.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Nästa ansökan börjar från förra.</b> CV och brev finns redan.</li>
