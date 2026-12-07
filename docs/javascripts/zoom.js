@@ -70,7 +70,7 @@
       if (vantar) return; vantar = true;
       requestAnimationFrame(function () {
         vantar = false;
-        var linje = window.innerHeight * 0.8, n = 0;
+        var linje = window.innerHeight * 0.7, n = 0;
         steg.forEach(function (s, i) { if (s.getBoundingClientRect().top < linje) n = i; });
         visa(n);
       });

@@ -781,7 +781,7 @@ Du börjar inte här. Du börjar med ett projekt: [Hur systemet växer](04-hur-s
 
 Fyra delar: **instruktioner** med regeln att inget skickas utan ditt ja och att inget får autosvar, ett **minne** med bolag, kontakter och vad som skickats, **arbetsytan** för jobbsök och nätverk och **dokumenten** med CV, brev och mallar. Projektet läser din erfarenhet från second brain och skriver jobbannonser, att göra och läget tillbaka.
 
-Mejl, LinkedIn och Drive används bara efter ditt ja. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
 
 (Diagram: Projektet Karriär i stora drag.)
 
