@@ -6,7 +6,7 @@
     - Vid varje meddelande läses hela chatten om. En lång chatt blir dyrare för varje fråga.
     - Ny chatt per uppgift, Markdown i stället för PDF och rätt modell ger mest effekt.
     - En vanlig prenumeration har räckt långt för hela mitt upplägg.
-    - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har.
+    - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har. Betala för det du inte kan eller vill bygga själv.
 
 ---
 
@@ -79,9 +79,16 @@ Claude har hela sammanhanget framför sig och skriver därför ofta bättre prom
 | Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min setup](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
-## Om färdiga AI-tjänster
+## Bygga själv eller betala
 
-Många AI-tjänster för studier och yrken bygger på samma modeller som du redan har, med ordnade källor och instruktioner i ett eget gränssnitt. En färdig tjänst kan ändå vara värd pengarna om du inte vill bygga något, behöver en funktion som chatten saknar eller arbetar med data och avtal som en privat prenumeration inte täcker.
+Många AI-tjänster för studier och yrken bygger på samma modeller som du redan har, med ordnade källor och instruktioner i ett eget gränssnitt. Mycket av det går att sätta upp i ett vanligt abonnemang, och det är det den här guiden visar. Betala för det du inte kan eller vill bygga själv.
+
+| | Bygg själv | Betala för |
+|---|---|---|
+| **Privatperson** | Det mesta: projekt, material, regler, minne | En funktion som chatten saknar, eller tid du inte vill lägga |
+| **Bolag** | På plattformen ni redan har, i stället för ett lager ovanpå | Avtal, säkerhet och regelefterlevnad, kopplingar ni inte kan underhålla själva |
+
+Många tjänster når du dessutom som kopplingar direkt i Claude. Då använder du tjänsten där du redan arbetar.
 
 Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
 

@@ -64,6 +64,8 @@ Alla som betalar för samma plan pratar med samma modell. Ändå får vissa ut m
 
 Tänk på en konsult. Med bara orden "analysera bolaget" blir svaret generiskt. Med årsredovisningen, en branschrapport och en mall blir det ett helt annat. Konsulten blev inte smartare, förutsättningarna blev bättre.
 
+Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt upplägg från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett AI-system.
+
 ## Kontextfönstret är ett skrivbord
 
 Modellen kan bara ha en viss mängd framför sig åt gången, mätt i tokens. Lägger du dit en hel bokhylla hamnar något på golvet, och i ett långt samtal blir de tidigaste detaljerna otydliga. Därför startar jag en ny chatt i samma projekt när en blir lång: instruktionerna och filerna finns kvar, historiken börjar om.

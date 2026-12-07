@@ -1,5 +1,5 @@
-**Vad det är:** Ett AI-system som själv planerar steg, använder verktyg och utför en uppgift åt dig, i stället för att bara svara på en fråga.
+**Vad det är:** En språkmodell som använder verktyg i flera steg för att nå ett mål, till exempel läser en fil, söker på webben eller skriver i ett dokument. En vanlig chatt gör det redan när den läser en PDF. ([Simon Willisons definition](https://simonwillison.net/2025/Sep/18/agents/))
 
-**Liknelse:** Skillnaden mellan att fråga en kollega vad hon tycker och att be henne ta hand om saken och återkomma när den är klar.
+**Liknelse:** En kollega som inte bara svarar, utan slår upp det som behövs och återkommer med ett resultat.
 
-**Varför det spelar roll här:** Agenter är bara så bra som verktygen och reglerna de får. Samma struktur som hjälper dig i chatten avgör också hur väl en agent klarar sig.
+**Varför det spelar roll här:** Ordet agent säger inte hur bra ett upplägg är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.

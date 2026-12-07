@@ -1105,6 +1105,8 @@ Alla som betalar för samma plan pratar med samma modell. Ändå får vissa ut m
 
 Tänk på en konsult. Med bara orden "analysera bolaget" blir svaret generiskt. Med årsredovisningen, en branschrapport och en mall blir det ett helt annat. Konsulten blev inte smartare, förutsättningarna blev bättre.
 
+Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt upplägg från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett AI-system.
+
 ## Kontextfönstret är ett skrivbord
 
 Modellen kan bara ha en viss mängd framför sig åt gången, mätt i tokens. Lägger du dit en hel bokhylla hamnar något på golvet, och i ett långt samtal blir de tidigaste detaljerna otydliga. Därför startar jag en ny chatt i samma projekt när en blir lång: instruktionerna och filerna finns kvar, historiken börjar om.
@@ -2094,6 +2096,7 @@ Min egen bedömning, inte fakta:
 - Anthropic ser vad användarna gör och paketerar det, som med [skills](https://claude.com/blog/skills).
 - När tröskeln sänks syns förmågan som nya användningar. Det kallas förmågeöverhäng (capability overhang), ett begrepp som brukar kopplas till [Jack Clark](https://jack-clark.net/2023/03/21/import-ai-321-open-source-gpt3-giving-away-democracy-to-agi-companies-gpt-4-is-a-political-artifact/).
 - Det är en förenkling. Modellerna har också blivit bättre.
+- Ingen har hela bilden, inte jag heller. Det går för fort. Då är det lätt att köpa på känsla eller av rädsla för att missa något. Prova i det du redan har först, så vet du vad du betalar för.
 
 För dig betyder det att du inte behöver kunna programmera. Ge modellen material och regler ([kapitel 02](02-byggstenarna.md#byggstenarna)), säg vad den får ändra och läs resultatet som ett utkast.
 
@@ -2124,7 +2127,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
     - Vid varje meddelande läses hela chatten om. En lång chatt blir dyrare för varje fråga.
     - Ny chatt per uppgift, Markdown i stället för PDF och rätt modell ger mest effekt.
     - En vanlig prenumeration har räckt långt för hela mitt upplägg.
-    - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har.
+    - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har. Betala för det du inte kan eller vill bygga själv.
 
 ---
 
@@ -2205,9 +2208,16 @@ Claude har hela sammanhanget framför sig och skriver därför ofta bättre prom
 | Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min setup](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
-## Om färdiga AI-tjänster
+## Bygga själv eller betala
 
-Många AI-tjänster för studier och yrken bygger på samma modeller som du redan har, med ordnade källor och instruktioner i ett eget gränssnitt. En färdig tjänst kan ändå vara värd pengarna om du inte vill bygga något, behöver en funktion som chatten saknar eller arbetar med data och avtal som en privat prenumeration inte täcker.
+Många AI-tjänster för studier och yrken bygger på samma modeller som du redan har, med ordnade källor och instruktioner i ett eget gränssnitt. Mycket av det går att sätta upp i ett vanligt abonnemang, och det är det den här guiden visar. Betala för det du inte kan eller vill bygga själv.
+
+| | Bygg själv | Betala för |
+|---|---|---|
+| **Privatperson** | Det mesta: projekt, material, regler, minne | En funktion som chatten saknar, eller tid du inte vill lägga |
+| **Bolag** | På plattformen ni redan har, i stället för ett lager ovanpå | Avtal, säkerhet och regelefterlevnad, kopplingar ni inte kan underhålla själva |
+
+Många tjänster når du dessutom som kopplingar direkt i Claude. Då använder du tjänsten där du redan arbetar.
 
 Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
 
@@ -2679,11 +2689,11 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ### Agent { #agent }
 
-**Vad det är:** Ett AI-system som själv planerar steg, använder verktyg och utför en uppgift åt dig, i stället för att bara svara på en fråga.
+**Vad det är:** En språkmodell som använder verktyg i flera steg för att nå ett mål, till exempel läser en fil, söker på webben eller skriver i ett dokument. En vanlig chatt gör det redan när den läser en PDF. ([Simon Willisons definition](https://simonwillison.net/2025/Sep/18/agents/))
 
-**Liknelse:** Skillnaden mellan att fråga en kollega vad hon tycker och att be henne ta hand om saken och återkomma när den är klar.
+**Liknelse:** En kollega som inte bara svarar, utan slår upp det som behövs och återkommer med ett resultat.
 
-**Varför det spelar roll här:** Agenter är bara så bra som verktygen och reglerna de får. Samma struktur som hjälper dig i chatten avgör också hur väl en agent klarar sig.
+**Varför det spelar roll här:** Ordet agent säger inte hur bra ett upplägg är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.
 
 ### Subagent { #subagent }
 

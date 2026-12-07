@@ -98,6 +98,7 @@ Min egen bedömning, inte fakta:
 - Anthropic ser vad användarna gör och paketerar det, som med [skills](https://claude.com/blog/skills).
 - När tröskeln sänks syns förmågan som nya användningar. Det kallas förmågeöverhäng (capability overhang), ett begrepp som brukar kopplas till [Jack Clark](https://jack-clark.net/2023/03/21/import-ai-321-open-source-gpt3-giving-away-democracy-to-agi-companies-gpt-4-is-a-political-artifact/).
 - Det är en förenkling. Modellerna har också blivit bättre.
+- Ingen har hela bilden, inte jag heller. Det går för fort. Då är det lätt att köpa på känsla eller av rädsla för att missa något. Prova i det du redan har först, så vet du vad du betalar för.
 
 För dig betyder det att du inte behöver kunna programmera. Ge modellen material och regler ([kapitel 02](02-byggstenarna.md#byggstenarna)), säg vad den får ändra och läs resultatet som ett utkast.
 
