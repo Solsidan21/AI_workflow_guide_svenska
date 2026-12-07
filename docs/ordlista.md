@@ -20,6 +20,10 @@
 
 --8<-- "lagesrapport.md"
 
+### Project brain { #project-brain }
+
+--8<-- "project-brain.md"
+
 ### Second brain { #second-brain }
 
 --8<-- "second-brain.md"

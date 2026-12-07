@@ -110,10 +110,11 @@ Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget.
 - Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
 - Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
 - Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
+- Du klistrar in samma offertmall, prislista eller riktlinjer i chatten varje gång.
 - Du letar efter "den där chatten" där det bra svaret fanns.
 - Du stannar i samma chatt i veckor, och användningsgränsen tar slut tidigare än förr.
 
-**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Pluggar du: [skapa ett kursprojekt](kursprojekt.md).
+**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Det finns färdiga vägar för [en kurs](kursprojekt.md), [ett jobb](jobbprojekt.md) och [ett bolag](eget-bolag.md).
 
 ### Dags för ett second brain
 

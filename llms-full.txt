@@ -76,11 +76,11 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 ## Börja här
 
-**Pluggar du?** Börja med en kurs. Du får en färdig prompt.
+**Pluggar du, jobbar du eller har du ett bolag?** Välj din väg och få en färdig prompt.
 
-[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary }
+[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary } [Skapa ett jobbprojekt](jobbprojekt.md){ .md-button .md-button--primary } [Börja med ditt bolag](eget-bolag.md){ .md-button .md-button--primary }
 
-**Allt annat:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+**För dig själv, eller om du vill ha hjälp att välja:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:
@@ -136,7 +136,7 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Pluggar du och vill börja med en kurs? Då finns en kortare väg: [Skapa ett kursprojekt](kursprojekt.md).
+Vet du redan vad du vill börja med finns kortare vägar: [ett kursprojekt](kursprojekt.md), [ett jobbprojekt](jobbprojekt.md) eller [ett arbetsflöde i ditt bolag](eget-bolag.md).
 
 ## Vad som händer
 
@@ -263,6 +263,19 @@ Använd samma prompt i det projektet och skriv "redan i bruk". Claude går förs
 
 Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
+## Kursmappen är ett project brain
+
+Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
+
+??? begrepp "Begrepp: Project brain"
+    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+
+    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+
+    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
+
+    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+
 ??? begrepp "Begrepp: Projekt"
     **Vad det är:** Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.
 
@@ -278,6 +291,165 @@ Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny ku
 ---
 
 Nästa steg när kursen är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md), om hur Claude lär sig hur du lär dig. Har du fler kurser, gör samma sak i var och en.
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/jobbprojekt.md
+
+# Skapa ett jobbprojekt
+
+*Ett projekt för ett uppdrag eller en roll, med underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
+
+!!! abstract "Kort version"
+    - Kolla först vad din arbetsgivare tillåter, och använd jobbets konto om det finns ett.
+    - Skapa ett projekt för uppdraget, kunden eller rollen och klistra in prompten nedan.
+    - Underlaget görs om till Markdown en gång. Originalen ligger kvar där de ligger.
+    - Ditt eget system hålls skilt från jobbets.
+
+---
+
+## Känner du igen dig?
+
+- Du klistrar in **samma bakgrund om kunden eller uppdraget** i början av varje chatt.
+- Du laddar upp **riktlinjerna, mallen eller förra rapporten** om och om igen.
+- Claude skriver bra, men **inte i ert format eller med era begrepp**.
+- Underlaget ligger i **mejl, OneDrive och tre olika mappar**, och du klistrar in det bit för bit.
+- Du är den enda i teamet som använder AI på riktigt, och **ingen annan kan ta över** det du byggt.
+
+Det är samma problem som för en student med PDF:er: Claude får underlaget på nytt varje gång, i en form som inte är gjord för den.
+
+## Först: vad får du göra?
+
+| Fråga | Varför |
+|---|---|
+| Har arbetsplatsen regler för AI? | De gäller före allt i den här guiden. Fråga din chef om du inte vet. |
+| Har jobbet ett eget konto, till exempel Claude Team eller Enterprise? | Använd det för jobbet. Lägg inte kunders eller kollegors uppgifter i ditt privata konto. |
+| Vilket underlag får du kopiera till en mapp på datorn? | Det som inte får flyttas läser Claude där det ligger, om det går, eller inte alls. |
+
+## Så gör du
+
+1. **Skapa ett projekt** och döp det efter uppdraget, kunden eller rollen. Lägg inte in några filer eller instruktioner än.
+2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
+
+<div class="startprompt" markdown>
+
+```text
+Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
+Guiden beskriver en persons upplägg och är inget facit.
+Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
+Ställ en fråga i taget.
+
+Det här vill jag göra:
+Sätta upp ett projekt för mitt jobb. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: jobbprojekt
+- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
+- Uppdraget, kunden eller rollen:
+- Arbetsplatsens regler för AI, om jag vet dem:
+```
+
+</div>
+
+Claude frågar vad som är tillåtet innan den rör något, säger vad du ska samla och skriver projektets instruktioner sist.
+
+## Det här får du
+
+- **Underlaget som Markdown**: riktlinjer, mallar och det uppdraget bygger på. Det är uppdragets [project brain](ordlista.md#project-brain).
+- **Instruktioner** med era begrepp, ert format och vad Claude inte får göra.
+- **En prompt** för din första riktiga arbetschatt.
+
+## Ditt eget och jobbets
+
+Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
+
+När fler på jobbet vill arbeta så här behöver ni en gemensam nivå, ett company brain. Hur det kan se ut visar [exemplet med ett bolag](exempel-ett-bolag.md). Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md).
+
+??? begrepp "Begrepp: Project brain"
+    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+
+    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+
+    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
+
+    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/eget-bolag.md
+
+# Börja med ditt bolag
+
+*Börja med ett arbetsflöde, inte med hela bolaget. Det gemensamma växer fram när fler behöver samma sak.*
+
+!!! abstract "Kort version"
+    - Välj **ett arbetsflöde** som tar mycket tid, till exempel offerter, kundfrågor eller rapporter.
+    - Skapa ett projekt för det och klistra in prompten nedan. Underlaget blir Markdown, med originalen kvar som kvitton.
+    - När fler i bolaget behöver samma regler och underlag blir det bolagets **company brain**.
+    - Varje person har kvar sitt eget system. Bolaget äger bara det gemensamma.
+
+---
+
+## Känner du igen dig?
+
+- Du klistrar in **samma offertmall, prislista eller kundinfo** i chatten varje gång.
+- Det viktigaste om hur ni gör sitter **i ditt huvud och i din mejl**.
+- De anställda använder AI **var för sig**, med olika verktyg och olika resultat.
+- Ni betalar för **flera AI-tjänster** som gör ungefär samma sak.
+- Ett svar från Claude är bra, men **ingen vet vilket underlag det bygger på**.
+
+## Så gör du
+
+1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
+2. **Skapa ett projekt** och döp det efter arbetsflödet. Lägg inte in några filer eller instruktioner än.
+3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
+
+<div class="startprompt" markdown>
+
+```text
+Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
+Guiden beskriver en persons upplägg och är inget facit.
+Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
+Ställ en fråga i taget.
+
+Det här vill jag göra:
+Sätta upp ett projekt för ett arbetsflöde i mitt bolag. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: bolagsprojekt
+- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
+- Bolaget, hur många vi är och vilket konto vi har:
+- Arbetsflödet:
+```
+
+</div>
+
+## Från ett projekt till ett company brain
+
+| Steg | Vad som händer |
+|---|---|
+| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen som kvitton och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
+| **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och den grafiska profilen. De flyttar till en gemensam plats. |
+| **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
+
+Samma steg som för en person i [hur systemet växer](04-hur-systemet-vaxer.md), fast med ett bolag. Hur det kan se ut fullt utbyggt, med vem som skriver vad och var det kan ligga, visar [exemplet med ett bolag](exempel-ett-bolag.md).
+
+## Du är också en person
+
+Det du som ägare vill ha för egen del, som din kalender, dina privata projekt och hur du vill ha svar, hör till ditt eget system och inte till bolagets. Börja gärna där med [setup-prompten](kom-igang.md).
+
+??? begrepp "Begrepp: Project brain"
+    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+
+    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+
+    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
+
+    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
 
 
 ---
@@ -770,10 +942,11 @@ Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget.
 - Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
 - Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
 - Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
+- Du klistrar in samma offertmall, prislista eller riktlinjer i chatten varje gång.
 - Du letar efter "den där chatten" där det bra svaret fanns.
 - Du stannar i samma chatt i veckor, och användningsgränsen tar slut tidigare än förr.
 
-**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Pluggar du: [skapa ett kursprojekt](kursprojekt.md).
+**Steget:** ett projekt för det du gör mest, med materialet som Markdown. Det finns färdiga vägar för [en kurs](kursprojekt.md), [ett jobb](jobbprojekt.md) och [ett bolag](eget-bolag.md).
 
 ### Dags för ett second brain
 
@@ -2057,6 +2230,14 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 **Liknelse:** Man ber inte resebyrån gå igenom hushållets utgiftsvanor. Man säger vad resan får kosta.
 
 **Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver kursprojekten var sin rad i ett gemensamt Google-ark som morgonbrevet läser. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
+
+### Project brain { #project-brain }
+
+**Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
+
+**Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
+
+**Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
 
 ### Second brain { #second-brain }
 

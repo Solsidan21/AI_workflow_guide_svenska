@@ -68,11 +68,11 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 ## Börja här
 
-**Pluggar du?** Börja med en kurs. Du får en färdig prompt.
+**Pluggar du, jobbar du eller har du ett bolag?** Välj din väg och få en färdig prompt.
 
-[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary }
+[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary } [Skapa ett jobbprojekt](jobbprojekt.md){ .md-button .md-button--primary } [Börja med ditt bolag](eget-bolag.md){ .md-button .md-button--primary }
 
-**Allt annat:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+**För dig själv, eller om du vill ha hjälp att välja:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:

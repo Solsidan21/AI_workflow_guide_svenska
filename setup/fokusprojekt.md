@@ -53,6 +53,26 @@ Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett 
 
 Det tunga arbetet, att skriva om materialet, tar ofta under en halvtimme med subagenter. Säg det, så att användaren vet att det är värt att låta det gå klart innan ni skriver instruktionerna.
 
+## Jobbprojekt
+
+Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: ett uppdrag, en kund eller en roll. Prompten kommer ofta från sidan "Skapa ett jobbprojekt" och bakgrunden är då kort, så fråga det som saknas en fråga i taget. Följ stegen nedan som vanligt, med de här tilläggen:
+
+1. **Vad är tillåtet, först av allt.** Fråga om arbetsplatsen har regler för AI och om jobbet har ett eget konto, till exempel Claude Team eller Enterprise. Finns ett jobbkonto ska projektet ligga där, inte i användarens privata konto. Vet hen inte, föreslå att hen frågar sin chef innan ni lägger in kunduppgifter eller interna dokument. Skriv in reglerna i instruktionerna.
+2. **Originalen ligger kvar.** Bolagets filer ligger ofta i SharePoint, OneDrive, Drive eller mejl. Kopiera bara det användaren får kopiera till en egen mapp, och skriv om det till Markdown där. Det som inte får flyttas läser du där det ligger, om du har en koppling, annars inte alls.
+3. **Underlaget är uppdragets project brain:** riktlinjer, mallar, tidigare leveranser och det uppdraget bygger på, strukturerat så att du hittar rätt. Märk det du själv lägger till.
+4. **Instruktionerna** säger vad uppdraget är, bolagets begrepp och format, vad du inte får göra och var underlaget ligger.
+5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (exemplet med ett bolag) som en idé till senare.
+
+## Bolagsprojekt
+
+Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett bolag och vill börja med ett arbetsflöde, till exempel offerter, kundfrågor eller rapporter. Prompten kommer ofta från sidan "Börja med ditt bolag". Följ stegen nedan som vanligt, med de här tilläggen:
+
+1. **Ett arbetsflöde.** Vill användaren ta hela bolaget på en gång, föreslå att ni börjar med det arbetsflöde som tar mest tid eller där misstag kostar mest, och att resten kommer efter hand.
+2. **Konto och personer.** Fråga hur många som ska använda projektet och vilket konto bolaget har. Att dela ett projekt kräver Team eller Enterprise (steg 3).
+3. **Originalen som kvitton.** PDF:er och andra original sparas orörda och innehållet skrivs om till Markdown, med samma struktur för varje kund eller ärende. Ark behålls som ark.
+4. **En skrivare per del.** Skriv in i instruktionerna vem som äger vad, till exempel prislistan eller mallarna, och att andra föreslår ändringar i stället för att skriva själva.
+5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till exemplet med ett bolag. Användarens eget system som person hålls skilt från bolagets.
+
 ## Steg 0: Om projektet redan används
 
 Hoppa över det här steget om projektet är nytt.
@@ -171,6 +191,9 @@ Avsluta kort:
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | Exempel: en ny kurs från material till projektinstruktioner, och om GitHub behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
 | Skapa ett kursprojekt: sidan med prompten och varför PDF:er ska bli Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
+| Skapa ett jobbprojekt: vad som är tillåtet, och ditt eget kontra jobbets | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
+| Börja med ditt bolag: ett arbetsflöde först, sedan company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
+| Project brain, second brain och company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/#project-brain |
 | Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#lager-av-regler |
 | Hur projekten hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#hur-projekten-hanger-ihop |
 | De tio sorterna och de tre frågorna om var något ligger | https://solsidan21.github.io/AI_workflow_guide_svenska/03-tio-sorters-information/#tre-fragor-som-avgor-var-nagot-ligger |

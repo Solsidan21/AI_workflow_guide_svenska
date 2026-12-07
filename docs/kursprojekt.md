@@ -71,6 +71,15 @@ Använd samma prompt i det projektet och skriv "redan i bruk". Claude går förs
 
 Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
+## Kursmappen är ett project brain
+
+Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
+
+??? begrepp "Begrepp: Project brain"
+    --8<-- "project-brain.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+
 ??? begrepp "Begrepp: Projekt"
     --8<-- "projekt.md"
 

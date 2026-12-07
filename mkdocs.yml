@@ -96,7 +96,10 @@ extra:
 nav:
   - Start: index.md
   - Kom igång: kom-igang.md
-  - Skapa ett kursprojekt: kursprojekt.md
+  - "Välj din väg":
+      - "Skapa ett kursprojekt": kursprojekt.md
+      - "Skapa ett jobbprojekt": jobbprojekt.md
+      - "Börja med ditt bolag": eget-bolag.md
   - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":
