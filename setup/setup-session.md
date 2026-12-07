@@ -327,6 +327,8 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Vad en prenumeration räcker till | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#vad-du-redan-betalar-for |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
+| Samma flöde för plugg, jobb och privat (sex faser, simbanor) | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-sex-faser/ |
+| Ett bolag: company brain och de anställdas egna system | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-ett-bolag/ |
 | Flera personers upplägg, Notion och Claude Team | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra |
 | Ordlista | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/ |
 

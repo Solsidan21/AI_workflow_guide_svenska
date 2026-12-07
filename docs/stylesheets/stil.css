@@ -1,0 +1,37 @@
+/* Sajtens stil, samma formspråk som artefakterna: Archivo, svart, vitt och signalrött. */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap");
+
+:root{
+  --ink:#111;--mute:#6b6b6b;--line:#d9d9d9;--red:#e4002b;--soft:#f5f5f5;--lane:#f5f5f5;--card:#fff;--bg:#fff;
+  --md-text-font:"Archivo";
+}
+[data-md-color-scheme=slate]{
+  --ink:#f2f2f2;--mute:#9a9a9a;--line:#333;--red:#ff4d6a;--soft:#171717;--lane:#171717;--card:#151515;--bg:#0e0e0e;
+  --md-default-bg-color:#0e0e0e;--md-code-bg-color:#171717;
+}
+:root,[data-md-color-scheme=default],[data-md-color-scheme=slate]{
+  --md-typeset-a-color:var(--red);
+  --md-accent-fg-color:var(--red);
+}
+[data-md-color-scheme=default]{--md-primary-fg-color:#111;--md-primary-fg-color--dark:#000}
+[data-md-color-scheme=slate]{--md-primary-fg-color:#0e0e0e;--md-primary-fg-color--dark:#000}
+
+/* Rubriker som i artefakterna */
+.md-typeset h1{font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;color:var(--ink);border-top:6px solid var(--ink);padding-top:.45em;margin-bottom:.6em}
+.md-typeset h2{font-weight:800;font-stretch:110%;letter-spacing:-.015em;color:var(--ink);border-top:3px solid var(--ink);padding-top:.45em}
+.md-typeset h3{font-weight:700;font-stretch:105%}
+.md-typeset hr{border-bottom-color:var(--line)}
+
+/* Kort version: röd kant i stället för blå ruta */
+.md-typeset .admonition.abstract,.md-typeset details.abstract{border:0;border-left:6px solid var(--red);box-shadow:none;background:transparent;border-radius:0}
+.md-typeset .abstract>.admonition-title,.md-typeset .abstract>summary{background:transparent;font-weight:800;font-size:.8rem;padding-left:.8rem}
+.md-typeset .abstract>.admonition-title::before,.md-typeset .abstract>summary::before{display:none}
+
+/* Tabeller */
+.md-typeset table:not([class]){border:0;box-shadow:none;font-size:.72rem}
+.md-typeset table:not([class]) th{border-bottom:2px solid var(--ink);background:transparent;font-weight:800}
+.md-typeset table:not([class]) td{border-top:1px solid var(--line)}
+
+/* Sidor med stora ritningar: hela bredden när innehållsförteckningen är dold */
+.md-main__inner:has(.fig.bred) .md-content{max-width:none}
+[data-md-color-scheme][data-md-color-primary]{--md-typeset-a-color:var(--red);--md-accent-fg-color:var(--red)}

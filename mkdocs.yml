@@ -11,16 +11,17 @@ theme:
   name: material
   custom_dir: overrides
   language: sv
+  font: false
   palette:
     - scheme: default
-      primary: teal
-      accent: teal
+      primary: black
+      accent: red
       toggle:
         icon: material/brightness-7
         name: Byt till mörkt läge
     - scheme: slate
-      primary: teal
-      accent: teal
+      primary: black
+      accent: red
       toggle:
         icon: material/brightness-4
         name: Byt till ljust läge
@@ -36,7 +37,7 @@ extra_css:
   - stylesheets/begrepp.css
   - stylesheets/consent.css
   - stylesheets/diagram.css
-  - stylesheets/diagram.css
+  - stylesheets/stil.css
 
 not_in_nav: |
   /integritet.md
@@ -108,6 +109,9 @@ nav:
       - "08 Ett arbete från start till slut": 08-ett-arbete-fran-start-till-slut.md
       - "09 Mitt system": 09-mitt-system.md
       - "10 Individanpassad inlärning": 10-individanpassad-inlarning.md
+  - Exempel:
+      - "Samma flöde för plugg, jobb och privat": exempel-sex-faser.md
+      - "Ett bolag": exempel-ett-bolag.md
   - "Del 4: Bakgrund":
       - "11 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
       - "12 Användningen och priset": 12-anvandningen-och-priset.md

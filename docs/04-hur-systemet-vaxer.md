@@ -69,7 +69,7 @@
 </figure>
 </div>
 
-<p class="diagram-kalla">Grön linje: läser. Tjock svart linje: äger och skriver. Streckad linje: lämnar förslag.</p>
+<p class="diagram-kalla">Tjock röd linje: äger och skriver. Grå streckad linje: läser. Tunn röd streckad linje: lämnar förslag.</p>
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 

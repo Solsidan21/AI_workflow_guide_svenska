@@ -182,6 +182,8 @@ Avsluta kort:
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
+| Samma flöde för plugg, jobb och privat (sex faser, simbanor) | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-sex-faser/ |
+| Ett bolag: company brain och de anställdas egna system | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-ett-bolag/ |
 
 ## Kom ihåg
 
