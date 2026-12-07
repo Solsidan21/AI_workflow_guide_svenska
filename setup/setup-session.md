@@ -209,7 +209,7 @@ Avsluta när användaren har prompten till projektet, eller tidigare om hen vill
    - fler projekt för andra områden när de behövs (kapitel 07),
    - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 08),
    - en lista och en ordning för vardagen, eller ett second brain och en förvaltare när det finns flera projekt (kapitel 04),
-   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (sidan Min setup, https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/),
+   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (regeln om att aldrig hitta på står på sidan Min setup, https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/),
    - en lokal mapp med regelfil om hen börjar använda Claude-appen på datorn (kapitel 02).
 4. **Prompten från startsidan**, i ett kodblock, för den dag hen vill bygga vidare. Säg att den klistras in i en ny chatt i det projekt det gäller, eller i en ny chatt utanför projekt om det gäller helheten, och att den finns på guidens startsida under "När du vill bygga vidare":
 
@@ -332,7 +332,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
 | Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
-| Min setup: författarens system före och efter, ett kontextdiagram, morgonbrev, koordinator och trådar | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min setup: författarens system som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |

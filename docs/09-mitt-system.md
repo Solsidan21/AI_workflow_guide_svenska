@@ -8,7 +8,7 @@ hide:
 *Min egen setup som fallstudie, december 2026. Ett exempel, inte en mall.*
 
 !!! abstract "Kort version"
-    - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och fem schemalagda uppgifter.
+    - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och tre schemalagda uppgifter.
     - Utanför ligger tjänsterna (Gmail, Kalender, GitHub, Drive, webben, trafikverktygen). Varje tjänst nås genom en **koppling**.
     - Inga linjer går från tjänsterna in i Second Brain. Arket får bara det projekten och uppgifterna skriver dit.
     - Jag kom dit genom en gapanalys, och schemalagda uppgifter hittar aldrig på.
@@ -25,7 +25,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojek
 
 ### Hela setupen som system
 
-Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och fem schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
+Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 
 Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
 

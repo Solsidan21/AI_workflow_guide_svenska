@@ -71,9 +71,9 @@ Det här är det enda du sätter upp från början, och projektet slutar när up
 
 ### Var arbetet sker
 
-Två spår, analys och möten, med samma tre platser. I **trådarna** pratar du med Claude. I **artefakterna** ligger det du tittar på, som arbetsplanen och sammanfattningarna. I **uppdragsmappen** sparas det som ska finnas kvar, med historik, så att kollegorna når det.
+Tre platser, samma för alla uppgifter. I **trådarna** pratar du med Claude. I **artefakterna** ligger det du tittar på, som arbetsplanen och sammanfattningarna. I **uppdragsmappen** sparas det som ska finnas kvar, med historik, så att kollegorna når det.
 
-Presentationen granskas av chefen och lämnas till kunden av dig. Protokollet blir ett uppföljningsmejl i Outlook efter ditt ja. Mer i [Var saker ligger](06-var-saker-ligger.md).
+Chefen granskar och du lämnar över till kunden. Kollegorna läser det färdiga i SharePoint. Hur uppgifterna går till visas längre ner. Mer i [Var saker ligger](06-var-saker-ligger.md).
 
 --8<-- "anstalld/anstalld-projekt-n3.html"
 

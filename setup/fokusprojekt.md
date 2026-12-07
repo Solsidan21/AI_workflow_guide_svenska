@@ -77,7 +77,7 @@ Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett 
 2. **Konto och personer.** Fråga hur många som ska använda projektet och vilket konto bolaget har. Att dela ett projekt kräver Team eller Enterprise (steg 3).
 3. **Originalen som kvitton.** PDF:er och andra original sparas orörda och innehållet skrivs om till Markdown, med samma struktur för varje kund eller ärende. Ark behålls som ark.
 4. **En skrivare per del.** Skriv in i instruktionerna vem som äger vad, till exempel prislistan eller mallarna, och att andra föreslår ändringar i stället för att skriva själva.
-5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till avsnittet om company brain på sidan "Småföretagare: ditt bolag" . Användarens eget system som person hålls skilt från bolagets.
+5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till avsnittet om company brain på sidan "Småföretagare: ditt bolag". Användarens eget system som person hålls skilt från bolagets.
 
 ## Privat projekt
 

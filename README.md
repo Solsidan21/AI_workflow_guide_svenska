@@ -23,6 +23,10 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 ## Innehåll
 
+**Exempel**
+
+[Student](docs/kursprojekt.md), [Anställd](docs/jobbprojekt.md), [Småföretagare](docs/eget-bolag.md) och [Privatliv](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min setup](docs/09-mitt-system.md) visar mitt eget.
+
 **Del 1: Varför**
 
 1. [Från chatt till system](docs/01-fran-chatt-till-system.md): samma modell, olika förutsättningar, och varför kontext slår långa prompter
@@ -38,14 +42,12 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 **Del 3: I praktiken**
 
 7. [Sätta upp ett projekt](docs/07-satta-upp-ett-projekt.md): materialet först, instruktionerna sist
-8. [Ett arbete från start till slut](docs/08-ett-arbete-fran-start-till-slut.md): ett examensarbete i faser med respons
-9. [Mitt system](docs/09-mitt-system.md): före och efter en gapanalys
-10. [Individanpassad inlärning](docs/10-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
+8. [Individanpassad inlärning](docs/10-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
 
 **Del 4: Bakgrund**
 
-11. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer
-12. [Användningen och priset](docs/12-anvandningen-och-priset.md): användningsgränsen och vad en prenumeration räcker till
+9. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer
+10. [Användningen och priset](docs/12-anvandningen-och-priset.md): användningsgränsen och vad en prenumeration räcker till
 
 [Bilaga: Arbetslivet](docs/bilaga-arbetsliv.md) och [Ordlista](docs/ordlista.md).
 

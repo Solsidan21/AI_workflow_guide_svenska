@@ -71,7 +71,7 @@ Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller s
 
 </div>
 
-## Karriärs uppgifter
+## Uppgifter i Karriär
 
 Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
 
@@ -126,7 +126,7 @@ Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifte
 
 ## Samma flöde för stora beslut
 
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar de sex faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
 
 ## Sammanställning
 
