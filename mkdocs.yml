@@ -38,6 +38,10 @@ extra_css:
   - stylesheets/consent.css
   - stylesheets/diagram.css
   - stylesheets/stil.css
+  - stylesheets/zoom.css
+
+extra_javascript:
+  - javascripts/zoom.js
 
 not_in_nav: |
   /integritet.md
@@ -51,7 +55,7 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - pymdownx.snippets:
-      base_path: [begrepp, setup]
+      base_path: [begrepp, setup, diagram]
       check_paths: true
   - admonition
   - pymdownx.details

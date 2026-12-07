@@ -1,39 +1,117 @@
-# Skapa ett kursprojekt
+---
+hide:
+  - toc
+---
+
+# Student: ett kursprojekt
 
 *En kurs, ett projekt och materialet i en form som Claude läser bra. Det tar en eftermiddag och håller hela terminen.*
 
 !!! abstract "Kort version"
     - Skapa ett projekt med kursens namn. Inget mer.
-    - Klistra in prompten nedan i en ny chatt i projektet. Claude tar dig igenom resten.
+    - Välj hur kursen examineras och klistra in prompten längst ner i en ny chatt i projektet. Claude tar dig igenom resten.
     - Kursens PDF:er görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp dem igen.
-
----
 
 ## Känner du igen dig?
 
 - Du laddar upp **föreläsningsbilderna eller kursboken** i chatten inför varje pluggpass.
-- Du har gjort ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
-- Du klistrar in en tentauppgift och Claude räknar med **andra beteckningar än boken**.
+- Du har ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
 - Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
 - **Användningsgränsen tar slut** mitt i tentaveckan.
 
-Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång. Det gäller inte bara kurser. Laddar du upp PDF:er utan att något gör om dem, oavsett vad de innehåller, är det dags för ett projekt.
+Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för ögon: för att hitta tre rader måste Claude ta in hela filen. Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
 
-## Varför PDF:en är problemet
+## Så ser det ut
 
-En PDF är gjord för ögon. För att hitta tre rader måste Claude ta in hela filen, varje gång, och formler och tabeller blir ofta fel. Det gäller också PDF:er som ligger i ett projekt: de är samma tunga filer, bara på ett annat ställe.
+Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg.
 
-Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Svaren blir bättre och gränsen räcker längre. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
+<div class="zoom" markdown>
 
-??? begrepp "Begrepp: Markdown"
-    --8<-- "markdown.md"
+<div class="zoom-steg" id="student" markdown>
 
-    [Se alla begrepp i ordlistan](ordlista.md#markdown)
+<p class="niva">Nivå 1 · hela upplägget</p>
 
-## Så gör du
+### Efter en termin
+
+Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain** som alla läser, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna.
+
+Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+--8<-- "student/n1.html"
+
+</div>
+
+<div class="zoom-steg" id="student-projekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ett kursprojekt
+
+Ett projekt har fyra delar: **instruktioner** för hur Claude ska hjälpa dig, ett **minne** med kursfakta, **arbetsytan** där pluggandet sker och **kursmappen** med materialet. Har du ett second brain läser projektet din profil och studieplanen därifrån, och skriver tillbaka läget och loggen efter varje pass.
+
+Det här är det enda du sätter upp från början. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+
+--8<-- "student/student-projekt-n2.html"
+
+</div>
+
+<div class="zoom-steg" id="student-yta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Tre platser, samma för alla moment. I **trådarna** pratar du med Claude, ett pass i taget. I **artefakterna** ligger det du tittar på, som studieplanen och övningsfrågorna. I **kursmappen** sparas det som ska finnas kvar, med historik.
+
+Slutprodukten lämnar systemet genom dig: på tentan, i kursplattformen eller på seminariet. Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+--8<-- "student/student-projekt-n3.html"
+
+</div>
+
+</div>
+
+## Hur examineras kursen?
+
+Välj de moment kursen har. Diagrammen nedan visar bara dem, och valet skrivs in i prompten längst ner, så att Claude lägger upp projektet efter hur du examineras.
+
+<div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
+
+Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
+
+--8<-- "student/student-projekt-moment-skriftlig-tenta.html"
+--8<-- "student/student-projekt-moment-hemtenta-eller-essa.html"
+--8<-- "student/student-projekt-moment-inlamningsuppgift.html"
+--8<-- "student/student-projekt-moment-presentation.html"
+--8<-- "student/student-projekt-moment-muntlig-tenta.html"
+--8<-- "student/student-projekt-moment-laboration.html"
+
+## Så skapas det
+
+Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+--8<-- "student/student-projekt-flode-sa-fylls-kursmappen.html"
+
+--8<-- "student/student-projekt-flode-sa-tas-studieplanen-fram.html"
+
+--8<-- "student/student-projekt-flode-sa-gar-ett-pass.html"
+
+## Sammanställning
+
+| Nivå | Det du ser | Det du gör |
+|---|---|---|
+| Hela upplägget | Projekt, second brain, förvaltare, kopplingar | Inget än. Det växer fram. |
+| Ett projekt | Instruktioner, minne, arbetsyta, kursmapp | Skapar projektet och kör prompten |
+| Arbetsytan | Trådar, artefakter, kursmappen | Pluggar i trådar, sparar i mappen |
+| Momenten | Ett spår per examination | Väljer dina moment ovan |
+
+**Det här får du efter första chatten:** en mapp per kurs med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar, ett **tentaindex** som visar vilka ämnen som återkommer, instruktioner som säger var allt ligger och en prompt för din första riktiga pluggchatt.
+
+## Prompten
 
 1. **Skapa ett projekt** i Claude och döp det efter kursen. Lägg inte in några filer eller instruktioner än.
-2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
+2. **Välj momenten** ovan, eller skriv dem själv på raden i prompten.
+3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
 
 <div class="startprompt" markdown>
 
@@ -51,6 +129,7 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Bakgrund:
 - Mall: kursprojekt som i guiden
 - Projektet är: nytt och tomt / redan i bruk, med PDF:er uppladdade
+- Examinerande moment: (till exempel skriftlig tenta, inlämningsuppgift, presentation)
 - Kursen och när examinationen är:
 ```
 
@@ -58,18 +137,9 @@ Bakgrund:
 
 Claude säger vad du ska ladda ned från lärplattformen, skriver om allt till Markdown och skriver projektets instruktioner sist. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
 
-## Om du redan har ett projekt för kursen
+**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
 
-Använd samma prompt i det projektet och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna ur projektet.
-
-## Det här får du
-
-- **En mapp per kurs** med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar.
-- **Ett tentaindex** som visar vilka ämnen som återkommer. Ofta det mest använda i hela mappen.
-- **Instruktioner** som säger var allt ligger, så att en kort fråga räcker.
-- **En prompt** för din första riktiga pluggchatt.
-
-Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
+Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
 ## Kursmappen är ett project brain
 
@@ -80,10 +150,10 @@ Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma inneh�
 
     [Se alla begrepp i ordlistan](ordlista.md#project-brain)
 
-??? begrepp "Begrepp: Projekt"
-    --8<-- "projekt.md"
+??? begrepp "Begrepp: Markdown"
+    --8<-- "markdown.md"
 
-    [Se alla begrepp i ordlistan](ordlista.md#projekt)
+    [Se alla begrepp i ordlistan](ordlista.md#markdown)
 
 ??? note "Behöver jag GitHub?"
     Nej. En mapp på datorn räcker om du pluggar vid datorn. Ett repo behövs bara om du vill nå materialet från mobilen utan att datorn är igång. Gör du ett, gör det privat. Ett publikt kursrepo innehåller bara rå kursinformation, aldrig inlämningar eller uppgiftsinstruktioner.
