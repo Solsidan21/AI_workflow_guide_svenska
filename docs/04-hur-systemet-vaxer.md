@@ -107,8 +107,7 @@ Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget.
 
 ### Dags för ett första projekt
 
-- Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
-- Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
+- Du laddar upp PDF:er, i chatten eller i ett projekt, och inget har gjort om dem till text som Claude läser bra. Det kan vara kursboken, en rapport, ett avtal eller en offertmall. Bara det här tecknet räcker.
 - Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
 - Du klistrar in samma offertmall, prislista eller riktlinjer i chatten varje gång.
 - Du letar efter "den där chatten" där det bra svaret fanns.

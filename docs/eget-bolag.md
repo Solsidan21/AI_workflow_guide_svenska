@@ -12,7 +12,7 @@
 
 ## Känner du igen dig?
 
-- Du klistrar in **samma offertmall, prislista eller kundinfo** i chatten varje gång.
+- Du laddar upp **PDF:er** eller klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång.
 - Det viktigaste om hur ni gör sitter **i ditt huvud och i din mejl**.
 - De anställda använder AI **var för sig**, med olika verktyg och olika resultat.
 - Ni betalar för **flera AI-tjänster** som gör ungefär samma sak.

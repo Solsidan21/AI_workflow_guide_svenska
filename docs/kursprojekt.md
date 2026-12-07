@@ -17,7 +17,7 @@
 - Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
 - **Användningsgränsen tar slut** mitt i tentaveckan.
 
-Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång.
+Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång. Det gäller inte bara kurser. Laddar du upp PDF:er utan att något gör om dem, oavsett vad de innehåller, är det dags för ett projekt.
 
 ## Varför PDF:en är problemet
 

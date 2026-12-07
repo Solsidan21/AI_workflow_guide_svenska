@@ -10,11 +10,11 @@ hide:
 
 ## Känner du igen dig?
 
+- Du laddar upp **PDF:er**, i chatten eller i ett projekt.
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
-- Du laddar upp **samma PDF:er om och om igen**, i chatten eller i ett projekt.
 
-Då saknar du ett system. Det är enklare än det låter.
+Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
 
 ## Ett system växer i steg
 

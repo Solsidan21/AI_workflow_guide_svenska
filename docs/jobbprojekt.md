@@ -13,7 +13,7 @@
 ## Känner du igen dig?
 
 - Du klistrar in **samma bakgrund om kunden eller uppdraget** i början av varje chatt.
-- Du laddar upp **riktlinjerna, mallen eller förra rapporten** om och om igen.
+- Du laddar upp **PDF:er**, som riktlinjerna, mallen eller förra rapporten, om och om igen.
 - Claude skriver bra, men **inte i ert format eller med era begrepp**.
 - Underlaget ligger i **mejl, OneDrive och tre olika mappar**, och du klistrar in det bit för bit.
 - Du är den enda i teamet som använder AI på riktigt, och **ingen annan kan ta över** det du byggt.

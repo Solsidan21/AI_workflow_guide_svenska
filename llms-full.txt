@@ -18,11 +18,11 @@ hide:
 
 ## Känner du igen dig?
 
+- Du laddar upp **PDF:er**, i chatten eller i ett projekt.
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
-- Du laddar upp **samma PDF:er om och om igen**, i chatten eller i ett projekt.
 
-Då saknar du ett system. Det är enklare än det låter.
+Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
 
 ## Ett system växer i steg
 
@@ -205,7 +205,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 - Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
 - **Användningsgränsen tar slut** mitt i tentaveckan.
 
-Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång.
+Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång. Det gäller inte bara kurser. Laddar du upp PDF:er utan att något gör om dem, oavsett vad de innehåller, är det dags för ett projekt.
 
 ## Varför PDF:en är problemet
 
@@ -311,7 +311,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 ## Känner du igen dig?
 
 - Du klistrar in **samma bakgrund om kunden eller uppdraget** i början av varje chatt.
-- Du laddar upp **riktlinjerna, mallen eller förra rapporten** om och om igen.
+- Du laddar upp **PDF:er**, som riktlinjerna, mallen eller förra rapporten, om och om igen.
 - Claude skriver bra, men **inte i ert format eller med era begrepp**.
 - Underlaget ligger i **mejl, OneDrive och tre olika mappar**, och du klistrar in det bit för bit.
 - Du är den enda i teamet som använder AI på riktigt, och **ingen annan kan ta över** det du byggt.
@@ -394,7 +394,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ## Känner du igen dig?
 
-- Du klistrar in **samma offertmall, prislista eller kundinfo** i chatten varje gång.
+- Du laddar upp **PDF:er** eller klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång.
 - Det viktigaste om hur ni gör sitter **i ditt huvud och i din mejl**.
 - De anställda använder AI **var för sig**, med olika verktyg och olika resultat.
 - Ni betalar för **flera AI-tjänster** som gör ungefär samma sak.
@@ -982,8 +982,7 @@ Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget.
 
 ### Dags för ett första projekt
 
-- Du laddar upp föreläsningsbilder, kursboken eller gamla tentor i chatten inför varje pluggpass.
-- Du har ett projekt, men PDF:erna ligger uppladdade i det och svaren missar ändå det som står i dem.
+- Du laddar upp PDF:er, i chatten eller i ett projekt, och inget har gjort om dem till text som Claude läser bra. Det kan vara kursboken, en rapport, ett avtal eller en offertmall. Bara det här tecknet räcker.
 - Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.
 - Du klistrar in samma offertmall, prislista eller riktlinjer i chatten varje gång.
 - Du letar efter "den där chatten" där det bra svaret fanns.
