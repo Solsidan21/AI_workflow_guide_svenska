@@ -122,3 +122,28 @@
 .md-typeset .sidordning>.sek-start{order:-1}
 .md-typeset p.hoppa{display:none}
 }
+/* Startsidan på en skärm även på 800 px höga skärmar */
+@media(min-width:60em){
+.md-typeset .topp-problem li,.md-typeset .topp-problem p{font-size:.74rem;line-height:1.45}
+.md-typeset .topp-problem li{margin-bottom:.25em}
+.md-typeset .topp ul{margin:.3em 0 .5em}
+.md-typeset .topp h2{margin:.2em 0 .3em}
+.md-typeset .vem{margin:.8rem 0 1.2rem;padding:.8rem 1.2rem .9rem}
+.md-typeset .vem h2{margin:0 0 .2em}
+.md-typeset .vem>p{margin:.2em 0}
+.md-typeset .vem .exempel-val{margin:.5em 0 0}
+.md-typeset .vem .exempel-val a{padding:.6em .9em}
+.md-typeset .vem .exempel-val span{font-size:.68rem;line-height:1.4}
+}
+@media(min-width:60em){
+.md-typeset h1:has(~ .topp){margin-bottom:.25em}
+.md-typeset h1:has(~ .topp)+p{margin:0 0 .6em}
+}
+/* Mobil: de tre stegen bredvid varandra, bara steg och rubrik, så att valet kommer upp tidigt */
+@media(max-width:30em){
+.md-typeset .topp-vaxer .diagram.tre{grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem}
+.md-typeset .topp-vaxer .diagram figure{padding:.25rem}
+.md-typeset .topp-vaxer .diagram figcaption{font-size:0;padding:.3em .2em 0}
+.md-typeset .topp-vaxer .diagram figcaption .step{font-size:.55rem}
+.md-typeset .topp-vaxer .diagram figcaption b{font-size:.62rem;line-height:1.25}
+}
