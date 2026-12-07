@@ -492,7 +492,7 @@ Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar 
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ditt uppdragsprojekt på jobbets konto. Bolagets filer och, om arbetsgivaren har ett, bolagets company brain går in. Leveranser i ert format och svar på korta frågor kommer ut. Vinsterna: 1 du slipper förklara bakgrunden, 2 svar i ert format, 3 hela uppdraget på ett ställe, 4 jobbets data stannar på jobbet.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Slipper förklara bakgrunden.</b> Projektet kan redan uppdraget.</li>
@@ -1037,7 +1037,7 @@ Flödet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i a
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-vardag" markdown>
 <summary>Vardag: maten och inköpen</summary>
 
 **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** visar vad som finns hemma, så att mobilen når det.
@@ -1058,7 +1058,7 @@ Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-ekonomi" markdown>
 <summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
 
 **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.
