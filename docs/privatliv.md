@@ -166,3 +166,19 @@ Claude frågar först hur du gör det i dag, skriver om det du har till Markdown
 ---
 
 Nästa steg när projektet är igång: [Hur systemet växer](04-hur-systemet-vaxer.md). Vill du ha fler områden, gör samma sak för nästa.
+
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+--8<-- "varv/liten-privatliv.html"
+
+<div markdown>
+
+**Det första området är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när flera områden behöver samma sak: ett second brain.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>

@@ -153,3 +153,19 @@ Har du redan ett projekt för arbetsflödet? Skriv "redan i bruk". Claude går f
 ---
 
 Du är också en person. Det du som ägare vill ha för egen del, som din kalender och dina privata projekt, hör till ditt eget system. Börja gärna med [setup-prompten](kom-igang.md). Om du vill se hur en kurs läggs upp: [Student: ett kursprojekt](kursprojekt.md).
+
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+--8<-- "varv/liten-foretagare.html"
+
+<div markdown>
+
+**Det första arbetsflödet är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när fler delar av bolaget behöver samma regler: ett company brain.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>

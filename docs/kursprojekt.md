@@ -30,7 +30,7 @@ Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slip
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar.
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det kan vara ett ark eller två filer i en mapp på datorn.
 
 --8<-- "student/student-projekt-n2-start.html"
 
@@ -200,6 +200,20 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jo
 </details>
 
 ## Nästa steg
+
+<div class="nasta-varv" markdown>
+
+--8<-- "varv/liten-student.html"
+
+<div markdown>
+
+**Kursprojektet är ditt första varv.** Du sätter upp det, pluggar i det, ser vad som skaver och justerar. Nästa varv kommer när du har flera kurser: ett second brain som de delar.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>
 
 - **Plugga med Claude:** hur Claude lär sig hur du lär dig, i [kapitel 08](10-individanpassad-inlarning.md).
 - **Nästa kurs:** samma prompt i ett nytt projekt.

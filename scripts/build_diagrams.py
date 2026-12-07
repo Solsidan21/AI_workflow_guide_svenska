@@ -62,13 +62,12 @@ for p in PERSONAS:
             w(f"{b}-flode-{slug(f['title'])}.html", fig(lib.swim(f), "kd flode", False))
 # Nybörjarvarianten på studentsidan: bara kursprojektet, utan second brain och interna ord.
 START = dict(PERSONAS[0]["projects"][0]["l2"])
-START.update(aria="Ett kursprojekt: instruktioner, minne, arbetsytan och kursmappen. Materialet kommer från lärplattformen.",
+START.update(aria="Ett kursprojekt: instruktioner, minne, arbetsytan och kursmappen. Materialet kommer från lärplattformen. Streckat till vänster ett valfritt second brain för senare.",
              du="pluggar", sub="ett projekt i Claude-appen",
              boxes=[("Instruktioner", "hur Claude ska", "hjälpa dig"), ("Minne", "kursfakta som", "datum och kursbok"),
                     ("Arbetsytan", "där du pluggar,", "en chatt per pass"), ("Kursmappen", "hela kursen som text,", "på din dator")],
-             sb=[], ext=[("Lärplattformen", "till exempel Canvas", None, "läser")])
-# Utan second brain är vänsterkanten tom, så bilden beskärs dit projektet börjar.
-open(os.path.join(OUT, "student", "student-projekt-n2-start.html"), "w").write(fig(lib.level2(START), legend=False).replace('viewBox="0 0 1100 ', 'viewBox="310 0 790 ', 1))
+             sb=[], sb_valfritt=["när du har flera kurser:", "din profil och terminens", "datum, som ett ark eller", "två filer i en mapp"], ext=[("Lärplattformen", "till exempel Canvas", None, "läser")])
+open(os.path.join(OUT, "student", "student-projekt-n2-start.html"), "w").write(fig(lib.level2(START), legend=False))
 print("klart:", sorted(os.listdir(OUT)))
 for p in sorted(os.listdir(OUT)):
     print(p, sorted(os.listdir(os.path.join(OUT, p))))

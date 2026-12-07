@@ -102,3 +102,27 @@
 .md-typeset .ordning .sort{position:absolute;top:154px;font-size:clamp(.5rem,1.5cqw,.62rem);font-weight:600;color:var(--proj-t)}
 .md-typeset .ordning i{position:absolute;width:clamp(6px,1.7cqw,12px);aspect-ratio:1;border-radius:3px;background:var(--c);animation:ordna 5s cubic-bezier(.6,0,.2,1) infinite alternate}
 @keyframes ordna{0%,12%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));background:#b7bfcc}60%,100%{transform:none;background:var(--c)}}
+
+/* Varvdiagrammet (scripts/build_varv.py) */
+.md-typeset .varv-bild{margin:1.4em auto 1.8em;max-width:34rem;text-align:center}
+.md-typeset .varv-bild svg{display:block;width:100%;height:auto}
+.md-typeset .varv-bild figcaption{font-size:.74rem;color:var(--mute);max-width:30rem;margin:.4em auto 0}
+.md-typeset .varv-bild figcaption b{display:block;color:var(--ink);font-size:.85rem}
+.varv{fill:none;stroke-width:5;stroke-linecap:round}
+.varv-p{stroke:var(--proj);fill:var(--proj)}.varv-s{stroke:var(--sb);fill:var(--sb)}.varv-f{stroke:var(--forv);fill:var(--forv)}
+path.varv{fill:none}
+.varv-spets{fill:var(--forv)}
+.varv-prick{stroke:var(--bg);stroke-width:3}
+.varv-etikett{font:600 17px Inter,system-ui,sans-serif;stroke:none}
+.varv-steg{font:600 17px Inter,system-ui,sans-serif;fill:var(--ink)}
+.varv-motvikt{fill:var(--mute)}
+.varv-liten{font:500 14px Inter,system-ui,sans-serif;fill:var(--mute)}
+.varv-svag{opacity:.28}
+.md-typeset .varv-bild.liten{margin:0;max-width:none}
+.md-typeset .varv-bild.liten .varv-etikett{font-size:26px}
+.md-typeset .varv-bild.liten .varv{stroke-width:9}
+.md-typeset .nasta-varv{display:grid;gap:1rem 1.6rem;align-items:center;background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1.2rem 1.4rem;margin:1.2rem 0}
+@media(min-width:45em){.md-typeset .nasta-varv{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}}
+.md-typeset .nasta-varv p{margin:.3em 0}
+.varv-etikett{paint-order:stroke;stroke:var(--bg)!important;stroke-width:7px;stroke-linejoin:round}
+.md-typeset .nasta-varv .varv-etikett{stroke:var(--proj-bg)!important}

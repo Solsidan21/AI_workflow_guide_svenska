@@ -153,3 +153,19 @@ I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerad
 ---
 
 Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Nästa steg när uppdraget är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md).
+
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+--8<-- "varv/liten-anstalld.html"
+
+<div markdown>
+
+**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: gemensamma arbetsanteckningar.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>

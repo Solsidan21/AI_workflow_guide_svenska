@@ -249,9 +249,9 @@ Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slip
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar.
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det kan vara ett ark eller två filer i en mapp på datorn.
 
-(Diagram: Ett kursprojekt: instruktioner, minne, arbetsytan och kursmappen. Materialet kommer från lärplattformen.)
+(Diagram: Ett kursprojekt: instruktioner, minne, arbetsytan och kursmappen. Materialet kommer från lärplattformen. Streckat till vänster ett valfritt second brain för senare.)
 
 </div>
 
@@ -419,6 +419,20 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jo
 </details>
 
 ## Nästa steg
+
+<div class="nasta-varv" markdown>
+
+(Diagram: Spiral med tre varv där det första är markerat: kursprojektet. Nästa varv är second brain.)
+
+<div markdown>
+
+**Kursprojektet är ditt första varv.** Du sätter upp det, pluggar i det, ser vad som skaver och justerar. Nästa varv kommer när du har flera kurser: ett second brain som de delar.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>
 
 - **Plugga med Claude:** hur Claude lär sig hur du lär dig, i [kapitel 08](10-individanpassad-inlarning.md).
 - **Nästa kurs:** samma prompt i ett nytt projekt.
@@ -588,6 +602,22 @@ I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerad
 
 Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Nästa steg när uppdraget är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+(Diagram: Spiral med tre varv där det första är markerat: uppdraget. Nästa varv är arbetsanteckningar.)
+
+<div markdown>
+
+**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: gemensamma arbetsanteckningar.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>
+
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/eget-bolag.md
@@ -751,6 +781,22 @@ Har du redan ett projekt för arbetsflödet? Skriv "redan i bruk". Claude går f
 ---
 
 Du är också en person. Det du som ägare vill ha för egen del, som din kalender och dina privata projekt, hör till ditt eget system. Börja gärna med [setup-prompten](kom-igang.md). Om du vill se hur en kurs läggs upp: [Student: ett kursprojekt](kursprojekt.md).
+
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+(Diagram: Spiral med tre varv där det första är markerat: ett arbetsflöde. Nästa varv är company brain.)
+
+<div markdown>
+
+**Det första arbetsflödet är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när fler delar av bolaget behöver samma regler: ett company brain.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>
 
 
 ---
@@ -924,6 +970,22 @@ Claude frågar först hur du gör det i dag, skriver om det du har till Markdown
 ---
 
 Nästa steg när projektet är igång: [Hur systemet växer](04-hur-systemet-vaxer.md). Vill du ha fler områden, gör samma sak för nästa.
+
+## Nästa varv
+
+<div class="nasta-varv" markdown>
+
+(Diagram: Spiral med tre varv där det första är markerat: ett område. Nästa varv är second brain.)
+
+<div markdown>
+
+**Det första området är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när flera områden behöver samma sak: ett second brain.
+
+Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
+
+</div>
+
+</div>
 
 
 ---
@@ -1353,6 +1415,10 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
     - Valfritt: **ett eget projekt för ombyggnader**, när förvaltaren gör för mycket.
 
 ---
+
+(Diagram: Spiral med tre varv. Varje varv går genom uppsättning, användning, utvärdering och städning och slutar i ett större system: varv 1 ett projekt, varv 2 ett second brain, varv 3 en förvaltare.)
+
+Varje varv har fyra steg: du sätter upp något, använder det, ser vad som skaver och städar. De två sista måste du bestämma dig för, se [Varven](05-varven.md). Varven nedan är byggstenarna i den ordning de brukar behövas.
 
 <div class="diagram steg" markdown="0">
 <figure>

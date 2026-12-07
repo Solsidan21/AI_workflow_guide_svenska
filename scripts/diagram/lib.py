@@ -170,6 +170,15 @@ def level2(d):
     # second brain (utelämnas när sb är tom, till exempel i nybörjarvarianten)
     if sb:
         _second_brain(D_, d, sb, sb_top, sb_h)
+    elif d.get("sb_valfritt"):
+        # Valfritt second brain: streckat, utan innehåll, med var det kan ligga.
+        y0 = 190
+        D_.a(f'<rect x="20" y="{y0}" width="236" height="196" rx="18" fill="none" stroke="{S}" stroke-width="2" stroke-dasharray="8 6"/>')
+        D_.t(138, y0 + 34, "Second brain", 16, "600", "#0b6b55", anchor="middle")
+        D_.t(138, y0 + 56, "valfritt, senare", 12.5, "600", "#0b6b55", anchor="middle")
+        for i, rad in enumerate(d["sb_valfritt"]):
+            D_.t(138, y0 + 92 + i * 20, rad, 12, fill="#3d4556", anchor="middle")
+        D_.a(f'<path d="M256 300 H 318" fill="none" stroke="{G}" stroke-width="1.8" stroke-dasharray="6 5" stroke-opacity=".7" marker-end="url(#{D_.p}h)"/>')
     # tjänster
     _tjanster(D_, ext)
     return D_.done()

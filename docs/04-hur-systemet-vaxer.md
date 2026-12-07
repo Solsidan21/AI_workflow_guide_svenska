@@ -10,6 +10,10 @@
 
 ---
 
+--8<-- "varv/stor.html"
+
+Varje varv har fyra steg: du sätter upp något, använder det, ser vad som skaver och städar. De två sista måste du bestämma dig för, se [Varven](05-varven.md). Varven nedan är byggstenarna i den ordning de brukar behövas.
+
 <div class="diagram steg" markdown="0">
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v1t"><title id="v1t">Ett projekt med regler, material, resultat och minne inuti</title>
