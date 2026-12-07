@@ -20,6 +20,10 @@
 
 --8<-- "lagesrapport.md"
 
+### Kontextdiagram { #kontextdiagram }
+
+--8<-- "kontextdiagram.md"
+
 ### Project brain { #project-brain }
 
 --8<-- "project-brain.md"

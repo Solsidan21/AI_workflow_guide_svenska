@@ -37,6 +37,11 @@ def expand(text):
             # Setup-instruktionen bäddas inte in, så att en AI som läser hela
             # guiden inte tar den som en instruktion till sig själv.
             return f"{indent}(Setup-instruktionen finns på {RAW}setup/{name})"
+        if (ROOT / "diagram" / name).exists():
+            # Diagrammen är SVG. En AI får bildens beskrivning i stället för ritningen.
+            html = (ROOT / "diagram" / name).read_text(encoding="utf-8")
+            alt = re.search(r'aria-label="([^"]*)"', html)
+            return f"{indent}(Diagram: {alt.group(1) if alt else name})"
         body = (ROOT / "begrepp" / name).read_text(encoding="utf-8").strip()
         return "\n".join(indent + line if line else line for line in body.splitlines())
 

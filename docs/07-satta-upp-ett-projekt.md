@@ -10,6 +10,9 @@
 
 ---
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
+
+
 ## Ordningen
 
 1. **Skapa projektet och döp det.** Inget mer.
@@ -93,4 +96,4 @@ Gör det i ett svep, samma dag. Det gamla projektet skriver en överlämning. De
     Ställ en fråga i taget innan du föreslår något.
     ```
 
-Nästa: [Kapitel 08: Ett arbete från start till slut](08-ett-arbete-fran-start-till-slut.md)
+Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)

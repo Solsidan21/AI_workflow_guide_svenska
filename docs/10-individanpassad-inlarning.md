@@ -1,4 +1,4 @@
-# Kapitel 10 — Individanpassad inlärning
+# Kapitel 08 — Individanpassad inlärning
 
 *En kurs är byggd för en genomsnittlig student. Med AI kan vägen formas efter hur just du lär dig, medan målen ligger kvar.*
 
@@ -107,4 +107,4 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
     Ställ en fråga i taget innan du föreslår något.
     ```
 
-Nästa: [Kapitel 11: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
+Nästa: [Kapitel 09: Modellerna och tröskeln](11-modellerna-och-troskeln.md)

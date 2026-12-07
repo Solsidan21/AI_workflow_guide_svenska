@@ -22,6 +22,9 @@
 </div>
 </div>
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Varje exempel har en prompt för första varvet.
+
+
 ## Två steg kommer av sig själva
 
 Ju mer du använder ett projekt, desto mer vet Claude, och desto mer använder du det. Det kallas förstärkande återkoppling. Baksidan är att allt växer, också gamla regler, dubbletter och inaktuellt minne.
@@ -47,11 +50,11 @@ och föreslå en konkret formulering för projektinstruktionerna. Ser du inget
 som behöver ändras, säg ingenting om instruktionerna.
 ```
 
-I början kartlägger instruktionerna mest: vad projektet gäller och var materialet ligger. Hur du ska arbeta läggs till när du vet. Behöver en uppgift en lång instruktion kan Claude skriva den ([kapitel 12](12-anvandningen-och-priset.md#lat-ai-skriva-prompterna)).
+I början kartlägger instruktionerna mest: vad projektet gäller och var materialet ligger. Hur du ska arbeta läggs till när du vet. Behöver en uppgift en lång instruktion kan Claude skriva den ([kapitel 10](12-anvandningen-och-priset.md#lat-ai-skriva-prompterna)).
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [kapitel 09](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [Min setup](09-mitt-system.md).
 
 ---
 

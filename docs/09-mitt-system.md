@@ -1,47 +1,79 @@
-# Kapitel 09 — Mitt system
-
-*Modellen som den ser ut hos mig i december 2026, och hur jag kom dit. Ett exempel, inte en mall.*
-
-!!! abstract "Kort version"
-    - Sex projekt, ett gemensamt ark (Second Brain), en förvaltare och tre schemalagda vyer utanför projekten.
-    - Jag kom dit genom en gapanalys: nuläge, modell och skillnaden.
-    - Största problemen: ett projekt hade fem roller, och samma regel stod på tre ställen.
-    - Schemalagda uppgifter hittar aldrig på.
-
+---
+hide:
+  - toc
 ---
 
+# Min setup
 
-<div class="diagram bred" markdown="0">
-<figure>
-<div class="scroll"><svg viewBox="0 0 680 350" role="img" aria-labelledby="mint"><title id="mint">Mitt system i december 2026: globala instruktioner och vyer överst, sex projekt, Second Brain och datorn</title><rect class="box" x="20" y="14" width="250" height="52" rx="12"/><text class="t" x="145" y="38" text-anchor="middle">Globala instruktioner</text><text class="s" x="145" y="56" text-anchor="middle">var Second Brain finns, vad en uppgift är</text><rect class="box" x="300" y="14" width="360" height="52" rx="12"/><text class="t" x="480" y="38" text-anchor="middle">Vyer utanför projekten</text><text class="s" x="480" y="56" text-anchor="middle">morgonbrev · eftermiddagskoll · mejlkoll</text><rect class="box" x="20" y="110" width="96" height="54" rx="10" style="stroke-width:3.2"/><text class="t" x="68" y="134" text-anchor="middle" style="font-size:12.5px">Second Brain</text><text class="t" x="68" y="150" text-anchor="middle" style="font-size:12.5px">Admin</text><path class="own" d="M68 166V214"/><rect class="box" x="128" y="110" width="96" height="54" rx="10"/><text class="t" x="176" y="141" text-anchor="middle" style="font-size:12.5px">AI-System</text><path class="read" d="M164 166V214"/><path class="prop" d="M188 166V214"/><rect class="box" x="236" y="110" width="96" height="54" rx="10"/><text class="t" x="284" y="141" text-anchor="middle" style="font-size:12.5px">Karriär</text><path class="read" d="M272 166V214"/><path class="prop" d="M296 166V214"/><rect class="box" x="344" y="110" width="96" height="54" rx="10"/><text class="t" x="392" y="141" text-anchor="middle" style="font-size:12.5px">Plugg Admin</text><path class="read" d="M380 166V214"/><path class="prop" d="M404 166V214"/><rect class="box" x="452" y="110" width="96" height="54" rx="10"/><text class="t" x="500" y="134" text-anchor="middle" style="font-size:12.5px">Matematiska</text><text class="t" x="500" y="150" text-anchor="middle" style="font-size:12.5px">metoder</text><path class="read" d="M488 166V214"/><path class="prop" d="M512 166V214"/><rect class="box" x="560" y="110" width="96" height="54" rx="10"/><text class="t" x="608" y="141" text-anchor="middle" style="font-size:12.5px">Golfapp</text><path class="read" d="M596 166V214"/><path class="prop" d="M620 166V214"/><path class="read" d="M640 68V214"/><path class="rule" d="M20 216H660M20 278H660"/><text class="tb" x="340" y="242" text-anchor="middle">Second Brain, ett ark</text><text class="s" x="340" y="264" text-anchor="middle">Läs först · Att göra · Plugg · Plugglogg · Profil · Regler · Anteckningar · Självvärdering · Översikt</text><path class="faint" d="M20 300H660"/><text class="s" x="340" y="324" text-anchor="middle">Datorn: repot Plugg med en mapp per kurs, golfappens kod. Kursprojekten läser sin mapp.</text></svg></div>
-<figcaption><b>Ägarkartan i december 2026</b>Tjock röd linje: Second Brain Admin äger arket. Grå streckad: läser. Tunn röd streckad: lämnar förslag eller skriver bara sina egna rader. Vyerna läser och skriver ett meddelande.</figcaption>
-</figure>
+*Min egen setup som fallstudie, december 2026. Ett exempel, inte en mall.*
+
+!!! abstract "Kort version"
+    - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och fem schemalagda uppgifter.
+    - Utanför ligger tjänsterna (Gmail, Kalender, GitHub, Drive, webben, trafikverktygen). Varje tjänst nås genom en **koppling**.
+    - Inga linjer går från tjänsterna in i Second Brain. Arket får bara det projekten och uppgifterna skriver dit.
+    - Jag kom dit genom en gapanalys, och schemalagda uppgifter hittar aldrig på.
+
+## Så ser det ut
+
+Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, och det är byggt i samma form som exemplen i de andra kapitlen.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="min-setup" markdown>
+
+<p class="niva">Nivå 1 · hela setupen</p>
+
+### Hela setupen som system
+
+Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och fem schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
+
+Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
+
+--8<-- "min-setup/n1.html"
+
 </div>
+
+<div class="zoom-steg" id="min-kursprojekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ett kursprojekt
+
+Kursprojektet är systemet här. Det har instruktioner, minne med kursfakta, en arbetsyta och en kursmapp i repot Plugg. Det läser Läs först, Regler, Profil och pluggplanen i Second Brain, och skriver tillbaka läge och logg. Canvas nås inte genom en koppling, så den vägen går genom mig.
+
+Mer om delarna: [Byggstenarna](02-byggstenarna.md).
+
+--8<-- "min-setup/n2.html"
+
+</div>
+
+<div class="zoom-steg" id="min-arbetsyta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Två spår, från pågående arbete till slutprodukt. Etiketten på varje del säger var den ligger: i en tråd, som artefakt eller som fil i kursmappen. Tentaplugget är som i Matematiska metoder. Inlämningen med presentation är en skiss av hur det skulle se ut i Ekonometri, som inte har något projekt än. Var utkasten och slutprodukten ska ligga är inte bestämt.
+
+Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+--8<-- "min-setup/n3.html"
+
+</div>
+
+</div>
+
+*Underlag: flikarna Läs först och Regler i Second Brain (7 december) och min inventering av projekten (3 december). Vilka kopplingar varje projekt använder kan ha ändrats sedan dess.*
 
 ## Delarna
 
-- **Projekten** äger varsitt område: Second Brain Admin (arket), AI-System (ombyggnader och den här guiden), Karriär, Plugg Admin, ett kursprojekt och ett hobbyprojekt.
-- **Second Brain** är ett Google-ark med en flik per sort. Fliken Läs först säger vem som skriver var. Andra projekt lägger förslag, förvaltaren fastställer.
+- **Projekten** äger varsitt område: Second Brain Admin (arket), AI-System (ombyggnader och den här guiden), Karriär, Plugg Admin och ett kursprojekt.
+- **Second Brain** har en flik per sort. Fliken Läs först säger vem som skriver var. Andra projekt lägger förslag, förvaltaren fastställer.
 - **Globala instruktioner** är en kort karta till arket, så att jag kan spara en uppgift från vilken chatt som helst.
-- **Vyerna** (morgonbrev, eftermiddagskoll, mejlkoll) ligger utanför projekten eftersom de visar alla områden.
-- **Skills** ägs av projektet som använder dem.
+- **De schemalagda uppgifterna** (morgonbrev, eftermiddagskoll, mejlkoll) ligger utanför projekten eftersom de visar alla områden.
 - **Datorn** har allt kursmaterial i ett repo med en mapp per kurs.
 
-## Före och efter
-
-| Mätt | Före | Efter |
-|---|---|---|
-| Ark om mig och mina uppgifter | 2 | 1 |
-| Roller i det tyngsta projektet | 5 | 1 |
-| Ställen som skrivs av flera utan regel | 2 | 0 |
-| Schemalagda vyer inne i ett projekt | 3 | 0 |
-| Ställen med regler för alla chattar | 0 | 1 |
-| Metoder som skills | 0 | 3 |
-| Projekt som har utvärderat sig själva | 0 | 6 |
-
-Färre är bättre på de fyra första raderna, fler på de tre sista.
-
-## Gapen
+## Hur jag kom dit
 
 | Gap | Hur det var | Vad jag bestämde | Begrepp |
 |---|---|---|---|
@@ -55,23 +87,9 @@ Färre är bättre på de fyra första raderna, fler på de tre sista.
 
 Allt gjordes i åtta steg på en dag, Second Brain först eftersom resten bygger på det.
 
-## Brevet som en text, inte en lista
-
-En punktlista med dagens uppgifter känns som en order. Ett brev där förslagen formuleras som "du skulle kunna" känns som hjälp. Det sprider ut nyheter mellan arbetsdelarna, peppar inte och skuldbelägger inte. Det slutar alltid med en färdig prompt för dagens första pass, så att jag slipper den tomma rutan.
-
 ## Regeln "hitta aldrig på"
 
-Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en kursrad inte uppdaterats står det så. Ett brev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt.
-
-## Mejlkollen, som får skriva
-
-Mejlkollen körs fem gånger om dagen, bockar av punkter jag har svarat på och lägger till nya när ett mejl kräver något. I mejlen får den bara läsa. I listan läser den om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något.
-
-## Koordinator och trådar
-
-I det nya projektformatet pratar jag med en koordinator som startar en tråd för varje större uppgift. Tråden har en egen checklista och svarar när den har ett resultat eller en fråga. Koordinatorn är övermappen från [kapitel 02](02-byggstenarna.md#lager-av-regler), och varje tråd startar med bara det den behöver.
-
-Det som inte går att ångra, som ett meddelande till någon, får jag godkänna uttryckligen. Att godkänna vem som kontaktas är inte att godkänna vad som skrivs.
+Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en kursrad inte uppdaterats står det så. Ett morgonbrev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt.
 
 ## Det som inte är klart
 
@@ -96,4 +114,8 @@ Flera projektinstruktioner upprepar fortfarande arket, planen för plugget sakna
     - DAMA International, *DAMA-DMBOK* (2017). Dataförvaltare.
     - Herbert Simon, "The Architecture of Complexity" (1962). Hur system delas i delar som kan ändras var för sig.
 
-Nästa: [Kapitel 10: Individanpassad inlärning](10-individanpassad-inlarning.md)
+## Exemplen i samma form
+
+Exemplen är byggda på samma sätt, med samma zoom: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Småföretagare](eget-bolag.md) och [Privatliv](privatliv.md).
+
+Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)

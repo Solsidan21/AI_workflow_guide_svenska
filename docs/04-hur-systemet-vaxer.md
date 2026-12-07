@@ -73,6 +73,9 @@
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+
+
 ## Steg 1: ett projekt
 
 Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler, material, resultat och minne. Många behöver aldrig mer. Hur du sätter upp det står i [kapitel 07](07-satta-upp-ett-projekt.md).
@@ -146,7 +149,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapitel 09](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min setup](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.
@@ -164,3 +167,5 @@ Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapit
     - John Gall, *Systemantics: How Systems Work and Especially How They Fail* (1975). Ursprunget till Galls lag.
     - Tiago Forte, *Building a Second Brain* (2022). Begreppet second brain.
     - DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2:a upplagan (2017). Dataförvaltare och ägarskap av gemensam information.
+
+Nästa: [Kapitel 05: Varven](05-varven.md)

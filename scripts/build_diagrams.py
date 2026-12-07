@@ -40,10 +40,11 @@ def slug(s):
     return "".join(c if c.isalnum() else "-" for c in t).strip("-")
 
 
-if os.path.isdir(OUT):
-    shutil.rmtree(OUT)
+# Bara personamapparna byggs om. Andra mappar i diagram/ (till exempel min-setup) är handskrivna.
 for p in PERSONAS:
     d = os.path.join(OUT, p["id"])
+    if os.path.isdir(d):
+        shutil.rmtree(d)
     os.makedirs(d)
     w = lambda name, html: open(os.path.join(d, name), "w").write(html)
     w("n1.html", fig(lib.level1(p["l1"])))

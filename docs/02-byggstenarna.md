@@ -31,6 +31,9 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md).
+
+
 ## Lager av regler
 
 Det generella ligger överst och gäller överallt. Ju längre ned, desto mer specifikt. Alla lager från toppen ned till där du startar gäller samtidigt.

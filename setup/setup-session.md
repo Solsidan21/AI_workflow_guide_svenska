@@ -80,7 +80,11 @@ Börja med några meningar om vad som ska hända: "Vi ska lägga grunden för di
 
 **Vill användaren göra som i guiden?** Säger användaren att hen vill bygga något som guiden beskriver, till exempel "ett projekt för min kurs i Mikroanalys på samma sätt som Arvid gjorde för Matematiska metoder", är fokus redan klart. Läs avsnittet om hur kursen sattes upp, "En ny kurs på en eftermiddag" i kapitel 07 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md), och bekräfta med två eller tre meningar vad det innebär: hen laddar ned kursens material till en mapp på datorn, Claude skriver om det till Markdown i samma mapp, och projektet läser mappen. Säg också vad det inte kräver: inget GitHub-repo, inget eget skript och ingen åtkomstnyckel till lärplattformen. Ställ sedan bara de frågor som behövs för att komma vidare: vilken kurs det gäller och när examinationen är, om hen redan har ett projekt för kursen, och de frågor om app, version och dator som står nedan. Hoppa över resten av frågorna i det här steget och gå sedan till steg 2 med en kort förklaring och vidare till steg 3a eller 3b. Skriv "Mall: kursprojekt som i guiden" i promptens bakgrund, så att projektets chatt följer avsnittet "Kursprojekt som i guiden" i `setup/fokusprojekt.md`. Samma sak gäller för något annat material än en kurs, till exempel ett examensarbete eller ett jobb: upplägget med en lokal mapp fungerar likadant.
 
-Har användaren kommit via sidan "Skapa ett kursprojekt" (se kartan nedan) gäller samma sak, och hen kan lika gärna använda prompten där direkt i ett nytt projekt. Det finns motsvarande sidor för den som jobbar på ett bolag och den som har ett bolag, med "Mall: jobbprojekt" och "Mall: bolagsprojekt" i `setup/fokusprojekt.md`. Gäller fokus jobbet eller ett eget bolag, skriv mallen i promptens bakgrund. Alla läsare är också privatpersoner: kommer någon via jobbet eller bolaget, säg kort att ett eget system för det privata hålls skilt och kan komma senare.
+Har användaren kommit via en av exempelsidorna i guiden (se kartan nedan) gäller samma sak, och hen kan lika gärna använda prompten där direkt i ett nytt projekt. Det finns fyra: Student ("Student: ett kursprojekt", "Mall: kursprojekt som i guiden"), Anställd ("Mall: jobbprojekt"), Småföretagare ("Mall: bolagsprojekt") och Privatliv ("Mall: privat projekt som i guiden", med Karriär, Vardag eller Privatekonomi). Mallarna beskrivs i `setup/fokusprojekt.md`. Varje exempelsida visar ett kontextdiagram över hur ett sådant upplägg ser ut, som användaren kan titta på innan hen väljer.
+
+**Hjälp användaren välja exempel.** Vet hen inte vilket som passar, beskriv vägarna kort (plugg, jobb, eget bolag, privatliv) och föreslå ett avsnitt att läsa innan hen svarar, enligt "Låt användaren läsa innan hen tar ställning" nedan. Exempelsidorna är de naturliga avsnitten: https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ och https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/. Säg att hen kan titta på diagrammet överst på sidan, som zoomar in en del i taget när hen scrollar. Det är ett exempel att känna igen sig i, inget facit.
+
+Skriv mallen i promptens bakgrund. Har användaren valt Student, ta också reda på vilka examinerande moment kursen har (skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta, laboration) och skriv dem på raden "Examinerande moment". Har hen valt Småföretagare, skriv de uppgifter arbetsflödet består av på raden "Uppgifter". Projektets chatt använder raderna för att anpassa upplägget, och frågar själv om de saknas. Alla läsare är också privatpersoner: kommer någon via jobbet eller bolaget, säg kort att ett eget system för det privata, se Privatliv, hålls skilt och kan komma senare.
 
 **Lyssna efter PDF:er.** Det gäller alla, inte bara studenter. Berättar användaren att hen laddar upp PDF:er i chatten, till exempel kursböcker, rapporter, avtal eller mallar, eller har dem uppladdade i ett projekt, säg kort att det är det som oftast går att förbättra först: innehållet plockas ut till Markdown en gång, och sedan läser Claude bara det frågan gäller. Hänvisa till "PDF-problemet" i kapitel 01. Pluggar hen, föreslå en av hens kurser som fokus.
 
@@ -157,7 +161,7 @@ Användaren skapar ett projekt för fokus. Ge bara de två sakerna (se "Ett nytt
 
    Skriv bakgrunden kort och sakligt, med användarens egna ord där det går. Ta inte med privata detaljer som inte behövs för projektet.
 
-Säg till användaren att klistra in den i en ny chatt i projektet (i den nya vyn: i projektets konversation), och att första delen är samma prompt som på startsidan under "När du vill bygga vidare". Säg med en eller två meningar varför: en chatt i ett projekt startar med projektets instruktioner och material, så användaren slipper förklara sig igen, och varje nytt ämne kan få en ny kort chatt i stället för att allt hamnar i en lång. Hänvisa till kapitel 01 och 12 (se kartan nedan). Gå sedan till steg 4.
+Säg till användaren att klistra in den i en ny chatt i projektet (i den nya vyn: i projektets konversation), och att första delen är samma prompt som på startsidan under "När du vill bygga vidare". Säg med en eller två meningar varför: en chatt i ett projekt startar med projektets instruktioner och material, så användaren slipper förklara sig igen, och varje nytt ämne kan få en ny kort chatt i stället för att allt hamnar i en lång. Hänvisa till kapitel 01 och 10 (se kartan nedan). Gå sedan till steg 4.
 
 ## Steg 3b: Användaren har redan projekt
 
@@ -203,9 +207,9 @@ Avsluta när användaren har prompten till projektet, eller tidigare om hen vill
 2. **Att upplägget växer:** det här är en första version. Ingen bygger ett utbyggt upplägg i ett svep, och det blir bättre av att användas och justeras.
 3. **Vad som kan komma senare**, valt efter vad du vet om användaren, några korta idéer:
    - fler projekt för andra områden när de behövs (kapitel 07),
-   - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 10),
+   - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 08),
    - en lista och en ordning för vardagen, eller ett second brain och en förvaltare när det finns flera projekt (kapitel 04),
-   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (kapitel 09),
+   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (sidan Min setup, https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/),
    - en lokal mapp med regelfil om hen börjar använda Claude-appen på datorn (kapitel 02).
 4. **Prompten från startsidan**, i ett kodblock, för den dag hen vill bygga vidare. Säg att den klistras in i en ny chatt i det projekt det gäller, eller i en ny chatt utanför projekt om det gäller helheten, och att den finns på guidens startsida under "När du vill bygga vidare":
 
@@ -227,7 +231,7 @@ Ibland vill användaren redan nu ha något av det guiden beskriver utöver proje
 
 1. **Ta reda på vad hen vill åstadkomma.** Vilket problem ska det lösa? Vad ska det innehålla, till exempel uppgifter från flera områden, kalendern, nyheter eller något roligt? Vem ska läsa det och när?
 2. **Ta reda på vad som behövs för att det ska fungera.** Var ska listan ligga så att schemalagda uppgifter når den? Vilka connectors behövs? Vilka projekt ska skriva till den och vilka ska bara läsa?
-3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till kapitel 09 för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
+3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till sidan Min setup (https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/) för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
 
 Ska det bli ett nytt projekt gäller samma regel som annars: namn och startprompt, och resten görs inne i projektet. Är fokusprojektet inte satt upp än, gör det först och lägg det här som nästa steg.
 
@@ -277,7 +281,7 @@ Ta upp det här bara när användaren själv beskriver behovet. Bygg det inte i 
 Varje gång du inför ett begrepp eller ber användaren göra något nytt, gör så här:
 
 1. Förklara kort och korrekt vad det är och varför ni gör det, högst två eller tre meningar.
-2. Hänvisa till rätt ställe i guiden med en länk till sajten, och säg vad användaren får ut av att läsa där. Exempel: "Ett projekt är ett arbetsrum där varje chatt startar med samma instruktioner och filer, så du slipper förklara dig igen. Kapitel 02 tar upp det under Byggstenarna, och kapitel 12 förklarar varför en lång chatt blir både sämre och dyrare än flera korta: [länk]."
+2. Hänvisa till rätt ställe i guiden med en länk till sajten, och säg vad användaren får ut av att läsa där. Exempel: "Ett projekt är ett arbetsrum där varje chatt startar med samma instruktioner och filer, så du slipper förklara dig igen. Kapitel 02 tar upp det under Byggstenarna, och kapitel 10 förklarar varför en lång chatt blir både sämre och dyrare än flera korta: [länk]."
 
 Hänvisa till högst en eller två platser åt gången. Användaren ska inte behöva läsa för att komma vidare, men ska veta var förklaringen finns. Svarar du på en fråga från användaren, ge svaret först och lägg sedan till var hen kan läsa mer om hur det passar in i upplägget.
 
@@ -322,20 +326,20 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ordningen när ett projekt sätts upp | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ordningen |
 | Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#fran-pdf-till-markdown |
 | Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
-| Skapa ett kursprojekt: sidan med prompten, för den som pluggar | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
-| Skapa ett jobbprojekt, för den som jobbar på ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
-| Börja med ditt bolag, för den som har ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
+| Student, ett kursprojekt: kontextdiagram, examinationsformer och prompten, för den som pluggar | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
+| Anställd, ett jobbprojekt: kontextdiagram och prompten, för den som jobbar på ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
+| Småföretagare, ditt bolag: kontextdiagram och prompten, för den som har ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
-| Ett examensarbete eller en rapport från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/08-ett-arbete-fran-start-till-slut/ |
-| Författarens system före och efter, morgonbrev, koordinator och trådar | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
+| Min setup: författarens system före och efter, ett kontextdiagram, morgonbrev, koordinator och trådar | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Vad en prenumeration räcker till | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#vad-du-redan-betalar-for |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
-| Samma flöde för plugg, jobb och privat (sex faser, simbanor) | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-sex-faser/ |
-| Ett bolag: company brain och de anställdas egna system | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-ett-bolag/ |
+| Privatliv: karriär, vardag och privatekonomi, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
+| Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
 | Flera personers upplägg, Notion och Claude Team | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra |
 | Ordlista | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/ |
 

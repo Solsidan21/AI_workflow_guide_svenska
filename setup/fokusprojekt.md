@@ -40,7 +40,7 @@ Använd namnen som står i användarens app. Appen ser olika ut hos olika använ
 
 ## Kursprojekt som i guiden
 
-Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett projekt som det guidens författare byggde för kursen Matematiska metoder. Prompten kan komma från sidan "Skapa ett kursprojekt" i guiden i stället för från en setup-session. Då är bakgrunden kort: fråga det som saknas, en fråga i taget, till exempel vilken app och vy användaren har, om hen har Claude-appen på datorn och var materialet ligger i dag. Har hen inte strukit något av "nytt och tomt" och "redan i bruk", se efter i projektet eller fråga. Läs avsnittet "En ny kurs på en eftermiddag" i kapitel 07 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md) innan du börjar. Följ sedan stegen nedan som vanligt, med de här tilläggen. Det är ett exempel att utgå från, inte ett facit: passar något inte användarens kurs eller sätt att arbeta, anpassa det.
+Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett projekt som det guidens författare byggde för kursen Matematiska metoder. Prompten kan komma från sidan "Student: ett kursprojekt" i guiden i stället för från en setup-session. Då är bakgrunden kort: fråga det som saknas, en fråga i taget, till exempel vilken app och vy användaren har, om hen har Claude-appen på datorn och var materialet ligger i dag. Har hen inte strukit något av "nytt och tomt" och "redan i bruk", se efter i projektet eller fråga. Läs avsnittet "En ny kurs på en eftermiddag" i kapitel 07 (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md) innan du börjar. Följ sedan stegen nedan som vanligt, med de här tilläggen. Det är ett exempel att utgå från, inte ett facit: passar något inte användarens kurs eller sätt att arbeta, anpassa det.
 
 1. **En mapp på datorn, inget repo.** Kursen får en egen mapp på datorn, till exempel `Projects/Plugg/<kursnamn>` (korta namn utan mellanslag och å, ä, ö). Användaren kopplar den i Claude-appen på datorn, i projektet om hens vy erbjuder det. Då läser du filerna direkt, och det är samma sak som att läsa ett repo med samma filer. Föreslå inte GitHub som standard. Ett repo tillför bara något om användaren vill plugga från mobilen eller en annan dator utan att den här datorn är igång. Fråga en gång om hen gör det. Sitter hen alltid vid datorn när hen pluggar, med Claude-appen öppen, räcker mappen. Vill hen ha ett repo, föreslå ett privat. Ett publikt kursrepo får bara innehålla rå kursinformation från lärplattformen, aldrig inlämningar, egna lösningar på inlämningsuppgifter eller uppgiftsinstruktioner. Det gäller även när hen fotograferar sina uträkningar med mobilen, så länge bilderna hamnar i chatten på datorn.
 2. **Användaren hämtar materialet.** Kursens material ligger oftast bakom inloggning på en lärplattform som Canvas. Leta inte vägar runt inloggningen och be inte om en åtkomstnyckel. Säg exakt vad användaren ska ladda ned och lägg det i en undermapp, till exempel `_original/`: kurssidan och kursplanen, schemat, alla sidor och filer i modulerna, kursboken, formelsamlingen eller tillåtna hjälpmedel, gamla tentor med lösningar och meddelanden som har tentor bifogade. Har du en webbläsare där användaren redan är inloggad kan du fråga om du får hämta därifrån.
@@ -50,28 +50,46 @@ Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett 
 6. **Märk det du lägger till.** Saknas facit och du räknar fram en egen lösning, eller hittar du fel i boken eller lösningarna, märk det tydligt, till exempel "Kommentar (Claude)", så att användaren ser vad som är kursens och vad som är ditt.
 7. **En CLAUDE.md i kursmappen** som säger vad kursen är, var allt ligger och vad som får skrivas där.
 8. **Projektinstruktioner som kartlägger.** Instruktionerna (steg 4) säger vad kursen gäller och när examinationen är, vilken mapp som är kursens och vad varje undermapp innehåller, och att CLAUDE.md läses först. De bestämmer inte hur användaren ska plugga, det tas fram i projektet. Har användaren en beskrivning av hur hen lär sig någon annanstans, peka på den. Har hen andra kurser som den här bygger på, skriv att de bara läses när hen hänvisar till dem eller när det behövs för att förstå hens resonemang, och att svar ska följa den här kursens bok och beteckningar. Ett ark eller en lista som håller koll på flera kurser tas bara med om användaren redan har en.
+9. **Examinerande moment styr upplägget.** Bakgrunden har en rad "Examinerande moment" (skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta eller laboration, ofta flera). Kursens upplägg anpassas efter dem, och ett moment kan kräva en egen undermapp eller egna regler i instruktionerna:
+   - *Skriftlig eller muntlig tenta:* tentaplugg. Gamla tentor och lösningar blir ett tentaindex (steg 5), och Claude övar med frågor i tentans stil, rättar mot facit och går igenom det som återkommer. Vid muntlig tenta tränas förklaringar och följdfrågor. Det gäller för alla ämnen, inte bara matematik.
+   - *Inlämningsuppgift eller hemtenta/essä:* utkast och granskning mot kriterier. Lägg bedömningskriterierna och uppgiftsinstruktionen i materialet, och skriv in vad Claude får göra (granska, ge respons) och inte får göra (skriva texten åt användaren), enligt kursens regler för AI.
+   - *Presentation:* budskap och övning. Claude hjälper användaren hitta vad åhörarna ska ta med sig och övar med frågor från publiken, men skriver inte presentationen åt hen.
+   - *Laboration:* förberedelse och felsökning. Claude går igenom laborationsinstruktionen i förväg och hjälper till att felsöka mätdata och rapportens resonemang, utan att hitta på resultat.
+   Saknas raden eller är den inte ifylld, fråga vilka moment kursen examineras med och när, innan du föreslår upplägget. Skriv in momenten och datumen i projektinstruktionerna (steg 8), men inte hur användaren ska plugga till dem, det tas fram i projektet.
 
 Det tunga arbetet, att skriva om materialet, tar ofta under en halvtimme med subagenter. Säg det, så att användaren vet att det är värt att låta det gå klart innan ni skriver instruktionerna.
 
 ## Jobbprojekt
 
-Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: ett uppdrag, en kund eller en roll. Prompten kommer ofta från sidan "Skapa ett jobbprojekt" och bakgrunden är då kort, så fråga det som saknas en fråga i taget. Följ stegen nedan som vanligt, med de här tilläggen:
+Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: ett uppdrag, en kund eller en roll. Prompten kommer ofta från sidan "Anställd: ett jobbprojekt" och bakgrunden är då kort, så fråga det som saknas en fråga i taget. Följ stegen nedan som vanligt, med de här tilläggen:
 
 1. **Vad är tillåtet, först av allt.** Fråga om arbetsplatsen har regler för AI och om jobbet har ett eget konto, till exempel Claude Team eller Enterprise. Finns ett jobbkonto ska projektet ligga där, inte i användarens privata konto. Vet hen inte, föreslå att hen frågar sin chef innan ni lägger in kunduppgifter eller interna dokument. Skriv in reglerna i instruktionerna.
 2. **Originalen ligger kvar.** Bolagets filer ligger ofta i SharePoint, OneDrive, Drive eller mejl. Kopiera bara det användaren får kopiera till en egen mapp, och skriv om det till Markdown där. Det som inte får flyttas läser du där det ligger, om du har en koppling, annars inte alls.
 3. **Underlaget är uppdragets project brain:** riktlinjer, mallar, tidigare leveranser och det uppdraget bygger på, strukturerat så att du hittar rätt. Märk det du själv lägger till.
 4. **Instruktionerna** säger vad uppdraget är, bolagets begrepp och format, vad du inte får göra och var underlaget ligger.
-5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (exemplet med ett bolag) som en idé till senare.
+5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (se sidan Småföretagare: ditt bolag) som en idé till senare.
 
 ## Bolagsprojekt
 
-Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett bolag och vill börja med ett arbetsflöde, till exempel offerter, kundfrågor eller rapporter. Prompten kommer ofta från sidan "Börja med ditt bolag". Följ stegen nedan som vanligt, med de här tilläggen:
+Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett bolag och vill börja med ett arbetsflöde, till exempel offerter, kundfrågor eller rapporter. Prompten kommer ofta från sidan "Småföretagare: ditt bolag". Följ stegen nedan som vanligt, med de här tilläggen:
 
-1. **Ett arbetsflöde.** Vill användaren ta hela bolaget på en gång, föreslå att ni börjar med det arbetsflöde som tar mest tid eller där misstag kostar mest, och att resten kommer efter hand.
+1. **Ett arbetsflöde.** Bakgrunden har en rad "Uppgifter" (till exempel löpande bokföring, fakturering, moms). Utgå från den: ta reda på vad varje uppgift innebär, hur ofta den görs och vilket material den bygger på, och låt materialets struktur och instruktionerna följa uppgifterna. Saknas raden eller är den inte ifylld, fråga vilka uppgifter arbetsflödet består av. Vill användaren ta hela bolaget på en gång, föreslå att ni börjar med det arbetsflöde som tar mest tid eller där misstag kostar mest, och att resten kommer efter hand.
 2. **Konto och personer.** Fråga hur många som ska använda projektet och vilket konto bolaget har. Att dela ett projekt kräver Team eller Enterprise (steg 3).
 3. **Originalen som kvitton.** PDF:er och andra original sparas orörda och innehållet skrivs om till Markdown, med samma struktur för varje kund eller ärende. Ark behålls som ark.
 4. **En skrivare per del.** Skriv in i instruktionerna vem som äger vad, till exempel prislistan eller mallarna, och att andra föreslår ändringar i stället för att skriva själva.
-5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till exemplet med ett bolag. Användarens eget system som person hålls skilt från bolagets.
+5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till avsnittet om company brain på sidan "Småföretagare: ditt bolag" . Användarens eget system som person hålls skilt från bolagets.
+
+## Privat projekt
+
+Står det "Mall: privat projekt som i guiden" i bakgrunden gäller projektet användarens privatliv, med tre områden att välja bland: Karriär, Vardag och Privatekonomi. Prompten kommer ofta från sidan "Privatliv: karriär, vardag och ekonomi". Bakgrunden är då kort, så fråga det som saknas en fråga i taget, bland annat vilket av områdena användaren vill börja med. Ett projekt per område, ett i taget. Följ stegen nedan som vanligt, med de här tilläggen:
+
+1. **Fråga först hur det går till i dag.** Hur användaren söker jobb, planerar veckan eller håller koll på pengarna avgör vad projektet behöver. Bygg inte ett arbetssätt åt hen, det tas fram i projektet.
+2. **Originalen som kvitton.** Dokument som CV, brev, avtal, kontoutdrag och scheman sparas orörda, och innehållet skrivs om till Markdown i en egen mapp. Listor och uppföljningar som ska fortsätta skrivas, till exempel sökta jobb eller månadens utgifter, kan ligga i ett ark.
+3. **Ekonomiska uppgifter stannar i användarens eget konto.** Be aldrig om bankinloggningar, BankID, kortnummer eller åtkomstnycklar, och föreslå ingen koppling som loggar in i en bank. Kontoutdrag och kvitton laddar användaren själv ned som filer och lägger i en mapp. Lägg dem bara i användarens egna projekt, aldrig i ett delat projekt eller ett jobbkonto. Minimera det som lagras: det som behövs för frågan, inte hela historiken.
+4. **Karriär:** CV, personligt brev, urval av tjänster och förberedelse inför intervjuer. Vilka annonser som bevakas och hur är något användaren bestämmer. Skriv inte text åt hen som hen inte står för.
+5. **Vardag:** planering av veckan, hushållet och det som återkommer. Börja med det som tar mest tid, inte med ett fullständigt system.
+6. **Privatekonomi:** överblick, budget och beslut, med användarens egna siffror. Du är ett bollplank och ger inga placeringsråd eller skatteråd som om du var rådgivare. Ska budgeten användas av andra områden, till exempel en resa, nämn att en kort lägesrapport med datum kan delas dit (kapitel 03 under "Dela resultat, inte innehåll"), och bygg den inte nu.
+7. **Håll isär det privata och jobbet.** Det som gäller jobbet hör till ett jobbprojekt, och inget kopieras mellan dem.
 
 ## Steg 0: Om projektet redan används
 
@@ -110,7 +128,7 @@ Behöver användaren en lokal mapp, ge konkreta instruktioner:
 
 Lägg inte arbetsmappen på skrivbordet eller i en mapp som synkas av OneDrive eller iCloud. Korta mappnamn utan mellanslag och å, ä, ö gör det lättare för verktyg. Koppla sedan mappen i Claude-appen så att Claude får arbeta just där. En regelfil (CLAUDE.md) i mappen kan komma senare (kapitel 02).
 
-Ladda inte upp stora PDF:er i mängd till projektet. De tar mycket plats och gör svaren sämre och dyrare (kapitel 01 och 12).
+Ladda inte upp stora PDF:er i mängd till projektet. De tar mycket plats och gör svaren sämre och dyrare (kapitel 01 och 10).
 
 Säg i instruktionerna (steg 4) var Markdown-filerna ligger och att de ska läsas i stället för originalen.
 
@@ -126,7 +144,7 @@ Fråga sedan det som saknas, en fråga i taget. Hoppa över det materialet redan
 - Är det något Claude inte ska göra? I examinerande arbeten är det vanligt att man inte vill att Claude skriver text åt en.
 - Finns det regler för AI-användning i kursen, hos lärosätet eller på arbetsplatsen? Skriv in dem i instruktionerna om de finns. Vet användaren inte, föreslå att hen kollar med handledaren eller läraren.
 
-För en kurs eller annat där användaren ska lära sig något: fråga också kort hur hen lär sig bäst, och hänvisa till kapitel 10 om hen vill gå djupare senare.
+För en kurs eller annat där användaren ska lära sig något: fråga också kort hur hen lär sig bäst, och hänvisa till kapitel 08 om hen vill gå djupare senare.
 
 ## Steg 3: Om användaren jobbar med andra
 
@@ -172,7 +190,7 @@ Avsluta kort:
 
 1. **Vad som är klart:** materialet i Markdown och var det ligger, instruktionerna och vad som ändrades jämfört med tidigare, i några rader.
 2. **Nästa steg:** "Starta en ny chatt i det här projektet och börja arbeta." Ge en färdig prompt i ett kodblock för den första arbetschatten, byggd på det användaren sa att hen vill börja med. Exempel för ett examensarbete: be Claude göra en kartläggning av arbetet och läget i dag, och föreslå vad som är rimligt att ta tag i först.
-3. **Nya chattar för nya ämnen:** säg att en ny chatt per pass eller ämne håller svaren bra och förbrukningen nere (kapitel 12).
+3. **Nya chattar för nya ämnen:** säg att en ny chatt per pass eller ämne håller svaren bra och förbrukningen nere (kapitel 10).
 4. **Utveckla upplägget:** säg att instruktionerna (eller regelfilen) blir bättre av att justeras när hen märker vad som fungerar och inte, och att hen kan göra samma sak i sina andra projekt med prompten från startsidan under "När du vill bygga vidare". Vill hen ha något som håller ihop flera projekt, som en lista eller ett morgonbrev, kan det komma senare (kapitel 04).
 
 ## Karta över guiden
@@ -190,9 +208,9 @@ Avsluta kort:
 | CLAUDE.md | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#claudemd-reglerna-som-foljer-med-mappen |
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | Exempel: en ny kurs från material till projektinstruktioner, och om GitHub behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
-| Skapa ett kursprojekt: sidan med prompten och varför PDF:er ska bli Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
-| Skapa ett jobbprojekt: vad som är tillåtet, och ditt eget kontra jobbets | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
-| Börja med ditt bolag: ett arbetsflöde först, sedan company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
+| Student, ett kursprojekt: kontextdiagram, examinationsformer, prompten och varför PDF:er ska bli Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
+| Anställd, ett jobbprojekt: kontextdiagram, vad som är tillåtet, och ditt eget kontra jobbets | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
+| Småföretagare, ditt bolag: kontextdiagram, ett arbetsflöde först, sedan company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
 | Project brain, second brain och company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/#project-brain |
 | Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#lager-av-regler |
 | Hur projekten hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#hur-projekten-hanger-ihop |
@@ -202,12 +220,13 @@ Avsluta kort:
 | Hur systemet växer, när det finns fler projekt | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
 | Levande instruktioner och utvärdering | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
-| Ett arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/08-ett-arbete-fran-start-till-slut/ |
+| Ett större arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
-| Samma flöde för plugg, jobb och privat (sex faser, simbanor) | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-sex-faser/ |
-| Ett bolag: company brain och de anställdas egna system | https://solsidan21.github.io/AI_workflow_guide_svenska/exempel-ett-bolag/ |
+| Privatliv: karriär, vardag och privatekonomi, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
+| Min setup: författarens system före och efter, ett kontextdiagram | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
 
 ## Kom ihåg
 

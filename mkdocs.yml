@@ -100,10 +100,12 @@ extra:
 nav:
   - Start: index.md
   - Kom igång: kom-igang.md
-  - "Välj din väg":
-      - "Skapa ett kursprojekt": kursprojekt.md
-      - "Skapa ett jobbprojekt": jobbprojekt.md
-      - "Börja med ditt bolag": eget-bolag.md
+  - "Exempel":
+      - "Student": kursprojekt.md
+      - "Anställd": jobbprojekt.md
+      - "Småföretagare": eget-bolag.md
+      - "Privatliv": privatliv.md
+      - "Min setup": 09-mitt-system.md
   - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":
@@ -114,12 +116,7 @@ nav:
       - "06 Var saker ligger": 06-var-saker-ligger.md
   - "Del 3: I praktiken":
       - "07 Sätta upp ett projekt": 07-satta-upp-ett-projekt.md
-      - "08 Ett arbete från start till slut": 08-ett-arbete-fran-start-till-slut.md
-      - "09 Mitt system": 09-mitt-system.md
       - "10 Individanpassad inlärning": 10-individanpassad-inlarning.md
-  - Exempel:
-      - "Samma flöde för plugg, jobb och privat": exempel-sex-faser.md
-      - "Ett bolag": exempel-ett-bolag.md
   - "Del 4: Bakgrund":
       - "11 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
       - "12 Användningen och priset": 12-anvandningen-och-priset.md

@@ -1,4 +1,4 @@
-# Kapitel 11 — Modellerna och tröskeln
+# Kapitel 09 — Modellerna och tröskeln
 
 *Vilken modell ska du välja, och varför känns det som att AI plötsligt kan mer?*
 
@@ -114,4 +114,4 @@ För dig betyder det att du inte behöver kunna programmera. Ge modellen materia
     Ställ en fråga i taget.
     ```
 
-Nästa: [Kapitel 12: Användningen och priset](12-anvandningen-och-priset.md)
+Nästa: [Kapitel 10: Användningen och priset](12-anvandningen-och-priset.md)

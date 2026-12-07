@@ -50,7 +50,7 @@ Känsligt material hör hemma i projekt med begränsad åtkomst, aldrig i repot.
 
 ## När hjärnorna ska prata med varandra
 
-Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [exemplet med ett bolag](exempel-ett-bolag.md). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
+Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [Småföretagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
 
 På Team och Enterprise kan projekt i Claude delas. Alla får samma instruktioner och material, men var och en har sina egna chattar, så ett delat projekt är en gemensam utgångspunkt, inte ett gemensamt minne.
 

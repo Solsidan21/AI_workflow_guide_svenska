@@ -16,6 +16,19 @@ hide:
 
 Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
 
+## Välj ditt exempel
+
+Se hur ett upplägg ser ut för någon som du. Diagrammet zoomar in en nivå i taget när du scrollar, och sist får du en färdig prompt.
+
+<div class="exempel-val" markdown="0">
+<a href="kursprojekt/"><b>Student</b><span>Kurser med tentor och inlämningar. Börja med ett kursprojekt.</span></a>
+<a href="jobbprojekt/"><b>Anställd</b><span>Ett uppdrag i taget, med jobbets regler och konto.</span></a>
+<a href="eget-bolag/"><b>Småföretagare</b><span>Kunder och ekonomi, med ett company brain i mitten.</span></a>
+<a href="privatliv/"><b>Privatliv</b><span>Karriär, vardag och privatekonomi.</span></a>
+</div>
+
+Vill du se ett riktigt upplägg? [Så ser min setup ut](09-mitt-system.md).
+
 ## Ett system växer i steg
 
 <div class="diagram tre steg" markdown="0">
@@ -66,13 +79,9 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 <div class="startprompt" markdown>
 
-## Börja här
+## Eller låt Claude guida dig
 
-**Pluggar du, jobbar du eller har du ett bolag?** Välj din väg och få en färdig prompt.
-
-[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary } [Skapa ett jobbprojekt](jobbprojekt.md){ .md-button .md-button--primary } [Börja med ditt bolag](eget-bolag.md){ .md-button .md-button--primary }
-
-**För dig själv, eller om du vill ha hjälp att välja:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:
@@ -105,4 +114,4 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Guiden visar mitt eget upplägg som en mall, inget facit. [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Guiden visar mitt eget upplägg som en mall, inget facit. [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)

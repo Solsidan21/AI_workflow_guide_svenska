@@ -15,7 +15,7 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Vet du redan vad du vill börja med finns kortare vägar: [ett kursprojekt](kursprojekt.md), [ett jobbprojekt](jobbprojekt.md) eller [ett arbetsflöde i ditt bolag](eget-bolag.md).
+Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett kontextdiagram som du kan titta på först: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Småföretagare](eget-bolag.md) eller [Privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
 
 ## Vad som händer
 

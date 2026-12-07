@@ -107,7 +107,7 @@ Instruktionerna säger redan vilken kurs, nivå och notation som gäller, och ku
 
 ## Tröskeln, inte förmågan
 
-Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen. Förmågan fanns redan. Det som saknades var vägen in. Du behöver alltså inte vänta på nästa modell, bara ge den du har bättre förutsättningar. Min tes om det står i [kapitel 11](11-modellerna-och-troskeln.md#min-tes-om-troskeln).
+Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen. Förmågan fanns redan. Det som saknades var vägen in. Du behöver alltså inte vänta på nästa modell, bara ge den du har bättre förutsättningar. Min tes om det står i [kapitel 09](11-modellerna-och-troskeln.md#min-tes-om-troskeln).
 
 ## Börja där det skaver
 

@@ -24,6 +24,19 @@ hide:
 
 Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
 
+## Välj ditt exempel
+
+Se hur ett upplägg ser ut för någon som du. Diagrammet zoomar in en nivå i taget när du scrollar, och sist får du en färdig prompt.
+
+<div class="exempel-val" markdown="0">
+<a href="kursprojekt/"><b>Student</b><span>Kurser med tentor och inlämningar. Börja med ett kursprojekt.</span></a>
+<a href="jobbprojekt/"><b>Anställd</b><span>Ett uppdrag i taget, med jobbets regler och konto.</span></a>
+<a href="eget-bolag/"><b>Småföretagare</b><span>Kunder och ekonomi, med ett company brain i mitten.</span></a>
+<a href="privatliv/"><b>Privatliv</b><span>Karriär, vardag och privatekonomi.</span></a>
+</div>
+
+Vill du se ett riktigt upplägg? [Så ser min setup ut](09-mitt-system.md).
+
 ## Ett system växer i steg
 
 <div class="diagram tre steg" markdown="0">
@@ -74,13 +87,9 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 <div class="startprompt" markdown>
 
-## Börja här
+## Eller låt Claude guida dig
 
-**Pluggar du, jobbar du eller har du ett bolag?** Välj din väg och få en färdig prompt.
-
-[Skapa ett kursprojekt](kursprojekt.md){ .md-button .md-button--primary } [Skapa ett jobbprojekt](jobbprojekt.md){ .md-button .md-button--primary } [Börja med ditt bolag](eget-bolag.md){ .md-button .md-button--primary }
-
-**För dig själv, eller om du vill ha hjälp att välja:** öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
+Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
 Det här är en setup-session. Läs och följ instruktionerna här:
@@ -113,7 +122,7 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Guiden visar mitt eget upplägg som en mall, inget facit. [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Guiden visar mitt eget upplägg som en mall, inget facit. [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
 
 
 ---
@@ -136,7 +145,7 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Vet du redan vad du vill börja med finns kortare vägar: [ett kursprojekt](kursprojekt.md), [ett jobbprojekt](jobbprojekt.md) eller [ett arbetsflöde i ditt bolag](eget-bolag.md).
+Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett kontextdiagram som du kan titta på först: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Småföretagare](eget-bolag.md) eller [Privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
 
 ## Vad som händer
 
@@ -186,46 +195,139 @@ Samma prompt finns på startsidan.
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kursprojekt.md
 
-# Skapa ett kursprojekt
+---
+hide:
+  - toc
+---
+
+# Student: ett kursprojekt
 
 *En kurs, ett projekt och materialet i en form som Claude läser bra. Det tar en eftermiddag och håller hela terminen.*
 
 !!! abstract "Kort version"
     - Skapa ett projekt med kursens namn. Inget mer.
-    - Klistra in prompten nedan i en ny chatt i projektet. Claude tar dig igenom resten.
+    - Välj hur kursen examineras och klistra in prompten längst ner i en ny chatt i projektet. Claude tar dig igenom resten.
     - Kursens PDF:er görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp dem igen.
-
----
 
 ## Känner du igen dig?
 
 - Du laddar upp **föreläsningsbilderna eller kursboken** i chatten inför varje pluggpass.
-- Du har gjort ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
-- Du klistrar in en tentauppgift och Claude räknar med **andra beteckningar än boken**.
+- Du har ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
 - Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
 - **Användningsgränsen tar slut** mitt i tentaveckan.
 
-Då är det samma sak som ställer till det: Claude får kursen som stora PDF:er, gång på gång. Det gäller inte bara kurser. Laddar du upp PDF:er utan att något gör om dem, oavsett vad de innehåller, är det dags för ett projekt.
+Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för ögon: för att hitta tre rader måste Claude ta in hela filen. Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
 
-## Varför PDF:en är problemet
+## Så ser det ut
 
-En PDF är gjord för ögon. För att hitta tre rader måste Claude ta in hela filen, varje gång, och formler och tabeller blir ofta fel. Det gäller också PDF:er som ligger i ett projekt: de är samma tunga filer, bara på ett annat ställe.
+Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg.
 
-Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Svaren blir bättre och gränsen räcker längre. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
+<div class="zoom" markdown>
 
-??? begrepp "Begrepp: Markdown"
-    **Vad det är:** Ett sätt att formatera text med vanliga tecken. Rubriker skrivs med brädgård, listor med bindestreck och fetstil med stjärnor. Filerna får ändelsen .md.
+<div class="zoom-steg" id="student" markdown>
 
-    **Liknelse:** I Word klickar du på knappar för att formatera. I Markdown skriver du formateringen rakt i texten, så att den syns även utan program.
+<p class="niva">Nivå 1 · hela upplägget</p>
 
-    **Varför det spelar roll här:** Markdown är lättläst för både människor och modeller och kostar få tokens. Därför gör jag om PDF:er och anteckningar till Markdown, och därför skrivs regelfiler som CLAUDE.md i samma format.
+### Efter en termin
 
-    [Se alla begrepp i ordlistan](ordlista.md#markdown)
+Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain** som alla läser, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna.
 
-## Så gör du
+Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för en student: second brain i mitten, kursprojekt och schemalagda uppgifter, kopplingar till mejl, kalender, kursplattform och filer.)
+
+</div>
+
+<div class="zoom-steg" id="student-projekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ett kursprojekt
+
+Ett projekt har fyra delar: **instruktioner** för hur Claude ska hjälpa dig, ett **minne** med kursfakta, **arbetsytan** där pluggandet sker och **kursmappen** med materialet. Har du ett second brain läser projektet din profil och studieplanen därifrån, och skriver tillbaka läget och loggen efter varje pass.
+
+Det här är det enda du sätter upp från början. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+
+(Diagram: Ett kursprojekt i stora drag.)
+
+</div>
+
+<div class="zoom-steg" id="student-yta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Tre platser, samma för alla moment. I **trådarna** pratar du med Claude, ett pass i taget. I **artefakterna** ligger det du tittar på, som studieplanen och övningsfrågorna. I **kursmappen** sparas det som ska finnas kvar, med historik.
+
+Slutprodukten lämnar systemet genom dig: på tentan, i kursplattformen eller på seminariet. Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+(Diagram: Arbetsytan i ett kursprojekt som platser: trådar, artefakter och kursmappen, med second brain till vänster och dit slutprodukten går till höger.)
+
+</div>
+
+</div>
+
+## Hur examineras kursen?
+
+Välj de moment kursen har. Diagrammen nedan visar bara dem, och valet skrivs in i prompten längst ner, så att Claude lägger upp projektet efter hur du examineras.
+
+<div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
+
+Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
+
+(Diagram: Skriftlig tenta)
+(Diagram: Hemtenta eller essä)
+(Diagram: Inlämningsuppgift)
+(Diagram: Presentation)
+(Diagram: Muntlig tenta)
+(Diagram: Laboration)
+
+## Så skapas det
+
+Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så fylls kursmappen)
+
+(Diagram: Så tas studieplanen fram)
+
+(Diagram: Så går ett pass)
+
+## Ett större arbete
+
+Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det görs i faser, och efter varje fas kommer respons innan nästa börjar.
+
+<div class="diagram bred" markdown="0">
+<figure>
+<div class="scroll"><svg viewBox="0 0 770 150" role="img" aria-labelledby="fast"><title id="fast">Examensarbetets sju faser med respons efter varje fas</title><rect class="box" x="8" y="18" width="98" height="58" rx="10"/><text class="t" x="57" y="44" text-anchor="middle" style="font-size:12.5px">1. Ämne</text><text class="s" x="57" y="62" text-anchor="middle">och fråga</text><path class="rule" d="M107 47H114" stroke-width="2"/><path d="M111 43L115 47L111 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M57 90L65 98L57 106L49 98Z"/><rect class="box" x="116" y="18" width="98" height="58" rx="10"/><text class="t" x="165" y="44" text-anchor="middle" style="font-size:12.5px">2. Data</text><text class="s" x="165" y="62" text-anchor="middle">hitta, tolka</text><path class="rule" d="M215 47H222" stroke-width="2"/><path d="M219 43L223 47L219 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M165 90L173 98L165 106L157 98Z"/><rect class="box" x="224" y="18" width="98" height="58" rx="10"/><text class="t" x="273" y="44" text-anchor="middle" style="font-size:12.5px">3. Metod</text><text class="s" x="273" y="62" text-anchor="middle">och analys</text><path class="rule" d="M323 47H330" stroke-width="2"/><path d="M327 43L331 47L327 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M273 90L281 98L273 106L265 98Z"/><rect class="box" x="332" y="18" width="98" height="58" rx="10"/><text class="t" x="381" y="44" text-anchor="middle" style="font-size:12.5px">4. Resultat</text><text class="s" x="381" y="62" text-anchor="middle">tolkning</text><path class="rule" d="M431 47H438" stroke-width="2"/><path d="M435 43L439 47L435 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M381 90L389 98L381 106L373 98Z"/><rect class="box" x="440" y="18" width="98" height="58" rx="10"/><text class="t" x="489" y="44" text-anchor="middle" style="font-size:12.5px">5. Text</text><text class="s" x="489" y="62" text-anchor="middle">diskussion</text><path class="rule" d="M539 47H546" stroke-width="2"/><path d="M543 43L547 47L543 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M489 90L497 98L489 106L481 98Z"/><rect class="box" x="548" y="18" width="98" height="58" rx="10"/><text class="t" x="597" y="52" text-anchor="middle" style="font-size:12.5px">6. Inlämning</text><path class="rule" d="M647 47H654" stroke-width="2"/><path d="M651 43L655 47L651 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M597 90L605 98L597 106L589 98Z"/><rect class="box" x="656" y="18" width="98" height="58" rx="10"/><text class="t" x="705" y="52" text-anchor="middle" style="font-size:12.5px">7. Presentation</text><path class="balf" d="M705 90L713 98L705 106L697 98Z"/><path class="faint" d="M20 122H750"/><text class="s" x="385" y="142" text-anchor="middle">Respons efter varje fas, från handledare, kamrater eller opponent. Den kan skicka dig tillbaka en fas.</text></svg></div>
+<figcaption><b>Sju faser från ämne till presentation</b>Faserna följer samma ordning som en vetenskaplig text: inledning, metod, resultat och diskussion.</figcaption>
+</figure>
+</div>
+
+- **Du styr i varje steg.** Claude föreslår frågor, hittar källor, förklarar metoder och gör utkast. Du väljer ämne och metod, tolkar resultaten och skriver om varje stycke tills det är ditt. Att låta Claude göra allt är fusk.
+- **Uppsättningen görs en gång:** ett projekt, riktlinjer och mall som Markdown, och en plan med faser och datum som handledaren godkänner.
+- **Varje fas får en egen chatt.** Ni bollar tills du är nöjd, handledaren eller en kamrat ger respons, och Claude loggar att fasen är klar. Responsen kan skicka dig tillbaka en fas.
+- **Handledaren ger respons på frågan, metoden och tolkningen.** Utkasten till texten läser hen sist, före inlämning och presentation.
+- **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
+
+Samma form, med sex faser, passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatliv](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
+
+## Sammanställning
+
+| Nivå | Det du ser | Det du gör |
+|---|---|---|
+| Hela upplägget | Projekt, second brain, förvaltare, kopplingar | Inget än. Det växer fram. |
+| Ett projekt | Instruktioner, minne, arbetsyta, kursmapp | Skapar projektet och kör prompten |
+| Arbetsytan | Trådar, artefakter, kursmappen | Pluggar i trådar, sparar i mappen |
+| Momenten | Ett spår per examination | Väljer dina moment ovan |
+
+**Det här får du efter första chatten:** en mapp per kurs med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar, ett **tentaindex** som visar vilka ämnen som återkommer, instruktioner som säger var allt ligger och en prompt för din första riktiga pluggchatt.
+
+## Prompten
 
 1. **Skapa ett projekt** i Claude och döp det efter kursen. Lägg inte in några filer eller instruktioner än.
-2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
+2. **Välj momenten** ovan, eller skriv dem själv på raden i prompten.
+3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
 
 <div class="startprompt" markdown>
 
@@ -243,6 +345,7 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Bakgrund:
 - Mall: kursprojekt som i guiden
 - Projektet är: nytt och tomt / redan i bruk, med PDF:er uppladdade
+- Examinerande moment: (till exempel skriftlig tenta, inlämningsuppgift, presentation)
 - Kursen och när examinationen är:
 ```
 
@@ -250,18 +353,9 @@ Bakgrund:
 
 Claude säger vad du ska ladda ned från lärplattformen, skriver om allt till Markdown och skriver projektets instruktioner sist. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
 
-## Om du redan har ett projekt för kursen
+**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
 
-Använd samma prompt i det projektet och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna ur projektet.
-
-## Det här får du
-
-- **En mapp per kurs** med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar.
-- **Ett tentaindex** som visar vilka ämnen som återkommer. Ofta det mest använda i hela mappen.
-- **Instruktioner** som säger var allt ligger, så att en kort fråga räcker.
-- **En prompt** för din första riktiga pluggchatt.
-
-Så här gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
+Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
 ## Kursmappen är ett project brain
 
@@ -276,14 +370,14 @@ Mappen är allt projektet arbetar utifrån: originalen som kvitton, samma inneh�
 
     [Se alla begrepp i ordlistan](ordlista.md#project-brain)
 
-??? begrepp "Begrepp: Projekt"
-    **Vad det är:** Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.
+??? begrepp "Begrepp: Markdown"
+    **Vad det är:** Ett sätt att formatera text med vanliga tecken. Rubriker skrivs med brädgård, listor med bindestreck och fetstil med stjärnor. Filerna får ändelsen .md.
 
-    **Liknelse:** En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.
+    **Liknelse:** I Word klickar du på knappar för att formatera. I Markdown skriver du formateringen rakt i texten, så att den syns även utan program.
 
-    **Varför det spelar roll här:** Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.
+    **Varför det spelar roll här:** Markdown är lättläst för både människor och modeller och kostar få tokens. Därför gör jag om PDF:er och anteckningar till Markdown, och därför skrivs regelfiler som CLAUDE.md i samma format.
 
-    [Se alla begrepp i ordlistan](ordlista.md#projekt)
+    [Se alla begrepp i ordlistan](ordlista.md#markdown)
 
 ??? note "Behöver jag GitHub?"
     Nej. En mapp på datorn räcker om du pluggar vid datorn. Ett repo behövs bara om du vill nå materialet från mobilen utan att datorn är igång. Gör du ett, gör det privat. Ett publikt kursrepo innehåller bara rå kursinformation, aldrig inlämningar eller uppgiftsinstruktioner.
@@ -296,17 +390,20 @@ Nästa steg när kursen är igång: [Individanpassad inlärning](10-individanpas
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/jobbprojekt.md
 
-# Skapa ett jobbprojekt
+---
+hide:
+  - toc
+---
 
-*Ett projekt för ett uppdrag eller en roll, med underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
+# Anställd: ett jobbprojekt
+
+*Ett uppdrag, ett projekt och underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
 
 !!! abstract "Kort version"
     - Kolla först vad din arbetsgivare tillåter, och använd jobbets konto om det finns ett.
-    - Skapa ett projekt för uppdraget, kunden eller rollen och klistra in prompten nedan.
+    - Skapa ett projekt för uppdraget, kunden eller rollen och klistra in prompten längst ner i en ny chatt i projektet.
     - Underlaget görs om till Markdown en gång. Originalen ligger kvar där de ligger.
     - Ditt eget system hålls skilt från jobbets.
-
----
 
 ## Känner du igen dig?
 
@@ -316,7 +413,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 - Underlaget ligger i **mejl, OneDrive och tre olika mappar**, och du klistrar in det bit för bit.
 - Du är den enda i teamet som använder AI på riktigt, och **ingen annan kan ta över** det du byggt.
 
-Det är samma problem som för en student med PDF:er: Claude får underlaget på nytt varje gång, i en form som inte är gjord för den.
+Det är samma problem som för en student med PDF:er: Claude får underlaget på nytt varje gång, i en form som inte är gjord för den. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
 
 ## Först: vad får du göra?
 
@@ -326,7 +423,88 @@ Det är samma problem som för en student med PDF:er: Claude får underlaget på
 | Har jobbet ett eget konto, till exempel Claude Team eller Enterprise? | Använd det för jobbet. Lägg inte kunders eller kollegors uppgifter i ditt privata konto. |
 | Vilket underlag får du kopiera till en mapp på datorn? | Det som inte får flyttas läser Claude där det ligger, om det går, eller inte alls. |
 
-## Så gör du
+## Så ser det ut
+
+Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat: en analytiker med ett kunduppdrag.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="anstalld" markdown>
+
+<p class="niva">Nivå 1 · hela upplägget</p>
+
+### På jobbet
+
+Så kan det se ut när upplägget har vuxit: ett projekt per uppdrag, ett för möten och uppföljning och ett för din egen utveckling, plus schemalagda uppgifter som morgonbrevet och veckorapporten. I mitten ligger **arbetsanteckningar** i OneDrive som bara du läser, och en **förvaltare** som håller ordning på dem. Till höger kopplingarna till Outlook, kalender, SharePoint, Teams och bolagets system.
+
+Gränsen går vid din setup på jobbet. Bolagets material stannar i bolagets verktyg, och ingenting lämnar bolaget utan dig. Du börjar inte här. Du börjar med ett uppdrag: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för en anställd: arbetsanteckningar i mitten, uppdrag och schemalagda uppgifter, kopplingar till Microsoft 365 och bolagets system.)
+
+</div>
+
+<div class="zoom-steg" id="anstalld-projekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ett uppdrag
+
+Ett projekt har fyra delar: **instruktioner** med bolagets format och dina regler, ett **minne** med kunden, frågan och vem som granskar, **arbetsytan** där analysen och mötena sker och **uppdragsmappen** i SharePoint med originalen. Projektet läser bolagets mallar och läget från arbetsanteckningarna, och skriver tillbaka läget och att göra-listan.
+
+Det här är det enda du sätter upp från början, och projektet slutar när uppdraget är levererat. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+
+(Diagram: Ett uppdrag på jobbet i stora drag.)
+
+</div>
+
+<div class="zoom-steg" id="anstalld-yta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Två spår, analys och möten, med samma tre platser. I **trådarna** pratar du med Claude. I **artefakterna** ligger det du tittar på, som arbetsplanen och sammanfattningarna. I **uppdragsmappen** sparas det som ska finnas kvar, med historik, så att kollegorna når det.
+
+Presentationen granskas av chefen och lämnas till kunden av dig. Protokollet blir ett uppföljningsmejl i Outlook efter ditt ja. Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+(Diagram: Arbetsytan i ett uppdrag som platser.)
+
+</div>
+
+</div>
+
+## Vilka arbetsuppgifter har uppdraget?
+
+Tre återkommande uppgifter. Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
+
+(Diagram: Analys)
+
+(Diagram: Presentation)
+
+(Diagram: Möte)
+
+## Så skapas det
+
+Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så startar ett uppdrag)
+
+(Diagram: Så levereras det)
+
+Arbetet går i faser, och alla behövs inte alltid. Först uppdraget: vad som ska fram och för vem, bekräftat av chefen eller kunden. Sedan underlaget: siffror från systemen, rapporter och intervjuer, där en kollega kan säga om det räcker. Därefter bearbetning och slutsats, en kalkyl eller jämförelse och en rekommendation som chefen prövar. Sist utformning och leverans: rapport, presentation eller mejl, och mötet eller beslutet. I varje fas bestämmer du och Claude föreslår, förklarar och gör utkast. Ni bollar tills du är nöjd, sedan får någon annan titta innan du går vidare.
+
+## Sammanställning
+
+| Nivå | Det du ser | Det du gör |
+|---|---|---|
+| Hela upplägget | Projekt, arbetsanteckningar, förvaltare, kopplingar | Inget än. Det växer fram. |
+| Ett projekt | Instruktioner, minne, arbetsyta, uppdragsmapp | Skapar projektet och kör prompten |
+| Arbetsytan | Trådar, artefakter, uppdragsmappen | Arbetar i trådar, sparar i mappen |
+| Arbetsuppgifterna | Ett spår per uppgift | Analyserar, presenterar och håller möten |
+
+**Det här får du efter första chatten:** underlaget som Markdown (riktlinjer, mallar och det uppdraget bygger på), instruktioner med era begrepp, ert format och vad Claude inte får göra, och en prompt för din första riktiga arbetschatt.
+
+## Prompten
 
 1. **Skapa ett projekt** och döp det efter uppdraget, kunden eller rollen. Lägg inte in några filer eller instruktioner än.
 2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
@@ -355,17 +533,15 @@ Bakgrund:
 
 Claude frågar vad som är tillåtet innan den rör något, säger vad du ska samla och skriver projektets instruktioner sist.
 
-## Det här får du
+**Har du redan ett projekt för uppdraget?** Använd samma prompt och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något.
 
-- **Underlaget som Markdown**: riktlinjer, mallar och det uppdraget bygger på. Det är uppdragets [project brain](ordlista.md#project-brain).
-- **Instruktioner** med era begrepp, ert format och vad Claude inte får göra.
-- **En prompt** för din första riktiga arbetschatt.
+## Uppdragsmappen är ett project brain
 
-## Ditt eget och jobbets
+Mappen är allt projektet arbetar utifrån: originalen som kvitton och samma innehåll som Markdown. Det är uppdragets project brain. Ett bolag kallar samma sak sitt company brain.
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
-När fler på jobbet vill arbeta så här behöver ni en gemensam nivå, ett company brain. Hur det kan se ut visar [exemplet med ett bolag](exempel-ett-bolag.md). Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md).
+I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Småföretagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
 
 ??? begrepp "Begrepp: Project brain"
     **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
@@ -376,21 +552,28 @@ När fler på jobbet vill arbeta så här behöver ni en gemensam nivå, ett com
 
     [Se alla begrepp i ordlistan](ordlista.md#project-brain)
 
+---
+
+Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Nästa steg när uppdraget är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md).
+
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/eget-bolag.md
 
-# Börja med ditt bolag
+---
+hide:
+  - toc
+---
 
-*Börja med ett arbetsflöde, inte med hela bolaget. Det gemensamma växer fram när fler behöver samma sak.*
+# Småföretagare: ditt bolag
+
+*Ett arbetsflöde i taget, och ett company brain som växer fram när fler delar behöver samma sak.*
 
 !!! abstract "Kort version"
-    - Välj **ett arbetsflöde** som tar mycket tid, till exempel offerter, kundfrågor eller rapporter.
-    - Skapa ett projekt för det och klistra in prompten nedan. Underlaget blir Markdown, med originalen kvar som kvitton.
-    - När fler i bolaget behöver samma regler och underlag blir det bolagets **company brain**.
+    - Välj **ett arbetsflöde** som tar mycket tid, till exempel ekonomin, offerter eller kundfrågor.
+    - Skapa ett projekt för det och klistra in prompten längst ner. Underlaget blir Markdown, med originalen kvar som kvitton.
+    - När fler delar av bolaget behöver samma regler och underlag blir det bolagets **company brain**.
     - Varje person har kvar sitt eget system. Bolaget äger bara det gemensamma.
-
----
 
 ## Känner du igen dig?
 
@@ -400,7 +583,106 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 - Ni betalar för **flera AI-tjänster** som gör ungefär samma sak.
 - Ett svar från Claude är bra, men **ingen vet vilket underlag det bygger på**.
 
-## Så gör du
+## Så ser det ut
+
+Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är ett påhittat litet bolag, byggt som mitt eget upplägg.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="smaforetagare" markdown>
+
+<p class="niva">Nivå 1 · hela upplägget</p>
+
+### Ett litet bolag
+
+Så kan det se ut när upplägget har vuxit: ett projekt per del av bolaget (försäljning och kunder, ekonomi, marknadsföring, leverans) och schemalagda uppgifter som morgonbrev, mejlkoll och fakturakoll på måndagar. I mitten ligger bolagets **company brain** som alla projekt läser och skriver i, och en **förvaltare** som håller ordning på det. Till höger kopplingarna till mejl, kalender, bokföringssystem och betalningar.
+
+Det är samma tre regler som för en person: **läs därifrån, skriv där du äger, kopiera aldrig.** Varje del av bolaget skriver bara det den äger, så att det finns en skrivare per dokument. Bolaget äger det gemensamma. Varje person har kvar sitt eget system, och det du som ägare vill ha för egen del hör dit.
+
+Du börjar inte här. Du börjar med ett arbetsflöde, och resten kommer när fler behöver samma sak: [Hur systemet växer](04-hur-systemet-vaxer.md).
+
+(Diagram: Översikt för en småföretagare: company brain i mitten, projekt per del av bolaget, kopplingar till mejl, bokföring, betalningar och webb.)
+
+</div>
+
+<div class="zoom-steg" id="smaforetagare-projekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ekonomiprojektet
+
+Ett projekt har fyra delar: **instruktioner** för hur bolaget bokförs, ett **minne** med leverantörer och återkommande poster, **arbetsytan** där bokföring och fakturering sker och **underlaget** med kvitton och fakturor som filer. Projektet läser regler, kunder och priser från company brain och skriver tillbaka månadens siffror och vad som ska göras.
+
+Det här är det enda du sätter upp från början, för det arbetsflöde som tar mest tid. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+
+(Diagram: Projektet Ekonomi i ett litet bolag.)
+
+</div>
+
+<div class="zoom-steg" id="smaforetagare-yta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Tre platser, samma för alla uppgifter. I **trådarna** pratar du med Claude, och där tas avvikelser, frågor om konton och påminnelser upp. Som **förslag** ligger konteringar och fakturautkast i bokföringssystemet och väntar på ditt ja. I **bokföringen**, huvudboken, ligger det som är klart: verifikat, skickade fakturor och momsdeklarationer.
+
+Inget bokförs eller skickas förrän du har godkänt. Betalningar via banken och momsen går genom dig. Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+(Diagram: Arbetsytan i projektet Ekonomi som platser.)
+
+</div>
+
+</div>
+
+## Vilka uppgifter återkommer?
+
+Ekonomin är samma uppgifter varje månad. Välj de du vill se. Diagrammen nedan visar bara dem, och valet skrivs in i prompten längst ner.
+
+<div class="moment-val" data-rad="- Uppgifter:" markdown="0"><button type="button" data-moment="lopande-bokforing" aria-pressed="false">Löpande bokföring</button><button type="button" data-moment="fakturering" aria-pressed="false">Fakturering</button><button type="button" data-moment="moms" aria-pressed="false">Moms</button><button type="button" data-moment="manadens-siffror" aria-pressed="false">Månadens siffror</button></div>
+
+Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
+
+(Diagram: Löpande bokföring)
+(Diagram: Fakturering)
+(Diagram: Moms)
+(Diagram: Månadens siffror)
+
+## Så görs det
+
+Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så bokförs ett kvitto)
+
+(Diagram: Så skickas en faktura)
+
+## Hur ett bolag med company brain hänger ihop
+
+Det som inte syns i diagrammen:
+
+- **Originalen är kvitton.** Kvitton, avtal och fakturor sparas som de kom in och ändras aldrig. Det agenterna arbetar i är Markdown som extraherats ur dem, och ark behålls som ark. Då går det att följa ett svar tillbaka till originalet.
+- **Samma struktur överallt.** Varje kund och varje arbetsflöde har samma upplägg, så att alla, och alla Claude, hittar rätt. Den som kan mest om en sak äger den.
+- **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och kunskapen har en förvaltare som tar emot förslag. Det är så en gemensam resurs hålls i ordning.
+- **Var det ligger beror på vem som läser.** Kvitton och färdiga resultat hör hemma där människor redan är, som Drive eller SharePoint. Regler och kunskap som Claude ändrar fungerar bäst som Markdown med historik, och data som ska räknas på i ett ark eller en databas. Se [platstabellen](06-var-saker-ligger.md).
+
+## Sammanställning
+
+| Nivå | Det du ser | Det du gör |
+|---|---|---|
+| Hela upplägget | Projekt per del av bolaget, company brain, förvaltare, kopplingar | Inget än. Det växer fram. |
+| Ett projekt | Instruktioner, minne, arbetsyta, underlag | Skapar projektet och kör prompten |
+| Arbetsytan | Trådar, förslag, bokföringen | Godkänner i trådarna |
+| Uppgifterna | Ett spår per återkommande uppgift | Väljer dina uppgifter ovan |
+
+**Från ett projekt till ett company brain:**
+
+| Steg | Vad som händer |
+|---|---|
+| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen som kvitton och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
+| **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och priserna. De flyttar till en gemensam plats. |
+| **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
+
+## Prompten
 
 1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
 2. **Skapa ett projekt** och döp det efter arbetsflödet. Lägg inte in några filer eller instruktioner än.
@@ -423,24 +705,13 @@ Bakgrund:
 - Mall: bolagsprojekt
 - Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
 - Bolaget, hur många vi är och vilket konto vi har:
+- Uppgifter: (till exempel löpande bokföring, fakturering, moms)
 - Arbetsflödet:
 ```
 
 </div>
 
-## Från ett projekt till ett company brain
-
-| Steg | Vad som händer |
-|---|---|
-| **Ett arbetsflöde** | Ett projekt med underlaget som Markdown, originalen som kvitton och regler för hur Claude arbetar. Det är arbetsflödets [project brain](ordlista.md#project-brain). |
-| **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och den grafiska profilen. De flyttar till en gemensam plats. |
-| **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
-
-Samma steg som för en person i [hur systemet växer](04-hur-systemet-vaxer.md), fast med ett bolag. Hur det kan se ut fullt utbyggt, med vem som skriver vad och var det kan ligga, visar [exemplet med ett bolag](exempel-ett-bolag.md).
-
-## Du är också en person
-
-Det du som ägare vill ha för egen del, som din kalender, dina privata projekt och hur du vill ha svar, hör till ditt eget system och inte till bolagets. Börja gärna där med [setup-prompten](kom-igang.md).
+Har du redan ett projekt för arbetsflödet? Skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något.
 
 ??? begrepp "Begrepp: Project brain"
     **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
@@ -450,6 +721,315 @@ Det du som ägare vill ha för egen del, som din kalender, dina privata projekt 
     **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
 
     [Se alla begrepp i ordlistan](ordlista.md#project-brain)
+
+---
+
+Du är också en person. Det du som ägare vill ha för egen del, som din kalender och dina privata projekt, hör till ditt eget system. Börja gärna med [setup-prompten](kom-igang.md). Om du vill se hur en kurs läggs upp: [Student: ett kursprojekt](kursprojekt.md).
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/privatliv.md
+
+---
+hide:
+  - toc
+---
+
+# Privatliv: karriär, vardag och ekonomi
+
+*Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
+
+!!! abstract "Kort version"
+    - Ett projekt per område: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
+    - Claude förbereder och föreslår. Utskick, beställningar och allt som kostar pengar kräver ditt ja.
+    - Privata uppgifter stannar i ditt eget konto. Ge aldrig Claude inloggningar till banken.
+
+## Känner du igen dig?
+
+- Du **skriver om samma ansökan** från noll varje gång, och minns inte vad du skickade vart.
+- Du **tänker ut middag varje dag**, och beställningen hem blir densamma som förra veckan.
+- Du **öppnar kontoutdraget** den 25:e, tittar en stund och stänger igen.
+- Allt ligger i **lösa chattar** där ingen vet vad den andra har sagt.
+
+Då saknar Claude samma sak i alla tre: ett ställe att minnas på och regler för vad den får göra själv. Det byggs i [Byggstenarna](02-byggstenarna.md).
+
+## Så ser det ut
+
+Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg. Vi följer Karriär hela vägen.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="privatliv" markdown>
+
+<p class="niva">Nivå 1 · hela upplägget</p>
+
+### Privatlivet i ett diagram
+
+I mitten ligger ett **second brain**: ett ark med en flik per sort, som alla projekt läser och skriver i. Runt det tre projekt (Karriär, Vardag, Privatekonomi), en **förvaltare** som äger arket och några schemalagda uppgifter, till exempel morgonbrevet och månadskollen den 25:e. Till höger kopplingarna till mejl, kalender, matbutik och bank.
+
+Du börjar inte här. Du börjar med ett projekt: [Hur systemet växer](04-hur-systemet-vaxer.md). Det mesta går att nå från mobilen, men stegen i webbläsaren kräver datorn.
+
+(Diagram: Översikt för privatlivet: second brain i mitten, projekten Karriär, Vardag och Privatekonomi, kopplingar till mejl, kalender, matbutik och bank.)
+
+</div>
+
+<div class="zoom-steg" id="privat-karriar" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Karriär
+
+Fyra delar: **instruktioner** med regeln att inget skickas utan ditt ja och att inget får autosvar, ett **minne** med bolag, kontakter och vad som skickats, **arbetsytan** för jobbsök och nätverk och **dokumenten** med CV, brev och mallar. Projektet läser din erfarenhet från second brain och skriver jobbannonser, att göra och läget tillbaka.
+
+Mejl, LinkedIn och Drive används bara efter ditt ja. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+
+(Diagram: Projektet Karriär i stora drag.)
+
+</div>
+
+<div class="zoom-steg" id="privat-karriar-yta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Tre platser. I **trådarna** pratar du med Claude om bolaget och rollen, brevutkasten och intervjuträningen. I **arken** ligger bolag, kontakter och vad som skickats. I **dokumenten** ligger det som blir kvar: CV per roll, skickade brev och mallar för utskick.
+
+Slutprodukterna lämnar systemet genom dig: till bolaget via jobbsajten, eller som mejl och LinkedIn-meddelanden efter ditt godkännande av exakt den texten. Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+(Diagram: Arbetsytan i projektet Karriär som platser.)
+
+</div>
+
+</div>
+
+## Karriärs uppgifter
+
+Tre uppgifter återkommer i jobbsöket. Varje är ett spår från underlag till slutprodukt, och etiketten säger var varje del ligger.
+
+(Diagram: Ansökan)
+(Diagram: Nätverksutskick)
+(Diagram: Intervju)
+
+## Så bevakas annonserna
+
+Diagrammen ovan visar vad som finns. Simbanan visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så bevakas jobbannonser)
+
+## Vardag och Privatekonomi
+
+Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifterna och en simbana.
+
+=== "Vardag"
+
+    Mat, inköp och det som dyker upp. **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** på Drive visar vad som finns hemma, så att mobilen når det. Matbutiken online och recept på webben används, och kalendern visar vem som äter hemma.
+
+    (Diagram: Projektet Vardag i stora drag.)
+
+    Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt som helst får säga att något är slut, men Vardag äger lagerarket och gör listan. Varukorgen fylls i den inbyggda webbläsaren och beställningen läggs först när du har sagt ja i tråden.
+
+    (Diagram: Arbetsytan i projektet Vardag som platser.)
+
+    Tre uppgifter: veckomeny varje söndag, matbeställning när listan är klar och "något är slut" när som helst från mobilen.
+
+    (Diagram: Veckomeny)
+    (Diagram: Matbeställning)
+    (Diagram: Något är slut)
+
+    (Diagram: Så beställs maten hem)
+
+=== "Privatekonomi"
+
+    Kontoutdrag, budget och sparande. **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** på Drive har transaktioner och budget. Bankens kontoutdrag laddar du ner själv som fil och Claude läser dem. Kvitton och fakturor kommer från mejlen.
+
+    (Diagram: Projektet Privatekonomi i stora drag.)
+
+    Arbetsytan har två spår: månadskoll och budget. Kontoutdragen sparas som original och ändras aldrig. Claude skriver i ekonomiarket och flyttar inga pengar. Ändringar i banken gör du.
+
+    (Diagram: Arbetsytan i projektet Privatekonomi som platser.)
+
+    Två uppgifter: månadskollen den 25:e och budgeten en gång per år. Matbudgeten läses av Vardag.
+
+    (Diagram: Månadskoll)
+    (Diagram: Budget)
+
+    (Diagram: Så går månadskollen)
+
+## Samma flöde för stora beslut
+
+Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar de sex faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+
+## Sammanställning
+
+| Projekt | Det du ger Claude | Det Claude gör | Det du bestämmer |
+|---|---|---|---|
+| Karriär | Annonser, CV, kontakter | Bevakar annonser, skriver utkast, tränar intervju | Vad som skickas, och exakt vilken text |
+| Vardag | Vad som är slut, vad du vill äta | Gör meny och lista, fyller varukorgen | Köpet: beställningen läggs efter ditt ja |
+| Privatekonomi | Kontoutdraget som fil | Kategoriserar, hittar avvikelser, föreslår budget | Budgeten och alla ändringar i banken |
+
+## Integritet och ekonomi
+
+Privata uppgifter som ekonomi stannar i ditt eget konto, i ditt eget ark på din Drive. Claude får aldrig dina bankinloggningar: du laddar ner kontoutdraget själv och lägger upp filen. Läs [Integritet](integritet.md) innan du lägger in något känsligt.
+
+## Prompten
+
+1. **Välj ett projekt**: Karriär, Vardag eller Privatekonomi. Ta det som skaver mest.
+2. **Skapa ett projekt** i Claude och döp det efter området. Lägg inte in några filer eller instruktioner än.
+3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i vad du vill ha hjälp med på sista raden.
+
+<div class="startprompt" markdown>
+
+```text
+Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
+Guiden beskriver en persons upplägg och är inget facit.
+Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
+Ställ en fråga i taget.
+
+Det här vill jag göra:
+Sätta upp ett projekt för något privat. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: privat projekt som i guiden (Karriär / Vardag / Privatekonomi)
+- Projektet är: nytt och tomt / redan i bruk, med filer uppladdade
+- Det jag vill ha hjälp med:
+```
+
+</div>
+
+Claude frågar först hur du gör det i dag, skriver om det du har till Markdown i en mapp och skriver projektets instruktioner sist. Har du redan ett projekt: skriv "redan i bruk", så går Claude igenom det som finns och frågar innan något ändras. Ge ingen bankinloggning. Ladda upp kontoutdrag som filer, och bara i ditt eget konto.
+
+---
+
+Nästa steg när projektet är igång: [Hur systemet växer](04-hur-systemet-vaxer.md). Vill du ha fler områden, gör samma sak för nästa.
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
+
+---
+hide:
+  - toc
+---
+
+# Min setup
+
+*Min egen setup som fallstudie, december 2026. Ett exempel, inte en mall.*
+
+!!! abstract "Kort version"
+    - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och fem schemalagda uppgifter.
+    - Utanför ligger tjänsterna (Gmail, Kalender, GitHub, Drive, webben, trafikverktygen). Varje tjänst nås genom en **koppling**.
+    - Inga linjer går från tjänsterna in i Second Brain. Arket får bara det projekten och uppgifterna skriver dit.
+    - Jag kom dit genom en gapanalys, och schemalagda uppgifter hittar aldrig på.
+
+## Så ser det ut
+
+Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, och det är byggt i samma form som exemplen i de andra kapitlen.
+
+<div class="zoom" markdown>
+
+<div class="zoom-steg" id="min-setup" markdown>
+
+<p class="niva">Nivå 1 · hela setupen</p>
+
+### Hela setupen som system
+
+Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och fem schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
+
+Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
+
+(Diagram: Min setup som system: Second Brain Admin äger arket Second Brain, fyra projekt och fem schemalagda uppgifter arbetar mot det, och kopplingar går till Gmail, Kalender, GitHub, Drive, webben och trafikverktygen utanför.)
+
+</div>
+
+<div class="zoom-steg" id="min-kursprojekt" markdown>
+
+<p class="niva">Nivå 2 · ett projekt</p>
+
+### Ett kursprojekt
+
+Kursprojektet är systemet här. Det har instruktioner, minne med kursfakta, en arbetsyta och en kursmapp i repot Plugg. Det läser Läs först, Regler, Profil och pluggplanen i Second Brain, och skriver tillbaka läge och logg. Canvas nås inte genom en koppling, så den vägen går genom mig.
+
+Mer om delarna: [Byggstenarna](02-byggstenarna.md).
+
+(Diagram: Kontextdiagram för ett kursprojekt: instruktioner, minne, arbetsytan och kursmappen innanför, Second Brain via Sheets till vänster, repot Plugg via GitHub och Canvas till höger.)
+
+</div>
+
+<div class="zoom-steg" id="min-arbetsyta" markdown>
+
+<p class="niva">Nivå 3 · arbetsytan</p>
+
+### Var arbetet sker
+
+Två spår, från pågående arbete till slutprodukt. Etiketten på varje del säger var den ligger: i en tråd, som artefakt eller som fil i kursmappen. Tentaplugget är som i Matematiska metoder. Inlämningen med presentation är en skiss av hur det skulle se ut i Ekonometri, som inte har något projekt än. Var utkasten och slutprodukten ska ligga är inte bestämt.
+
+Mer i [Var saker ligger](06-var-saker-ligger.md).
+
+(Diagram: Arbetsytan i ett kursprojekt, inzoomad: två spår, tentaplugg och inlämning, med det pågående arbetet till vänster och slutprodukten till höger, och var varje del ligger.)
+
+</div>
+
+</div>
+
+*Underlag: flikarna Läs först och Regler i Second Brain (7 december) och min inventering av projekten (3 december). Vilka kopplingar varje projekt använder kan ha ändrats sedan dess.*
+
+## Delarna
+
+- **Projekten** äger varsitt område: Second Brain Admin (arket), AI-System (ombyggnader och den här guiden), Karriär, Plugg Admin och ett kursprojekt.
+- **Second Brain** har en flik per sort. Fliken Läs först säger vem som skriver var. Andra projekt lägger förslag, förvaltaren fastställer.
+- **Globala instruktioner** är en kort karta till arket, så att jag kan spara en uppgift från vilken chatt som helst.
+- **De schemalagda uppgifterna** (morgonbrev, eftermiddagskoll, mejlkoll) ligger utanför projekten eftersom de visar alla områden.
+- **Datorn** har allt kursmaterial i ett repo med en mapp per kurs.
+
+## Hur jag kom dit
+
+| Gap | Hur det var | Vad jag bestämde | Begrepp |
+|---|---|---|---|
+| Ett projekt hade flera roller | Hjärnan skötte vardagen, jobbsöket, idéerna och förvaltade arken | Second Brain Admin äger bara arket. Vyerna flyttar ut | Separation of concerns |
+| Uppdelat efter plats, inte sort | Ett ark om mig rymde profil och regler, ett annat uppgifter, läge, logg och vy | Ett ark med en flik per sort | Normalisering |
+| Ingen ägde skrivandet om mig | Två projekt skrev i arket, fast det sa att bara jag fick ändra | Förslag som rader, förvaltaren fastställer | Dataförvaltare, en skrivare per dokument |
+| Samma regel på tre ställen | Instruktioner, minne och arket sa samma sak i alla projekt | Ett original, resten pekar dit. Minnet bara för det som saknar annat hem | Single source of truth |
+| Utvärdering och städning saknade plats | Gjordes när jag kom att tänka på det | Självvärdering i varje projekt, förvaltaren städar det gemensamma | Balanserande återkoppling |
+| Projektregler på två ställen | Instruktioner och CLAUDE.md sa delvis samma sak | CLAUDE.md beskriver materialet, instruktionerna arbetet | Samlokalisering |
+| Plugget i flera repon | Kursprojekt pekade på flera repon | Ett repo med en mapp per kurs | Monorepo |
+
+Allt gjordes i åtta steg på en dag, Second Brain först eftersom resten bygger på det.
+
+## Regeln "hitta aldrig på"
+
+Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en kursrad inte uppdaterats står det så. Ett morgonbrev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt.
+
+## Det som inte är klart
+
+Flera projektinstruktioner upprepar fortfarande arket, planen för plugget saknar ett bestämt hem och jobbet när alla har egna system är bara skissat. Nästa varv börjar där.
+
+---
+
+!!! tip "Gör det med din Claude"
+    Klistra in det här i en ny chatt i förvaltaren, eller i ditt viktigaste projekt om du bara har ett.
+
+    ```text
+    Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
+    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
+    Hjälp mig att göra en liten gapanalys: rita upp vilka projekt, ark och schemalagda uppgifter jag har och vem som skriver var.
+    Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
+    Ställ en fråga i taget.
+    ```
+
+??? info "Källor"
+    - Stevens, Myers och Constantine, "Structured Design", *IBM Systems Journal* (1974). Separation av ansvar.
+    - E. F. Codd, "A Relational Model of Data for Large Shared Data Banks" (1970). Normalisering.
+    - DAMA International, *DAMA-DMBOK* (2017). Dataförvaltare.
+    - Herbert Simon, "The Architecture of Complexity" (1962). Hur system delas i delar som kan ändras var för sig.
+
+## Exemplen i samma form
+
+Exemplen är byggda på samma sätt, med samma zoom: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Småföretagare](eget-bolag.md) och [Privatliv](privatliv.md).
+
+Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)
 
 
 ---
@@ -580,7 +1160,7 @@ Instruktionerna säger redan vilken kurs, nivå och notation som gäller, och ku
 
 ## Tröskeln, inte förmågan
 
-Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen. Förmågan fanns redan. Det som saknades var vägen in. Du behöver alltså inte vänta på nästa modell, bara ge den du har bättre förutsättningar. Min tes om det står i [kapitel 11](11-modellerna-och-troskeln.md#min-tes-om-troskeln).
+Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen. Förmågan fanns redan. Det som saknades var vägen in. Du behöver alltså inte vänta på nästa modell, bara ge den du har bättre förutsättningar. Min tes om det står i [kapitel 09](11-modellerna-och-troskeln.md#min-tes-om-troskeln).
 
 ## Börja där det skaver
 
@@ -649,6 +1229,9 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
     **Varför det spelar roll här:** Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
+
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md).
+
 
 ## Lager av regler
 
@@ -940,6 +1523,9 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+
+
 ## Steg 1: ett projekt
 
 Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler, material, resultat och minne. Många behöver aldrig mer. Hur du sätter upp det står i [kapitel 07](07-satta-upp-ett-projekt.md).
@@ -1021,7 +1607,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapitel 09](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min setup](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.
@@ -1039,6 +1625,8 @@ Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [kapit
     - John Gall, *Systemantics: How Systems Work and Especially How They Fail* (1975). Ursprunget till Galls lag.
     - Tiago Forte, *Building a Second Brain* (2022). Begreppet second brain.
     - DAMA International, *DAMA-DMBOK: Data Management Body of Knowledge*, 2:a upplagan (2017). Dataförvaltare och ägarskap av gemensam information.
+
+Nästa: [Kapitel 05: Varven](05-varven.md)
 
 
 ---
@@ -1068,6 +1656,9 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 </div>
 </div>
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Varje exempel har en prompt för första varvet.
+
+
 ## Två steg kommer av sig själva
 
 Ju mer du använder ett projekt, desto mer vet Claude, och desto mer använder du det. Det kallas förstärkande återkoppling. Baksidan är att allt växer, också gamla regler, dubbletter och inaktuellt minne.
@@ -1093,11 +1684,11 @@ och föreslå en konkret formulering för projektinstruktionerna. Ser du inget
 som behöver ändras, säg ingenting om instruktionerna.
 ```
 
-I början kartlägger instruktionerna mest: vad projektet gäller och var materialet ligger. Hur du ska arbeta läggs till när du vet. Behöver en uppgift en lång instruktion kan Claude skriva den ([kapitel 12](12-anvandningen-och-priset.md#lat-ai-skriva-prompterna)).
+I början kartlägger instruktionerna mest: vad projektet gäller och var materialet ligger. Hur du ska arbeta läggs till när du vet. Behöver en uppgift en lång instruktion kan Claude skriva den ([kapitel 10](12-anvandningen-och-priset.md#lat-ai-skriva-prompterna)).
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [kapitel 09](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [Min setup](09-mitt-system.md).
 
 ---
 
@@ -1166,6 +1757,9 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 Står samma regel på tre ställen kommer de förr eller senare att säga olika saker. Ge därför varje sort ett original och låt resten peka dit.
 
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Diagrammen visar var arbetet sker i varje exempel.
+
+
 ## Platstabellen
 
 | Sort | Bara datorn | Även mobilen |
@@ -1230,6 +1824,9 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
     - Blir ett projekt för stort bryter du ut en del, samma dag.
 
 ---
+
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
+
 
 ## Ordningen
 
@@ -1322,212 +1919,13 @@ Gör det i ett svep, samma dag. Det gamla projektet skriver en överlämning. De
     Ställ en fråga i taget innan du föreslår något.
     ```
 
-Nästa: [Kapitel 08: Ett arbete från start till slut](08-ett-arbete-fran-start-till-slut.md)
-
-
----
-Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/08-ett-arbete-fran-start-till-slut.md
-
-# Kapitel 08 — Ett arbete från start till slut
-
-*Ett examensarbete från uppsättning till presentation: faserna, vem som gör vad och var det granskas.*
-
-!!! abstract "Kort version"
-    - **Du styr i varje steg.** Claude föreslår och gör utkast. Du bestämmer och skriver om. Därför är du författaren.
-    - Tre delar: **uppsättningen** en gång, **arbetet** fas för fas, **inlämningen** på slutet.
-    - Efter varje fas kommer respons, först sedan nästa fas.
-    - Samma form passar en rapport på jobbet eller ett beslut hemma.
-
----
-
-<div class="diagram bred" markdown="0">
-<figure>
-<div class="scroll"><svg viewBox="0 0 770 150" role="img" aria-labelledby="fast"><title id="fast">Examensarbetets sju faser med respons efter varje fas</title><rect class="box" x="8" y="18" width="98" height="58" rx="10"/><text class="t" x="57" y="44" text-anchor="middle" style="font-size:12.5px">1. Ämne</text><text class="s" x="57" y="62" text-anchor="middle">och fråga</text><path class="rule" d="M107 47H114" stroke-width="2"/><path d="M111 43L115 47L111 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M57 90L65 98L57 106L49 98Z"/><rect class="box" x="116" y="18" width="98" height="58" rx="10"/><text class="t" x="165" y="44" text-anchor="middle" style="font-size:12.5px">2. Data</text><text class="s" x="165" y="62" text-anchor="middle">hitta, tolka</text><path class="rule" d="M215 47H222" stroke-width="2"/><path d="M219 43L223 47L219 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M165 90L173 98L165 106L157 98Z"/><rect class="box" x="224" y="18" width="98" height="58" rx="10"/><text class="t" x="273" y="44" text-anchor="middle" style="font-size:12.5px">3. Metod</text><text class="s" x="273" y="62" text-anchor="middle">och analys</text><path class="rule" d="M323 47H330" stroke-width="2"/><path d="M327 43L331 47L327 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M273 90L281 98L273 106L265 98Z"/><rect class="box" x="332" y="18" width="98" height="58" rx="10"/><text class="t" x="381" y="44" text-anchor="middle" style="font-size:12.5px">4. Resultat</text><text class="s" x="381" y="62" text-anchor="middle">tolkning</text><path class="rule" d="M431 47H438" stroke-width="2"/><path d="M435 43L439 47L435 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M381 90L389 98L381 106L373 98Z"/><rect class="box" x="440" y="18" width="98" height="58" rx="10"/><text class="t" x="489" y="44" text-anchor="middle" style="font-size:12.5px">5. Text</text><text class="s" x="489" y="62" text-anchor="middle">diskussion</text><path class="rule" d="M539 47H546" stroke-width="2"/><path d="M543 43L547 47L543 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M489 90L497 98L489 106L481 98Z"/><rect class="box" x="548" y="18" width="98" height="58" rx="10"/><text class="t" x="597" y="52" text-anchor="middle" style="font-size:12.5px">6. Inlämning</text><path class="rule" d="M647 47H654" stroke-width="2"/><path d="M651 43L655 47L651 51" class="rule" fill="none" stroke-width="2"/><path class="balf" d="M597 90L605 98L597 106L589 98Z"/><rect class="box" x="656" y="18" width="98" height="58" rx="10"/><text class="t" x="705" y="52" text-anchor="middle" style="font-size:12.5px">7. Presentation</text><path class="balf" d="M705 90L713 98L705 106L697 98Z"/><path class="faint" d="M20 122H750"/><text class="s" x="385" y="142" text-anchor="middle">Respons efter varje fas, från handledare, kamrater eller opponent. Den kan skicka dig tillbaka en fas.</text></svg></div>
-<figcaption><b>Sju faser från ämne till presentation</b>Faserna följer samma ordning som en vetenskaplig text: inledning, metod, resultat och diskussion.</figcaption>
-</figure>
-</div>
-
-## Du styr i varje steg
-
-Claude föreslår frågor, hittar källor, förklarar metoder och gör utkast. Du väljer ämne och metod, tolkar resultaten och skriver om varje stycke tills det är ditt. Forskningens kriterier för författarskap handlar om bidrag och ansvar: idé, analys, kritisk bearbetning och att kunna stå för texten. Att låta Claude göra allt är fusk.
-
-## Uppsättningen
-
-Görs en gång, som i [kapitel 07](07-satta-upp-ett-projekt.md): ett projekt, riktlinjer och mall som Markdown, en plan med faser och datum som handledaren godkänner.
-
-## Arbetet, fas för fas
-
-Faserna ämne, data, metod, resultat och text går alla genom samma slinga.
-
-<div class="diagram bred" markdown="0">
-<figure>
-<div class="scroll"><svg viewBox="0 0 720 324" role="img" aria-labelledby="simt"><title id="simt">Simbanor för en fas: du och Claude bollar, kamraterna läser, handledaren granskar, fasen loggas</title><defs><marker id="simpil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><rect class="lane0" x="0" y="8" width="720" height="59"/><text class="t" x="10" y="43.0">Du</text><rect class="lane1" x="0" y="70" width="720" height="59"/><text class="t" x="10" y="105.0">Claude</text><rect class="lane0" x="0" y="132" width="720" height="59"/><text class="t" x="10" y="167.0" font-style="italic">Kamraterna</text><rect class="lane1" x="0" y="194" width="720" height="59"/><text class="t" x="10" y="229.0">Handledaren</text><rect class="lane0" x="0" y="256" width="720" height="59"/><text class="t" x="10" y="291.0">Second brain</text><path class="rule" d="M104 8V318" stroke-width="1.5"/><rect class="box" x="112" y="15.5" width="112" height="44" rx="9"/><text x="168.0" y="34.5" text-anchor="middle" style="font-size:12px">Startar en tråd</text><text x="168.0" y="48.5" text-anchor="middle" style="font-size:12px">för fasen</text><rect class="box" x="232" y="15.5" width="112" height="44" rx="9"/><text x="288.0" y="34.5" text-anchor="middle" style="font-size:12px">Bestämmer,</text><text x="288.0" y="48.5" text-anchor="middle" style="font-size:12px">skriver om</text><rect class="box" x="232" y="77.5" width="112" height="44" rx="9"/><text x="288.0" y="96.5" text-anchor="middle" style="font-size:12px">Föreslår, förklarar,</text><text x="288.0" y="110.5" text-anchor="middle" style="font-size:12px">gör utkast</text><rect class="box" x="352" y="139.5" width="112" height="44" rx="9" stroke-dasharray="5 4"/><text x="408.0" y="158.5" text-anchor="middle" style="font-size:12px">Läser varandras</text><text x="408.0" y="172.5" text-anchor="middle" style="font-size:12px">delar</text><rect class="gate" x="472" y="201.5" width="112" height="44" rx="9"/><text x="528.0" y="227.5" text-anchor="middle" style="font-size:12px" class="balt">Granskar</text><rect class="box" x="592" y="15.5" width="112" height="44" rx="9"/><text x="648.0" y="34.5" text-anchor="middle" style="font-size:12px">Godkänner eller</text><text x="648.0" y="48.5" text-anchor="middle" style="font-size:12px">går tillbaka</text><rect class="box" x="592" y="77.5" width="112" height="44" rx="9"/><text x="648.0" y="96.5" text-anchor="middle" style="font-size:12px">Loggar att</text><text x="648.0" y="110.5" text-anchor="middle" style="font-size:12px">fasen är klar</text><rect x="592" y="263.5" width="112" height="44" class="databg"/><path class="rule" d="M592 263.5H704M592 307.5H704M601 263.5V307.5" stroke-width="1.5" fill="none"/><text x="652.0" y="289.5" text-anchor="middle" style="font-size:12px">Logg och läge</text><path d="M224 37.5H230" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M272 59.5V75.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M304 77.5V61.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><text class="s" x="350" y="68">bollar</text><path d="M344 37.5H408.0V137.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M464 161.5H528.0V199.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M584 223.5H628.0V61.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M668.0 59.5V75.5" class="rule" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M648.0 121.5V261.5" class="bal" fill="none" stroke-width="1.8" marker-end="url(#simpil)"/><path d="M648.0 15.5V11H168.0V13.5" class="rule" fill="none" stroke-width="1.6" stroke-dasharray="3 4" marker-end="url(#simpil)"/><text class="s" x="408.0" y="24" text-anchor="middle">nästa fas</text></svg></div>
-<figcaption><b>En fas som simbanediagram</b>En bana per aktör. Streckad ruta finns bara i grupp. Den röda pilen skriver till second brain.</figcaption>
-</figure>
-</div>
-
-Varje fas får en egen chatt. Ni bollar tills du är nöjd, handledaren granskar, och Claude loggar att fasen är klar.
-
-| Fas | Du bestämmer | Claude hjälper med | Respons | Var det ligger |
-|---|---|---|---|---|
-| 1. Ämne och frågeställning | Ämne och fråga | Frågor, tidigare forskning, avgränsningar | Handledaren godkänner frågan | Planen i ett dokument |
-| 2. Data | Vilken data som behövs | Möjliga källor, att förklara, hämta och rensa | Håller datan för frågan? | Original och bearbetad data i projektets mapp |
-| 3. Metod och analys | Metoden, och tolkningen av det som kommer ut | Att föreslå och förklara metoder, räkna, testa alternativ | Är metoden rimlig? | Analysark eller skript |
-| 4. Resultat | Vad resultaten betyder | Tabeller, figurer, utkast till tolkning | Handledaren läser tolkningen | Figurer och tabeller bredvid analysen |
-| 5. Text | Varje stycke | Utkast som du skriver om, struktur, språk, referenser | Handledaren läser utkast | LaTeX, Claude-dokument eller Google Docs, efter ditt val |
-| 6. Inlämning | Att allt stämmer och att du står för texten | Kontroll mot kraven, formalia och referenslistan | Handledare och examinator | En PDF med datum |
-| 7. Presentation | Hur du presenterar | Utkast till bilder, öva frågor med dig | Opponent och publik | Presentationen, efter ditt val |
-
-## Om ni är en grupp
-
-Gruppen läggs till i samma flöde. Var och en har sitt eget projekt och styr sin del. Den gemensamma arbetsytan, vem som skriver var och hur ändringar syns, har jag inget färdigt svar på än.
-
-## Samma form för annat
-
-Utan det som är specifikt för en uppsats blir sex faser kvar.
-
-| Fas | Plugg | Jobb | Privat |
-|---|---|---|---|
-| Uppdrag | Frågeställningen | Vad chefen eller kunden behöver för att kunna besluta | Vilket elavtal, vilken bostad eller vilken resa som passar |
-| Underlag | Data och tidigare forskning | Siffror, rapporter, intervjuer | Prisuppgifter, villkor, dina kvitton |
-| Bearbetning | Metod och analys | Kalkyl, jämförelse eller modell | En jämförelse i ett ark |
-| Slutsats | Resultat och tolkning | En rekommendation | Vad du väljer och varför |
-| Utformning | Uppsatsen | Rapport, presentation eller mejl | En anteckning, eller inget dokument alls |
-| Leverans | Inlämning och presentation | Mötet eller beslutet | Du fattar beslutet |
-
-Responsen kommer från handledare, chef, kund eller en vän, men den har samma plats i flödet. På jobbet har i dag ofta bara du ett eget system. Samma flöde med tabell och simbanor för vart och ett av exemplen finns i [Exempel: samma flöde för plugg, jobb och privat](exempel-sex-faser.md). Hur det kan se ut när alla har ett system visar [Exempel: ett bolag](exempel-ett-bolag.md).
-
----
-
-!!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i projektet för ditt arbete. Har du inget projekt för det än, börja med [setup-sessionen](kom-igang.md).
-
-    ```text
-    Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/08-ett-arbete-fran-start-till-slut.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
-    Fråga vad jag ska göra, när det ska vara klart, vem som ger respons och om jag arbetar ensam eller i grupp.
-    Gör sedan en plan med faser och datum, med en granskning efter varje fas. Jag bestämmer, du föreslår.
-    Ställ en fråga i taget.
-    ```
-
-??? info "Källor"
-    - Robert G. Cooper, "Stage-Gate Systems: A New Tool for Managing New Products", *Business Horizons* (1990). Grindar mellan faserna.
-    - ICMJE, *Defining the Role of Authors and Contributors*. Kriterierna för författarskap.
-    - La Rosa, van der Aalst, Dumas och Milani, "Business Process Variability Modeling: A Survey", *ACM Computing Surveys* (2017). Ett grundflöde med varianter.
-    - Object Management Group, *BPMN 2.0* (2011). Simbanediagram.
-    - Design Council, *The Double Diamond* (2005). Allmän processmodell för att ta reda på och göra.
-
-Nästa: [Kapitel 09: Mitt system](09-mitt-system.md)
-
-
----
-Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-
-# Kapitel 09 — Mitt system
-
-*Modellen som den ser ut hos mig i december 2026, och hur jag kom dit. Ett exempel, inte en mall.*
-
-!!! abstract "Kort version"
-    - Sex projekt, ett gemensamt ark (Second Brain), en förvaltare och tre schemalagda vyer utanför projekten.
-    - Jag kom dit genom en gapanalys: nuläge, modell och skillnaden.
-    - Största problemen: ett projekt hade fem roller, och samma regel stod på tre ställen.
-    - Schemalagda uppgifter hittar aldrig på.
-
----
-
-
-<div class="diagram bred" markdown="0">
-<figure>
-<div class="scroll"><svg viewBox="0 0 680 350" role="img" aria-labelledby="mint"><title id="mint">Mitt system i december 2026: globala instruktioner och vyer överst, sex projekt, Second Brain och datorn</title><rect class="box" x="20" y="14" width="250" height="52" rx="12"/><text class="t" x="145" y="38" text-anchor="middle">Globala instruktioner</text><text class="s" x="145" y="56" text-anchor="middle">var Second Brain finns, vad en uppgift är</text><rect class="box" x="300" y="14" width="360" height="52" rx="12"/><text class="t" x="480" y="38" text-anchor="middle">Vyer utanför projekten</text><text class="s" x="480" y="56" text-anchor="middle">morgonbrev · eftermiddagskoll · mejlkoll</text><rect class="box" x="20" y="110" width="96" height="54" rx="10" style="stroke-width:3.2"/><text class="t" x="68" y="134" text-anchor="middle" style="font-size:12.5px">Second Brain</text><text class="t" x="68" y="150" text-anchor="middle" style="font-size:12.5px">Admin</text><path class="own" d="M68 166V214"/><rect class="box" x="128" y="110" width="96" height="54" rx="10"/><text class="t" x="176" y="141" text-anchor="middle" style="font-size:12.5px">AI-System</text><path class="read" d="M164 166V214"/><path class="prop" d="M188 166V214"/><rect class="box" x="236" y="110" width="96" height="54" rx="10"/><text class="t" x="284" y="141" text-anchor="middle" style="font-size:12.5px">Karriär</text><path class="read" d="M272 166V214"/><path class="prop" d="M296 166V214"/><rect class="box" x="344" y="110" width="96" height="54" rx="10"/><text class="t" x="392" y="141" text-anchor="middle" style="font-size:12.5px">Plugg Admin</text><path class="read" d="M380 166V214"/><path class="prop" d="M404 166V214"/><rect class="box" x="452" y="110" width="96" height="54" rx="10"/><text class="t" x="500" y="134" text-anchor="middle" style="font-size:12.5px">Matematiska</text><text class="t" x="500" y="150" text-anchor="middle" style="font-size:12.5px">metoder</text><path class="read" d="M488 166V214"/><path class="prop" d="M512 166V214"/><rect class="box" x="560" y="110" width="96" height="54" rx="10"/><text class="t" x="608" y="141" text-anchor="middle" style="font-size:12.5px">Golfapp</text><path class="read" d="M596 166V214"/><path class="prop" d="M620 166V214"/><path class="read" d="M640 68V214"/><path class="rule" d="M20 216H660M20 278H660"/><text class="tb" x="340" y="242" text-anchor="middle">Second Brain, ett ark</text><text class="s" x="340" y="264" text-anchor="middle">Läs först · Att göra · Plugg · Plugglogg · Profil · Regler · Anteckningar · Självvärdering · Översikt</text><path class="faint" d="M20 300H660"/><text class="s" x="340" y="324" text-anchor="middle">Datorn: repot Plugg med en mapp per kurs, golfappens kod. Kursprojekten läser sin mapp.</text></svg></div>
-<figcaption><b>Ägarkartan i december 2026</b>Tjock röd linje: Second Brain Admin äger arket. Grå streckad: läser. Tunn röd streckad: lämnar förslag eller skriver bara sina egna rader. Vyerna läser och skriver ett meddelande.</figcaption>
-</figure>
-</div>
-
-## Delarna
-
-- **Projekten** äger varsitt område: Second Brain Admin (arket), AI-System (ombyggnader och den här guiden), Karriär, Plugg Admin, ett kursprojekt och ett hobbyprojekt.
-- **Second Brain** är ett Google-ark med en flik per sort. Fliken Läs först säger vem som skriver var. Andra projekt lägger förslag, förvaltaren fastställer.
-- **Globala instruktioner** är en kort karta till arket, så att jag kan spara en uppgift från vilken chatt som helst.
-- **Vyerna** (morgonbrev, eftermiddagskoll, mejlkoll) ligger utanför projekten eftersom de visar alla områden.
-- **Skills** ägs av projektet som använder dem.
-- **Datorn** har allt kursmaterial i ett repo med en mapp per kurs.
-
-## Före och efter
-
-| Mätt | Före | Efter |
-|---|---|---|
-| Ark om mig och mina uppgifter | 2 | 1 |
-| Roller i det tyngsta projektet | 5 | 1 |
-| Ställen som skrivs av flera utan regel | 2 | 0 |
-| Schemalagda vyer inne i ett projekt | 3 | 0 |
-| Ställen med regler för alla chattar | 0 | 1 |
-| Metoder som skills | 0 | 3 |
-| Projekt som har utvärderat sig själva | 0 | 6 |
-
-Färre är bättre på de fyra första raderna, fler på de tre sista.
-
-## Gapen
-
-| Gap | Hur det var | Vad jag bestämde | Begrepp |
-|---|---|---|---|
-| Ett projekt hade flera roller | Hjärnan skötte vardagen, jobbsöket, idéerna och förvaltade arken | Second Brain Admin äger bara arket. Vyerna flyttar ut | Separation of concerns |
-| Uppdelat efter plats, inte sort | Ett ark om mig rymde profil och regler, ett annat uppgifter, läge, logg och vy | Ett ark med en flik per sort | Normalisering |
-| Ingen ägde skrivandet om mig | Två projekt skrev i arket, fast det sa att bara jag fick ändra | Förslag som rader, förvaltaren fastställer | Dataförvaltare, en skrivare per dokument |
-| Samma regel på tre ställen | Instruktioner, minne och arket sa samma sak i alla projekt | Ett original, resten pekar dit. Minnet bara för det som saknar annat hem | Single source of truth |
-| Utvärdering och städning saknade plats | Gjordes när jag kom att tänka på det | Självvärdering i varje projekt, förvaltaren städar det gemensamma | Balanserande återkoppling |
-| Projektregler på två ställen | Instruktioner och CLAUDE.md sa delvis samma sak | CLAUDE.md beskriver materialet, instruktionerna arbetet | Samlokalisering |
-| Plugget i flera repon | Kursprojekt pekade på flera repon | Ett repo med en mapp per kurs | Monorepo |
-
-Allt gjordes i åtta steg på en dag, Second Brain först eftersom resten bygger på det.
-
-## Brevet som en text, inte en lista
-
-En punktlista med dagens uppgifter känns som en order. Ett brev där förslagen formuleras som "du skulle kunna" känns som hjälp. Det sprider ut nyheter mellan arbetsdelarna, peppar inte och skuldbelägger inte. Det slutar alltid med en färdig prompt för dagens första pass, så att jag slipper den tomma rutan.
-
-## Regeln "hitta aldrig på"
-
-Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en kursrad inte uppdaterats står det så. Ett brev som ibland ljuger om läget är värre än inget brev, eftersom jag då måste kontrollera allt.
-
-## Mejlkollen, som får skriva
-
-Mejlkollen körs fem gånger om dagen, bockar av punkter jag har svarat på och lägger till nya när ett mejl kräver något. I mejlen får den bara läsa. I listan läser den om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något.
-
-## Koordinator och trådar
-
-I det nya projektformatet pratar jag med en koordinator som startar en tråd för varje större uppgift. Tråden har en egen checklista och svarar när den har ett resultat eller en fråga. Koordinatorn är övermappen från [kapitel 02](02-byggstenarna.md#lager-av-regler), och varje tråd startar med bara det den behöver.
-
-Det som inte går att ångra, som ett meddelande till någon, får jag godkänna uttryckligen. Att godkänna vem som kontaktas är inte att godkänna vad som skrivs.
-
-## Det som inte är klart
-
-Flera projektinstruktioner upprepar fortfarande arket, planen för plugget saknar ett bestämt hem och jobbet när alla har egna system är bara skissat. Nästa varv börjar där.
-
----
-
-!!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i förvaltaren, eller i ditt viktigaste projekt om du bara har ett.
-
-    ```text
-    Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
-    Hjälp mig att göra en liten gapanalys: rita upp vilka projekt, ark och schemalagda uppgifter jag har och vem som skriver var.
-    Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
-    Ställ en fråga i taget.
-    ```
-
-??? info "Källor"
-    - Stevens, Myers och Constantine, "Structured Design", *IBM Systems Journal* (1974). Separation av ansvar.
-    - E. F. Codd, "A Relational Model of Data for Large Shared Data Banks" (1970). Normalisering.
-    - DAMA International, *DAMA-DMBOK* (2017). Dataförvaltare.
-    - Herbert Simon, "The Architecture of Complexity" (1962). Hur system delas i delar som kan ändras var för sig.
-
-Nästa: [Kapitel 10: Individanpassad inlärning](10-individanpassad-inlarning.md)
+Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)
 
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
 
-# Kapitel 10 — Individanpassad inlärning
+# Kapitel 08 — Individanpassad inlärning
 
 *En kurs är byggd för en genomsnittlig student. Med AI kan vägen formas efter hur just du lär dig, medan målen ligger kvar.*
 
@@ -1640,269 +2038,13 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
     Ställ en fråga i taget innan du föreslår något.
     ```
 
-Nästa: [Kapitel 11: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
-
-
----
-Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/exempel-sex-faser.md
-
----
-hide:
-  - toc
-  - navigation
----
-
-# Exempel — Samma flöde för plugg, jobb och privat
-
-*Examensarbetet i [kapitel 08](08-ett-arbete-fran-start-till-slut.md) nedslimmat till sex faser som passar det mesta där man tar reda på något och gör något av det.*
-
-!!! abstract "Kort version"
-    - **Du styr i varje steg.** Claude föreslår, förklarar och gör utkast. Du bestämmer, säger nej och skriver om.
-    - Sex faser: uppdrag, underlag, bearbetning, slutsats, utformning och leverans. Alla behövs inte alltid.
-    - Varje fas är en slinga: ni bollar tills du är nöjd, sedan respons, först därefter nästa fas.
-    - Samma flöde, olika namn: välj privat, plugg eller jobb nedan.
-
----
-
-## Välj ett exempel
-
-Privat visas ensam, plugg i grupp och jobb ensam. I grupp tillkommer en rad i tabellen och en streckad bana i simbanorna.
-
-=== "Privat, ensam"
-
-    <div class="mxscroll" markdown="0"><div class="mx"><div class="rh"></div><div class="ph">1. Uppdrag<i>Vad ska fram, och för vem</i></div><div class="ph">2. Underlag<i>Hitta, hämta, tolka</i></div><div class="ph">3. Bearbetning<i>Analys och metod</i></div><div class="ph">4. Slutsats<i>Vad betyder det</i></div><div class="ph">5. Utformning<i>Text, bilder, ark</i></div><div class="ph">6. Leverans<i>Lämna över</i></div><div class="rh">Exempel<small>Privat</small></div><div class="ex">Till exempel vilket elavtal, vilken bostad eller vilken resa som passar.</div><div class="ex">Prisuppgifter, villkor, recensioner, dina kvitton.</div><div class="ex">En jämförelse i ett ark.</div><div class="ex">Vad du väljer och varför.</div><div class="ex">En anteckning, eller inget dokument alls.</div><div class="ex">Du fattar beslutet.</div><div class="rh">Du och Claude<small>Dialog i projektet</small></div><div class="you"><b>Du bestämmer</b> vad som ska fram. Claude ställer frågor, föreslår avgränsningar och vad som redan finns.</div><div class="you"><b>Du väljer</b> vilka källor som räknas. Claude hittar, hämtar, förklarar och rensar.</div><div class="you"><b>Du väljer</b> hur det ska bearbetas och tolkar det som kommer ut. Claude föreslår sätt, räknar och testar alternativ.</div><div class="you"><b>Du bestämmer</b> vad det betyder. Claude gör tabeller och figurer och utkast till tolkning som du prövar.</div><div class="you"><b>Du styr</b> varje del. Claude ger utkast som du skriver om, struktur och språk.</div><div class="you"><b>Du står för</b> resultatet. Claude kontrollerar mot kraven och förbereder dig på frågor.</div><div class="rh">Respons<small>Grind efter fasen</small></div><div class="gate">Behövs ingen, eller fråga någon.</div><div class="gate">Stämmer uppgifterna? Kolla källan.</div><div class="gate">Fråga någon som kan, om det är stort.</div><div class="gate">Sov på saken.</div><div class="gate">Behövs sällan.</div><div class="gate">Du, och de som berörs.</div><div class="rh">Var det ligger<small>Arbetsytan</small></div><div class="where">Uppdraget och planen i ett dokument.</div><div class="where">Original och bearbetat underlag i projektets mapp.</div><div class="where">Ark (Excel, Google Sheets, Claude Sheets) eller skript.</div><div class="where">Figurer och tabeller bredvid bearbetningen.</div><div class="where">LaTeX, Claude Docs, Google Docs, Word eller en presentation. Du väljer.</div><div class="where">Ett resultat med datum: PDF, presentation eller ett beslut i loggen.</div></div></div>
-
-    ### Uppsättningen
-
-    Görs en gång: källorna in i projektet, strukturerade, och instruktioner som kartlägger dem.
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 658" width="1192" role="img" aria-label="Simbanor"><defs><marker id="privatp1f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="privatp1w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="privatp1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Någon du litar</text><text x="12" y="436" font-size="14" font-weight="700">på</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: webben</text><text x="12" y="528" font-size="14" font-weight="700">och dina konton</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V146H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp1f)"/><path d="M481 146H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp1f)"/><path d="M653 54H666V146H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp1f)"/><path d="M825 146H838V54H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp1f)"/><path d="M997 54H1010V422H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp1f)"/><path d="M408 481L408 179" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp1r)"/><path d="M752 179L752 297" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp1w)"/><path d="M924 87L924 205" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp1w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="43" text-anchor="middle" font-size="13" font-weight="600">Skapar ett projekt</text><text x="236" y="59" text-anchor="middle" font-size="13" font-weight="600">för det du vill ta</text><text x="236" y="75" text-anchor="middle" font-size="13" font-weight="600">reda på</text><rect x="335" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="143" text-anchor="middle" font-size="13" font-weight="600">Går igenom källorna</text><text x="408" y="159" text-anchor="middle" font-size="13" font-weight="600">och kraven</text><rect x="335" y="481" width="146" height="66" style="fill:var(--card)"/><path d="M335 481H481M335 547H481M345 481V547" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="511" text-anchor="middle" font-size="13" font-weight="400">Prisuppgifter,</text><text x="413" y="527" text-anchor="middle" font-size="13" font-weight="400">villkor, kvitton</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="51" text-anchor="middle" font-size="13" font-weight="600">Hämtar det Claude</text><text x="580" y="67" text-anchor="middle" font-size="13" font-weight="600">inte når själv</text><rect x="679" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="752" y="135" text-anchor="middle" font-size="13" font-weight="600">Strukturerar till</text><text x="752" y="151" text-anchor="middle" font-size="13" font-weight="600">Markdown, skriver</text><text x="752" y="167" text-anchor="middle" font-size="13" font-weight="600">instruktioner</text><rect x="679" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M679 297H825M679 363H825M689 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="757" y="319" text-anchor="middle" font-size="13" font-weight="400">Källorna i</text><text x="757" y="335" text-anchor="middle" font-size="13" font-weight="400">Markdown,</text><text x="757" y="351" text-anchor="middle" font-size="13" font-weight="400">originalen kvar</text><rect x="851" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="51" text-anchor="middle" font-size="13" font-weight="600">Gör en plan med</text><text x="924" y="67" text-anchor="middle" font-size="13" font-weight="600">Claude</text><rect x="851" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M851 205H997M851 271H997M861 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="243" text-anchor="middle" font-size="13" font-weight="400">Planen</text><rect x="1023" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="1096" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Bekräftar uppdraget</text></svg></div></div>
-
-    ### Arbetet, en gång per fas 1 till 5
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1364px"><svg viewBox="0 0 1364 658" width="1364" role="img" aria-label="Simbanor"><defs><marker id="privatp2f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="privatp2w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="privatp2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Någon du litar</text><text x="12" y="436" font-size="14" font-weight="700">på</text><rect x="0" y="468" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: webben</text><text x="12" y="528" font-size="14" font-weight="700">och dina konton</text><rect x="0" y="560" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><path d="M392 87V112" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><path d="M424 113V88" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><path d="M481 54H666V422H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><path d="M997 422H1010V54H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><path d="M1169 54H1182V146H1194" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp2f)"/><text x="432" y="105" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">bollar</text><path d="M309 330L335 146" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp2r)"/><path d="M481 146L507 238" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp2w)"/><path d="M653 238L851 422" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp2r)"/><path d="M1268 179L1268 573" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp2w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="51" text-anchor="middle" font-size="13" font-weight="600">Startar en tråd för</text><text x="236" y="67" text-anchor="middle" font-size="13" font-weight="600">fasen</text><rect x="163" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M163 297H309M163 363H309M173 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="327" text-anchor="middle" font-size="13" font-weight="400">Källorna, planen</text><text x="241" y="343" text-anchor="middle" font-size="13" font-weight="400">och tidigare faser</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Bestämmer, säger</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">nej, skriver om</text><rect x="335" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="135" text-anchor="middle" font-size="13" font-weight="600">Föreslår,</text><text x="408" y="151" text-anchor="middle" font-size="13" font-weight="600">förklarar, gör</text><text x="408" y="167" text-anchor="middle" font-size="13" font-weight="600">utkast</text><rect x="507" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M507 205H653M507 271H653M517 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="243" text-anchor="middle" font-size="13" font-weight="400">Text, ark, figurer</text><rect x="851" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="924" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Granskar</text><rect x="1023" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1096" y="51" text-anchor="middle" font-size="13" font-weight="600">Godkänner fasen</text><text x="1096" y="67" text-anchor="middle" font-size="13" font-weight="600">eller går tillbaka</text><rect x="1195" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1268" y="143" text-anchor="middle" font-size="13" font-weight="600">Loggar att fasen är</text><text x="1268" y="159" text-anchor="middle" font-size="13" font-weight="600">klar</text><rect x="1195" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M1195 573H1341M1195 639H1341M1205 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="1273" y="611" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text><path d="M1268 113V11H266V20" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#privatp2f)"/><text x="782" y="25" text-anchor="middle" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--lane);stroke-width:5px">nästa fas</text></svg></div></div>
-
-    ### Leveransen
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 658" width="1192" role="img" aria-label="Simbanor"><defs><marker id="privatp3f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="privatp3w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="privatp3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Någon du litar</text><text x="12" y="436" font-size="14" font-weight="700">på</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: webben</text><text x="12" y="528" font-size="14" font-weight="700">och dina konton</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 146H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp3f)"/><path d="M481 54H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp3f)"/><path d="M653 54H666V422H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp3f)"/><path d="M825 422H838V146H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#privatp3f)"/><path d="M236 297L236 179" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp3r)"/><path d="M335 238L309 146" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp3r)"/><path d="M580 87L580 481" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp3w)"/><path d="M653 514L679 422" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#privatp3r)"/><path d="M924 179L924 573" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#privatp3w)"/><rect x="163" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="143" text-anchor="middle" font-size="13" font-weight="600">Kontrollerar mot</text><text x="236" y="159" text-anchor="middle" font-size="13" font-weight="600">kraven</text><rect x="163" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M163 297H309M163 363H309M173 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="335" text-anchor="middle" font-size="13" font-weight="400">Kraven i Markdown</text><rect x="335" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M335 205H481M335 271H481M345 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="243" text-anchor="middle" font-size="13" font-weight="400">Det färdiga</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Går igenom allt och</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">står för det</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="59" text-anchor="middle" font-size="13" font-weight="600">Fattar beslutet</text><rect x="507" y="481" width="146" height="66" style="fill:var(--card)"/><path d="M507 481H653M507 547H653M517 481V547" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="511" text-anchor="middle" font-size="13" font-weight="400">Resultatet med</text><text x="585" y="527" text-anchor="middle" font-size="13" font-weight="400">datum</text><rect x="679" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="752" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Tar ställning</text><rect x="851" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="143" text-anchor="middle" font-size="13" font-weight="600">Loggar att det är</text><text x="924" y="159" text-anchor="middle" font-size="13" font-weight="600">klart</text><rect x="851" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M851 573H997M851 639H997M861 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="611" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text></svg></div></div>
-
-=== "Plugg, i grupp"
-
-    <div class="mxscroll" markdown="0"><div class="mx"><div class="rh"></div><div class="ph">1. Uppdrag<i>Vad ska fram, och för vem</i></div><div class="ph">2. Underlag<i>Hitta, hämta, tolka</i></div><div class="ph">3. Bearbetning<i>Analys och metod</i></div><div class="ph">4. Slutsats<i>Vad betyder det</i></div><div class="ph">5. Utformning<i>Text, bilder, ark</i></div><div class="ph">6. Leverans<i>Lämna över</i></div><div class="rh">Exempel<small>Plugg</small></div><div class="ex">Frågeställningen i examensarbetet.</div><div class="ex">Data och tidigare forskning.</div><div class="ex">Metod och analys.</div><div class="ex">Resultat och tolkning.</div><div class="ex">Uppsatsen.</div><div class="ex">Inlämning och presentation.</div><div class="rh">Du och Claude<small>Dialog i projektet</small></div><div class="you"><b>Du bestämmer</b> vad som ska fram. Claude ställer frågor, föreslår avgränsningar och vad som redan finns.</div><div class="you"><b>Du väljer</b> vilka källor som räknas. Claude hittar, hämtar, förklarar och rensar.</div><div class="you"><b>Du väljer</b> hur det ska bearbetas och tolkar det som kommer ut. Claude föreslår sätt, räknar och testar alternativ.</div><div class="you"><b>Du bestämmer</b> vad det betyder. Claude gör tabeller och figurer och utkast till tolkning som du prövar.</div><div class="you"><b>Du styr</b> varje del. Claude ger utkast som du skriver om, struktur och språk.</div><div class="you"><b>Du står för</b> resultatet. Claude kontrollerar mot kraven och förbereder dig på frågor.</div><div class="rh">Om ni är fler<small>Läggs till</small></div><div class="grp">Ni enas om uppdraget och delar upp arbetet.</div><div class="grp">Ni delar på underlaget och kollar varandras.</div><div class="grp">Ni enas om hur.</div><div class="grp">Tolkar vi likadant?</div><div class="grp">Var och en gör sin del, och ni läser varandras.</div><div class="grp">Ni går igenom helheten och delar upp leveransen.</div><div class="rh">Respons<small>Grind efter fasen</small></div><div class="gate">Handledaren godkänner frågan.</div><div class="gate">Handledaren: håller underlaget?</div><div class="gate">Handledaren: är metoden rimlig?</div><div class="gate">Handledaren läser tolkningen.</div><div class="gate">Handledaren läser utkast.</div><div class="gate">Examinator, opponent och publik.</div><div class="rh">Var det ligger<small>Arbetsytan</small></div><div class="where">Uppdraget och planen i ett dokument.</div><div class="where">Original och bearbetat underlag i projektets mapp.</div><div class="where">Ark (Excel, Google Sheets, Claude Sheets) eller skript.</div><div class="where">Figurer och tabeller bredvid bearbetningen.</div><div class="where">LaTeX, Claude Docs, Google Docs, Word eller en presentation. Du väljer.</div><div class="where">Ett resultat med datum: PDF, presentation eller ett beslut i loggen.</div></div></div>
-
-    ### Uppsättningen
-
-    Görs en gång: källorna in i projektet, strukturerade, och instruktioner som kartlägger dem.
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 750" width="1192" role="img" aria-label="Simbanor"><defs><marker id="pluggp1f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="pluggp1w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="pluggp1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700" font-style="italic">Kamraterna eller</text><text x="12" y="160" font-size="14" font-weight="700" font-style="italic">kollegorna</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="234" font-size="14" font-weight="700">Claude i</text><text x="12" y="252" font-size="14" font-weight="700">projektet</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="335" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="436" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Handledaren</text><text x="12" y="528" font-size="14" font-weight="700">eller läraren</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="611" font-size="14" font-weight="700">Utanför: Canvas</text><rect x="0" y="652" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="694" font-size="14" font-weight="700">Second brain:</text><text x="12" y="712" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="744" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V238H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M481 238H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M653 54H666V238H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M825 238H838V54H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M924 87H924V113H923" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M997 146H1010V514H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp1f)"/><path d="M408 573L408 271" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp1r)"/><path d="M752 271L752 389" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp1w)"/><path d="M924 87L924 297" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp1w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="43" text-anchor="middle" font-size="13" font-weight="600">Skapar ett projekt</text><text x="236" y="59" text-anchor="middle" font-size="13" font-weight="600">för examensarbetet</text><text x="236" y="75" text-anchor="middle" font-size="13" font-weight="600">eller kursen</text><rect x="335" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="235" text-anchor="middle" font-size="13" font-weight="600">Går igenom källorna</text><text x="408" y="251" text-anchor="middle" font-size="13" font-weight="600">och kraven</text><rect x="335" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M335 573H481M335 639H481M345 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="595" text-anchor="middle" font-size="13" font-weight="400">Kursplan,</text><text x="413" y="611" text-anchor="middle" font-size="13" font-weight="400">riktlinjer,</text><text x="413" y="627" text-anchor="middle" font-size="13" font-weight="400">bedömning</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="51" text-anchor="middle" font-size="13" font-weight="600">Hämtar det Claude</text><text x="580" y="67" text-anchor="middle" font-size="13" font-weight="600">inte når själv</text><rect x="679" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="752" y="227" text-anchor="middle" font-size="13" font-weight="600">Strukturerar till</text><text x="752" y="243" text-anchor="middle" font-size="13" font-weight="600">Markdown, skriver</text><text x="752" y="259" text-anchor="middle" font-size="13" font-weight="600">instruktioner</text><rect x="679" y="389" width="146" height="66" style="fill:var(--card)"/><path d="M679 389H825M679 455H825M689 389V455" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="757" y="411" text-anchor="middle" font-size="13" font-weight="400">Källorna i</text><text x="757" y="427" text-anchor="middle" font-size="13" font-weight="400">Markdown,</text><text x="757" y="443" text-anchor="middle" font-size="13" font-weight="400">originalen kvar</text><rect x="851" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="51" text-anchor="middle" font-size="13" font-weight="600">Gör en plan med</text><text x="924" y="67" text-anchor="middle" font-size="13" font-weight="600">Claude</text><rect x="851" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M851 297H997M851 363H997M861 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="335" text-anchor="middle" font-size="13" font-weight="400">Planen</text><rect x="851" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="924" y="143" text-anchor="middle" font-size="13" font-weight="600">Delar upp arbetet</text><text x="924" y="159" text-anchor="middle" font-size="13" font-weight="600">och arbetsytan</text><rect x="1023" y="481" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="1096" y="519" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Bekräftar uppdraget</text></svg></div></div>
-
-    ### Arbetet, en gång per fas 1 till 5
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1364px"><svg viewBox="0 0 1364 750" width="1364" role="img" aria-label="Simbanor"><defs><marker id="pluggp2f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="pluggp2w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="pluggp2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700" font-style="italic">Kamraterna eller</text><text x="12" y="160" font-size="14" font-weight="700" font-style="italic">kollegorna</text><rect x="0" y="192" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="234" font-size="14" font-weight="700">Claude i</text><text x="12" y="252" font-size="14" font-weight="700">projektet</text><rect x="0" y="284" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="335" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="376" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="436" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="468" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Handledaren</text><text x="12" y="528" font-size="14" font-weight="700">eller läraren</text><rect x="0" y="560" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="611" font-size="14" font-weight="700">Utanför: Canvas</text><rect x="0" y="652" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="694" font-size="14" font-weight="700">Second brain:</text><text x="12" y="712" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="744" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M392 87V204" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M424 205V88" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M481 54H580V146H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M825 146H838V514H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M997 514H1010V54H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><path d="M1169 54H1182V238H1194" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp2f)"/><text x="432" y="151" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">bollar</text><path d="M309 422L335 238" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp2r)"/><path d="M481 238L507 330" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp2w)"/><path d="M653 330L851 514" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp2r)"/><path d="M1268 271L1268 665" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp2w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="51" text-anchor="middle" font-size="13" font-weight="600">Startar en tråd för</text><text x="236" y="67" text-anchor="middle" font-size="13" font-weight="600">fasen</text><rect x="163" y="389" width="146" height="66" style="fill:var(--card)"/><path d="M163 389H309M163 455H309M173 389V455" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="419" text-anchor="middle" font-size="13" font-weight="400">Källorna, planen</text><text x="241" y="435" text-anchor="middle" font-size="13" font-weight="400">och tidigare faser</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Bestämmer, säger</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">nej, skriver om</text><rect x="335" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="227" text-anchor="middle" font-size="13" font-weight="600">Föreslår,</text><text x="408" y="243" text-anchor="middle" font-size="13" font-weight="600">förklarar, gör</text><text x="408" y="259" text-anchor="middle" font-size="13" font-weight="600">utkast</text><rect x="507" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M507 297H653M507 363H653M517 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="335" text-anchor="middle" font-size="13" font-weight="400">Text, ark, figurer</text><rect x="679" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="752" y="143" text-anchor="middle" font-size="13" font-weight="600">Läser varandras</text><text x="752" y="159" text-anchor="middle" font-size="13" font-weight="600">delar</text><rect x="851" y="481" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="924" y="519" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Granskar</text><rect x="1023" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1096" y="51" text-anchor="middle" font-size="13" font-weight="600">Godkänner fasen</text><text x="1096" y="67" text-anchor="middle" font-size="13" font-weight="600">eller går tillbaka</text><rect x="1195" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1268" y="235" text-anchor="middle" font-size="13" font-weight="600">Loggar att fasen är</text><text x="1268" y="251" text-anchor="middle" font-size="13" font-weight="600">klar</text><rect x="1195" y="665" width="146" height="66" style="fill:var(--card)"/><path d="M1195 665H1341M1195 731H1341M1205 665V731" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="1273" y="703" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text><path d="M1268 205V11H266V20" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#pluggp2f)"/><text x="782" y="25" text-anchor="middle" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--lane);stroke-width:5px">nästa fas</text></svg></div></div>
-
-    ### Leveransen
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 750" width="1192" role="img" aria-label="Simbanor"><defs><marker id="pluggp3f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="pluggp3w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="pluggp3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700" font-style="italic">Kamraterna eller</text><text x="12" y="160" font-size="14" font-weight="700" font-style="italic">kollegorna</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="234" font-size="14" font-weight="700">Claude i</text><text x="12" y="252" font-size="14" font-weight="700">projektet</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="335" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="436" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Handledaren</text><text x="12" y="528" font-size="14" font-weight="700">eller läraren</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="611" font-size="14" font-weight="700">Utanför: Canvas</text><rect x="0" y="652" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="694" font-size="14" font-weight="700">Second brain:</text><text x="12" y="712" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="744" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 238H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp3f)"/><path d="M408 87H408V113H407" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp3f)"/><path d="M481 146H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp3f)"/><path d="M653 54H666V514H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp3f)"/><path d="M825 514H838V238H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#pluggp3f)"/><path d="M236 389L236 271" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp3r)"/><path d="M335 330L309 238" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp3r)"/><path d="M580 87L580 573" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp3w)"/><path d="M653 606L679 514" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#pluggp3r)"/><path d="M924 271L924 665" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#pluggp3w)"/><rect x="163" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="235" text-anchor="middle" font-size="13" font-weight="600">Kontrollerar mot</text><text x="236" y="251" text-anchor="middle" font-size="13" font-weight="600">kraven</text><rect x="163" y="389" width="146" height="66" style="fill:var(--card)"/><path d="M163 389H309M163 455H309M173 389V455" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="427" text-anchor="middle" font-size="13" font-weight="400">Kraven i Markdown</text><rect x="335" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M335 297H481M335 363H481M345 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="335" text-anchor="middle" font-size="13" font-weight="400">Det färdiga</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Går igenom allt och</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">står för det</text><rect x="335" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="408" y="143" text-anchor="middle" font-size="13" font-weight="600">Går igenom helheten</text><text x="408" y="159" text-anchor="middle" font-size="13" font-weight="600">tillsammans</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="43" text-anchor="middle" font-size="13" font-weight="600">Lämnar in och</text><text x="580" y="59" text-anchor="middle" font-size="13" font-weight="600">presenterar,</text><text x="580" y="75" text-anchor="middle" font-size="13" font-weight="600">tillsammans</text><rect x="507" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M507 573H653M507 639H653M517 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="603" text-anchor="middle" font-size="13" font-weight="400">Resultatet med</text><text x="585" y="619" text-anchor="middle" font-size="13" font-weight="400">datum</text><rect x="679" y="481" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="752" y="519" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Tar ställning</text><rect x="851" y="205" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="235" text-anchor="middle" font-size="13" font-weight="600">Loggar att det är</text><text x="924" y="251" text-anchor="middle" font-size="13" font-weight="600">klart</text><rect x="851" y="665" width="146" height="66" style="fill:var(--card)"/><path d="M851 665H997M851 731H997M861 665V731" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="703" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text></svg></div></div>
-
-=== "Jobb, ensam"
-
-    !!! warning "Så ser det ofta ut på jobbet i dag"
-        Här har bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. Hur det kan se ut när alla har det visar [exemplet med ett bolag](exempel-ett-bolag.md).
-
-    <div class="mxscroll" markdown="0"><div class="mx"><div class="rh"></div><div class="ph">1. Uppdrag<i>Vad ska fram, och för vem</i></div><div class="ph">2. Underlag<i>Hitta, hämta, tolka</i></div><div class="ph">3. Bearbetning<i>Analys och metod</i></div><div class="ph">4. Slutsats<i>Vad betyder det</i></div><div class="ph">5. Utformning<i>Text, bilder, ark</i></div><div class="ph">6. Leverans<i>Lämna över</i></div><div class="rh">Exempel<small>Jobb</small></div><div class="ex">Vad chefen eller kunden behöver för att kunna besluta.</div><div class="ex">Siffror från systemen, rapporter, intervjuer.</div><div class="ex">Kalkyl, jämförelse eller modell.</div><div class="ex">En rekommendation.</div><div class="ex">Rapport, presentation eller ett mejl.</div><div class="ex">Mötet eller beslutet.</div><div class="rh">Du och Claude<small>Dialog i projektet</small></div><div class="you"><b>Du bestämmer</b> vad som ska fram. Claude ställer frågor, föreslår avgränsningar och vad som redan finns.</div><div class="you"><b>Du väljer</b> vilka källor som räknas. Claude hittar, hämtar, förklarar och rensar.</div><div class="you"><b>Du väljer</b> hur det ska bearbetas och tolkar det som kommer ut. Claude föreslår sätt, räknar och testar alternativ.</div><div class="you"><b>Du bestämmer</b> vad det betyder. Claude gör tabeller och figurer och utkast till tolkning som du prövar.</div><div class="you"><b>Du styr</b> varje del. Claude ger utkast som du skriver om, struktur och språk.</div><div class="you"><b>Du står för</b> resultatet. Claude kontrollerar mot kraven och förbereder dig på frågor.</div><div class="rh">Respons<small>Grind efter fasen</small></div><div class="gate">Chefen eller kunden bekräftar uppdraget.</div><div class="gate">En kollega: räcker underlaget?</div><div class="gate">En kollega granskar kalkylen.</div><div class="gate">Chefen: håller rekommendationen?</div><div class="gate">En kollega läser utkastet.</div><div class="gate">Mottagaren tar ställning.</div><div class="rh">Var det ligger<small>Arbetsytan</small></div><div class="where">Uppdraget och planen i ett dokument.</div><div class="where">Original och bearbetat underlag i projektets mapp.</div><div class="where">Ark (Excel, Google Sheets, Claude Sheets) eller skript.</div><div class="where">Figurer och tabeller bredvid bearbetningen.</div><div class="where">LaTeX, Claude Docs, Google Docs, Word eller en presentation. Du väljer.</div><div class="where">Ett resultat med datum: PDF, presentation eller ett beslut i loggen.</div></div></div>
-
-    ### Uppsättningen
-
-    Görs en gång: källorna in i projektet, strukturerade, och instruktioner som kartlägger dem.
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 658" width="1192" role="img" aria-label="Simbanor"><defs><marker id="jobbp1f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="jobbp1w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="jobbp1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Chefen, kollegan</text><text x="12" y="436" font-size="14" font-weight="700">eller kunden</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: system</text><text x="12" y="528" font-size="14" font-weight="700">och mottagare</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V146H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp1f)"/><path d="M481 146H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp1f)"/><path d="M653 54H666V146H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp1f)"/><path d="M825 146H838V54H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp1f)"/><path d="M997 54H1010V422H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp1f)"/><path d="M408 481L408 179" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp1r)"/><path d="M752 179L752 297" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp1w)"/><path d="M924 87L924 205" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp1w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="51" text-anchor="middle" font-size="13" font-weight="600">Skapar ett projekt</text><text x="236" y="67" text-anchor="middle" font-size="13" font-weight="600">för uppdraget</text><rect x="335" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="143" text-anchor="middle" font-size="13" font-weight="600">Går igenom källorna</text><text x="408" y="159" text-anchor="middle" font-size="13" font-weight="600">och kraven</text><rect x="335" y="481" width="146" height="66" style="fill:var(--card)"/><path d="M335 481H481M335 547H481M345 481V547" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="511" text-anchor="middle" font-size="13" font-weight="400">Uppdraget, siffror,</text><text x="413" y="527" text-anchor="middle" font-size="13" font-weight="400">rapporter</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="51" text-anchor="middle" font-size="13" font-weight="600">Hämtar det Claude</text><text x="580" y="67" text-anchor="middle" font-size="13" font-weight="600">inte når själv</text><rect x="679" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="752" y="135" text-anchor="middle" font-size="13" font-weight="600">Strukturerar till</text><text x="752" y="151" text-anchor="middle" font-size="13" font-weight="600">Markdown, skriver</text><text x="752" y="167" text-anchor="middle" font-size="13" font-weight="600">instruktioner</text><rect x="679" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M679 297H825M679 363H825M689 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="757" y="319" text-anchor="middle" font-size="13" font-weight="400">Källorna i</text><text x="757" y="335" text-anchor="middle" font-size="13" font-weight="400">Markdown,</text><text x="757" y="351" text-anchor="middle" font-size="13" font-weight="400">originalen kvar</text><rect x="851" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="51" text-anchor="middle" font-size="13" font-weight="600">Gör en plan med</text><text x="924" y="67" text-anchor="middle" font-size="13" font-weight="600">Claude</text><rect x="851" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M851 205H997M851 271H997M861 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="243" text-anchor="middle" font-size="13" font-weight="400">Planen</text><rect x="1023" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="1096" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Bekräftar uppdraget</text></svg></div></div>
-
-    ### Arbetet, en gång per fas 1 till 5
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1364px"><svg viewBox="0 0 1364 658" width="1364" role="img" aria-label="Simbanor"><defs><marker id="jobbp2f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="jobbp2w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="jobbp2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Chefen, kollegan</text><text x="12" y="436" font-size="14" font-weight="700">eller kunden</text><rect x="0" y="468" width="1364" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: system</text><text x="12" y="528" font-size="14" font-weight="700">och mottagare</text><rect x="0" y="560" width="1364" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 54H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><path d="M392 87V112" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><path d="M424 113V88" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><path d="M481 54H666V422H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><path d="M997 422H1010V54H1022" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><path d="M1169 54H1182V146H1194" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp2f)"/><text x="432" y="105" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">bollar</text><path d="M309 330L335 146" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp2r)"/><path d="M481 146L507 238" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp2w)"/><path d="M653 238L851 422" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp2r)"/><path d="M1268 179L1268 573" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp2w)"/><rect x="163" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="51" text-anchor="middle" font-size="13" font-weight="600">Startar en tråd för</text><text x="236" y="67" text-anchor="middle" font-size="13" font-weight="600">fasen</text><rect x="163" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M163 297H309M163 363H309M173 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="327" text-anchor="middle" font-size="13" font-weight="400">Källorna, planen</text><text x="241" y="343" text-anchor="middle" font-size="13" font-weight="400">och tidigare faser</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Bestämmer, säger</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">nej, skriver om</text><rect x="335" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="135" text-anchor="middle" font-size="13" font-weight="600">Föreslår,</text><text x="408" y="151" text-anchor="middle" font-size="13" font-weight="600">förklarar, gör</text><text x="408" y="167" text-anchor="middle" font-size="13" font-weight="600">utkast</text><rect x="507" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M507 205H653M507 271H653M517 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="243" text-anchor="middle" font-size="13" font-weight="400">Text, ark, figurer</text><rect x="851" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="924" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Granskar</text><rect x="1023" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1096" y="51" text-anchor="middle" font-size="13" font-weight="600">Godkänner fasen</text><text x="1096" y="67" text-anchor="middle" font-size="13" font-weight="600">eller går tillbaka</text><rect x="1195" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="1268" y="143" text-anchor="middle" font-size="13" font-weight="600">Loggar att fasen är</text><text x="1268" y="159" text-anchor="middle" font-size="13" font-weight="600">klar</text><rect x="1195" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M1195 573H1341M1195 639H1341M1205 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="1273" y="611" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text><path d="M1268 113V11H266V20" fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#jobbp2f)"/><text x="782" y="25" text-anchor="middle" font-size="13" font-weight="600" style="paint-order:stroke;stroke:var(--lane);stroke-width:5px">nästa fas</text></svg></div></div>
-
-    ### Leveransen
-
-    <div class="fig" markdown="0"><div class="scroll" style="--min:1192px"><svg viewBox="0 0 1192 658" width="1192" role="img" aria-label="Simbanor"><defs><marker id="jobbp3f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker><marker id="jobbp3w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"/></marker><marker id="jobbp3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"/></marker></defs><rect x="0" y="8" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="59" font-size="14" font-weight="700">Du</text><rect x="0" y="100" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="142" font-size="14" font-weight="700">Claude i</text><text x="12" y="160" font-size="14" font-weight="700">projektet</text><rect x="0" y="192" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="243" font-size="14" font-weight="700">Arbetsytan</text><rect x="0" y="284" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="326" font-size="14" font-weight="700">Projektmappen:</text><text x="12" y="344" font-size="14" font-weight="700">källor och krav</text><rect x="0" y="376" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="418" font-size="14" font-weight="700">Chefen, kollegan</text><text x="12" y="436" font-size="14" font-weight="700">eller kunden</text><rect x="0" y="468" width="1192" height="88" style="fill:var(--bg)"/><text x="12" y="510" font-size="14" font-weight="700">Utanför: system</text><text x="12" y="528" font-size="14" font-weight="700">och mottagare</text><rect x="0" y="560" width="1192" height="88" style="fill:var(--lane)"/><text x="12" y="602" font-size="14" font-weight="700">Second brain:</text><text x="12" y="620" font-size="14" font-weight="700">logg</text><line x1="142" y1="8" x2="142" y2="652" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M309 146H322V54H334" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp3f)"/><path d="M481 54H494V54H506" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp3f)"/><path d="M653 54H666V422H678" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp3f)"/><path d="M825 422H838V146H850" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#jobbp3f)"/><path d="M236 297L236 179" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp3r)"/><path d="M335 238L309 146" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp3r)"/><path d="M580 87L580 481" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp3w)"/><path d="M653 514L679 422" fill="none" style="stroke:var(--mute)" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#jobbp3r)"/><path d="M924 179L924 573" fill="none" style="stroke:var(--red)" stroke-width="1.7"  marker-end="url(#jobbp3w)"/><rect x="163" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="236" y="143" text-anchor="middle" font-size="13" font-weight="600">Kontrollerar mot</text><text x="236" y="159" text-anchor="middle" font-size="13" font-weight="600">kraven</text><rect x="163" y="297" width="146" height="66" style="fill:var(--card)"/><path d="M163 297H309M163 363H309M173 297V363" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="241" y="335" text-anchor="middle" font-size="13" font-weight="400">Kraven i Markdown</text><rect x="335" y="205" width="146" height="66" style="fill:var(--card)"/><path d="M335 205H481M335 271H481M345 205V271" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="413" y="243" text-anchor="middle" font-size="13" font-weight="400">Det färdiga</text><rect x="335" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="408" y="51" text-anchor="middle" font-size="13" font-weight="600">Går igenom allt och</text><text x="408" y="67" text-anchor="middle" font-size="13" font-weight="600">står för det</text><rect x="507" y="21" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="580" y="51" text-anchor="middle" font-size="13" font-weight="600">Presenterar eller</text><text x="580" y="67" text-anchor="middle" font-size="13" font-weight="600">skickar</text><rect x="507" y="481" width="146" height="66" style="fill:var(--card)"/><path d="M507 481H653M507 547H653M517 481V547" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="585" y="511" text-anchor="middle" font-size="13" font-weight="400">Resultatet med</text><text x="585" y="527" text-anchor="middle" font-size="13" font-weight="400">datum</text><rect x="679" y="389" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--red)" stroke-width="2.2" /><text x="752" y="427" text-anchor="middle" font-size="13" font-weight="600" style="fill:var(--red)">Tar ställning</text><rect x="851" y="113" width="146" height="66" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" /><text x="924" y="143" text-anchor="middle" font-size="13" font-weight="600">Loggar att det är</text><text x="924" y="159" text-anchor="middle" font-size="13" font-weight="600">klart</text><rect x="851" y="573" width="146" height="66" style="fill:var(--card)"/><path d="M851 573H997M851 639H997M861 573V639" style="stroke:var(--ink)" stroke-width="1.5" fill="none"/><text x="929" y="611" text-anchor="middle" font-size="13" font-weight="400">Logg och läge</text></svg></div></div>
-
-
-<div class="legend" markdown="0"><span><svg width="34" height="22"><rect x="1" y="1" width="32" height="20" rx="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/></svg>Steg någon gör</span><span><svg width="34" height="22"><rect x="1" y="1" width="32" height="20" rx="7" fill="var(--card)" stroke="var(--red)" stroke-width="2"/></svg>Grind: respons</span><span><svg width="34" height="22"><rect x="1" y="1" width="32" height="20" rx="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>Bara i grupp</span><span><svg width="34" height="22"><path d="M1 2H33M1 20H33M9 2V20" stroke="var(--ink)" stroke-width="1.5" fill="none"/></svg>Information som ligger kvar</span><span><svg width="40" height="12"><line x1="0" y1="6" x2="34" y2="6" stroke="var(--ink)" stroke-width="2"/><path d="M32 2L40 6L32 10z" fill="var(--ink)"/></svg>nästa steg</span><span><svg width="40" height="12"><line x1="0" y1="6" x2="40" y2="6" stroke="var(--red)" stroke-width="1.7"/></svg>skriver</span><span><svg width="40" height="12"><line x1="0" y1="6" x2="40" y2="6" stroke="var(--mute)" stroke-width="1.7" stroke-dasharray="6 4"/></svg>läser</span></div>
-
-## Samma sak i etablerade termer
-
-??? begrepp "Double Diamond"
-    Den mest spridda allmänna processmodellen: först vidgar man (tar reda på), sedan smalnar man av (bestämmer vad det betyder), sedan vidgar man igen (tar fram förslag) och smalnar av till en leverans. Underlag motsvarar första vidgningen, slutsats den första avsmalningen, utformning och leverans den andra diamanten.
-
-??? begrepp "Processvarianter"
-    Ett grundflöde med varianter som slås på, i stället för flera separata flöden. Flikarna ovan är samma sak: flödet är detsamma, bara namnen och exemplen byts.
-
-??? begrepp "Grindar mellan faserna"
-    Stage-gate: en granskning efter varje fas innan man går vidare. Vem som granskar skiljer sig, handledare, chef, kund eller en vän, men platsen i flödet är densamma.
-
-??? begrepp "Planera, göra, studera, agera"
-    Slingan i varje fas, att pröva, få respons och justera, är samma tanke som förbättringscykeln PDSA. Den finns också i [varven](05-varven.md): uppsättning, användning, utvärdering och städning.
-
----
-
-!!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i projektet för det du ska göra. Har du inget projekt för det än, börja med [setup-sessionen](kom-igang.md).
-
-    ```text
-    Läs det här exemplet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/exempel-sex-faser.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
-    Fråga vad jag ska göra, vem som ger respons och om jag arbetar ensam eller med andra.
-    Gör sedan en plan med de faser som behövs, med en granskning efter varje fas. Jag bestämmer, du föreslår.
-    Ställ en fråga i taget.
-    ```
-
-??? info "Källor"
-    - Design Council, *The Double Diamond* (2005).
-    - La Rosa, van der Aalst, Dumas och Milani, "Business Process Variability Modeling: A Survey", *ACM Computing Surveys* (2017).
-    - Robert G. Cooper, "Stage-Gate Systems: A New Tool for Managing New Products", *Business Horizons* (1990).
-    - W. Edwards Deming, *The New Economics* (1993). PDSA.
-    - Object Management Group, *BPMN 2.0* (2011). Simbanediagram.
-
-Nästa: [Exempel: Ett bolag](exempel-ett-bolag.md)
-
-
----
-Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/exempel-ett-bolag.md
-
----
-hide:
-  - toc
----
-
-# Exempel — Ett bolag
-
-*Hur det kan se ut när varje anställd har ett eget system och bolaget har ett gemensamt: ett company brain.*
-
-!!! abstract "Kort version"
-    - Bolaget har ett **company brain** med det gemensamma: regler, kundmappar, pipelinen och kunskap.
-    - Varje anställd har sitt **eget second brain**, som bara den egna Claude når.
-    - Samma tre regler som för en person: **läs därifrån, skriv där du äger, kopiera aldrig.**
-    - Originalen sparas som kvitton och extraheras till Markdown, så att agenter kan arbeta i dem.
-
-<div class="regler3" markdown="0">
-<div><b>Bolaget har ett company brain.</b>Det gemensamma: regler, kundmappar, pipelinen och kunskap.</div>
-<div><b>Varje anställd har sitt.</b>Det personliga, som bara den anställdas Claude når.</div>
-<div><b>Läs därifrån, skriv där du äger, kopiera aldrig.</b>Samma regler som i <a href="../04-hur-systemet-vaxer/">hur systemet växer</a>.</div>
-</div>
-
-Exemplet är en påhittad analytiker på en bank som tar fram presentationer från data. Chefen granskar och kunden får resultatet. Det är medvetet enkelt: sekretess, behörigheter och en gemensam arbetsyta tas inte upp här.
-
----
-
-## Company brain och de anställdas egna system
-
-Bolaget i mitten, de anställdas egna system runt omkring. Pilarna visar vem som läser och vem som skriver.
-
-<div class="fig bred" markdown="0">
-<div class="legend"><span><svg width="40" height="12"><line x1="0" y1="6" x2="40" y2="6" stroke="var(--red)" stroke-width="2"/></svg>skriver</span><span><svg width="40" height="12"><line x1="0" y1="6" x2="40" y2="6" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 4"/></svg>läser</span><span><svg width="40" height="12"><line x1="0" y1="6" x2="40" y2="6" stroke="var(--ink)" stroke-width="2"/></svg>lämnar över</span></div>
-<div class="scroll" style="--min:900px"><svg role="img" aria-label="Company brain i mitten med regler, kunskap, pipelinen och kundmappar. Analytikern och chefen har var sitt eget second brain och projekt runt omkring." viewBox="0 0 1120 640"><defs><marker id="af" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"></path></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"></path></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"></path></marker></defs><rect x="360" y="130" width="400" height="390" rx="4" style="fill:var(--soft);stroke:var(--ink)" stroke-width="3"></rect><text x="560" y="160" font-size="18" font-weight="800" text-anchor="middle">Company brain</text><text x="560" y="180" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">det gemensamma</text><rect x="375" y="200" width="114" height="130" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="387" y="226" font-size="15" font-weight="700">Regler</text><text x="387" y="250" font-size="13" font-weight="400" style="fill:var(--mute)">Mallar, grafisk</text><text x="387" y="267" font-size="13" font-weight="400" style="fill:var(--mute)">profil, arbetssätt</text><rect x="503" y="200" width="114" height="130" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="515" y="226" font-size="15" font-weight="700">Kunskap</text><text x="515" y="250" font-size="13" font-weight="400" style="fill:var(--mute)">Genomarbetade</text><text x="515" y="267" font-size="13" font-weight="400" style="fill:var(--mute)">lärdomar och</text><text x="515" y="284" font-size="13" font-weight="400" style="fill:var(--mute)">exempel</text><rect x="631" y="200" width="114" height="130" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="643" y="226" font-size="15" font-weight="700">Pipelinen</text><text x="643" y="250" font-size="13" font-weight="400" style="fill:var(--mute)">Läge och</text><text x="643" y="267" font-size="13" font-weight="400" style="fill:var(--mute)">uppgifter: vem</text><text x="643" y="284" font-size="13" font-weight="400" style="fill:var(--mute)">gör vad</text><rect x="375" y="345" width="370" height="150" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="387" y="371" font-size="15" font-weight="700">Kundmappar</text><text x="387" y="395" font-size="13" font-weight="400" style="fill:var(--mute)">En per kund, med samma struktur:</text><text x="387" y="412" font-size="13" font-weight="400" style="fill:var(--mute)">original som kvitton, Markdown,</text><text x="387" y="429" font-size="13" font-weight="400" style="fill:var(--mute)">analys och resultat med datum</text><rect x="30" y="175" width="250" height="300" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="2"></rect><text x="44" y="203" font-size="17" font-weight="800">Analytikern</text><text x="44" y="222" font-size="13" font-weight="400" style="fill:var(--mute)">tar fram analys och presentation</text><rect x="44" y="241" width="222" height="100" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"></rect><text x="56" y="265" font-size="14" font-weight="700">Eget second brain</text><text x="56" y="286" font-size="12.5" font-weight="400" style="fill:var(--mute)">Profil, egna arbetssätt,</text><text x="56" y="302" font-size="12.5" font-weight="400" style="fill:var(--mute)">anteckningar, egna uppgifter.</text><text x="56" y="318" font-size="12.5" font-weight="400" style="fill:var(--mute)">Bara den egna Claude når det.</text><rect x="44" y="355" width="222" height="100" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="56" y="379" font-size="14" font-weight="700">Projekt och arbetsyta</text><text x="56" y="400" font-size="12.5" font-weight="400" style="fill:var(--mute)">Där den anställda och Claude</text><text x="56" y="416" font-size="12.5" font-weight="400" style="fill:var(--mute)">arbetar med analysen och</text><text x="56" y="432" font-size="12.5" font-weight="400" style="fill:var(--mute)">presentationen</text><rect x="840" y="175" width="250" height="300" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="2"></rect><text x="854" y="203" font-size="17" font-weight="800">Chefen</text><text x="854" y="222" font-size="13" font-weight="400" style="fill:var(--mute)">granskar och äger pipelinen</text><rect x="854" y="241" width="222" height="100" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"></rect><text x="866" y="265" font-size="14" font-weight="700">Eget second brain</text><text x="866" y="286" font-size="12.5" font-weight="400" style="fill:var(--mute)">Profil, egna arbetssätt,</text><text x="866" y="302" font-size="12.5" font-weight="400" style="fill:var(--mute)">anteckningar, egna uppgifter.</text><text x="866" y="318" font-size="12.5" font-weight="400" style="fill:var(--mute)">Bara den egna Claude når det.</text><rect x="854" y="355" width="222" height="100" rx="8" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="866" y="379" font-size="14" font-weight="700">Projekt och arbetsyta</text><text x="866" y="400" font-size="12.5" font-weight="400" style="fill:var(--mute)">Där den anställda och Claude</text><text x="866" y="416" font-size="12.5" font-weight="400" style="fill:var(--mute)">arbetar med analysen och</text><text x="866" y="432" font-size="12.5" font-weight="400" style="fill:var(--mute)">presentationen</text><rect x="411" y="20" width="170" height="56" rx="28" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="496" y="53" font-size="14" font-weight="600" text-anchor="middle">Original kommer in</text><rect x="880" y="20" width="160" height="56" rx="28" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="960" y="53" font-size="14" font-weight="600" text-anchor="middle">Kunden</text><rect x="400" y="570" width="320" height="50" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"></rect><text x="560" y="600" font-size="14" font-weight="400" text-anchor="middle" style="fill:var(--mute)">Fler anställda, med samma upplägg</text><path d="M560 524V566" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4"></path><path d="M496 76V341" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#aw)"></path><text x="496" y="112" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">intaget sorterar</text><path d="M360 265H284" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"></path><text x="320" y="255" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">läser regler</text><path d="M280 430H371" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#aw)"></path><text x="320" y="420" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">skriver analys</text><path d="M360 478H284" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"></path><text x="320" y="500" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">läser original</text><path d="M840 265H749" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#aw)"></path><text x="800" y="255" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">skriver läge</text><path d="M760 420H836" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"></path><text x="800" y="410" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">granskar</text><path d="M840 470H749" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#aw)"></path><text x="800" y="492" font-size="13" font-weight="600" text-anchor="middle" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">låser resultat</text><path d="M745 380H800V48H876" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#af)"></path><text x="808" y="110" font-size="13" font-weight="600" text-anchor="start" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">presentation med datum</text><text x="155" y="505" font-size="12.5" font-weight="400" text-anchor="middle" style="fill:var(--mute)">Inget från bolaget kopieras hit,</text><text x="155" y="521" font-size="12.5" font-weight="400" text-anchor="middle" style="fill:var(--mute)">det pekas dit.</text></svg></div>
-</div>
-
-## Hur ett original kommer in
-
-Original kommer in på många sätt: mejl, uppladdningar från kunden, andra system, webben eller möten. I dag hamnar de ofta i någons mejl eller OneDrive. När agenter ska arbeta i dem sparas PDF:en som kvitto och innehållet extraheras till Markdown. Ark behålls som ark.
-
-<div class="fig bred" markdown="0">
-<div class="scroll" style="--min:900px"><svg role="img" aria-label="Ett original kommer in, intaget sorterar det till rätt kundmapp, PDF:en sparas som kvitto och innehållet blir Markdown." viewBox="0 0 1120 200"><defs><marker id="bf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"></path></marker><marker id="bw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"></path></marker><marker id="br" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"></path></marker></defs><rect x="10" y="40" width="200" height="76" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="110" y="72" font-size="15" font-weight="700" text-anchor="middle">Original kommer in</text><text x="110" y="94" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">mejl, kund, system, webb</text><rect x="230" y="40" width="200" height="76" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="330" y="72" font-size="15" font-weight="700" text-anchor="middle">Intaget (agent)</text><text x="330" y="94" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">läser, ser vilken kund</text><rect x="450" y="40" width="200" height="76" style="fill:var(--card)"></rect><path d="M450 40H650M450 116H650M460 40V116" style="stroke:var(--ink)" stroke-width="1.5" fill="none"></path><text x="560" y="72" font-size="15" font-weight="700" text-anchor="middle">Kundmappen</text><text x="560" y="94" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">rätt kund, rätt plats</text><rect x="670" y="40" width="200" height="76" style="fill:var(--card)"></rect><path d="M670 40H870M670 116H870M680 40V116" style="stroke:var(--ink)" stroke-width="1.5" fill="none"></path><text x="780" y="72" font-size="15" font-weight="700" text-anchor="middle">PDF:en kvar</text><text x="780" y="94" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">som kvitto, ändras aldrig</text><rect x="890" y="40" width="200" height="76" style="fill:var(--card)"></rect><path d="M890 40H1090M890 116H1090M900 40V116" style="stroke:var(--ink)" stroke-width="1.5" fill="none"></path><text x="1000" y="72" font-size="15" font-weight="700" text-anchor="middle">Markdown</text><text x="1000" y="94" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">det agenterna arbetar i</text><path d="M210 78H226" fill="none" style="stroke:var(--ink)" stroke-width="2" marker-end="url(#bf)"></path><path d="M430 78H446" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#bw)"></path><path d="M650 78H666" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#bw)"></path><path d="M870 78H886" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#bw)"></path><rect x="670" y="140" width="420" height="44" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5" stroke-dasharray="5 4"></rect><text x="880" y="167" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">Ark behålls som ark, bredvid Markdown</text></svg></div>
-</div>
-
-## Vem skriver vad
-
-En skrivare per dokument: varje rad har bara en som skriver.
-
-| | Analytikern | Chefen | Intaget (agent) | Alla andra |
-|---|---|---|---|---|
-| **Regler:** mallar, grafisk profil | läser | läser | behöver inte | läser. Skrivs av den som äger mallarna. |
-| **Kundmapp:** original och kvitton | läser | läser | **skriver** | bara teamet |
-| **Kundmapp:** analys och presentation | **skriver** | läser och ger respons | behöver inte | bara teamet |
-| **Kundmapp:** resultat med datum | läser | **godkänner och låser** | behöver inte | läser |
-| **Pipelinen:** läge och uppgifter | läser | **skriver** | behöver inte | läser |
-| **Kunskap:** lärdomar, exempel | läser, föreslår | läser, föreslår | behöver inte | läser. Skrivs av en förvaltare. |
-| **Eget second brain** | **bara sitt eget** | **bara sitt eget** | aldrig | aldrig |
-
-Vem som äger vad beror på bolaget. Ju större bolaget är, desto mer delas ägandet upp i ett träd, där till exempel pipelinen ägs av en person.
-
-## Var company brain kan ligga
-
-Det är agenter som ska arbeta i det, så frågan är vilken plats som passar både dem och människorna.
-
-| | Agenter kan läsa och skriva | Historik | Människor kan läsa | Passar för |
-|---|---|---|---|---|
-| **SharePoint** | Ja, via kopplingar, men byggt för Word och PDF | Versioner per fil | Ja, det de redan använder | Kvitton och färdiga resultat |
-| **Google Drive** | Ja, via kopplingar, samma sak | Versioner per fil | Ja | Kvitton och färdiga resultat |
-| **GitHub** | Ja, och det är byggt för det | Allt, med vem och varför | Ovant för de flesta | Markdown, regler och kunskap som agenter ändrar, med förslag som någon godkänner |
-| **Databas eller kunskapsplattform** | Ja, strukturerat | Beror på | Via ett gränssnitt någon bygger | Pipelinen och data som ska sökas och räknas på |
-
-Svaret blir troligen en blandning, som i [platstabellen](06-var-saker-ligger.md): kvitton och resultat där människor redan är, och det agenter arbetar i där agenter fungerar bäst.
-
-## Company brain i tre lager
-
-Bolag som arbetar med agenter lägger inte allt på ett ställe. Innehållet delas i tre lager efter hur bearbetat det är. I dataarkitektur kallas det medaljongarkitekturen: brons, silver och guld.
-
-<div class="fig bred" markdown="0">
-<div class="scroll" style="--min:900px"><svg role="img" aria-label="Tre lager: brons med originalen, silver med det agenterna läser och guld med det färdiga. Agenterna läser alla lager." viewBox="0 0 1120 330"><defs><marker id="cf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"></path></marker><marker id="cw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--red)"></path></marker><marker id="cr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--mute)"></path></marker></defs><rect x="160" y="20" width="640" height="84" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="20" y="58" font-size="20" font-weight="800">Brons</text><text x="20" y="80" font-size="13" font-weight="400" style="fill:var(--mute)">Originalen</text><text x="180" y="54" font-size="14" font-weight="400">PDF:er, mejl, ark och presentationer som de kom in.</text><text x="180" y="74" font-size="14" font-weight="400">Kvittona. Ändras aldrig.</text><rect x="160" y="125" width="640" height="84" rx="4" style="fill:var(--soft);stroke:var(--ink)" stroke-width="3"></rect><text x="20" y="163" font-size="20" font-weight="800">Silver</text><text x="20" y="185" font-size="13" font-weight="400" style="fill:var(--mute)">Det agenterna läser</text><text x="180" y="159" font-size="14" font-weight="400">Innehållet i Markdown, plus regler och kunskap.</text><text x="180" y="179" font-size="14" font-weight="400">Här arbetar agenterna.</text><rect x="160" y="230" width="640" height="84" rx="4" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="20" y="268" font-size="20" font-weight="800">Guld</text><text x="20" y="290" font-size="13" font-weight="400" style="fill:var(--mute)">Färdigt och strukturerat</text><text x="180" y="264" font-size="14" font-weight="400">Pipelinen och siffrorna, och färdiga resultat med datum.</text><path d="M480 104V121" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#cw)"></path><text x="500" y="116" font-size="13" font-weight="600" text-anchor="start" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">extraheras</text><path d="M480 209V226" fill="none" style="stroke:var(--red)" stroke-width="2" marker-end="url(#cw)"></path><text x="500" y="221" font-size="13" font-weight="600" text-anchor="start" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">bearbetas och godkänns</text><rect x="880" y="110" width="220" height="110" rx="10" style="fill:var(--card);stroke:var(--ink)" stroke-width="1.5"></rect><text x="990" y="150" font-size="16" font-weight="700" text-anchor="middle">Agenterna</text><text x="990" y="172" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">läser alla lager</text><text x="990" y="189" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">via kopplingar</text><path d="M876 140L804 62" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#cr)"></path><path d="M876 165H804" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#cr)"></path><path d="M876 190L804 272" fill="none" style="stroke:var(--mute)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#cr)"></path><text x="990" y="300" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--mute)">Människor läser mest brons och guld</text></svg></div>
-</div>
-
-Ett befintligt bolag bygger på det som redan finns. Ett nytt kan välja fritt. Kolumnen till höger är ett förslag att pröva, inget facit.
-
-| | Som bolag oftast gör i dag | Från grunden |
-|---|---|---|
-| **Brons: originalen** | Ligger där de redan är, i SharePoint eller Google Drive, ofta också i personers mejl och OneDrive. | Ett enda ställe, sorterat per kund av intaget från dag ett. Människor öppnar sällan originalen, så det kan vara en vanlig molnlagring. |
-| **Silver: det agenterna läser** | Byggs i efterhand: en plattform gör om dokumenten och lägger dem i ett sökindex. | Huvudplatsen för arbetet. Markdown i ett Git-repo med samma struktur överallt. Ägandet står i en fil per mapp (på GitHub heter den CODEOWNERS). Människor läser via en sajt som byggs från repot. |
-| **Guld: färdigt och strukturerat** | CRM och ark, och färdiga presentationer i SharePoint. | Pipelinen i en databas. Färdiga resultat med datum som PDF eller presentation, där kunden och kollegorna hämtar dem. |
-
-??? note "Skäl att ändå ha SharePoint eller Google Drive"
-    Människor skriver i Word och PowerPoint tillsammans, kunder delar filer den vägen, det finns behörigheter, regler för hur länge saker ska sparas och spårbarhet som lagen kan kräva. Alla kan det redan och IT betalar redan för det. Ett nytt bolag skulle därför troligen ha kvar en sådan plats för det människor delar med varandra och med kunder, men inte som platsen där agenterna arbetar.
-
-## Samma sak i etablerade termer
-
-??? begrepp "Viable System Model"
-    Systemvetenskapens modell för en organisation. De delar som gör jobbet är självständiga och sköter sitt eget. Ovanpå finns det som samordnar dem: gemensamma regler, en bild av läget och någon som ser till helheten. Här motsvarar det de anställdas system och company brain.
-
-??? begrepp "Data mesh: den som vet äger"
-    Data ägs av den som har kunskapen om den, inte av en central avdelning, och erbjuds till andra i en tydlig form. Det är skälet till att kundmappen har samma struktur överallt: då hittar alla, och alla agenter, rätt.
-
-??? begrepp "Kvitto och härledd data"
-    Originalet är rådata som aldrig ändras, och det agenterna arbetar i är härledd data. Att extrahera och strukturera kallas ETL (extract, transform, load).
-
-??? begrepp "Allmänningen"
-    Bolagets kunskap är en gemensam resurs som alla använder. Utan regler för vem som får ändra och hur den sköts förfaller den. Därför har kunskapen en förvaltare, som förvaltaren i [hur systemet växer](04-hur-systemet-vaxer.md).
-
-??? begrepp "Data lineage"
-    Att följa ett original hela vägen till slutprodukten heter datans härkomst. Det är vad de två första diagrammen visar: från originalet, via kundmappen och analysen, till presentationen hos kunden.
-
----
-
-!!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt du har för jobbet. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
-
-    ```text
-    Läs det här exemplet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/exempel-ett-bolag.md
-    Guiden beskriver ett påhittat bolag och är inget facit.
-    Fråga mig om ett arbetsflöde på mitt jobb: var originalen kommer in, vem som gör vad och vem som granskar.
-    Rita sedan samma sak för mitt jobb: vad som är gemensamt, vad som är mitt eget och vem som skriver vad.
-    Ställ en fråga i taget.
-    ```
-
-??? info "Källor"
-    - Stafford Beer, *Brain of the Firm* (1972). Viable System Model.
-    - Zhamak Dehghani, *Data Mesh* (O'Reilly, 2022).
-    - Ralph Kimball, *The Data Warehouse ETL Toolkit* (2004).
-    - Elinor Ostrom, *Governing the Commons* (1990).
-    - DAMA International, *DAMA-DMBOK* (2017). Data lineage.
-    - [ProductMap om Git-repo som kunskapsbas för agenter](https://www.productmap.io/blog/git-product-knowledge-repository-ai-agents), [Webvise om kunskapsbas för agenter](https://www.webvise.io/blog/how-to-set-up-a-company-knowledge-base), [Unstructured om dokument i datalager](https://unstructured.io/blog/your-lakehouse-handles-structured-data-brilliantly-unstructured-is-next), [Google Cloud om datalager för agenter](https://cloud.google.com/blog/products/data-analytics/the-future-of-data-lakehouse-for-the-agentic-era/).
-
-Mer om arbetslivet: [Bilaga: Arbetslivet](bilaga-arbetsliv.md)
+Nästa: [Kapitel 09: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
 
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md
 
-# Kapitel 11 — Modellerna och tröskeln
+# Kapitel 09 — Modellerna och tröskeln
 
 *Vilken modell ska du välja, och varför känns det som att AI plötsligt kan mer?*
 
@@ -2026,13 +2168,13 @@ För dig betyder det att du inte behöver kunna programmera. Ge modellen materia
     Ställ en fråga i taget.
     ```
 
-Nästa: [Kapitel 12: Användningen och priset](12-anvandningen-och-priset.md)
+Nästa: [Kapitel 10: Användningen och priset](12-anvandningen-och-priset.md)
 
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md
 
-# Kapitel 12 — Användningen och priset
+# Kapitel 10 — Användningen och priset
 
 *Varför du slår i taket, hur du slipper och vad en vanlig prenumeration räcker till.*
 
@@ -2117,9 +2259,9 @@ Claude har hela sammanhanget framför sig och skriver därför ofta bättre prom
 |---|---|
 | Svar som utgår från mitt material | Kursmaterial, anteckningar och gamla tentor i ett projekt eller en lokal mapp. Det är samma byggstenar, och du behöver inte alla (kapitel 02 och 07) |
 | Svar på mitt sätt | En regelfil med mina egna regler, alltså projektinstruktioner eller en `CLAUDE.md` (kapitel 02 och 05) |
-| Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 10) |
-| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och 09) |
-| Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 10) |
+| Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 08) |
+| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min setup](09-mitt-system.md)) |
+| Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
 ## Om färdiga AI-tjänster
 
@@ -2198,7 +2340,7 @@ Känsligt material hör hemma i projekt med begränsad åtkomst, aldrig i repot.
 
 ## När hjärnorna ska prata med varandra
 
-Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [exemplet med ett bolag](exempel-ett-bolag.md). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
+Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [Småföretagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
 
 På Team och Enterprise kan projekt i Claude delas. Alla får samma instruktioner och material, men var och en har sina egna chattar, så ett delat projekt är en gemensam utgångspunkt, inte ett gemensamt minne.
 
@@ -2272,6 +2414,14 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 **Liknelse:** Man ber inte resebyrån gå igenom hushållets utgiftsvanor. Man säger vad resan får kosta.
 
 **Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver kursprojekten var sin rad i ett gemensamt Google-ark som morgonbrevet läser. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
+
+### Kontextdiagram { #kontextdiagram }
+
+**Vad det är:** En ritning som visar ett upplägg i nivåer: först hela bilden med personen i mitten och det hen omges av, sedan zoomar man in en låda i taget. Idén kommer från systemkontext i C4-modellen av Simon Brown. Varje exempelsida i guiden har ett som zoomar när man scrollar.
+
+**Liknelse:** En karta där man först ser landet, sedan staden och sist kvarteret, och aldrig behöver läsa av allt på en gång.
+
+**Varför det spelar roll här:** Ett upplägg med flera projekt, regler och kopplingar blir svårt att ta in i text. Diagrammet visar var allt ligger och vad som läser vad, så att du kan känna igen dig innan du bestämmer vad du ska bygga.
 
 ### Project brain { #project-brain }
 
