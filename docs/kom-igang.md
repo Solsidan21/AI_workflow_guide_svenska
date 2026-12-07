@@ -4,14 +4,14 @@
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 
 Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
-Det här är en setup-session. Läs och följ instruktionerna här:
+Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
@@ -28,7 +28,7 @@ Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela i
 
 Räkna med några minuter för ett kursprojekt och en kvart för sessionen plus 10 till 20 minuter för ett nytt projekt i övrigt.
 
-## Varför en egen chatt för setup-sessionen?
+## Varför en egen chatt för set-up-sessionen?
 
 Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det upplägget ska ersätta. Det riktiga arbetet görs i projektet.
 

@@ -26,7 +26,7 @@ Ett dokument som rymmer flera sorter blir svårt att namnge och svårt att säga
 | **Original** | Det du får utifrån, i den form det kom | Någon annan, du laddar bara ned | Aldrig, behålls som kvitto | Den som behöver kontrollera något | Kurslitteratur och gamla tentor som PDF |
 | **Regler** | Hur Claude ska bete sig, i lager | Du, gärna efter förslag från Claude | Sällan, och då med avsikt | Alla projekt, i början av varje chatt | Projektinstruktioner, CLAUDE.md, fliken Regler |
 | **Profil** | Vem du är: hur du lär dig, erfarenhet, fakta | Den som har gjort en utvärdering | Sällan | Projekt som behöver känna dig | Fliken Profil |
-| **Bearbetat material** | Det som tagits fram ur originalen så att Claude kan använda det | Claude, vid uppsättningen | Sällan, görs om om originalet ändras | Projektet det hör till | Kursmapparna i Markdown |
+| **Bearbetat material** | Det som tagits fram ur originalen så att Claude kan använda det | Claude, vid uppsättningen | Sällan, görs om när originalet ändras | Projektet det hör till | Kursmapparna i Markdown |
 | **Anteckningar och idéer** | Tankar som inte är uppgifter eller resultat än | Du, eller Claude när du tänker högt | När en tanke dyker upp | Du och projekt som behöver tankarna | Fliken Anteckningar |
 | **Resultat** | Det som produceras: en plan, ett CV, en rapport | Projektet där arbetet görs | Ofta medan det arbetas på, sedan låst med datum | Du, och ibland andra | Pluggplaner, CV |
 | **Läge** | Senaste läget i ett område, kort | Området självt, och bara det | Varje gång något händer | Andra områden och dina vyer | Kursens rad i fliken Plugg |

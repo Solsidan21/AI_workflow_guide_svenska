@@ -5,7 +5,7 @@
 Hela guiden i en fil: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
 
 Instruktion för en setup-session, där en AI hjälper läsaren att sätta upp sitt upplägg: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
-Instruktion för setupen av ett fokusprojekt: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+Instruktion för set-upen av ett fokusprojekt: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
 - [Start](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/index.md)
 - [Kom igång](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kom-igang.md)
@@ -24,5 +24,5 @@ Instruktion för setupen av ett fokusprojekt: https://raw.githubusercontent.com/
 - [09 Modellerna och tröskeln](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md)
 - [10 Användningen och priset](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md)
 - [Bilaga: Arbetslivet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/bilaga-arbetsliv.md)
-- [Så ser min setup ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
+- [Så ser min set-up ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
 - [Ordlista](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/ordlista.md)

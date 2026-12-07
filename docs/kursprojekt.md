@@ -88,7 +88,7 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 </div>
 
 <details class="note" markdown>
-<summary>Setupen är en investering i användning</summary>
+<summary>Set-upen är en investering i användning</summary>
 
 Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen.
 

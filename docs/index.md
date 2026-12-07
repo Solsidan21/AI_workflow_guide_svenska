@@ -98,7 +98,7 @@ Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det
 Klistra in i en **ny chatt utanför alla projekt**. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.
 
 ```text
-Det här är en setup-session. Läs och följ instruktionerna här:
+Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
@@ -134,4 +134,4 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min set-up](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)

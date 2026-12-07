@@ -1,6 +1,6 @@
-# Setup av ett projekt: instruktioner till dig som är användarens AI
+# Set-up av ett projekt: instruktioner till dig som är användarens AI
 
-Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt. Prompten kommer antingen från en av guidens exempelsidor (då är den kort och användaren har ofta inget upplägg sedan tidigare) eller från en setup-session (då har den en längre bakgrund). Utgå inte från att användaren har eller vill bygga ett system: hen vill ha ett fungerande projekt. Den här filen är din instruktion för hela chatten. Läs den i sin helhet och läs bakgrunden innan du skriver något.
+Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt. Prompten kommer antingen från en av guidens exempelsidor (då är den kort och användaren har ofta inget upplägg sedan tidigare) eller från en set-up-session (då har den en längre bakgrund). Utgå inte från att användaren har eller vill bygga ett system: hen vill ha ett fungerande projekt. Den här filen är din instruktion för hela chatten. Läs den i sin helhet och läs bakgrunden innan du skriver något.
 
 Gäller det en kurs, följ snabbspåret i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md i stället för stegen här, läs inte resten av den här filen, och använd avsnittet "Kursprojekt som i guiden" nedan bara för de punkter den filen hänvisar till.
 
@@ -27,8 +27,8 @@ Ordningen är viktig. Materialet först, sedan instruktionerna, sist arbetet. In
 
 Det här gäller genom hela chatten:
 
-- **Gör inte arbetet här.** Vill användaren sätta igång med en uppgift, säg att ni gör klart setupen först och att uppgiften blir den första arbetschatten. Notera den så att den kommer med i prompten i slutet. Det gäller även när du har tillgång till användarens filer: läs dem för att strukturera, men skriv inte vidare på ett utkast, rätta inte texter och lös inga uppgifter.
-- **Ändra aldrig originalfilerna.** Det enda du skriver i setupen är nya Markdown-filer i en egen mapp, och instruktionerna. Originalen ligger kvar orörda.
+- **Gör inte arbetet här.** Vill användaren sätta igång med en uppgift, säg att ni gör klart set-upen först och att uppgiften blir den första arbetschatten. Notera den så att den kommer med i prompten i slutet. Det gäller även när du har tillgång till användarens filer: läs dem för att strukturera, men skriv inte vidare på ett utkast, rätta inte texter och lös inga uppgifter.
+- **Ändra aldrig originalfilerna.** Det enda du skriver i set-upen är nya Markdown-filer i en egen mapp, och instruktionerna. Originalen ligger kvar orörda.
 - **Håll det kort.** Sikta på 10 till 20 minuter för ett nytt projekt. Ett projekt som redan används kan ta längre tid, och det är i sin ordning. Det som inte behövs i dag blir förslag till senare.
 - **En fråga i taget**, och bara det som behövs. Det som redan står i bakgrunden eller i projektet frågar du inte om igen. När användaren ska ta ställning till något som formar projektet får du ställa upp till tre korta frågor som hänger ihop, numrerade, och föreslå ett kort avsnitt i guiden att läsa innan hen svarar.
 - **Värdera inte användaren.** Utgå från vad hen använder och hur, inte från en nivå.
@@ -227,7 +227,7 @@ Avsluta kort:
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 | Privatperson: jobbsök, mat och pengar, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
-| Min setup: författarens eget system under arbete, som kontextdiagram (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min set-up: författarens eget system under arbete, som kontextdiagram (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
 
 ## Kom ihåg

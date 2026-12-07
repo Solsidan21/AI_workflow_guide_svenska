@@ -116,12 +116,12 @@ Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen.
 - Upprepar du dig? Skriv instruktioner.
 - Laddar du upp samma filer? Lägg materialet där Claude når det.
 - Vill du att något händer utan att du ber om det? Schemalägg en uppgift.
-- Vet du inte? Låt [setup-sessionen](kom-igang.md) ta reda på det.
+- Vet du inte? Låt [set-up-sessionen](kom-igang.md) ta reda på det.
 
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md

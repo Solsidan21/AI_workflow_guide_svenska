@@ -13,19 +13,19 @@ Jag använder mina egna universitetskurser som konkret exempel, framför allt Fl
 Klistra in det här i en helt ny chatt i Claude (eller ChatGPT), utanför alla projekt:
 
 ```text
-Det här är en setup-session. Läs och följ instruktionerna här:
+Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
 ```
 
-Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst vill få gjort. Har du inga projekt skapar du ett för ditt arbete. Har du redan projekt börjar ni med det viktigaste. Projektet sätts sedan upp inifrån i en egen kort setup, där materialet görs om till Markdown innan instruktionerna skrivs. Instruktionerna den följer finns i [`setup/`](setup/). Läs mer på sidan [Kom igång](docs/kom-igang.md).
+Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst vill få gjort. Har du inga projekt skapar du ett för ditt arbete. Har du redan projekt börjar ni med det viktigaste. Projektet sätts sedan upp inifrån i en egen kort set-up, där materialet görs om till Markdown innan instruktionerna skrivs. Instruktionerna den följer finns i [`setup/`](setup/). Läs mer på sidan [Kom igång](docs/kom-igang.md).
 
 ## Innehåll
 
 **Exempel**
 
-[Student](docs/kursprojekt.md), [Anställd](docs/jobbprojekt.md), [Företagare](docs/eget-bolag.md) och [Privatperson](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min setup](docs/09-mitt-system.md) visar mitt eget.
+[Student](docs/kursprojekt.md), [Anställd](docs/jobbprojekt.md), [Företagare](docs/eget-bolag.md) och [Privatperson](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min set-up](docs/09-mitt-system.md) visar mitt eget.
 
 **Del 1: Varför**
 
@@ -57,4 +57,4 @@ I [`templates/`](templates/) finns färdiga mallar med CLAUDE.md och skills för
 
 ## Teknik
 
-Sajten byggs med MkDocs Material och publiceras automatiskt när main uppdateras. Begreppsförklaringarna skrivs en gång i `begrepp/` och visas både som hopfällbara rutor i kapitlen och i ordlistan. Setup-instruktionen skrivs en gång i `setup/` och visas även i en hopfälld ruta på sidan Kom igång. Filerna `llms.txt` och `llms-full.txt` samlar hela guiden i ett format som din egen AI kan läsa, och byggs om med `python3 scripts/build_llms.py` efter varje ändring i `docs/` eller `begrepp/`.
+Sajten byggs med MkDocs Material och publiceras automatiskt när main uppdateras. Begreppsförklaringarna skrivs en gång i `begrepp/` och visas både som hopfällbara rutor i kapitlen och i ordlistan. Set-up-instruktionen skrivs en gång i `setup/` och visas även i en hopfälld ruta på sidan Kom igång. Filerna `llms.txt` och `llms-full.txt` samlar hela guiden i ett format som din egen AI kan läsa, och byggs om med `python3 scripts/build_llms.py` efter varje ändring i `docs/` eller `begrepp/`.

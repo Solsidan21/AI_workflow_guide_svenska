@@ -112,7 +112,7 @@ Projekt i appen ger utöver en mapp ett eget minne per område, chattarna samlad
 
 ## Projekten ser olika ut hos olika användare
 
-Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och setup-sessionen frågar vad du ser innan den säger var du ska klicka.
+Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och set-up-sessionen frågar vad du ser innan den säger var du ska klicka.
 
 ## Samma ting under olika namn
 
@@ -128,7 +128,7 @@ Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer s
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md

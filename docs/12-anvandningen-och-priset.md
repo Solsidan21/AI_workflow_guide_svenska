@@ -76,7 +76,7 @@ Claude har hela sammanhanget framför sig och skriver därför ofta bättre prom
 | Svar som utgår från mitt material | Kursmaterial, anteckningar och gamla tentor i ett projekt eller en lokal mapp. Det är samma byggstenar, och du behöver inte alla (kapitel 02 och 07) |
 | Svar på mitt sätt | En regelfil med mina egna regler, alltså projektinstruktioner eller en `CLAUDE.md` (kapitel 02 och 05) |
 | Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 08) |
-| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min setup](09-mitt-system.md)) |
+| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min set-up](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
 ## Bygga själv eller betala

@@ -106,7 +106,7 @@ Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det
 Klistra in i en **ny chatt utanför alla projekt**. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.
 
 ```text
-Det här är en setup-session. Läs och följ instruktionerna här:
+Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
@@ -142,7 +142,7 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min set-up](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
 
 
 ---
@@ -154,14 +154,14 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 
 Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
 ```text
-Det här är en setup-session. Läs och följ instruktionerna här:
+Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
@@ -178,7 +178,7 @@ Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela i
 
 Räkna med några minuter för ett kursprojekt och en kvart för sessionen plus 10 till 20 minuter för ett nytt projekt i övrigt.
 
-## Varför en egen chatt för setup-sessionen?
+## Varför en egen chatt för set-up-sessionen?
 
 Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det upplägget ska ersätta. Det riktiga arbetet görs i projektet.
 
@@ -307,7 +307,7 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 </div>
 
 <details class="note" markdown>
-<summary>Setupen är en investering i användning</summary>
+<summary>Set-upen är en investering i användning</summary>
 
 Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen.
 
@@ -819,7 +819,7 @@ Det är arbetsflödets [project brain](ordlista.md#project-brain). Sedan kan du 
 
 När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de till en gemensam plats: bolagets **company brain**. Till skillnad från en anställd äger du den själv.
 
-Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [setup-prompten](kom-igang.md).
+Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [set-up-prompten](kom-igang.md).
 
 <details class="note" markdown>
 <summary>Reglerna som håller det i ordning</summary>
@@ -1212,12 +1212,12 @@ Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen.
 - Upprepar du dig? Skriv instruktioner.
 - Laddar du upp samma filer? Lägg materialet där Claude når det.
 - Vill du att något händer utan att du ber om det? Schemalägg en uppgift.
-- Vet du inte? Låt [setup-sessionen](kom-igang.md) ta reda på det.
+- Vet du inte? Låt [set-up-sessionen](kom-igang.md) ta reda på det.
 
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
@@ -1370,7 +1370,7 @@ Projekt i appen ger utöver en mapp ett eget minne per område, chattarna samlad
 
 ## Projekten ser olika ut hos olika användare
 
-Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och setup-sessionen frågar vad du ser innan den säger var du ska klicka.
+Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och set-up-sessionen frågar vad du ser innan den säger var du ska klicka.
 
 ## Samma ting under olika namn
 
@@ -1386,7 +1386,7 @@ Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer s
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md
@@ -1431,7 +1431,7 @@ Ett dokument som rymmer flera sorter blir svårt att namnge och svårt att säga
 | **Original** | Det du får utifrån, i den form det kom | Någon annan, du laddar bara ned | Aldrig, behålls som kvitto | Den som behöver kontrollera något | Kurslitteratur och gamla tentor som PDF |
 | **Regler** | Hur Claude ska bete sig, i lager | Du, gärna efter förslag från Claude | Sällan, och då med avsikt | Alla projekt, i början av varje chatt | Projektinstruktioner, CLAUDE.md, fliken Regler |
 | **Profil** | Vem du är: hur du lär dig, erfarenhet, fakta | Den som har gjort en utvärdering | Sällan | Projekt som behöver känna dig | Fliken Profil |
-| **Bearbetat material** | Det som tagits fram ur originalen så att Claude kan använda det | Claude, vid uppsättningen | Sällan, görs om om originalet ändras | Projektet det hör till | Kursmapparna i Markdown |
+| **Bearbetat material** | Det som tagits fram ur originalen så att Claude kan använda det | Claude, vid uppsättningen | Sällan, görs om när originalet ändras | Projektet det hör till | Kursmapparna i Markdown |
 | **Anteckningar och idéer** | Tankar som inte är uppgifter eller resultat än | Du, eller Claude när du tänker högt | När en tanke dyker upp | Du och projekt som behöver tankarna | Fliken Anteckningar |
 | **Resultat** | Det som produceras: en plan, ett CV, en rapport | Projektet där arbetet görs | Ofta medan det arbetas på, sedan låst med datum | Du, och ibland andra | Pluggplaner, CV |
 | **Läge** | Senaste läget i ett område, kort | Området självt, och bara det | Varje gång något händer | Andra områden och dina vyer | Kursens rad i fliken Plugg |
@@ -1594,7 +1594,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min setup](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.
@@ -1675,7 +1675,7 @@ I början kartlägger instruktionerna mest: vad projektet gäller och var materi
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [Min setup](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [Min set-up](09-mitt-system.md).
 
 ---
 
@@ -2014,7 +2014,7 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
@@ -2248,7 +2248,7 @@ Claude har hela sammanhanget framför sig och skriver därför ofta bättre prom
 | Svar som utgår från mitt material | Kursmaterial, anteckningar och gamla tentor i ett projekt eller en lokal mapp. Det är samma byggstenar, och du behöver inte alla (kapitel 02 och 07) |
 | Svar på mitt sätt | En regelfil med mina egna regler, alltså projektinstruktioner eller en `CLAUDE.md` (kapitel 02 och 05) |
 | Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 08) |
-| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min setup](09-mitt-system.md)) |
+| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min set-up](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
 ## Bygga själv eller betala
@@ -2357,7 +2357,7 @@ Ge filerna i [`templates/`](https://github.com/Solsidan21/AI_workflow_guide_sven
 ---
 
 !!! tip "Gör det med din Claude"
-    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [setup-sessionen](kom-igang.md).
+    Klistra in det här i en ny chatt i det projekt som kapitlet gäller, eller i ett projekt som håller koll på helheten om du har ett. Har du inget projekt än, börja med [set-up-sessionen](kom-igang.md).
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/bilaga-arbetsliv.md
@@ -2378,9 +2378,9 @@ hide:
   - toc
 ---
 
-# Min setup
+# Min set-up
 
-*Min egen setup i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
+*Min egen set-up i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
 
 !!! abstract "Kort version"
     - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och tre schemalagda uppgifter.
@@ -2391,15 +2391,15 @@ hide:
 
 ## Så ser det ut
 
-Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, ritat i samma form som exemplen.
+Scrolla, så zoomar diagrammet in en nivå i taget: hela set-upen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, ritat i samma form som exemplen.
 
 <div class="zoom" markdown>
 
 <div class="zoom-steg" id="min-setup" markdown>
 
-<p class="niva">Nivå 1 · hela setupen</p>
+<p class="niva">Nivå 1 · hela set-upen</p>
 
-### Hela setupen som system
+### Hela set-upen som system
 
 Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 

@@ -159,7 +159,7 @@ Det är arbetsflödets [project brain](ordlista.md#project-brain). Sedan kan du 
 
 När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de till en gemensam plats: bolagets **company brain**. Till skillnad från en anställd äger du den själv.
 
-Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [setup-prompten](kom-igang.md).
+Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [set-up-prompten](kom-igang.md).
 
 <details class="note" markdown>
 <summary>Reglerna som håller det i ordning</summary>

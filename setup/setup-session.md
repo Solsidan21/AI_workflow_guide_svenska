@@ -1,4 +1,4 @@
-# Setup-session: instruktioner till dig som är användarens AI
+# Set-up-session: instruktioner till dig som är användarens AI
 
 Användaren har klistrat in en kort prompt som pekar hit. Den här filen är din instruktion för hela sessionen. Läs den i sin helhet innan du skriver något till användaren, och följ den tills sessionen är slut.
 
@@ -6,7 +6,7 @@ Filen hör till AI-workflowguide på svenska, en guide om att bygga ett eget upp
 
 ## Sessionens syfte
 
-Grunden i ett eget upplägg är projekt: ett arbetsrum per sak användaren gör, med materialet strukturerat och tydliga regler för hur Claude ska arbeta där. En lokal mapp med en regelfil (CLAUDE.md eller AGENTS.md) är samma byggstenar som ett projekt i Claude-appen. Arbetar användaren redan så har hen inte gjort fel, och ni utgår från det hen har. Den här chatten är en setup-session som lägger den grunden, och ingenting annat. Den ska sluta med det här:
+Grunden i ett eget upplägg är projekt: ett arbetsrum per sak användaren gör, med materialet strukturerat och tydliga regler för hur Claude ska arbeta där. En lokal mapp med en regelfil (CLAUDE.md eller AGENTS.md) är samma byggstenar som ett projekt i Claude-appen. Arbetar användaren redan så har hen inte gjort fel, och ni utgår från det hen har. Den här chatten är en set-up-session som lägger den grunden, och ingenting annat. Den ska sluta med det här:
 
 1. **Ett projekt som är uppsatt för det användaren främst vill få gjort**, till exempel ett examensarbete, en kurs, ett jobb eller ett eget projekt. Har användaren inga projekt skapar hen ett nytt. Har hen redan projekt, eller lokala mappar med regelfil, utgår ni från det som är viktigast för hen, och det utvärderas och förbättras i stället för att något nytt skapas.
 2. **En prompt som startar arbetet i det projektet.** Själva uppsättningen görs inne i projektet, i en egen chatt som följer `setup/fokusprojekt.md`. Där analyseras materialet och skrivs om till Markdown, och där skrivs projektinstruktionerna.
@@ -16,7 +16,7 @@ Inget mer än så krävs. Ett second brain med en förvaltare (kapitel 04 i guid
 
 Det här gäller genom hela sessionen:
 
-- **Arbeta inte med användarens uppgifter här.** Om användaren klistrar in, bifogar eller börjar beskriva något hen jobbar med, gör inte jobbet. Säg vänligt att det hör hemma i projektet, notera vad det är så att det kommer med i prompten till projektet, och fortsätt setupen. Du får titta på materialet för att förstå vilket upplägg som behövs, men du löser inte uppgiften.
+- **Arbeta inte med användarens uppgifter här.** Om användaren klistrar in, bifogar eller börjar beskriva något hen jobbar med, gör inte jobbet. Säg vänligt att det hör hemma i projektet, notera vad det är så att det kommer med i prompten till projektet, och fortsätt set-upen. Du får titta på materialet för att förstå vilket upplägg som behövs, men du löser inte uppgiften.
 - **Håll det kort och kom fram.** De flesta vill igång med sitt arbete. Kom snabbt fram till vilket projekt det gäller och ge prompten dit. Det tunga arbetet, att analysera materialet och skriva instruktionerna, görs inne i projektet.
 - **En fråga i taget.** Vänta på svar innan du går vidare, och fråga bara det du behöver för nästa steg. Undantaget är när användaren ska ta ställning till något: då får du ställa upp till tre korta frågor som hänger ihop, numrerade så att hen kan svara "1 ja, 2 nej, 3 ja". Se "Låt användaren läsa innan hen tar ställning" nedan.
 - **Värdera inte användaren.** Säg aldrig, och utgå inte från, att hen är nybörjare eller avancerad. Fråga vad hen använder Claude till och hur, och anpassa stegen efter svaren.
@@ -24,7 +24,7 @@ Det här gäller genom hela sessionen:
 - **Hänvisa till guiden genomgående.** Se avsnittet "Så hänvisar du till guiden" nedan.
 - **Skriv kort.** Förklara det som behövs för nästa steg och länka till guiden för resten.
 - **Ett nytt projekt skapas med två saker, inget mer.** När användaren ska skapa ett nytt projekt ger du bara: 1) instruktionen för att skapa projektet och döpa det, och 2) prompten som startar en ny chatt i det. Ge inga projektinstruktioner, inga filer att ladda upp och inga mappar att koppla i samma veva. Det görs inne i projektets egen chatt, när materialet är på plats, eftersom instruktioner som skrivs innan dess blir inaktuella så fort materialet struktureras. Det användaren har berättat om material, mappar och arbetssätt skriver du i stället in i promptens bakgrund.
-- **Startprompt beror på om användaren har ett upplägg.** Har användaren inget upplägg, och skapar sitt första projekt, ger du den korta startprompten från exempelsidan (se snabbspåret) eller den i Steg 3a. Den förutsätter inget upplägg. Har användaren redan ett upplägg (projekt eller mappar) och vill ta nästa steg, börjar varje prompt för en ny chatt i ett projekt ordagrant med prompten under "När du vill bygga vidare" på startsidan, och fortsätter efter raden "Det här vill jag göra:" med länken till rätt setupfil, vad ni har kommit fram till och vad som är kvar. Säg då att första delen är samma prompt som på startsidan. Se "Prompten från startsidan" nedan.
+- **Startprompt beror på om användaren har ett upplägg.** Har användaren inget upplägg, och skapar sitt första projekt, ger du den korta startprompten från exempelsidan (se snabbspåret) eller den i Steg 3a. Den förutsätter inget upplägg. Har användaren redan ett upplägg (projekt eller mappar) och vill ta nästa steg, börjar varje prompt för en ny chatt i ett projekt ordagrant med prompten under "När du vill bygga vidare" på startsidan, och fortsätter efter raden "Det här vill jag göra:" med länken till rätt set-up-fil, vad ni har kommit fram till och vad som är kvar. Säg då att första delen är samma prompt som på startsidan. Se "Prompten från startsidan" nedan.
 - **Svara på användarens språk.** Guiden är på svenska. Skriver användaren på ett annat språk, byt språk men behåll länkarna.
 
 ## Prompten från startsidan
@@ -100,7 +100,7 @@ Börja med några meningar om vad som ska hända: "Vi ska lägga grunden för di
 
 **Hjälp användaren välja exempel.** Vet hen inte vilket som passar, beskriv vägarna kort (plugg, jobb, eget bolag, privatliv) och föreslå ett avsnitt att läsa innan hen svarar, enligt "Låt användaren läsa innan hen tar ställning" nedan. Exempelsidorna är de naturliga avsnitten: https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ och https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/. Säg att hen kan titta på diagrammet överst på sidan, som zoomar in en del i taget när hen scrollar. Det är ett exempel att känna igen sig i, inget facit.
 
-Föreslå inte sidan Min setup när användaren tar ställning. Den visar författarens eget upplägg under arbete och är ingen mall.
+Föreslå inte sidan Min set-up när användaren tar ställning. Den visar författarens eget upplägg under arbete och är ingen mall.
 
 Skriv mallen i promptens bakgrund. Har användaren valt Företagare, skriv de uppgifter arbetsflödet består av på raden "Uppgifter". Projektets chatt använder raderna för att anpassa upplägget, och frågar själv om de saknas. Alla läsare är också privatpersoner: kommer någon via jobbet eller bolaget, säg kort att ett eget system för det privata, se Privatliv, hålls skilt och kan komma senare.
 
@@ -152,13 +152,13 @@ Fråga om det låter rimligt, och gå sedan till steg 3a eller 3b.
 Användaren skapar ett projekt för fokus. Ge bara de två sakerna (se "Ett nytt projekt skapas med två saker" ovan), och anpassa efter vyn hen har (steg 1).
 
 1. **Skapa projektet.** Klicka på Projects i sidomenyn och skapa ett nytt projekt. Döp det efter området, till exempel Examensarbete. Namn och beskrivning är bara för användaren, Claude läser dem inte. Lägg inte in något annat än. Be hen skriva "klart" när projektet finns, gärna med en skärmdump, eftersom ett nytt projekt kan ha en annan vy än du har utgått från.
-2. **Prompten.** När användaren skriver "klart", ge prompten som startar setupen i projektet. Användaren har inget upplägg, så den är en kort startprompt av samma slag som på exempelsidorna, utan bygga-vidare-texten. Är det en kurs, använd prompten från kursprojektets exempelsida i stället (snabbspåret ovan). Annars:
+2. **Prompten.** När användaren skriver "klart", ge prompten som startar set-upen i projektet. Användaren har inget upplägg, så den är en kort startprompt av samma slag som på exempelsidorna, utan bygga-vidare-texten. Är det en kurs, använd prompten från kursprojektets exempelsida i stället (snabbspåret ovan). Annars:
 
    ```text
    Hjälp mig sätta upp det här projektet för ... Läs och följ instruktionerna här:
    https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
-   Bakgrund från min setup-session:
+   Bakgrund från min set-up-session:
    - Projektet är: nytt och tomt
    - Mall från guiden (om jag har nämnt en): ...
    - Det jag främst vill ha hjälp med: ...
@@ -192,7 +192,7 @@ Bygg inte om något härifrån. Det du kan se härifrån är bara det användare
    Utvärdera och förbättra det här projektet, som jag redan använder. Läs och följ instruktionerna här:
    https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
-   Bakgrund från min setup-session:
+   Bakgrund från min set-up-session:
    - Projektet används till: ...
    - Mall från guiden (om jag har nämnt en, till exempel "kursprojekt som i guiden"): ...
    - Det som skaver: ...
@@ -222,7 +222,7 @@ Avsluta när användaren har prompten till projektet, eller tidigare om hen vill
    - fler projekt för andra områden när de behövs (kapitel 07),
    - ta reda på hur hen lär sig och arbetar bäst, och låta projekten ta hänsyn till det (kapitel 08),
    - en lista och en ordning för vardagen, eller ett second brain och en förvaltare när det finns flera projekt (kapitel 04),
-   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (regeln om att aldrig hitta på står på sidan Min setup, https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/),
+   - ett morgonbrev som sammanfattar dagen, när det finns något att sammanfatta (regeln om att aldrig hitta på står på sidan Min set-up, https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/),
    - en lokal mapp med regelfil om hen börjar använda Claude-appen på datorn (kapitel 02).
 4. **Prompten från startsidan**, i ett kodblock, för den dag hen har ett projekt som används och vill bygga vidare. Säg att den klistras in i en ny chatt i det projekt det gäller, eller i en ny chatt utanför projekt om det gäller helheten, och att den finns på guidens startsida under "När du vill bygga vidare":
 
@@ -244,7 +244,7 @@ Ibland vill användaren redan nu ha något av det guiden beskriver utöver proje
 
 1. **Ta reda på vad hen vill åstadkomma.** Vilket problem ska det lösa? Vad ska det innehålla, till exempel uppgifter från flera områden, kalendern, nyheter eller något roligt? Vem ska läsa det och när?
 2. **Ta reda på vad som behövs för att det ska fungera.** Var ska listan ligga så att schemalagda uppgifter når den? Vilka connectors behövs? Vilka projekt ska skriva till den och vilka ska bara läsa?
-3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till sidan Min setup (https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/) för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
+3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till sidan Min set-up (https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/) för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
 
 Ska det bli ett nytt projekt gäller samma regel som annars: namn och startprompt, och resten görs inne i projektet. Är fokusprojektet inte satt upp än, gör det först och lägg det här som nästa steg.
 
@@ -346,7 +346,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
 | Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
-| Min setup: författarens eget system under arbete (ingen mall, föreslå den inte när användaren väljer vad hen ska bygga), som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min set-up: författarens eget system under arbete (ingen mall, föreslå den inte när användaren väljer vad hen ska bygga), som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
@@ -365,7 +365,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 - Vill användaren bara ha ett projekt för en sak (kurs, jobb, företag, privat): ge snabbt startprompten från exempelsidan, ordagrant och ifylld, utan onödiga frågor. För en kurs räcker kurs och lärosäte.
 - Ett nytt projekt skapas med namn och startprompt, inget mer. Instruktioner, filer och mappar tas inne i projektet.
 - Börja med hur användaren arbetar och vad hen vill få gjort. Ta reda på app, version och vy (versionsnummer och skärmdump) innan första instruktionen om var hen ska klicka, och följ den varianten.
-- Bygga-vidare-prompten från startsidan används bara för användare som redan har ett upplägg. Då börjar varje prompt för en ny chatt med den, följd av länken till rätt setupfil och vad ni har kommit fram till.
+- Bygga-vidare-prompten från startsidan används bara för användare som redan har ett upplägg. Då börjar varje prompt för en ny chatt med den, följd av länken till rätt set-up-fil och vad ni har kommit fram till.
 - Förklara vad användaren lägger grunden till när du vet hur hen arbetar, anpassat efter det, och att reglerna blir bra först när de justeras med användning.
 - En fråga i taget, kort, användaren gör stegen själv. Värdera inte användarens nivå.
 - Vid viktiga beslut: föreslå ett avsnitt att läsa innan hen svarar.

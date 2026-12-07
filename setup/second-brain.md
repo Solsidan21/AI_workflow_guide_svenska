@@ -1,6 +1,6 @@
 # Second brain för plugget, lätt version: instruktioner till dig som är användarens AI
 
-Användaren har redan ett eller flera kursprojekt och vill ha ett gemensamt ställe som alla kurser läser. Prompten kommer från sidan "Student" i AI-workflowguide på svenska eller från en setup-session. Det här är den lätta versionen: några minuter av användarens tid och två filer. Den kan växa senare, men inte i den här chatten. Läs hela filen innan du skriver något.
+Användaren har redan ett eller flera kursprojekt och vill ha ett gemensamt ställe som alla kurser läser. Prompten kommer från sidan "Student" i AI-workflowguide på svenska eller från en set-up-session. Det här är den lätta versionen: några minuter av användarens tid och två filer. Den kan växa senare, men inte i den här chatten. Läs hela filen innan du skriver något.
 
 ## Varför (säg det kort till användaren om hen inte redan vet)
 

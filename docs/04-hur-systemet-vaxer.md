@@ -95,7 +95,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min setup](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.

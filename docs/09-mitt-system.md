@@ -4,9 +4,9 @@ hide:
   - toc
 ---
 
-# Min setup
+# Min set-up
 
-*Min egen setup i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
+*Min egen set-up i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
 
 !!! abstract "Kort version"
     - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och tre schemalagda uppgifter.
@@ -17,15 +17,15 @@ hide:
 
 ## Så ser det ut
 
-Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, ritat i samma form som exemplen.
+Scrolla, så zoomar diagrammet in en nivå i taget: hela set-upen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, ritat i samma form som exemplen.
 
 <div class="zoom" markdown>
 
 <div class="zoom-steg" id="min-setup" markdown>
 
-<p class="niva">Nivå 1 · hela setupen</p>
+<p class="niva">Nivå 1 · hela set-upen</p>
 
-### Hela setupen som system
+### Hela set-upen som system
 
 Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 
