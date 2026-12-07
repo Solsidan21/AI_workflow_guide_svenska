@@ -12,7 +12,11 @@ hide:
 
 För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.
 
-<p class="liten"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+<div class="sidordning" markdown>
+
+<div class="sek-diagram" markdown>
 
 ## Så fungerar det
 
@@ -26,9 +30,9 @@ Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slip
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det gröna till vänster är för senare, om du får fler kurser.
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar.
 
---8<-- "student/student-projekt-n2.html"
+--8<-- "student/student-projekt-n2-start.html"
 
 </div>
 
@@ -59,12 +63,17 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 </details>
 
+</div>
+
+<div class="sek-vinster" markdown>
+
 ## Varför det lönar sig
 
 <div class="vinster" markdown="0">
 <div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Högar av PDF:er blir en ordnad lista med filer"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">kap-03.md</text><text x="158" y="53" class="ill-txt-v">kap-04.md</text><text x="158" y="77" class="ill-txt">tenta-juni.md</text><text x="158" y="101" class="ill-txt">tentaindex.md</text></g></svg></div><h3>Svar som följer din kurs</h3><p>PDF:er läser Claude bara delvis. Som text, en fil per kapitel och tenta, hittar Claude rätt sida och följer bokens beteckningar.</p></div>
 <div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Många meddelanden fram och tillbaka blir en kort fråga och ett svar"><g opacity=".55"><rect x="14" y="12" width="56" height="12" rx="6" class="ill-gra"/><rect x="36" y="30" width="56" height="12" rx="6" class="ill-gra2"/><rect x="14" y="48" width="64" height="12" rx="6" class="ill-gra"/><rect x="30" y="66" width="62" height="12" rx="6" class="ill-gra2"/><rect x="14" y="84" width="50" height="12" rx="6" class="ill-gra"/><rect x="40" y="102" width="52" height="12" rx="6" class="ill-gra2"/></g><path d="M104 60h28" class="ill-pil"/><path d="M126 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="160" y="22" width="88" height="22" rx="11" class="ill-bla"/><text x="204" y="37" text-anchor="middle" class="ill-txt-v">Vad återkommer?</text><rect x="146" y="54" width="102" height="48" rx="10" class="ill-vit"/><rect x="156" y="65" width="70" height="6" rx="3" class="ill-gra"/><rect x="156" y="77" width="82" height="6" rx="3" class="ill-gra"/><rect x="156" y="89" width="54" height="6" rx="3" class="ill-gra"/></svg></div><h3>En kort fråga räcker</h3><p>Claude vet redan vilken kurs det är, vad som examineras och var allt ligger. Mindre fram och tillbaka, mer tid till själva pluggandet.</p></div>
 <div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan kursprojekt läses hela PDF:en vid varje fråga, med kursprojekt bara några filer"><text x="14" y="30" class="ill-txt-m">Hela PDF:en, varje fråga</text><rect x="14" y="38" width="232" height="16" rx="8" class="ill-gra"/><text x="14" y="80" class="ill-txt-b">Bara filerna frågan gäller</text><rect x="14" y="88" width="232" height="16" rx="8" class="ill-spar"/><rect x="14" y="88" width="46" height="16" rx="8" class="ill-bla"/></svg></div><h3>Mindre användning per fråga</h3><p>Claude läser bara filerna frågan gäller, i stället för hela PDF:en varje gång. Då räcker gränsen längre när du pluggar som mest.</p></div>
+<div class="vinst"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Kursplanen visar hur kursen examineras, och upplägget anpassas efter tenta, inlämning eller presentation"><rect x="14" y="34" width="64" height="52" rx="8" class="ill-vit"/><text x="46" y="54" text-anchor="middle" class="ill-txt-m">Kursplan</text><rect x="26" y="62" width="40" height="5" rx="2.5" class="ill-gra"/><rect x="26" y="72" width="30" height="5" rx="2.5" class="ill-gra"/><path d="M90 60h28" class="ill-pil"/><path d="M112 54l7 6-7 6" class="ill-pil" fill="none"/><rect x="134" y="14" width="112" height="24" rx="12" class="ill-bla"/><text x="190" y="30" text-anchor="middle" class="ill-txt-v">Tenta: övningstentor</text><rect x="134" y="48" width="112" height="24" rx="12" class="ill-vit"/><text x="190" y="64" text-anchor="middle" class="ill-txt">Inlämning: respons</text><rect x="134" y="82" width="112" height="24" rx="12" class="ill-vit"/><text x="190" y="98" text-anchor="middle" class="ill-txt">Presentation: frågor</text></svg></div><h3>Anpassat efter hur kursen examineras</h3><p>Claude läser i kursplanen om det är tenta, inlämning, presentation eller laboration, och lägger upp pluggandet efter det. Du behöver inte välja något.</p></div>
 </div>
 
 <details class="note" markdown>
@@ -73,6 +82,10 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen.
 
 </details>
+
+</div>
+
+<div class="sek-start" markdown>
 
 <div class="sa-gar" markdown>
 
@@ -102,7 +115,11 @@ Lärosäte:
 
 </div>
 
-<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet. Claude tar själv reda på hur kursen examineras.</p>
+<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet.</p>
+
+</div>
+
+</div>
 
 ## Det här får du
 

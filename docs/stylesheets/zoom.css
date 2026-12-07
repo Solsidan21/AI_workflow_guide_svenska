@@ -106,7 +106,7 @@
 
 /* Studentsidan: vinster som illustrerade kort */
 .md-typeset .vinster{display:grid;gap:1rem;margin:1rem 0 1.2rem}
-@media(min-width:60em){.md-typeset .vinster{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:45em){.md-typeset .vinster{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .md-typeset .vinst h3{margin:.8em 0 .3em;font-size:.95rem}
 .md-typeset .vinst p{margin:0;font-size:.74rem;color:var(--mute);line-height:1.55}
 .md-typeset .vinst .ill{background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1rem .8rem}
@@ -115,3 +115,10 @@
 .ill-pil{stroke:var(--proj);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .ill-txt,.ill-txt-v,.ill-txt-m,.ill-txt-b{font:600 9.5px Inter,system-ui,sans-serif}
 .ill-txt{fill:#3a4252}.ill-txt-v{fill:#fff}.ill-txt-m{fill:#6b7385}.ill-txt-b{fill:var(--proj-t)}
+
+/* Smal skärm: prompten före diagrammet, och länken dit behövs inte */
+@media(max-width:59.9375em){
+.md-typeset .sidordning{display:flex;flex-direction:column}
+.md-typeset .sidordning>.sek-start{order:-1}
+.md-typeset p.hoppa{display:none}
+}

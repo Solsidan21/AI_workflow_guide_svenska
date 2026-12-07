@@ -167,7 +167,15 @@ def level2(d):
             D_.a(f'<rect x="{x}" y="{y}" width="188" height="152" rx="14" fill="#ffffff" stroke="{P}" stroke-opacity=".35"/>')
             D_.t(x + 16, y + 30, title, 15, "600", "#1b3f9e"); D_.t(x + 16, y + 56, l1, 12.5, fill="#3d4556"); D_.t(x + 16, y + 75, l2, 12.5, fill="#3d4556")
     D_.write("M542 406 H 554")
-    # second brain
+    # second brain (utelämnas när sb är tom, till exempel i nybörjarvarianten)
+    if sb:
+        _second_brain(D_, d, sb, sb_top, sb_h)
+    # tjänster
+    _tjanster(D_, ext)
+    return D_.done()
+
+
+def _second_brain(D_, d, sb, sb_top, sb_h):
     D_.a(f'<rect x="20" y="{sb_top}" width="236" height="{sb_h}" rx="18" fill="#e9f6f1" stroke="{S}" stroke-width="2"/>')
     D_.t(138, sb_top + 30, d.get("hubname", "Second brain"), 16, "600", "#0b6b55", anchor="middle")
     PX, PY = 330, 300
@@ -180,7 +188,9 @@ def level2(d):
         else:
             D_.read(f"M240 {y} C 290 {y}, 290 {PY}, {PX-14} {PY}")
     D_.plug(PX, PY, d.get("hubconn", "Koppling"))
-    # tjänster
+
+
+def _tjanster(D_, ext):
     RX = 850
     for i, (n, sub, conn, mode) in enumerate(ext):
         y = 150 + i * 80
@@ -200,7 +210,6 @@ def level2(d):
             else:
                 D_.read(f"M{RX} {y-6} H 784")
                 D_.write(f"M779 {py+6} H {RX-4}")
-    return D_.done()
 
 
 def level3(d):
