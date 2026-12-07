@@ -6,23 +6,32 @@ hide:
 
 # Privatperson: jobbsök, mat och pengar
 
-*Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.*
-
-<p class="fakta"><span><b>Ett område</b> i taget</span><span><b>Inget skickas</b> utan ditt ja</span><span><b>Privat</b> i ditt eget konto</span></p>
-
-För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.
-
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
-
 <div class="sidordning" markdown>
 
 <div class="sek-diagram" markdown>
 
-## Så fungerar det
+<div class="zoom zoom-forst" markdown>
 
-Ett projekt är en plats i Claude-appen där ett område av ditt liv redan finns, så att du slipper förklara det i varje chatt. Exemplet här är Karriär. Vardag och Privatekonomi har samma form. Scrolla, så visar diagrammet vad som finns i projektet. Claude sätter upp det åt dig.
+<div class="zoom-steg forsta" id="privat-oversikt" markdown>
 
-<div class="zoom" markdown>
+<p class="lofte">Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.</p>
+
+Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+
+<p class="liten">För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.</p>
+
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "privatliv/privat-oversikt.html"
+
+<ol class="vinst-lista">
+<li><b>Nästa ansökan börjar från förra.</b> CV och brev finns redan.</li>
+<li><b>Du bestämmer.</b> Claude förbereder, inget skickas utan ditt ja.</li>
+<li><b>Samma form för mat och pengar,</b> i Vardag och Privatekonomi.</li>
+<li><b>Privat i ditt eget konto,</b> utan bankinloggningar.</li>
+</ol>
+
+</div>
 
 <div class="zoom-steg" id="privat-karriar" markdown>
 
@@ -31,6 +40,8 @@ Ett projekt är en plats i Claude-appen där ett område av ditt liv redan finns
 ### Fyra delar, samma i alla områden
 
 **Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det kan vara ett ark eller några filer i en mapp på datorn.
+
+<p class="liten">Så uppstår siffrorna från översikten: dokumenten och minnet gör att nästa ansökan börjar från förra (1), instruktionerna säger att inget skickas utan ditt ja (2), samma fyra delar fungerar för Vardag och Privatekonomi (3) och allt ligger i ditt eget konto (4).</p>
 
 --8<-- "privatliv/privat-karriar-n2-start.html"
 

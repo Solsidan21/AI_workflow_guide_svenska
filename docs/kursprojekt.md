@@ -6,23 +6,32 @@ hide:
 
 # Student: ett projekt per kurs
 
-*Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.*
-
-<p class="fakta"><span><b>Några minuter</b> av din tid</span><span><b>Hela terminen</b> med samma projekt</span><span><b>Mindre användning</b> per fråga</span></p>
-
-För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.
-
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
-
 <div class="sidordning" markdown>
 
 <div class="sek-diagram" markdown>
 
-## Så fungerar det
+<div class="zoom zoom-forst" markdown>
 
-Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slipper förklara den. Scrolla, så visar diagrammet vad som finns i ett kursprojekt. Claude sätter upp allt åt dig.
+<div class="zoom-steg forsta" id="student-oversikt" markdown>
 
-<div class="zoom" markdown>
+<p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
+
+Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+
+<p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
+
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "student/student-oversikt.html"
+
+<ol class="vinst-lista">
+<li><b>En kort fråga räcker.</b> Kursen är redan förklarad.</li>
+<li><b>Svar som följer din kurs,</b> rätt kapitel och begrepp.</li>
+<li><b>Anpassat efter examinationen,</b> tenta, inlämning eller presentation.</li>
+<li><b>Mindre användning per fråga,</b> eftersom materialet redan är text.</li>
+</ol>
+
+</div>
 
 <div class="zoom-steg" id="student-projekt" markdown>
 
@@ -31,6 +40,8 @@ Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slip
 ### Fyra delar, samma i alla kurser
 
 **Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det kan vara ett ark eller två filer i en mapp på datorn.
+
+<p class="liten">Så uppstår siffrorna från översikten: minnet och instruktionerna gör att en kort fråga räcker (1), kursmappen ger svar som följer kursen (2), instruktionerna läser hur kursen examineras (3) och materialet som text gör varje fråga billigare (4).</p>
 
 --8<-- "student/student-projekt-n2-start.html"
 

@@ -6,23 +6,32 @@ hide:
 
 # Företagare: eget företag eller ledning
 
-*Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.*
-
-<p class="fakta"><span><b>Ett arbetsflöde</b> att börja med</span><span><b>Originalen orörda</b>, underlaget som text</span><span><b>Ditt company brain</b> när fler delar behöver det</span></p>
-
-För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.
-
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
-
 <div class="sidordning" markdown>
 
 <div class="sek-diagram" markdown>
 
-## Så fungerar det
+<div class="zoom zoom-forst" markdown>
 
-Ett projekt är en plats i Claude-appen där ett arbetsflöde redan finns. Exemplet är ekonomin i ett påhittat bolag. Scrolla, så visar diagrammet vad som finns. Claude sätter upp allt åt dig.
+<div class="zoom-steg forsta" id="smaforetagare-oversikt" markdown>
 
-<div class="zoom" markdown>
+<p class="lofte">Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.</p>
+
+Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+
+<p class="liten">För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.</p>
+
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "smaforetagare/smaforetagare-oversikt.html"
+
+<ol class="vinst-lista">
+<li><b>Du slipper klistra in samma sak.</b> Priser och kunder finns redan.</li>
+<li><b>Svar du kan följa tillbaka</b> till kvittot eller fakturan.</li>
+<li><b>Du har kvar kontrollen.</b> Originalen är orörda och du godkänner.</li>
+<li><b>Ett company brain som du äger,</b> när fler delar behöver det.</li>
+</ol>
+
+</div>
 
 <div class="zoom-steg" id="smaforetagare-projekt" markdown>
 
@@ -31,6 +40,8 @@ Ett projekt är en plats i Claude-appen där ett arbetsflöde redan finns. Exemp
 ### Fyra delar för ett arbetsflöde
 
 **Instruktionerna** säger hur bolaget bokförs. **Minnet** håller kunder, priser och vem som gör vad. **Underlaget** är kvitton och fakturor som text, med originalen kvar orörda. **Arbetsytan** är där arbetet görs. Det streckade till vänster kommer senare: bolagets company brain, som du äger.
+
+<p class="liten">Så uppstår siffrorna från översikten: minnet håller priser och kunder (1), underlaget som text gör varje svar spårbart (2), instruktionerna säger att du godkänner (3) och det streckade till vänster blir bolagets company brain (4).</p>
 
 --8<-- "smaforetagare/smaforetagare-projekt-n2-start.html"
 
