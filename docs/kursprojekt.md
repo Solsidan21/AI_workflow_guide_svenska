@@ -12,6 +12,8 @@ hide:
 
 För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.
 
+<p class="liten"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
 ## Så fungerar det
 
 Ett projekt är en plats i Claude-appen där kursen redan finns, så att du slipper förklara den. Scrolla, så visar diagrammet vad som finns i ett kursprojekt. Claude sätter upp allt åt dig.
