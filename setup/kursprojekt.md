@@ -52,8 +52,8 @@ En student har ingen åtkomstnyckel (API-token) till lärplattformen och kan int
    - gamla tentor med lösningar, även de som ligger som bilagor i meddelanden,
    - kursboken om den finns som fil, annars bara titel och upplaga.
 3. **Ge användaren en klicklista.** Skriv en lista med en direkt nedladdningslänk per fil (på Canvas oftast filens adress med `/download` på slutet), grupperad efter de rubrikerna, med filens namn som länktext. Säg: "Klicka på länkarna i tur och ordning. Varje fil laddas ned i din webbläsare där du är inloggad." Är listan lång, dela den i omgångar om högst tjugo länkar.
-4. **Filerna in i kursmappen.** Be användaren flytta de nedladdade filerna från mappen för hämtade filer till `_original/` i kursmappen, eller ändra webbläsarens nedladdningsmapp till `_original/` innan hen klickar, så hamnar de rätt direkt. Har du åtkomst till mappen för hämtade filer kan du flytta dem själv om användaren säger ja. Finns ingen mapp på datorn: be hen ladda upp filerna i chatten.
-5. **Kontrollera.** Se efter att filerna finns och säg kort om något saknas.
+4. **Användaren skriver "klar".** Säg i klicklistan att filerna hamnar i mappen för hämtade filer (Downloads eller Hämtade filer) och att hen bara skriver "klar" när alla är nedladdade. Hen ska inte flytta något själv.
+5. **Du flyttar filerna.** När hen skriver "klar": ta filerna som laddades ned nyss från mappen för hämtade filer (gå på filnamnen i din klicklista och på tiden de laddades ned, rör inga andra filer där). Behöver du åtkomst till den mappen, be om den en gång. Skapa kursmappens struktur (se steg 4), lägg originalen i `_original/` sorterade efter rubrikerna i klicklistan, och säg kort vad som kom med och vad som saknas. Gå sedan direkt vidare till steg 4 utan att vänta på ett nytt svar. Finns ingen mapp på datorn: be hen ladda upp filerna i chatten i stället.
 
 Text som står direkt på sidorna (kursplan, schema, uppgiftsbeskrivningar) behöver inte laddas ned. Spara den själv som Markdown i kursmappen.
 
@@ -61,7 +61,7 @@ Läs ut de **examinerande momenten** och deras datum själv ur kursplanen och up
 
 ## Steg 4: Skriv om till Markdown (medan användaren gör annat)
 
-Säg att det här tar en stund, ofta under en halvtimme, och att hen inte behöver vara med. Gör sedan som i avsnittet "Kursprojekt som i guiden" i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md, punkt 3 till 7 och 9 (i punkt 3 gäller: fråga bara om du inte hittar rätt kurs, annars säg vilken du valde): bara den här kursens material, ett fast skelett av mappar, tentaindex om det finns gamla tentor, märk det du själv lägger till, en `CLAUDE.md` i kursmappen, och ett upplägg som följer de examinerande momenten. Kan du starta subagenter, dela upp arbetet på dem så att det går parallellt.
+Säg att det här tar en stund, ofta under en halvtimme, och att hen inte behöver vara med. Gör sedan som i avsnittet "Kursprojekt som i guiden" i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md, punkt 3 till 7 och 9 (i punkt 3 gäller: fråga bara om du inte hittar rätt kurs, annars säg vilken du valde): bara den här kursens material, ett fast skelett av mappar, tentaindex om det finns gamla tentor, märk det du själv lägger till, en `CLAUDE.md` i kursmappen, och ett upplägg som följer de examinerande momenten. Kan du starta subagenter, dela upp arbetet på dem så att det går parallellt, till exempel en för tentorna och tentaindexet, en för boken och formelsamlingen och en för föreläsningar och övningar. Ge dem den billigaste modell som klarar uppgiften utan att resultatet blir sämre: en enkel modell räcker för att skriva av text, en starkare behövs för formler, inskannade lösningar och tentaindexet. Läs igenom deras resultat innan du går vidare.
 
 ## Steg 5: Instruktionerna och nästa chatt (en minut)
 

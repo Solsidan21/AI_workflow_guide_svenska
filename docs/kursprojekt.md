@@ -28,7 +28,7 @@ Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kurs
 
 1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
 2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Varje fil laddas ned i din webbläsare. Sedan sorterar Claude materialet medan du gör annat.
+3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Filerna laddas ned till Hämtade filer. Skriv "klar", så flyttar Claude dem till kursmappen och sorterar materialet medan du gör annat.
 
 <div class="startprompt" markdown>
 
