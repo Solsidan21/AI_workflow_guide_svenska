@@ -41,10 +41,12 @@ extra_css:
   - stylesheets/stil.css
   - stylesheets/zoom.css
   - stylesheets/navigering.css
+  - stylesheets/hela.css
 
 extra_javascript:
   - javascripts/zoom.js
   - javascripts/stegen.js
+  - javascripts/hela.js
 
 not_in_nav: |
   /integritet.md
