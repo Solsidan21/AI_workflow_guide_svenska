@@ -10,6 +10,49 @@
 
 ---
 
+<div class="ordning" markdown="0" role="img" aria-label="Samma information, först utspridd i chattar, sedan sorterad i ett projekt under regler, material och minne">
+<span class="lbl">Utspritt i chattar</span>
+<div class="projekt"><b>Projekt</b></div>
+<span class="sort" style="left:55%">regler</span><span class="sort" style="left:68.6%">material</span><span class="sort" style="left:82.2%">minne</span>
+<i style="left:55.0%;top:84px;--c:var(--proj-t);--dx:-41.1cqw;--dy:-33px;--r:5deg;animation-delay:0.38s"></i>
+<i style="left:68.6%;top:84px;--c:var(--proj);--dx:-60.8cqw;--dy:-47px;--r:25deg;animation-delay:0.73s"></i>
+<i style="left:82.2%;top:84px;--c:#7d9cec;--dx:-44.6cqw;--dy:72px;--r:-17deg;animation-delay:0.42s"></i>
+<i style="left:57.7%;top:84px;--c:var(--proj-t);--dx:-38.6cqw;--dy:75px;--r:-32deg;animation-delay:0.21s"></i>
+<i style="left:71.3%;top:84px;--c:var(--proj);--dx:-27.7cqw;--dy:-46px;--r:37deg;animation-delay:0.65s"></i>
+<i style="left:84.9%;top:84px;--c:#7d9cec;--dx:-47.3cqw;--dy:-19px;--r:-6deg;animation-delay:0.23s"></i>
+<i style="left:60.4%;top:84px;--c:var(--proj-t);--dx:-20.0cqw;--dy:104px;--r:2deg;animation-delay:0.07s"></i>
+<i style="left:74.0%;top:84px;--c:var(--proj);--dx:-44.6cqw;--dy:57px;--r:19deg;animation-delay:0.20s"></i>
+<i style="left:87.6%;top:84px;--c:#7d9cec;--dx:-73.2cqw;--dy:-5px;--r:25deg;animation-delay:0.67s"></i>
+<i style="left:63.1%;top:84px;--c:var(--proj-t);--dx:-58.8cqw;--dy:-3px;--r:45deg;animation-delay:0.71s"></i>
+<i style="left:76.7%;top:84px;--c:var(--proj);--dx:-37.1cqw;--dy:31px;--r:7deg;animation-delay:0.34s"></i>
+<i style="left:90.3%;top:84px;--c:#7d9cec;--dx:-74.2cqw;--dy:22px;--r:-16deg;animation-delay:0.24s"></i>
+<i style="left:55.0%;top:104px;--c:var(--proj-t);--dx:-16.9cqw;--dy:-63px;--r:-40deg;animation-delay:0.37s"></i>
+<i style="left:68.6%;top:104px;--c:var(--proj);--dx:-22.7cqw;--dy:13px;--r:37deg;animation-delay:0.38s"></i>
+<i style="left:82.2%;top:104px;--c:#7d9cec;--dx:-63.8cqw;--dy:90px;--r:-20deg;animation-delay:0.05s"></i>
+<i style="left:57.7%;top:104px;--c:var(--proj-t);--dx:-15.3cqw;--dy:32px;--r:11deg;animation-delay:0.22s"></i>
+<i style="left:71.3%;top:104px;--c:var(--proj);--dx:-52.4cqw;--dy:50px;--r:-4deg;animation-delay:0.51s"></i>
+<i style="left:84.9%;top:104px;--c:#7d9cec;--dx:-72.6cqw;--dy:-18px;--r:-38deg;animation-delay:0.57s"></i>
+<i style="left:60.4%;top:104px;--c:var(--proj-t);--dx:-44.7cqw;--dy:23px;--r:-15deg;animation-delay:0.10s"></i>
+<i style="left:74.0%;top:104px;--c:var(--proj);--dx:-30.7cqw;--dy:-23px;--r:-42deg;animation-delay:0.03s"></i>
+<i style="left:87.6%;top:104px;--c:#7d9cec;--dx:-54.3cqw;--dy:73px;--r:-9deg;animation-delay:0.59s"></i>
+<i style="left:63.1%;top:104px;--c:var(--proj-t);--dx:-18.8cqw;--dy:-67px;--r:-9deg;animation-delay:0.26s"></i>
+<i style="left:76.7%;top:104px;--c:var(--proj);--dx:-66.3cqw;--dy:34px;--r:34deg;animation-delay:0.54s"></i>
+<i style="left:90.3%;top:104px;--c:#7d9cec;--dx:-83.0cqw;--dy:29px;--r:11deg;animation-delay:0.23s"></i>
+<i style="left:55.0%;top:124px;--c:var(--proj-t);--dx:-40.5cqw;--dy:6px;--r:-25deg;animation-delay:0.27s"></i>
+<i style="left:68.6%;top:124px;--c:var(--proj);--dx:-64.2cqw;--dy:-83px;--r:-24deg;animation-delay:0.29s"></i>
+<i style="left:82.2%;top:124px;--c:#7d9cec;--dx:-44.4cqw;--dy:70px;--r:28deg;animation-delay:0.08s"></i>
+<i style="left:57.7%;top:124px;--c:var(--proj-t);--dx:-12.5cqw;--dy:-22px;--r:-19deg;animation-delay:0.09s"></i>
+<i style="left:71.3%;top:124px;--c:var(--proj);--dx:-64.7cqw;--dy:28px;--r:31deg;animation-delay:0.54s"></i>
+<i style="left:84.9%;top:124px;--c:#7d9cec;--dx:-74.6cqw;--dy:-83px;--r:17deg;animation-delay:0.47s"></i>
+<i style="left:60.4%;top:124px;--c:var(--proj-t);--dx:-42.9cqw;--dy:-84px;--r:22deg;animation-delay:0.23s"></i>
+<i style="left:74.0%;top:124px;--c:var(--proj);--dx:-28.1cqw;--dy:14px;--r:-20deg;animation-delay:0.38s"></i>
+<i style="left:87.6%;top:124px;--c:#7d9cec;--dx:-73.4cqw;--dy:-24px;--r:-41deg;animation-delay:0.18s"></i>
+<i style="left:63.1%;top:124px;--c:var(--proj-t);--dx:-40.5cqw;--dy:14px;--r:9deg;animation-delay:0.66s"></i>
+<i style="left:76.7%;top:124px;--c:var(--proj);--dx:-51.8cqw;--dy:-85px;--r:-13deg;animation-delay:0.20s"></i>
+<i style="left:90.3%;top:124px;--c:#7d9cec;--dx:-64.2cqw;--dy:34px;--r:8deg;animation-delay:0.70s"></i>
+</div>
+<p class="diagram-kalla">Samma information i båda fallen. I chattarna ligger den utspridd, i projektet har den en plats.</p>
+
 ## Samma modell, olika förutsättningar
 
 Alla som betalar för samma plan pratar med samma modell. Ändå får vissa ut mycket mer. Skillnaden ligger nästan alltid i vilka regler modellen följer, vilket material den ser och vilka verktyg den får använda. Allt det tillsammans kallas kontext.

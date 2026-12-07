@@ -1,37 +1,116 @@
-/* Sajtens stil, samma formspråk som artefakterna: Archivo, svart, vitt och signalrött. */
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap");
+/* Designsystem v0.1 för guiden: vitt och luftigt, färg betyder byggsten, rörelse visar vad som händer.
+   Byggstenar: projekt blått, second brain grönt, förvaltare orange. Mintgrönt bara för "väntar på dig". */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap");
 
-:root{
-  --ink:#111;--mute:#6b6b6b;--line:#d9d9d9;--red:#e4002b;--soft:#f5f5f5;--lane:#f5f5f5;--card:#fff;--bg:#fff;
-  --md-text-font:"Archivo";
+:root,[data-md-color-scheme=default]{
+  --ink:#141a26;--mute:#535c6e;--line:#dde2ea;--soft:#f4f6f9;--lane:#f4f6f9;--card:#fff;--bg:#fff;
+  --proj:#2a5bd7;--proj-bg:#eef3fd;--proj-t:#1b3f9e;
+  --sb:#0e8a6d;--sb-bg:#e9f6f1;--sb-t:#0b6b55;
+  --forv:#d9730d;--forv-bg:#fbf1e6;--forv-t:#8a4b00;
+  --red:#b45309;--wait:#3ecf9e;--prompt:#141a26;--prompt-t:#c9cfdb;
+  --r-card:20px;--r-inner:14px;--r-chip:7px;
 }
 [data-md-color-scheme=slate]{
-  --ink:#f2f2f2;--mute:#9a9a9a;--line:#333;--red:#ff4d6a;--soft:#171717;--lane:#171717;--card:#151515;--bg:#0e0e0e;
-  --md-default-bg-color:#0e0e0e;--md-code-bg-color:#171717;
+  --ink:#eef1f7;--mute:#9aa3b5;--line:#2a3243;--soft:#161b26;--lane:#161b26;--card:#151a24;--bg:#0d1017;
+  --proj:#5b84ff;--proj-bg:#17213a;--proj-t:#9db6ff;
+  --sb:#19a985;--sb-bg:#11302a;--sb-t:#6fdcbc;
+  --forv:#f08a24;--forv-bg:#33230f;--forv-t:#ffb46b;
+  --red:#ffa04d;--prompt:#05070b;--prompt-t:#b9c0cf;
+  --md-default-bg-color:#0d1017;--md-code-bg-color:#161b26;--md-default-fg-color:#eef1f7;
 }
-:root,[data-md-color-scheme=default],[data-md-color-scheme=slate]{
-  --md-typeset-a-color:var(--red);
-  --md-accent-fg-color:var(--red);
+:root,[data-md-color-scheme]{
+  --md-text-font:"Inter";--md-code-font:"ui-monospace, SFMono-Regular, Menlo, monospace";
+  --md-typeset-a-color:var(--proj);--md-accent-fg-color:var(--proj);
+  --md-primary-fg-color:var(--bg);--md-primary-fg-color--dark:var(--bg);--md-primary-bg-color:var(--ink);--md-primary-bg-color--light:var(--mute);
+  --md-default-fg-color--light:var(--mute);
 }
-[data-md-color-scheme=default]{--md-primary-fg-color:#111;--md-primary-fg-color--dark:#000}
-[data-md-color-scheme=slate]{--md-primary-fg-color:#0e0e0e;--md-primary-fg-color--dark:#000}
+[data-md-color-scheme][data-md-color-primary]{--md-typeset-a-color:var(--proj);--md-accent-fg-color:var(--proj)}
 
-/* Rubriker som i artefakterna */
-.md-typeset h1{font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;color:var(--ink);border-top:6px solid var(--ink);padding-top:.45em;margin-bottom:.6em}
-.md-typeset h2{font-weight:800;font-stretch:110%;letter-spacing:-.015em;color:var(--ink);border-top:3px solid var(--ink);padding-top:.45em}
-.md-typeset h3{font-weight:700;font-stretch:105%}
-.md-typeset hr{border-bottom-color:var(--line)}
+/* Sidhuvud och flikar: ljust, med en tunn linje */
+[data-md-color-scheme] .md-header,[data-md-color-scheme] .md-tabs{background-color:var(--bg);color:var(--ink)}
+.md-header{box-shadow:none;border-bottom:1px solid var(--line)}
+.md-header--shadow{box-shadow:none}
+.md-tabs{border-bottom:1px solid var(--line)}
+.md-tabs__link{font-weight:500;opacity:1;color:var(--mute)}
+.md-tabs__link--active,.md-tabs__link:hover{color:var(--ink)}
+.md-header__title{font-family:"Inter Tight",sans-serif;font-weight:600}
+.md-search__form{background:var(--soft);border-radius:10px}
+.md-search__input{color:var(--ink)}
+.md-search__input::placeholder,.md-search__icon{color:var(--mute)}
+.md-nav__link--active,.md-nav__item .md-nav__link--active{color:var(--proj);font-weight:600}
 
-/* Kort version: röd kant i stället för blå ruta */
-.md-typeset .admonition.abstract,.md-typeset details.abstract{border:0;border-left:6px solid var(--red);box-shadow:none;background:transparent;border-radius:0}
-.md-typeset .abstract>.admonition-title,.md-typeset .abstract>summary{background:transparent;font-weight:800;font-size:.8rem;padding-left:.8rem}
-.md-typeset .abstract>.admonition-title::before,.md-typeset .abstract>summary::before{display:none}
+/* Text och rubriker */
+.md-typeset{font-size:.85rem;line-height:1.65;color:var(--ink)}
+.md-typeset h1,.md-typeset h2,.md-typeset h3{font-family:"Inter Tight",sans-serif;color:var(--ink)}
+.md-typeset h1{font-weight:600;font-size:2.6em;line-height:1.02;letter-spacing:-.04em;margin:0 0 .5em}
+.md-typeset h1+p>em:only-child{font-style:normal;color:var(--mute);font-size:1.18em;line-height:1.5;display:block}
+.md-typeset h2{font-weight:600;font-size:1.55em;letter-spacing:-.02em;margin-top:2em}
+.md-typeset h3{font-weight:600;font-size:1.15em;letter-spacing:-.01em}
+.md-typeset hr{border-bottom:1px solid var(--line);margin:2em 0}
+.md-typeset a{text-underline-offset:.18em}
+.md-typeset a:hover{text-decoration:underline}
+
+/* Knappar */
+.md-typeset .md-button{border-radius:12px;font-weight:600;padding:.55em 1.1em;border:1px solid var(--line);color:var(--ink);transition:transform .15s,background .15s}
+.md-typeset .md-button--primary{background:var(--proj);border-color:var(--proj);color:#fff}
+.md-typeset .md-button:hover{transform:translateY(-1px);background:var(--proj-t);border-color:var(--proj-t);color:#fff}
+
+/* Rutor: gemensam form */
+.md-typeset .admonition,.md-typeset details{border:0;border-radius:var(--r-card);box-shadow:none;background:var(--soft);font-size:.8rem;padding:.2rem 1.1rem .7rem;margin:1.6em 0}
+.md-typeset .admonition-title,.md-typeset summary{background:transparent!important;font-weight:600;padding:.8rem 0 .2rem 0!important;margin:0!important;border:0;color:var(--mute);font-size:.72rem}
+.md-typeset .admonition-title::before,.md-typeset summary::before{display:none}
+.md-typeset details>summary::after{right:0;top:.85rem;color:var(--mute)}
+
+/* Kort version */
+.md-typeset .abstract>.admonition-title{color:var(--mute)}
+.md-typeset .abstract ul{margin:.3em 0 .2em;list-style:none}
+.md-typeset .abstract ul li{margin-left:0;padding-left:1.1em;position:relative}
+.md-typeset .abstract ul li::before{content:"";position:absolute;left:0;top:.62em;width:.42em;height:.42em;border-radius:2px;background:var(--proj)}
+
+/* Begrepp: hopfälld, med grön etikett */
+.md-typeset details.begrepp{background:var(--card);border:1px solid var(--line);padding:0 1.1rem}
+.md-typeset details.begrepp[open]{padding-bottom:.7rem}
+.md-typeset .begrepp>summary{color:var(--ink);font-size:.8rem;padding:.75rem 1.6rem .75rem 0!important}
+.md-typeset .begrepp>summary::before{content:"Begrepp";display:inline-block!important;position:static;-webkit-mask:none;mask:none;background:var(--sb-bg)!important;color:var(--sb-t);width:auto;height:auto;font-size:.62rem;font-weight:600;padding:.12em .55em;border-radius:var(--r-chip);margin-right:.6em;vertical-align:.08em}
+
+/* Läget: daterad ruta */
+.md-typeset .admonition.info,.md-typeset details.info{background:var(--soft)}
+.md-typeset .info>.admonition-title,.md-typeset .info>summary{color:var(--ink)}
+
+/* Gör det med din Claude: mörk ruta som väntar på läsaren */
+.md-typeset .admonition.tip{background:var(--prompt);color:#e8ebf2;padding-bottom:1rem}
+.md-typeset .tip>.admonition-title{color:#fff;font-size:.78rem;display:flex;align-items:center;gap:.6em}
+.md-typeset .tip>.admonition-title::after{content:"väntar på dig";margin-left:auto;font-weight:500;font-size:.62rem;color:#9aa3b5;padding-left:1.1em;background:radial-gradient(circle at .35em 50%,var(--wait) .3em,transparent .32em)}
+.md-typeset .tip a{color:#9db6ff}
+.md-typeset .tip p{color:#c9cfdb}
+.md-typeset .tip pre>code,.md-typeset .startprompt pre>code{background:transparent;color:var(--prompt-t);white-space:pre-wrap;word-break:break-word;font-size:.72rem;line-height:1.65}
+.md-typeset .tip pre{margin:.6em 0 0;background:rgba(255,255,255,.05);border-radius:var(--r-inner)}
+.md-typeset .tip pre>code::after,.md-typeset .startprompt pre>code::after{content:"▍";color:var(--wait);animation:blink 1.05s step-end infinite}
+.md-typeset .tip .md-clipboard{color:#9aa3b5}
+
+/* Startprompten: samma språk som promptrutan */
+.md-typeset .startprompt{border:0;border-radius:var(--r-card);background:var(--prompt);color:#e8ebf2;padding:.4rem 1.3rem 1.1rem;margin:1.8em 0}
+.md-typeset .startprompt h2,.md-typeset .startprompt h3{color:#fff;margin-top:.8em}
+.md-typeset .startprompt p{color:#c9cfdb}
+.md-typeset .startprompt a{color:#9db6ff}
+.md-typeset .startprompt pre{background:rgba(255,255,255,.05);border-radius:var(--r-inner)}
+.md-main__inner:has(.startprompt) .md-content{max-width:46rem;margin:0 auto}
+.md-typeset .wrap pre code{white-space:pre-wrap;word-break:break-word}
 
 /* Tabeller */
-.md-typeset table:not([class]){border:0;box-shadow:none;font-size:.72rem}
-.md-typeset table:not([class]) th{border-bottom:2px solid var(--ink);background:transparent;font-weight:800}
+.md-typeset table:not([class]){border:1px solid var(--line);border-radius:var(--r-inner);box-shadow:none;font-size:.78rem;overflow:hidden;border-collapse:separate;border-spacing:0}
+.md-typeset table:not([class]) th{background:var(--soft);font-weight:600;color:var(--mute);border:0;font-size:.72rem}
 .md-typeset table:not([class]) td{border-top:1px solid var(--line)}
+.md-typeset table:not([class]) tr:hover{background:transparent;box-shadow:none}
+
+/* Kod */
+.md-typeset code{border-radius:6px}
+.md-typeset pre>code{border-radius:var(--r-inner)}
 
 /* Sidor med stora ritningar: hela bredden när innehållsförteckningen är dold */
 .md-main__inner:has(.fig.bred) .md-content{max-width:none}
-[data-md-color-scheme][data-md-color-primary]{--md-typeset-a-color:var(--red);--md-accent-fg-color:var(--red)}
+
+/* Rörelse */
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.md-typeset .startprompt .md-button,.md-typeset .startprompt .md-button:hover{color:#fff}

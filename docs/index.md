@@ -18,11 +18,11 @@ Då saknar du ett system. Det är enklare än det låter.
 
 ## Ett system växer i steg
 
-<div class="diagram tre" markdown="0">
+<div class="diagram tre steg" markdown="0">
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v1t"><title id="v1t">Ett projekt med regler, material, resultat och minne inuti</title>
-<rect class="box" x="70" y="26" width="180" height="148" rx="14"/>
-<text class="tb" x="160" y="54" text-anchor="middle">Projekt</text>
+<rect class="box proj" x="70" y="26" width="180" height="148" rx="14"/>
+<text class="tb proj-t" x="160" y="54" text-anchor="middle">Projekt</text>
 <text class="s" x="160" y="84" text-anchor="middle">regler</text>
 <text class="s" x="160" y="104" text-anchor="middle">material</text>
 <text class="s" x="160" y="124" text-anchor="middle">resultat</text>
@@ -32,12 +32,12 @@ Då saknar du ett system. Det är enklare än det låter.
 </figure>
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v2t"><title id="v2t">Två projekt som läser från ett gemensamt second brain</title>
-<rect class="box" x="16" y="20" width="120" height="56" rx="12"/>
-<text class="t" x="76" y="53" text-anchor="middle">Projekt A</text>
-<rect class="box" x="184" y="20" width="120" height="56" rx="12"/>
-<text class="t" x="244" y="53" text-anchor="middle">Projekt B</text>
-<path class="rule" d="M40 116H280M40 186H280"/>
-<text class="tb" x="160" y="138" text-anchor="middle">Second brain</text>
+<rect class="box proj" x="16" y="20" width="120" height="56" rx="12"/>
+<text class="t proj-t" x="76" y="53" text-anchor="middle">Projekt A</text>
+<rect class="box proj" x="184" y="20" width="120" height="56" rx="12"/>
+<text class="t proj-t" x="244" y="53" text-anchor="middle">Projekt B</text>
+<rect class="box sb" x="30" y="108" width="260" height="84" rx="14"/>
+<text class="tb sb-t" x="160" y="138" text-anchor="middle">Second brain</text>
 <text class="s" x="160" y="158" text-anchor="middle">profil · gemensamma regler</text>
 <text class="s" x="160" y="175" text-anchor="middle">uppgifter · läge · logg</text>
 <path class="read" d="M86 78L120 114M234 78L200 114"/>
@@ -46,14 +46,14 @@ Då saknar du ett system. Det är enklare än det låter.
 </figure>
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v3t"><title id="v3t">En förvaltare äger second brain, de andra projekten lämnar förslag</title>
-<rect class="box" x="90" y="14" width="140" height="50" rx="12"/>
-<text class="t" x="160" y="44" text-anchor="middle">Förvaltare</text>
-<rect class="box" x="10" y="72" width="80" height="44" rx="10"/>
-<text class="t" x="50" y="99" text-anchor="middle">A</text>
-<rect class="box" x="230" y="72" width="80" height="44" rx="10"/>
-<text class="t" x="270" y="99" text-anchor="middle">B</text>
-<path class="rule" d="M40 136H280M40 190H280"/>
-<text class="tb" x="160" y="160" text-anchor="middle">Second brain</text>
+<rect class="box forv" x="90" y="14" width="140" height="50" rx="12"/>
+<text class="t forv-t" x="160" y="44" text-anchor="middle">Förvaltare</text>
+<rect class="box proj" x="10" y="72" width="80" height="44" rx="10"/>
+<text class="t proj-t" x="50" y="99" text-anchor="middle">A</text>
+<rect class="box proj" x="230" y="72" width="80" height="44" rx="10"/>
+<text class="t proj-t" x="270" y="99" text-anchor="middle">B</text>
+<rect class="box sb" x="30" y="128" width="260" height="68" rx="14"/>
+<text class="tb sb-t" x="160" y="160" text-anchor="middle">Second brain</text>
 <text class="s" x="160" y="178" text-anchor="middle">+ förslag från A och B</text>
 <path class="own" d="M160 66V134"/>
 <path class="prop" d="M60 118L110 134M260 118L210 134"/>
