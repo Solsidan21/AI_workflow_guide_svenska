@@ -90,3 +90,16 @@
 .md-typeset .prompter .startprompt pre{margin:.5em 0}
 .md-typeset .prompter .startprompt pre>code{font-size:.62rem;line-height:1.55;max-height:11.5rem;overflow:auto}
 .md-typeset .prompter .startprompt>p:last-child{margin-top:auto}
+
+/* Studentsidan: fakta, steg bredvid prompten, rader per moment */
+.md-typeset .fakta{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 1rem}
+.md-typeset .fakta span{background:var(--proj-bg);color:var(--proj-t);border-radius:999px;padding:.3rem .8rem;font-size:.72rem}
+.md-typeset .sa-gar{display:grid;gap:1.2rem;align-items:start;margin:1rem 0 .4rem}
+@media(min-width:60em){.md-typeset .sa-gar{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.md-typeset .sa-gar h2{margin-top:.2em}
+.md-typeset .sa-gar .startprompt{margin:0}
+.md-typeset .sa-gar .startprompt pre>code{font-size:.66rem}
+.md-typeset p.liten{font-size:.7rem;color:var(--mute)}
+.md-typeset ul.mom-rader{list-style:none;margin-left:0;padding-left:0}
+.md-typeset ul.mom-rader li{margin-left:0;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.md-typeset .mom-rad[hidden]{display:none}

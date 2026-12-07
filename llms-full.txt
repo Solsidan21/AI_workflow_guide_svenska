@@ -225,41 +225,25 @@ hide:
 
 # Student: ett projekt per kurs
 
-*En kurs, ett projekt och materialet i en form som Claude läser bra. Några minuter av din tid, sedan arbetar Claude själv. Det håller hela terminen.*
+*Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.*
 
-!!! abstract "Kort version"
-    - Skapa ett projekt med kursens namn. Inget mer.
-    - Klistra in prompten i [Så kommer du igång](#sa-kommer-du-igang) i en ny chatt i projektet. Du behöver bara skriva kurs och lärosäte. Claude hittar resten, och du loggar in på lärplattformen.
-    - Kursens material görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp PDF:er igen. Det kostar användning en gång och sparar den sedan, se [Varför det lönar sig](#varfor-det-lonar-sig).
-    - Har du flera kurser kan de dela ett second brain med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
+<p class="fakta"><span><b>Några minuter</b> av din tid</span><span><b>Hela terminen</b> med samma projekt</span><span><b>Mindre användning</b> per fråga</span></p>
 
-## Känner du igen dig?
+För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.
 
-- Du laddar upp **föreläsningsbilderna eller kursboken** i chatten inför varje pluggpass.
-- Du har ett projekt för kursen, men **PDF:erna ligger i projektet** och svaren missar ändå det som står i dem.
-- Du förklarar vilken kurs det är och när tentan är, **i början av varje chatt**.
-- **Användningsgränsen tar slut** mitt i tentaveckan.
+<div class="sa-gar" markdown>
 
-Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för ögon: för att hitta tre rader måste Claude ta in hela filen. Som Markdown, en fil per kapitel eller tenta, läser Claude bara det frågan gäller. Mer i [kapitel 01](01-fran-chatt-till-system.md#pdf-problemet).
-
-## Varför det lönar sig
-
-| | Utan kursprojekt | Med kursprojekt |
-|---|---|---|
-| **Svaren** | Bygger på PDF:er som Claude bara delvis har läst | Följer kursens bok, beteckningar och gamla tentor |
-| **Din tid** | Du förklarar kursen i varje chatt, och det blir mycket fram och tillbaka | Claude kan kursen redan, och en kort fråga räcker |
-| **Pluggandet** | Mycket tid går åt till att leta och förklara | Mer tid till själva pluggandet, och tentaindexet visar vad som återkommer |
-| **Användningen** | Hela PDF:en läses om vid varje fråga | Claude läser bara de filer frågan gäller |
-
-**Se setupen som en investering.** Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den därför när du inte behöver Claude till annat de närmaste timmarna. Den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Efter det läser varje pluggchatt några små filer i stället för hela kursen, så risken att slå i taket när du väl pluggar blir mycket mindre.
+<div markdown>
 
 ## Så kommer du igång
 
-Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen, examinationen och filerna. Du loggar in och klickar på länkarna Claude ger dig.
+1. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter kursen. Inga filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet. Fyll i kursen och lärosätet.
+3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Skriv "klar" när filerna är nedladdade, så sorterar Claude dem medan du gör annat.
 
-1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
-2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Filerna laddas ned till Hämtade filer. Skriv "klar", så flyttar Claude dem till kursmappen och sorterar materialet medan du gör annat.
+Har du redan ett projekt för kursen? Använd samma prompt där. Claude frågar innan den ändrar något.
+
+</div>
 
 <div class="startprompt" markdown>
 
@@ -274,23 +258,97 @@ Lärosäte:
 
 </div>
 
-När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där. Använder du bara webbläsaren går det också, men då laddar du själv ned filerna från lärplattformen och upp dem i projektet.
+</div>
 
-**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
+<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet.</p>
+
+## Det här får du
+
+En mapp på datorn med hela kursen som text som Claude läser snabbt, och instruktioner som säger var allt ligger.
+
+```text
+Kurskod/
+├── 00_index/         översikt och tentaindex: vilka ämnen som återkommer
+├── 01_kursmaterial/  kursplan, föreläsningar och övningar
+├── 02_bok/           boken, ett kapitel per fil
+├── 05_tentor/        gamla tentor med lösningar
+├── _original/        filerna du laddade ned, orörda
+└── CLAUDE.md         vad som ligger var
+```
+
+Sedan kan du fråga kort:
+
+- "Vilka ämnen kommer oftast på tentan?"
+- "Förklara kapitel 4 med ett exempel från föreläsningen."
+- "Rätta min lösning på uppgift 3 mot facit."
+
+Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
+
+## Varför det lönar sig
+
+| | Utan kursprojekt | Med kursprojekt |
+|---|---|---|
+| **Svaren** | Bygger på PDF:er som Claude bara delvis har läst | Följer kursens bok, beteckningar och gamla tentor |
+| **Din tid** | Du förklarar kursen och ni går fram och tillbaka | En kort fråga räcker, och tiden går till att plugga |
+| **Användningen** | Hela PDF:en läses om vid varje fråga | Claude läser bara de filer frågan gäller |
+
+<details class="note" markdown>
+<summary>Setupen är en investering i användning</summary>
+
+Första chatten läser hela kursen och skriver om den. Det kostar en del av din användning, och med en stor kurs kan du slå i taket för stunden. Gör den när du inte behöver Claude de närmaste timmarna: den gränsen nollställs efter fem timmar, se [kapitel 10](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Arbetet behöver inte göras om. Sedan läser varje pluggchatt några små filer i stället för hela kursen, så risken att slå i taket när du pluggar blir mycket mindre.
+
+</details>
+
+## Hur examineras kursen?
+
+Välj det som stämmer. Claude läser också ut det ur kursplanen, så valet behövs inte, men det skrivs in i prompten ovan.
+
+<div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
+
+<ul class="mom-rader">
+<li class="mom-rad" data-moment="skriftlig-tenta"><b>Skriftlig tenta:</b> Claude gör ett tentaindex av gamla tentor, övar med frågor i tentans stil och rättar mot facit.</li>
+<li class="mom-rad" data-moment="hemtenta-eller-essa"><b>Hemtenta eller essä:</b> Claude granskar dina utkast mot bedömningskriterierna. Texten skriver du.</li>
+<li class="mom-rad" data-moment="inlamningsuppgift"><b>Inlämningsuppgift:</b> Claude går igenom instruktionen och kriterierna med dig och ger respons, utan att lösa uppgiften åt dig.</li>
+<li class="mom-rad" data-moment="presentation"><b>Presentation:</b> Claude hjälper dig hitta budskapet och övar med frågor från publiken.</li>
+<li class="mom-rad" data-moment="muntlig-tenta"><b>Muntlig tenta:</b> Claude låter dig förklara och ställer följdfrågor.</li>
+<li class="mom-rad" data-moment="laboration"><b>Laboration:</b> Claude går igenom instruktionen i förväg och hjälper dig felsöka data och resonemang.</li>
+</ul>
+
+<details class="note" markdown>
+<summary>Se varje moment som diagram</summary>
+
+Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
+
+(Diagram: Skriftlig tenta)
+(Diagram: Hemtenta eller essä)
+(Diagram: Inlämningsuppgift)
+(Diagram: Presentation)
+(Diagram: Muntlig tenta)
+(Diagram: Laboration)
+
+</details>
+
+<details class="note" markdown>
+<summary>Vem gör vad, steg för steg</summary>
+
+Samma varv återkommer i alla projekt: [Varven](05-varven.md).
+
+(Diagram: Så fylls kursmappen)
+
+(Diagram: Så tas studieplanen fram)
+
+(Diagram: Så går ett pass)
+
+</details>
 
 ## Har du flera kurser?
 
-Med ett projekt per kurs märker du snart att samma sak behövs i alla: hur du lär dig bäst, hur du vill ha förklaringar och vad som händer i de andra kurserna. Skriver du det i varje projekt glider versionerna isär, och inget projekt ser hela terminen. Ett **second brain för plugget** samlar det på ett ställe som alla kursprojekt läser.
+Då kan kurserna dela ett **second brain**: en profil med hur du lär dig och en fil med terminens alla datum, som varje kursprojekt läser. Du slipper säga samma sak i varje kurs, och Claude ser hela terminen. Pluggar du bara en kurs behöver du det inte.
 
-Pluggar du bara en kurs behöver du det inte än. Börja med kursprojektet.
+<details class="note" markdown>
+<summary>Prompten för den lätta versionen, några minuter</summary>
 
-| Det du får | Varför det hjälper |
-|---|---|
-| `profil.md`: hur du lär dig och vill ha hjälp | Varje kurs förklarar på det sätt som fungerar för dig, utan att du säger det igen |
-| `terminen.md`: alla kurser, moment och datum | Claude ser hela terminen när du planerar veckan |
-| En rad i varje kursprojekts instruktioner | En regel ändras på ett ställe och gäller i alla kurser |
-
-Den lätta versionen tar några minuter. Klistra in prompten i en ny chatt i det kursprojekt du använder mest.
+Klistra in den i en ny chatt i det kursprojekt du använder mest.
 
 <div class="startprompt" markdown>
 
@@ -303,16 +361,13 @@ Mina kurser: (valfritt, Claude hittar kursmapparna annars)
 
 </div>
 
-Det kan växa senare, med en uppgiftslista eller ett projekt som håller ordning på det, men först när det skaver. Tecknen står i [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
+Du får `profil.md` och `terminen.md` i en gemensam mapp, och en rad att lägga i varje kursprojekts instruktioner. Mer än så behövs inte förrän det skaver: [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
 
-??? begrepp "Begrepp: Second brain"
-    (Setup-instruktionen finns på https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md)
+</details>
 
-    [Se alla begrepp i ordlistan](ordlista.md#second-brain)
+## Så kan det se ut efter en termin
 
-## Så ser det ut
-
-Vill du se hur det hänger ihop? Scrolla, så zoomar diagrammet in en nivå i taget. Exemplet är påhittat men byggt som mitt eget upplägg.
+Scrolla, så zoomar diagrammet in från helheten till ett kursprojekt. Du börjar med nivå 2, ett projekt. Resten kommer när du behöver det.
 
 <div class="zoom" markdown>
 
@@ -322,9 +377,7 @@ Vill du se hur det hänger ihop? Scrolla, så zoomar diagrammet in en nivå i ta
 
 ### Efter en termin
 
-Så kan det se ut när upplägget har vuxit: ett projekt per kurs, några till för studieplanering och sommarjobb, och schemalagda uppgifter som morgonbrevet. I mitten ligger ett **second brain**, en gemensam plats med din profil och studieplan som alla projekt läser, och en **förvaltare**, det projekt som ensamt får ändra där och tar emot förslag från de andra. Till höger kopplingarna till mejl, kalender och kursmapparna.
-
-Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver det: [Hur systemet växer](04-hur-systemet-vaxer.md).
+Ett projekt per kurs och några till, till exempel för sommarjobbet. I mitten ett second brain som alla läser, och en förvaltare som håller ordning på det. Till höger kopplingarna till mejl, kalender och kursmapparna. Så växer det: [kapitel 04](04-hur-systemet-vaxer.md).
 
 (Diagram: Översikt för en student: second brain i mitten, kursprojekt och schemalagda uppgifter, kopplingar till mejl, kalender, kursplattform och filer.)
 
@@ -336,9 +389,7 @@ Du börjar inte här. Du börjar med en kurs, och resten kommer när du behöver
 
 ### Ett kursprojekt
 
-Ett projekt har fyra delar: **instruktioner** för hur Claude ska hjälpa dig, ett **minne** med kursfakta, **arbetsytan** där pluggandet sker och **kursmappen** med materialet. Har du ett second brain läser projektet din profil och studieplanen därifrån, och skriver tillbaka läget och loggen efter varje pass.
-
-Det här är det enda du sätter upp från början. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
+Det enda du sätter upp från början: instruktioner, ett minne med kursfakta, platsen där du pluggar och kursmappen. Delarna förklaras i [Byggstenarna](02-byggstenarna.md).
 
 (Diagram: Ett kursprojekt i stora drag.)
 
@@ -350,9 +401,7 @@ Det här är det enda du sätter upp från början. Delarna förklaras i [Byggst
 
 ### Var arbetet sker
 
-Tre platser, samma för alla moment. I **trådarna** pratar du med Claude, ett pass i taget. I **artefakterna** ligger det du tittar på, som studieplanen och övningsfrågorna. I **kursmappen** sparas det som ska finnas kvar, med historik.
-
-Slutprodukten lämnar systemet genom dig: på tentan, i kursplattformen eller på seminariet. Mer i [Var saker ligger](06-var-saker-ligger.md).
+Du pluggar i chattar, ett pass i taget. Det du tittar på, som studieplanen, ligger bredvid chatten. Det som ska finnas kvar sparas i kursmappen. Mer i [Var saker ligger](06-var-saker-ligger.md).
 
 (Diagram: Arbetsytan i ett kursprojekt som platser: trådar, artefakter och kursmappen, med second brain till vänster och dit slutprodukten går till höger.)
 
@@ -360,34 +409,12 @@ Slutprodukten lämnar systemet genom dig: på tentan, i kursplattformen eller p�
 
 </div>
 
-## Hur examineras kursen?
-
-Välj de moment kursen har, så visar diagrammen nedan bara dem. Valet skrivs också in i prompten längst ner, men det behövs inte: Claude läser ut momenten ur kursplanen.
-
-<div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
-
-Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var varje del ligger.
-
-(Diagram: Skriftlig tenta)
-(Diagram: Hemtenta eller essä)
-(Diagram: Inlämningsuppgift)
-(Diagram: Presentation)
-(Diagram: Muntlig tenta)
-(Diagram: Laboration)
-
-## Vem gör vad, steg för steg
-
-Diagrammen ovan visar vad som finns. Flödesdiagrammen visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
-
-(Diagram: Så fylls kursmappen)
-
-(Diagram: Så tas studieplanen fram)
-
-(Diagram: Så går ett pass)
-
 ## Ett större arbete
 
-Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det görs i faser, och efter varje fas kommer respons innan nästa börjar.
+Ett examensarbete eller en uppsats görs i faser, med respons efter varje fas. Samma projekt fungerar. Be din Claude lägga in faserna när du börjar.
+
+<details class="note" markdown>
+<summary>Så går ett större arbete till</summary>
 
 <div class="diagram bred" markdown="0">
 <figure>
@@ -398,53 +425,18 @@ Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det gör
 
 - **Du styr i varje steg.** Claude föreslår frågor, hittar källor, förklarar metoder och gör utkast. Du väljer ämne och metod, tolkar resultaten och skriver om varje stycke tills det är ditt. Att låta Claude göra allt är fusk.
 - **Uppsättningen görs en gång:** ett projekt, riktlinjer och mall som Markdown, och en plan med faser och datum som handledaren godkänner.
-- **Varje fas får en egen chatt.** Ni bollar tills du är nöjd, handledaren eller en kamrat ger respons, och Claude loggar att fasen är klar. Responsen kan skicka dig tillbaka en fas.
-- **Handledaren ger respons på frågan, metoden och tolkningen.** Utkasten till texten läser hen sist, före inlämning och presentation.
+- **Varje fas får en egen chatt.** Ni bollar tills du är nöjd, handledaren eller en kamrat ger respons, och Claude loggar att fasen är klar.
 - **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
 
-Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatperson](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
+Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatperson](privatliv.md).
 
-## Sammanfattning
+</details>
 
-| Nivå | Det du ser | Det du gör |
-|---|---|---|
-| Hela upplägget | Projekt, second brain, förvaltare, kopplingar | Inget än. Med flera kurser: [second brain, lätt version](#har-du-flera-kurser). |
-| Ett projekt | Instruktioner, minne, arbetsyta, kursmapp | Skapar projektet och kör prompten |
-| Arbetsytan | Trådar, artefakter, kursmappen | Pluggar i trådar, sparar i mappen |
-| Momenten | Ett spår per examination | Väljer dina moment ovan |
+## Nästa steg
 
-**Det här får du efter första chatten:** en mapp per kurs med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar, ett **tentaindex** som visar vilka ämnen som återkommer, instruktioner som säger var allt ligger och en prompt för din första riktiga pluggchatt.
-
-Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
-
-## Kursmappen är ett project brain
-
-Mappen är allt projektet arbetar utifrån: originalen orörda, samma innehåll som Markdown och tentaindexet ovanpå. Ett bolag kallar samma sak sitt company brain. Det du lär dig här fungerar likadant på ett jobb.
-
-??? begrepp "Begrepp: Project brain"
-    **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
-
-    **Liknelse:** Pärmen med flikar och innehållsförteckning, i stället för högen med papper.
-
-    **Varför det spelar roll här:** Samma idé finns i tre storlekar. Ett project brain hör till ett projekt, ett second brain till dig som person och ett company brain till ett bolag. Lär du dig bygga det första kan du bygga de andra.
-
-    [Se alla begrepp i ordlistan](ordlista.md#project-brain)
-
-??? begrepp "Begrepp: Markdown"
-    **Vad det är:** Ett sätt att formatera text med vanliga tecken. Rubriker skrivs med brädgård, listor med bindestreck och fetstil med stjärnor. Filerna får ändelsen .md.
-
-    **Liknelse:** I Word klickar du på knappar för att formatera. I Markdown skriver du formateringen rakt i texten, så att den syns även utan program.
-
-    **Varför det spelar roll här:** Markdown är lättläst för både människor och modeller och kostar få tokens. Därför gör jag om PDF:er och anteckningar till Markdown, och därför skrivs regelfiler som CLAUDE.md i samma format.
-
-    [Se alla begrepp i ordlistan](ordlista.md#markdown)
-
-??? note "Behöver jag GitHub?"
-    Nej. En mapp på datorn räcker om du pluggar vid datorn. Ett repo behövs bara om du vill nå materialet från mobilen utan att datorn är igång. Gör du ett, gör det privat. Ett publikt kursrepo innehåller bara rå kursinformation, aldrig inlämningar eller uppgiftsinstruktioner.
-
----
-
-Nästa steg när kursen är igång: [Individanpassad inlärning](10-individanpassad-inlarning.md), om hur Claude lär sig hur du lär dig. Har du fler kurser, gör samma sak i var och en.
+- **Plugga med Claude:** hur Claude lär sig hur du lär dig, i [kapitel 08](10-individanpassad-inlarning.md).
+- **Nästa kurs:** samma prompt i ett nytt projekt.
+- **Ord du inte känner igen:** [Ordlistan](ordlista.md), till exempel [Markdown](ordlista.md#markdown) och [project brain](ordlista.md#project-brain), som är vad kursmappen kallas.
 
 
 ---

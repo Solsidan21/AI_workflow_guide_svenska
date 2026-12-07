@@ -94,7 +94,7 @@
     if (val.dataset.klar) return; val.dataset.klar = "1";
     var knappar = Array.prototype.slice.call(val.querySelectorAll("button[data-moment]"));
     var egna = knappar.map(function (b) { return b.dataset.moment; });
-    var figs = Array.prototype.filter.call(document.querySelectorAll("figure.mom[data-moment]"), function (f) { return egna.indexOf(f.dataset.moment) > -1; });
+    var figs = Array.prototype.filter.call(document.querySelectorAll("figure.mom[data-moment], .mom-rad[data-moment]"), function (f) { return egna.indexOf(f.dataset.moment) > -1; });
     var rad = val.dataset.rad || "- Examinerande moment:";
     var koder = Array.prototype.filter.call(document.querySelectorAll("pre code"), function (c) { return c.textContent.indexOf(rad) > -1; });
     var original = koder.map(function (c) { return c.textContent; });
