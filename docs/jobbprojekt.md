@@ -16,7 +16,7 @@ hide:
 
 <p class="lofte">Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.</p>
 

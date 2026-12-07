@@ -410,39 +410,153 @@ def swim(d):
     return D_.done()
 
 
-def oversikt(d):
-    """Översikten överst på en exempelsida: hela systemet utifrån, med vinsterna som
-    numrerade etiketter i bilden. Projektrutan länkar till nästa steg i zoomen."""
-    D_ = D(1100, 560, d["aria"])
-    D_.a(f'<rect x="440" y="6" width="220" height="56" rx="14" fill="none" stroke="{M}" stroke-width="2.5"/>')
-    D_.t(550, 30, "Du", 19, "700", anchor="middle")
-    D_.t(550, 51, d["du"], 14, op=".7", anchor="middle")
-    D_.you("M550 62 V 140")
-    D_.a(f'<rect x="350" y="116" width="400" height="318" rx="26" fill="none" stroke="{G}" stroke-width="2" stroke-dasharray="8 6"/>')
-    D_.t(550, 424, d["konto"], 14, "600", fill="#535c6e", anchor="middle")
-    D_.a(f'<a href="#{d["nasta"]}"><rect x="384" y="144" width="332" height="256" rx="20" fill="#eef3fd" stroke="{P}" stroke-width="3"/>')
-    D_.t(408, 180, d["projekt"], 21, "700", fill="#1b3f9e")
-    D_.t(408, 202, d["projekt_sub"], 14, fill="#1b3f9e", op=".8")
-    for i, rad in enumerate(d["inuti"]):
-        D_.a(f'<rect x="408" y="{218 + i * 43}" width="284" height="34" rx="9" fill="#ffffff" stroke="{P}" stroke-opacity=".35"/>')
-        D_.t(422, 241 + i * 43, rad, 15, "500", fill="#1b3f9e")
-    D_.a('</a>')
-    for i, (namn, sub, streck) in enumerate(d["in"]):
-        y = 168 + i * 128
+def oversikt(d, smal=False):
+    """Översikten överst på en exempelsida: samma system utan och med projekt.
+
+    Med projekt (standard, och det som syns utan skript): hela systemet, och varje vinst
+    sitter som en siffra på den del som ger den, med ett kort som säger vad den ersätter.
+    Utan projekt: lösa chattar som får samma bakgrund om och om igen. zoom.js växlar
+    mellan lägena (knapparna i figuren). Projektrutan länkar till nästa steg i zoomen.
+    smal=True ger en stående version för mobilen."""
+    W, H = (420, 690) if smal else (1100, 600)
+    D_ = D(W, H, d["aria"])
+    v = d["vinster"]  # [(rubrik, i_stallet_for, utan, mal)], mal = radindex eller "konto"
+    C = W / 2
+    # gemensamt: du
+    D_.a(f'<rect x="{C-110}" y="6" width="220" height="56" rx="14" fill="#ffffff" stroke="{M}" stroke-width="2.5"/>')
+    D_.t(C, 30, "Du", 19, "700", anchor="middle")
+    D_.t(C, 51, d["du"], 14, op=".7", anchor="middle")
+    if smal:
+        PX, PY, PW = 24, 204, 372
+        KX, KY, KW, KH = 8, 180, 404, 384
+    else:
+        PX, PY, PW = 360, 124, 380
+        KX, KY, KW, KH = 336, 100, 428, 380
+    RY0, RH, RS = PY + 76, 46, 56
+    PH = 76 + 4 * RS + 10
+    rader = [RY0 + i * RS + RH / 2 for i in range(4)]
+    # in och ut
+    if smal:
+        inpos = [(8 + i * 208, 88) for i in range(len(d["in"]))]
+        utpos = [(8 + i * 208, 612) for i in range(len(d["ut"]))]
+        BW, BH = 196, 70
+    else:
+        inpos = [(14, 116 + i * 92) for i in range(len(d["in"]))]
+        utpos = [(822, 116 + i * 92) for i in range(len(d["ut"]))]
+        BW, BH = 264, 70
+
+    def ruta(x, y, namn, sub, stroke, streck=False, fill="#ffffff", tc="#141a26"):
         dash = ' stroke-dasharray="8 6"' if streck else ""
-        D_.a(f'<rect x="14" y="{y}" width="266" height="76" rx="16" fill="#ffffff" stroke="#535c6e" stroke-opacity=".6" stroke-width="2"{dash}/>')
-        D_.t(34, y + 32, namn, 18, "600")
-        D_.t(34, y + 56, sub, 14, op=".7")
-        D_.read(f"M280 {y + 38} H 380")
-    for i, (namn, sub) in enumerate(d["ut"]):
-        y = 168 + i * 128
-        D_.a(f'<rect x="820" y="{y}" width="266" height="76" rx="16" fill="#ffffff" stroke="{P}" stroke-opacity=".6" stroke-width="2"/>')
-        D_.t(840, y + 32, namn, 18, "600")
-        D_.t(840, y + 56, sub, 14, op=".7")
-        D_.write(f"M716 {y + 38} H 816")
-    for n, (x, y, rubrik, sub) in enumerate(d["vinster"], 1):
-        D_.a(f'<circle cx="{x}" cy="{y}" r="17" fill="{P}"/>')
-        D_.t(x, y + 6, str(n), 17, "700", fill="#ffffff", anchor="middle")
-        D_.t(x + 28, y, rubrik, 17, "700", fill="#141a26")
-        D_.t(x + 28, y + 21, sub, 14, fill="#535c6e")
+        D_.a(f'<rect x="{x}" y="{y}" width="{BW}" height="{BH}" rx="16" fill="{fill}" stroke="{stroke}" stroke-opacity=".7" stroke-width="2"{dash}/>')
+        D_.t(x + 18, y + 30, namn, 17, "600", tc)
+        D_.t(x + 18, y + 52, sub, 13.5, fill=tc, op=".7")
+
+    for (x, y), (namn, sub, streck) in zip(inpos, d["in"]):
+        ruta(x, y, namn, sub, "#535c6e", streck)
+
+    # ---------- utan projekt ----------
+    D_.a('<g class="ov-utan">')
+    chattar = ([(30, 200), (50, 300), (30, 400)] if smal else [(KX - 14, 134), (KX + 100, 240), (KX + 6, 346)])
+    for n, (x, y) in enumerate(chattar, 1):
+        D_.you(f"M{C} 62 L {x + 170} {y - 4}")
+    for n, (x, y) in enumerate(chattar, 1):
+        D_.a(f'<rect x="{x}" y="{y}" width="340" height="84" rx="16" fill="#f4f6f9" stroke="{G}" stroke-width="1.6"/>')
+        D_.t(x + 16, y + 26, f"Ny chatt {n}", 15, "600", fill="#535c6e")
+        cx = x + 16
+        for chip in d["klistras"]:
+            w = 14 + len(chip) * 6.9
+            D_.a(f'<rect x="{cx}" y="{y + 42}" width="{w}" height="28" rx="8" fill="#ffffff" stroke="#c3cad8"/>')
+            D_.t(cx + 7, y + 61, chip, 12, fill="#535c6e")
+            cx += w + 6
+    D_.t(C, KY + KH + (-50 if smal else 26), d["utan_rubrik"], 16, "700", fill="#535c6e", anchor="middle")
+    for (x, y) in inpos:
+        if smal:
+            D_.read(f"M{x + BW/2} {y + BH} V {chattar[0][1] - 4}")
+        else:
+            D_.read(f"M{x + BW} {y + BH/2} L {chattar[0][0] + 4} {chattar[0][1] + 40}")
+    for i_, ((x, y), (namn, sub)) in enumerate(zip(utpos, d["ut_utan"])):
+        ruta(x, y, namn, sub, G, fill="#f4f6f9", tc="#535c6e")
+        if smal:
+            D_.read(f"M{C} {chattar[2][1] + 84} V {y - 4}")
+        else:
+            D_.read(f"M{chattar[min(i_, 2)][0] + 340} {chattar[min(i_, 2)][1] + 43} L {x - 4} {y + BH/2}")
+    D_.a('</g>')
+
+    # ---------- med projekt ----------
+    D_.a('<g class="ov-med">')
+    D_.you(f"M{C} 62 V {PY - 4}")
+    D_.a(f'<rect x="{KX}" y="{KY}" width="{KW}" height="{KH}" rx="26" fill="none" stroke="{G}" stroke-width="2" stroke-dasharray="8 6"/>')
+    D_.t(C, KY + KH - 12, d["konto"], 14, "600", fill="#535c6e", anchor="middle")
+    D_.a(f'<a href="#{d["nasta"]}"><rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" rx="20" fill="#eef3fd" stroke="{P}" stroke-width="3"/>')
+    D_.t(PX + 24, PY + 36, d["projekt"], 21, "700", fill="#1b3f9e")
+    D_.t(PX + 24, PY + 58, d["projekt_sub"], 14, fill="#1b3f9e", op=".8")
+    for i, rad in enumerate(d["inuti"]):
+        D_.a(f'<rect x="{PX + 24}" y="{RY0 + i * RS}" width="{PW - 48}" height="{RH}" rx="10" fill="#ffffff" stroke="{P}" stroke-opacity=".35"/>')
+        D_.t(PX + 66, RY0 + i * RS + 29, rad, 16, "500", fill="#1b3f9e")
+    D_.a('</a>')
+    for (x, y) in inpos:
+        if smal:
+            D_.read(f"M{x + BW/2} {y + BH} V {PY - 4}")
+        else:
+            D_.read(f"M{x + BW} {y + BH/2} H {PX - 4}")
+    for (x, y), (namn, sub) in zip(utpos, d["ut"]):
+        ruta(x, y, namn, sub, P)
+        if smal:
+            D_.write(f"M{x + BW/2} {PY + PH} V {y - 4}")
+        else:
+            D_.write(f"M{PX + PW} {y + BH/2} H {x - 4}")
+    D_.a('</g>')
+
+    # ---------- korten med vinsterna, ett läge per tillstånd ----------
+    if smal:
+        kort = [(0 if i % 2 == 0 else W, 0, 0, 0) for i in range(4)]
+    else:
+        kort = [(10, 330, 316, 108), (774, 330, 316, 108), (10, 466, 316, 108), (774, 466, 316, 108)]
+    # vilket kort som står var: platser[i] = kortplats för vinst i (vänster uppe, höger uppe, vänster nere, höger nere)
+    plats = d.get("platser", [0, 1, 2, 3])
+    kort = [kort[plats[i]] for i in range(4)]
+    # siffror på delarna i med-läget
+    D_.a('<g class="ov-med">')
+    tagna = []
+    for n, (rubrik, ist, utan, mal) in enumerate(v, 1):
+        x, y, w, h = kort[n - 1]
+        vanster = x < C and not smal
+        malen = mal if isinstance(mal, list) else [mal]
+        for m in malen:
+            if m == "konto":
+                bx, by = (KX + 26 if vanster or smal else KX + KW - 26), KY + KH - 22
+            elif m == "projekt":
+                bx, by = (PX + 4 if vanster else PX + PW - 4), PY + 4
+            elif isinstance(m, tuple):  # ("in", i): en ruta som går in
+                ix, iy = inpos[m[1]]
+                bx, by = (ix + BW - 22, iy + BH - 4) if not smal else (ix + BW - 22, iy + 18)
+            else:
+                bx, by = (PX + 44 if vanster else PX + PW - 44), rader[m]
+            while any(abs(bx - tx) < 30 and abs(by - ty) < 30 for tx, ty in tagna):
+                bx += 34 if bx < C else -34
+            tagna.append((bx, by))
+            if not smal:
+                ex = x + w if x < C else x
+                D_.a(f'<path d="M{ex} {y + 36} L {bx + (-15 if x < C else 15)} {by}" fill="none" stroke="{P}" stroke-opacity=".45" stroke-width="1.6"/>')
+            D_.a(f'<circle cx="{bx}" cy="{by}" r="15" fill="{P}" stroke="#ffffff" stroke-width="2.5"/>')
+            D_.t(bx, by + 5.5, str(n), 15, "700", fill="#ffffff", anchor="middle")
+    D_.a('</g>')
+    for n, (rubrik, ist, utan, mal) in enumerate(v if not smal else [], 1):
+        x, y, w, h = kort[n - 1]
+        D_.a('<g class="ov-utan">')
+        D_.a(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="#ffffff" stroke="#d5dae4" stroke-width="1.5"/>')
+        D_.a(f'<circle cx="{x + 30}" cy="{y + 36}" r="15" fill="#e3e7ee"/>')
+        D_.a(f'<path d="M{x+24} {y+30} l12 12 M{x+36} {y+30} l-12 12" stroke="#6b7385" stroke-width="2.4" stroke-linecap="round"/>')
+        for k, rad in enumerate(utan):
+            D_.t(x + 56, y + 42 + k * 23, rad, 17, "600", fill="#535c6e")
+        D_.a('</g><g class="ov-med">')
+        D_.a(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="#ffffff" stroke="{P}" stroke-opacity=".5" stroke-width="2"/>')
+        D_.a(f'<circle cx="{x + 30}" cy="{y + 36}" r="15" fill="{P}"/>')
+        D_.t(x + 30, y + 41.5, str(n), 15, "700", fill="#ffffff", anchor="middle")
+        D_.t(x + 56, y + 42, rubrik, min(18, round((w - 66) / (len(rubrik) * 0.55), 1)), "700", fill="#141a26")
+        for k, rad in enumerate(ist):
+            D_.t(x + 56, y + 67 + k * 20, rad, 15, fill="#535c6e")
+        D_.a('</g>')
     return D_.done()
+
+

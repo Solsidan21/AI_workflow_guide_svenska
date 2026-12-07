@@ -192,3 +192,35 @@
   .md-typeset .vr-kort{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.4rem;scrollbar-width:thin}
   .md-typeset .vr{scroll-snap-align:start}
 }
+
+/* Översikten: samma system utan och med projekt (lib.oversikt, zoom.js). Utan skript syns med-läget. */
+.md-typeset figure.kd.ov{position:relative}
+.md-typeset figure.kd.ov .ov-utan{display:none}
+.md-typeset figure.kd.ov .ov-vaxel{display:none}
+.md-typeset figure.kd.ov.ov-js .ov-vaxel{display:inline-flex;position:absolute;top:10px;left:12px;z-index:2;background:#eef1f5;border-radius:999px;padding:3px;gap:2px}
+.md-typeset figure.kd.ov .ov-vaxel button{font:600 .62rem/1 var(--md-text-font-family,Inter);border:0;background:none;color:#535c6e;padding:.55em .95em;border-radius:999px;cursor:pointer;min-height:32px}
+.md-typeset figure.kd.ov .ov-vaxel button[aria-pressed=true]{background:#fff;color:var(--proj-t,#1b3f9e);box-shadow:0 1px 4px rgba(20,26,38,.12)}
+.md-typeset figure.kd.ov .ov-vaxel button:focus-visible{outline:3px solid var(--wait);outline-offset:2px}
+.md-typeset figure.kd.ov.ov-js .ov-utan,.md-typeset figure.kd.ov.ov-js .ov-med{display:inline;transition:opacity .7s ease}
+.md-typeset figure.kd.ov.ov-js.lage-utan .ov-med,.md-typeset figure.kd.ov.ov-js:not(.lage-utan) .ov-utan{opacity:0;pointer-events:none}
+/* Bred version på stor skärm, stående version i mobilen (och listan under behövs inte där) */
+.md-typeset figure.kd.ov>svg.ov-smal{display:none}
+@media (max-width:44.9375em){
+.md-typeset figure.kd.ov{overflow:visible}
+.md-typeset figure.kd.ov>svg.ov-bred{display:none}
+.md-typeset figure.kd.ov>svg.ov-smal{display:block;min-width:0}
+.md-typeset figure.kd.ov.ov-js{padding-top:52px}
+.md-typeset .zoom-steg.forsta:has(figure.kd.ov)>ol.vinst-lista{display:none}
+}
+.md-typeset figure.kd.ov>ol.ov-kort{display:none}
+@media (max-width:44.9375em){
+.md-typeset .zoom .zoom-steg.forsta>figure.kd.ov>svg.ov-smal{min-width:0}
+.md-typeset figure.kd.ov>ol.ov-kort{display:block;list-style:none;margin:.6em 0 0;padding:0}
+.md-typeset figure.kd.ov>ol.ov-kort li{text-align:left;display:flex;gap:.6em;align-items:flex-start;margin:0;padding:.55em 0;border-top:1px solid var(--line);font-size:.74rem;line-height:1.45;color:#535c6e}
+.md-typeset figure.kd.ov>ol.ov-kort b{color:#141a26}
+.md-typeset figure.kd.ov>ol.ov-kort .ov-nr{flex:none;width:1.6em;height:1.6em;border-radius:50%;background:var(--proj);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.68rem;transition:background .7s}
+.md-typeset figure.kd.ov>ol.ov-kort .ov-utan{display:none}
+.md-typeset figure.kd.ov.ov-js.lage-utan>ol.ov-kort .ov-med{display:none}
+.md-typeset figure.kd.ov.ov-js.lage-utan>ol.ov-kort .ov-utan{display:inline}
+.md-typeset figure.kd.ov.ov-js.lage-utan>ol.ov-kort .ov-nr{background:#c3cad8}
+}

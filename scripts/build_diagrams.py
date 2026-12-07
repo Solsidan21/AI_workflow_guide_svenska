@@ -102,10 +102,14 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Uppdragsmappen"],
         **{"in": [("Bolagets filer", "SharePoint eller Drive", False), ("Company brain", "om arbetsgivaren har ett", True)]},
         ut=[("Leveranser", "rapporter och utkast"), ("Svar", "på en kort fråga")],
-        vinster=[(588, 90, "Slipper förklara bakgrunden", "projektet kan redan uppdraget"),
-                 (838, 130, "Svar i ert format", "med era begrepp"),
-                 (32, 498, "Hela uppdraget på ett ställe", "en ny chatt per uppgift"),
-                 (588, 498, "Jobbets data stannar på jobbet", "allt ligger på jobbets konto")])),
+        klistras=["bakgrunden", "riktlinjerna", "förra rapporten"],
+        platser=[0, 1, 3, 2],
+        utan_rubrik="Utan projekt: varje chatt börjar från noll",
+        ut_utan=[("Svar", "gäller bara där")],
+        vinster=[("Slipper förklara bakgrunden", ["i stället för att klistra in", "den i varje chatt"], ["Bakgrunden klistras", "in i varje chatt"], [1, 3]),
+                 ("Svar i ert format", ["i stället för allmänna svar", "som du skriver om"], ["Allmänna svar som", "du skriver om"], 0),
+                 ("Hela uppdraget samlat", ["en chatt per uppgift i stället", "för lösa chattar överallt"], ["Uppdraget utspritt", "i lösa chattar"], 2),
+                 ("Jobbets data på jobbet", ["allt ligger på jobbets konto,", "inget i ditt privata"], ["Lätt att jobbet hamnar", "i ditt privata konto"], "konto")])),
     "student": ("student-oversikt", dict(
         aria="Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.",
         du="pluggar", konto="Claude-appen", nasta="student-projekt",
@@ -113,10 +117,13 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Kursmappen"],
         **{"in": [("Lärplattformen", "till exempel Canvas", False), ("Kursens webbsida", "kursplan och gamla tentor", False)]},
         ut=[("Studieplan", "efter hur kursen examineras"), ("Svar", "som följer kursboken")],
-        vinster=[(588, 90, "En kort fråga räcker", "kursen är redan förklarad"),
-                 (838, 130, "Svar som följer din kurs", "rätt kapitel och begrepp"),
-                 (32, 498, "Anpassat efter examinationen", "tenta, inlämning eller presentation"),
-                 (588, 498, "Mindre användning per fråga", "materialet är redan text")])),
+        klistras=["kursinfo", "PDF:erna", "gamla tentor"],
+        utan_rubrik="Utan projekt: varje chatt börjar från noll",
+        ut_utan=[("Svar", "gäller bara där")],
+        vinster=[("En kort fråga räcker", ["i stället för att förklara", "kursen i varje chatt"], ["Kursen förklaras", "i varje chatt"], 1),
+                 ("Svar som följer din kurs", ["rätt kapitel och begrepp", "i stället för allmänna svar"], ["Allmänna svar som inte", "följer kursboken"], 3),
+                 ("Anpassat efter examinationen", ["tenta, inlämning eller", "presentation"], ["Samma upplägg oavsett", "hur kursen examineras"], 0),
+                 ("Mindre användning per fråga", ["materialet är redan text,", "PDF:erna läses inte om"], ["PDF:erna läses om", "i varje chatt"], 3)])),
     "smaforetagare": ("smaforetagare-oversikt", dict(
         aria="Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.",
         du="driver bolaget", konto="Bolagets konto", nasta="smaforetagare-projekt",
@@ -124,21 +131,40 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Underlaget"],
         **{"in": [("Kvitton och fakturor", "som PDF, mejl eller foto", False), ("Company brain", "senare, du äger det", True)]},
         ut=[("Bokföringsunderlag", "med källa till varje rad"), ("Svar", "på en kort fråga")],
-        vinster=[(588, 90, "Du slipper klistra in samma sak", "priser och kunder finns redan"),
-                 (838, 130, "Svar du kan följa tillbaka", "till kvittot eller fakturan"),
-                 (588, 498, "Du har kvar kontrollen", "originalen orörda, du godkänner"),
-                 (32, 498, "Ett company brain som du äger", "när fler delar behöver det")])),
+        klistras=["prislistan", "kunderna", "kvittot"],
+        utan_rubrik="Utan projekt: varje chatt börjar från noll",
+        ut_utan=[("Svar", "gäller bara där")],
+        platser=[0, 1, 3, 2],
+        vinster=[("Slipper klistra in samma sak", ["priser och kunder finns redan", "i stället för att klistras in"], ["Priser och kunder", "klistras in igen"], 1),
+                 ("Svar du kan följa tillbaka", ["till kvittot eller fakturan,", "i stället för svar utan källa"], ["Svar utan källa", "som du måste kolla"], 3),
+                 ("Du har kvar kontrollen", ["originalen orörda,", "du godkänner"], ["Svårt att se vad", "som har ändrats"], 0),
+                 ("Ett company brain du äger", ["när fler delar behöver", "samma regler och priser"], ["Varje del av bolaget", "börjar om från noll"], ("in", 1))])),
     "privatliv": ("privat-oversikt", dict(
         aria="Översikt: du och ett projekt för ett område i livet, här Karriär, i ditt eget konto. Ditt material och annonser går in. Ansökningar och förslag som du godkänner kommer ut. Vinsterna: 1 nästa ansökan börjar från förra, 2 du bestämmer, Claude förbereder, 3 samma form för mat och pengar, 4 privat i ditt eget konto.",
         du="söker jobb", konto="Ditt eget konto", nasta="privat-karriar",
         projekt="Karriär", projekt_sub="ett projekt per område",
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Dokumenten"],
-        **{"in": [("Ditt material", "CV, betyg och intyg", False), ("Annonser", "som du hittar eller klistrar in", False)]},
+        **{"in": [("Ditt material", "CV, betyg och intyg", False), ("Annonser", "som du hittar", False)]},
         ut=[("Ansökningar", "anpassade per annons"), ("Förslag", "som du godkänner")],
-        vinster=[(588, 90, "Nästa ansökan börjar från förra", "CV och brev finns redan"),
-                 (838, 130, "Du bestämmer", "Claude förbereder, inget skickas"),
-                 (32, 498, "Samma form för mat och pengar", "Vardag och Privatekonomi"),
-                 (588, 498, "Privat i ditt eget konto", "inga bankinloggningar")])),
+        klistras=["CV:t", "förra brevet", "annonsen"],
+        utan_rubrik="Utan projekt: varje chatt börjar från noll",
+        ut_utan=[("Svar", "gäller bara där")],
+        vinster=[("Nästa ansökan från förra", ["CV och brev finns redan", "i stället för att börja om"], ["Varje ansökan", "börjar från noll"], 3),
+                 ("Du bestämmer", ["Claude förbereder,", "inget skickas utan ditt ja"], ["Inga regler för vad", "Claude får göra"], 0),
+                 ("Samma form för mat och pengar", ["Vardag och Privatekonomi", "byggs likadant, senare"], ["Varje område", "uppfinns på nytt"], "projekt"),
+                 ("Privat i ditt eget konto", ["inga bankinloggningar,", "inget på jobbets konto"], ["Privat och jobb", "blandas lätt"], "konto")])),
 }
 for persona, (namn, d) in OVERSIKT.items():
-    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(fig(lib.oversikt(d), legend=False))
+    if "klistras" not in d:
+        continue
+    svg = (lib.oversikt(d).replace('<svg ', '<svg class="ov-bred" ', 1)
+           + lib.oversikt(d, smal=True).replace('<svg ', '<svg class="ov-smal" ', 1))
+    vaxel = ('<div class="ov-vaxel" role="group" aria-label="Jämför">'
+             '<button type="button" data-lage="utan">Utan projekt</button>'
+             '<button type="button" data-lage="med" aria-pressed="true">Med projekt</button></div>')
+    # Korten som HTML för mobilen, där bilden är för smal för dem.
+    kort = "".join(f'<li><span class="ov-nr">{n}</span><span class="ov-med"><b>{lib.esc(r)}</b> {lib.esc(" ".join(ist))}</span>'
+                   f'<span class="ov-utan">{lib.esc(" ".join(ut))}</span></li>'
+                   for n, (r, ist, ut, mal) in enumerate(d["vinster"], 1))
+    html = fig(vaxel + svg + f'<ol class="ov-kort">{kort}</ol>', cls="kd ov", legend=False)
+    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(html)

@@ -16,7 +16,7 @@ hide:
 
 <p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 

@@ -16,7 +16,7 @@ hide:
 
 <p class="lofte">Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.</p>
 

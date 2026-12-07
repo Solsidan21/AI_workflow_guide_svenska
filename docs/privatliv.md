@@ -16,7 +16,7 @@ hide:
 
 <p class="lofte">Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.</p>
 
@@ -140,7 +140,7 @@ Flödet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i a
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-vardag" markdown>
 <summary>Vardag: maten och inköpen</summary>
 
 **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** visar vad som finns hemma, så att mobilen når det.
@@ -161,7 +161,7 @@ Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-ekonomi" markdown>
 <summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
 
 **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.

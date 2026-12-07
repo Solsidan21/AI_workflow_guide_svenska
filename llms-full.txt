@@ -235,13 +235,13 @@ hide:
 
 <p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>En kort fråga räcker.</b> Kursen är redan förklarad.</li>
@@ -475,7 +475,7 @@ hide:
 
 <p class="lofte">Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.</p>
 
@@ -483,7 +483,7 @@ Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar 
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ditt uppdragsprojekt på jobbets konto. Bolagets filer och, om arbetsgivaren har ett, bolagets company brain går in. Leveranser i ert format och svar på korta frågor kommer ut. Vinsterna: 1 du slipper förklara bakgrunden, 2 svar i ert format, 3 hela uppdraget på ett ställe, 4 jobbets data stannar på jobbet.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Slipper förklara bakgrunden.</b> Projektet kan redan uppdraget.</li>
@@ -688,13 +688,13 @@ hide:
 
 <p class="lofte">Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Du slipper klistra in samma sak.</b> Priser och kunder finns redan.</li>
@@ -898,13 +898,13 @@ hide:
 
 <p class="lofte">Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.</p>
 
-Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
 
 <p class="liten">För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
-(Diagram: Översikt: du och ett projekt för ett område i livet, här Karriär, i ditt eget konto. Ditt material och annonser går in. Ansökningar och förslag som du godkänner kommer ut. Vinsterna: 1 nästa ansökan börjar från förra, 2 du bestämmer, Claude förbereder, 3 samma form för mat och pengar, 4 privat i ditt eget konto.)
+(Diagram: Jämför)
 
 <ol class="vinst-lista">
 <li><b>Nästa ansökan börjar från förra.</b> CV och brev finns redan.</li>
@@ -1022,7 +1022,7 @@ Flödet visar vem som gör vad, och i vilken ordning. Samma varv återkommer i a
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-vardag" markdown>
 <summary>Vardag: maten och inköpen</summary>
 
 **Instruktionerna** säger vad du gillar och att köp kräver ditt ja. **Minnet** har favoriter, butik och det som brukar ta slut. **Lagerarket** visar vad som finns hemma, så att mobilen når det.
@@ -1043,7 +1043,7 @@ Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt
 
 </details>
 
-<details class="note" markdown>
+<details class="note" id="privat-ekonomi" markdown>
 <summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
 
 **Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.
