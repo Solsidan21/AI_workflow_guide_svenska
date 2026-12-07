@@ -37,13 +37,13 @@ Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det
 </div>
 
 <div class="vem" markdown="0">
-<h2 id="valj-ditt-exempel">Vad beskriver dig bäst, för det du vill göra i Claude?</h2>
-<p>Du kan känna igen dig i flera. Välj det du vill börja med och bygga först, så får du se hur det kan se ut och en färdig prompt.</p>
+<h2 id="valj-ditt-exempel">Vad vill du börja med i Claude?</h2>
+<p>Du kan ha flera. Välj det du vill bygga först, så får du se hur det kan se ut och en färdig prompt.</p>
 <div class="exempel-val">
-<a href="kursprojekt/"><b>Student</b><span>Kurser, tentor, inlämningar och presentationer.</span></a>
-<a href="jobbprojekt/"><b>Anställd</b><span>Uppdrag och möten, med jobbets regler och konto.</span></a>
-<a href="eget-bolag/"><b>Företagare</b><span>Driver eget eller leder ett mindre företag: kunder, ekonomi, leverans.</span></a>
-<a href="privatliv/"><b>Privatperson</b><span>Jobbsök, vardag och privatekonomi.</span></a>
+<a href="kursprojekt/"><b>Plugget</b><span>Kurser, tentor, inlämningar och presentationer.</span></a>
+<a href="jobbprojekt/"><b>Jobbet</b><span>Uppdrag och möten, med jobbets regler och konto.</span></a>
+<a href="eget-bolag/"><b>Eget företag</b><span>Du driver eller leder ett mindre företag: kunder, ekonomi, leverans.</span></a>
+<a href="privatliv/"><b>Privatlivet</b><span>Jobbsök, vardag och privatekonomi.</span></a>
 </div>
 </div>
 

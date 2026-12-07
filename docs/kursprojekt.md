@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Student: ett projekt per kurs
+# Plugget: ett projekt per kurs
 
 <div class="sidordning" markdown>
 
@@ -217,7 +217,7 @@ Ett examensarbete eller en uppsats görs i faser, med respons efter varje fas. S
 - **Varje fas får en egen chatt.** Ni bollar tills du är nöjd, handledaren eller en kamrat ger respons, och Claude loggar att fasen är klar.
 - **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
 
-Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatperson](privatliv.md).
+Samma form passar rapporter på jobbet och stora beslut hemma: se [Jobbet](jobbprojekt.md) och [Privatlivet](privatliv.md).
 
 </details>
 

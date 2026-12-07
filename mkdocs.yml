@@ -106,10 +106,10 @@ nav:
   - Start: index.md
   - Kom igång: kom-igang.md
   - "Exempel":
-      - "Student": kursprojekt.md
-      - "Anställd": jobbprojekt.md
-      - "Företagare": eget-bolag.md
-      - "Privatperson": privatliv.md
+      - "Plugget": kursprojekt.md
+      - "Jobbet": jobbprojekt.md
+      - "Eget företag": eget-bolag.md
+      - "Privatlivet": privatliv.md
   - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":

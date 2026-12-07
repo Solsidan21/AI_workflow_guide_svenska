@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Privatperson: jobbsök, mat och pengar
+# Privatlivet: jobbsök, mat och pengar
 
 <div class="sidordning" markdown>
 
@@ -195,7 +195,7 @@ Två spår: månadskollen den 25:e och budgeten en gång per år. Kontoutdragen 
 <details class="note" markdown>
 <summary>Samma flöde för stora beslut</summary>
 
-Inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+Inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Plugget](kursprojekt.md#ett-storre-arbete). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
 
 </details>
 

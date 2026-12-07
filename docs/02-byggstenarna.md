@@ -31,7 +31,7 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
-Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md).
+Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md).
 
 
 ## Lager av regler

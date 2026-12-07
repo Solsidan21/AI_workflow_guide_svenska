@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Företagare: eget företag eller ledning
+# Eget företag: driva eller leda ett företag
 
 <div class="sidordning" markdown>
 

@@ -29,7 +29,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget: hela set-upen, ett kursproje
 
 Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 
-Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. De streckade rutorna, **Vardag** och **Privatekonomi**, är projekt jag ska skapa. De passar in som de andra: de läser profilen och reglerna i Second Brain, skriver sina egna rader och lämnar förslag till förvaltaren. Hur sådana projekt kan se ut visar exemplet [Privatperson](privatliv.md).
+Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. De streckade rutorna, **Vardag** och **Privatekonomi**, är projekt jag ska skapa. De passar in som de andra: de läser profilen och reglerna i Second Brain, skriver sina egna rader och lämnar förslag till förvaltaren. Hur sådana projekt kan se ut visar exemplet [Privatlivet](privatliv.md).
 
 Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
 
@@ -120,6 +120,6 @@ Flera projektinstruktioner upprepar fortfarande arket, planen för plugget sakna
 
 ## Exemplen i samma form
 
-Exemplen är byggda på samma sätt, med samma zoom: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) och [Privatperson](privatliv.md).
+Exemplen är byggda på samma sätt, med samma zoom: [Plugget](kursprojekt.md), [Jobbet](jobbprojekt.md), [Eget företag](eget-bolag.md) och [Privatlivet](privatliv.md).
 
 Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)

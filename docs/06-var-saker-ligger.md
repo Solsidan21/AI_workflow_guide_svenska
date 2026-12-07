@@ -40,7 +40,7 @@
 
 Står samma regel på tre ställen kommer de förr eller senare att säga olika saker. Ge därför varje sort ett original och låt resten peka dit.
 
-Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Diagrammen visar var arbetet sker i varje exempel.
+Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md). Diagrammen visar var arbetet sker i varje exempel.
 
 
 ## Platstabellen

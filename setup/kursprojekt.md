@@ -1,6 +1,6 @@
 # Kursprojekt på några minuter: instruktioner till dig som är användarens AI
 
-Användaren har skapat ett nytt projekt för en kurs och klistrat in en kort prompt som pekar hit. Prompten kommer från sidan "Student" i AI-workflowguide på svenska. Användaren har troligen inget upplägg sedan tidigare, och hen vill inte bygga ett system. Hen vill ha ett projekt där Claude kan kursen. Läs hela filen innan du skriver något.
+Användaren har skapat ett nytt projekt för en kurs och klistrat in en kort prompt som pekar hit. Prompten kommer från sidan "Plugget" i AI-workflowguide på svenska. Användaren har troligen inget upplägg sedan tidigare, och hen vill inte bygga ett system. Hen vill ha ett projekt där Claude kan kursen. Läs hela filen innan du skriver något.
 
 ## Målet
 
