@@ -39,3 +39,19 @@
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ config.extra.cloudflare_web_analytics_token }}"}'></script>
   {% endif %}
 {% endblock %}
+
+{#- Exempelsidorna döljer sidomenyn, så de får en rad överst för att byta mellan exemplen.
+    Raden byggs från avsnittet "Exempel" i nav i mkdocs.yml. -#}
+{% block content %}
+  {% for sektion in nav.items if sektion.title == "Exempel" and sektion.children %}
+    {% if sektion.active %}
+      <nav class="exempel-val" aria-label="Byt exempel">
+        <span class="exempel-val__rubrik">Exempel</span>
+        {% for sida in sektion.children %}
+          <a href="{{ sida.url | url }}"{% if sida.active %} aria-current="page" class="aktiv"{% endif %}>{{ sida.title }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+  {% endfor %}
+  {{ super() }}
+{% endblock %}
