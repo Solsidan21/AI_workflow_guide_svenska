@@ -7,6 +7,18 @@ from html import escape
 UT = Path(__file__).resolve().parent.parent / "diagram" / "stegen"
 
 SPAR = {
+    "allman": {
+        "rubrik": "Så växer ett system, ett varv i taget",
+        "steg1": {"namn": "Projekt", "filer": [("regler", "hur Claude arbetar"), ("material", "dina filer"), ("resultat", "det du tar fram"), ("minne", "det Claude sparar")]},
+        "steg2": {"a": "Projekt A", "b": "Projekt B", "sb": "Second brain", "sub": "delas av projekten", "filer": ["profil", "gemensamma regler", "uppgifter", "läge", "logg"]},
+        "steg3": {"sb": "Second brain", "rad": "profil · regler · uppgifter · läge · logg"},
+        "knappar": ["Ett projekt", "Second brain", "Förvaltare"],
+        "text": [
+            "<b>Steg 1: Ett projekt.</b> Här börjar alla, för det du gör mest. För många räcker det.",
+            "<b>Steg 2: Ett second brain.</b> När flera projekt behöver samma sak. Projekten läser därifrån.",
+            "<b>Steg 3: En förvaltare.</b> Ett projekt håller ordning. De andra föreslår ändringar.",
+        ],
+    },
     "student": {
         "rubrik": "Så växer det, ett varv i taget",
         "steg1": {"namn": "Kursprojekt", "filer": [("regler", "hur Claude hjälper dig"), ("material", "kursen i Markdown"), ("resultat", "studieplan, sammanfattningar"), ("minne", "det Claude sparar")]},
