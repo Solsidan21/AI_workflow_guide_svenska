@@ -1,8 +1,12 @@
 # Kom igång
 
-*Du behöver inte läsa guiden först. Klistra in en prompt, så sätter din Claude upp ditt arbetssätt tillsammans med dig.*
+*Du behöver inget system för att börja och inte läsa guiden först. Vet du vad du vill ha, till exempel ett projekt för en kurs, går du direkt till ditt exempel. Annars klistrar du in en prompt, så hjälper din Claude dig.*
 
-## Prompten
+## Vet du vad du vill ha?
+
+Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Jag pluggar](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+
+## Vet du inte var du ska börja?
 
 Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
@@ -15,16 +19,14 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 
 Kan din AI inte öppna länken? Fäll ut rutan längst ned och klistra in hela instruktionen.
 
-Vet du redan vad du vill börja med finns kortare vägar, och varje exempel visar ett diagram över upplägget som du kan titta på först: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). På startsidan finns de under "Välj ditt exempel".
-
 ## Vad som händer
 
 1. **Claude tar reda på var du står**: hur du arbetar, vilka projekt eller mappar du har och vilken app du ser.
-2. **Du får en prompt till ett projekt.** Har du inget skapar du ett och döper det, inget mer. Har du projekt börjar ni med det viktigaste.
+2. **Du får en prompt till ett projekt.** Vill du bara ha ett projekt för en sak får du direkt startprompten för det. Har du inget skapar du ett och döper det, inget mer. Har du projekt börjar ni med det viktigaste.
 3. **Projektet sätts upp inifrån.** Materialet blir Markdown i en egen mapp, originalen rörs inte, och sist skrivs instruktionerna.
 4. **Du börjar arbeta** i en ny chatt i projektet.
 
-Räkna med en kvart för sessionen och 10 till 20 minuter för ett nytt projekt.
+Räkna med några minuter för ett kursprojekt och en kvart för sessionen plus 10 till 20 minuter för ett nytt projekt i övrigt.
 
 ## Varför en egen chatt för setup-sessionen?
 
@@ -38,7 +40,7 @@ Sessionen utgår från dina projekt, eller dina mappar med CLAUDE.md, och ger di
 
 Projekten har fått en ny vy som rullas ut gradvis. Sessionen frågar därför vad du ser innan den säger var du ska klicka.
 
-## Efter setup-sessionen
+## När du redan har ett projekt
 
 När något skaver, klistra in det här i en ny chatt i projektet det gäller:
 

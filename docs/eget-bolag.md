@@ -130,14 +130,7 @@ Det som inte syns i diagrammen:
 <div class="startprompt" markdown>
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
-https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
-Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
-Ställ en fråga i taget.
-
-Det här vill jag göra:
-Sätta upp ett projekt för ett arbetsflöde i mitt bolag. Läs och följ instruktionerna här:
+Hjälp mig sätta upp det här projektet för ett arbetsflöde i mitt företag. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 
 Bakgrund:

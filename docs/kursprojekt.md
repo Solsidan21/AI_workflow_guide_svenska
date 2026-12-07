@@ -74,7 +74,7 @@ Slutprodukten lämnar systemet genom dig: på tentan, i kursplattformen eller p�
 
 ## Hur examineras kursen?
 
-Välj de moment kursen har. Diagrammen nedan visar bara dem, och valet skrivs in i prompten längst ner, så att Claude lägger upp projektet efter hur du examineras.
+Välj de moment kursen har, så visar diagrammen nedan bara dem. Valet skrivs också in i prompten längst ner, men det behövs inte: Claude läser ut momenten ur kursplanen.
 
 <div class="moment-val" markdown="0"><button type="button" data-moment="skriftlig-tenta" aria-pressed="false">Skriftlig tenta</button><button type="button" data-moment="hemtenta-eller-essa" aria-pressed="false">Hemtenta eller essä</button><button type="button" data-moment="inlamningsuppgift" aria-pressed="false">Inlämningsuppgift</button><button type="button" data-moment="presentation" aria-pressed="false">Presentation</button><button type="button" data-moment="muntlig-tenta" aria-pressed="false">Muntlig tenta</button><button type="button" data-moment="laboration" aria-pressed="false">Laboration</button></div>
 
@@ -129,35 +129,28 @@ Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma
 
 ## Så kommer du igång
 
-1. **Skapa ett projekt** i Claude och döp det efter kursen. Lägg inte in några filer eller instruktioner än.
-2. **Välj momenten** ovan, eller skriv dem själv på raden i prompten.
-3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i kursen på sista raden.
+Det tar några minuter av din tid. Claude letar själv upp lärplattformen och kursen, och du behöver bara logga in.
+
+1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
+3. **Logga in** på lärplattformen när Claude ber om det. Sedan hämtar och sorterar Claude materialet medan du gör annat.
 
 <div class="startprompt" markdown>
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
-https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
-Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
-Ställ en fråga i taget.
+Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
 
-Det här vill jag göra:
-Sätta upp ett projekt för en kurs. Läs och följ instruktionerna här:
-https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
-
-Bakgrund:
-- Mall: kursprojekt som i guiden
-- Projektet är: nytt och tomt / redan i bruk, med PDF:er uppladdade
-- Examinerande moment: (till exempel skriftlig tenta, inlämningsuppgift, presentation)
-- Kursen och när examinationen är:
+Kursen:
+Lärosäte:
+- Examinerande moment: (valfritt, Claude hittar dem annars)
 ```
 
 </div>
 
-Claude säger vad du ska ladda ned från lärplattformen, skriver om allt till Markdown och skriver projektets instruktioner sist. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
+När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
 
-**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv "redan i bruk". Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
+**Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
 
 Så gick det till när jag gjorde min kurs i Matematiska metoder: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 

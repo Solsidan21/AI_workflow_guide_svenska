@@ -25,7 +25,7 @@ hide:
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
 
-Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
+Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning, och det tar bara några minuter att komma igång. Du behöver inget system för att börja: vet du vad du vill ha, till exempel en kurs, väljer du ditt exempel ovan.
 
 ## Ett system växer i steg
 
@@ -77,7 +77,7 @@ Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig sj�
 
 <div class="startprompt" markdown>
 
-## Eller låt Claude guida dig
+## Vet du inte var du ska börja?
 
 Öppna en **ny chatt** i Claude, utanför alla projekt, och klistra in det här:
 
@@ -88,7 +88,7 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
 ```
 
-Claude frågar hur du arbetar i dag och tar det därifrån. Du behöver inte läsa något först. [Vad som händer, steg för steg](kom-igang.md).
+Claude frågar hur du arbetar i dag och tar det därifrån. Du behöver inte ha ett system och inte läsa något först. [Vad som händer, steg för steg](kom-igang.md).
 
 </div>
 
