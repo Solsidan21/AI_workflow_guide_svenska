@@ -408,3 +408,41 @@ def swim(d):
         D_.a(f'<path d="M{x1+w1/2} {y1+h1} V {by} H {x2+w2/2} V {y2+h2+4}" fill="none" stroke="{P}" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#{D_.p}p)"/>')
         D_.t((x1 + x2 + w2) / 2, by - 4, d.get("looplabel", "nästa varv"), 11, "600", "#1b3f9e", anchor="middle")
     return D_.done()
+
+
+def oversikt(d):
+    """Översikten överst på en exempelsida: hela systemet utifrån, med vinsterna som
+    numrerade etiketter i bilden. Projektrutan länkar till nästa steg i zoomen."""
+    D_ = D(1100, 560, d["aria"])
+    D_.a(f'<rect x="440" y="6" width="220" height="56" rx="14" fill="none" stroke="{M}" stroke-width="2.5"/>')
+    D_.t(550, 30, "Du", 19, "700", anchor="middle")
+    D_.t(550, 51, d["du"], 14, op=".7", anchor="middle")
+    D_.you("M550 62 V 140")
+    D_.a(f'<rect x="350" y="116" width="400" height="318" rx="26" fill="none" stroke="{G}" stroke-width="2" stroke-dasharray="8 6"/>')
+    D_.t(550, 424, d["konto"], 14, "600", fill="#535c6e", anchor="middle")
+    D_.a(f'<a href="#{d["nasta"]}"><rect x="384" y="144" width="332" height="256" rx="20" fill="#eef3fd" stroke="{P}" stroke-width="3"/>')
+    D_.t(408, 180, d["projekt"], 21, "700", fill="#1b3f9e")
+    D_.t(408, 202, d["projekt_sub"], 14, fill="#1b3f9e", op=".8")
+    for i, rad in enumerate(d["inuti"]):
+        D_.a(f'<rect x="408" y="{218 + i * 43}" width="284" height="34" rx="9" fill="#ffffff" stroke="{P}" stroke-opacity=".35"/>')
+        D_.t(422, 241 + i * 43, rad, 15, "500", fill="#1b3f9e")
+    D_.a('</a>')
+    for i, (namn, sub, streck) in enumerate(d["in"]):
+        y = 168 + i * 128
+        dash = ' stroke-dasharray="8 6"' if streck else ""
+        D_.a(f'<rect x="14" y="{y}" width="266" height="76" rx="16" fill="#ffffff" stroke="#535c6e" stroke-opacity=".6" stroke-width="2"{dash}/>')
+        D_.t(34, y + 32, namn, 18, "600")
+        D_.t(34, y + 56, sub, 14, op=".7")
+        D_.read(f"M280 {y + 38} H 380")
+    for i, (namn, sub) in enumerate(d["ut"]):
+        y = 168 + i * 128
+        D_.a(f'<rect x="820" y="{y}" width="266" height="76" rx="16" fill="#ffffff" stroke="{P}" stroke-opacity=".6" stroke-width="2"/>')
+        D_.t(840, y + 32, namn, 18, "600")
+        D_.t(840, y + 56, sub, 14, op=".7")
+        D_.write(f"M716 {y + 38} H 816")
+    for n, (x, y, rubrik, sub) in enumerate(d["vinster"], 1):
+        D_.a(f'<circle cx="{x}" cy="{y}" r="17" fill="{P}"/>')
+        D_.t(x, y + 6, str(n), 17, "700", fill="#ffffff", anchor="middle")
+        D_.t(x + 28, y, rubrik, 17, "700", fill="#141a26")
+        D_.t(x + 28, y + 21, sub, 14, fill="#535c6e")
+    return D_.done()

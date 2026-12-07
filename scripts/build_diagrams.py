@@ -93,3 +93,19 @@ start("privatliv", 0, "privat-karriar",
 print("klart:", sorted(os.listdir(OUT)))
 for p in sorted(os.listdir(OUT)):
     print(p, sorted(os.listdir(os.path.join(OUT, p))))
+# Översikten överst på exempelsidorna: hela systemet utifrån, vinsterna i bilden.
+OVERSIKT = {
+    "anstalld": ("anstalld-oversikt", dict(
+        aria="Översikt: du och ditt uppdragsprojekt på jobbets konto. Bolagets filer och, om arbetsgivaren har ett, bolagets company brain går in. Leveranser i ert format och svar på korta frågor kommer ut. Vinsterna: 1 du slipper förklara bakgrunden, 2 svar i ert format, 3 hela uppdraget på ett ställe, 4 jobbets data stannar på jobbet.",
+        du="arbetar", konto="Jobbets konto", nasta="anstalld-projekt",
+        projekt="Uppdragsprojektet", projekt_sub="ett projekt per uppdrag",
+        inuti=["Instruktioner", "Minne", "Arbetsytan", "Uppdragsmappen"],
+        **{"in": [("Bolagets filer", "SharePoint eller Drive", False), ("Company brain", "om arbetsgivaren har ett", True)]},
+        ut=[("Leveranser", "rapporter och utkast"), ("Svar", "på en kort fråga")],
+        vinster=[(588, 90, "Slipper förklara bakgrunden", "projektet kan redan uppdraget"),
+                 (838, 130, "Svar i ert format", "med era begrepp"),
+                 (32, 498, "Hela uppdraget på ett ställe", "en ny chatt per uppgift"),
+                 (588, 498, "Jobbets data stannar på jobbet", "allt ligger på jobbets konto")])),
+}
+for persona, (namn, d) in OVERSIKT.items():
+    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(fig(lib.oversikt(d), legend=False))

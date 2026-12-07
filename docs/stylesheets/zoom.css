@@ -162,3 +162,19 @@
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg{display:flex;flex-direction:column}
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg>.niva{order:-2;margin-bottom:.3em}
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg>figure.kd{order:-1;margin-top:0}
+/* Översikten först: löftet till vänster, hela systemet med vinsterna till höger */
+.md-typeset h1+.sidordning .zoom-forst{margin-top:.4rem}
+.md-typeset p.lofte{font-size:1.05rem;line-height:1.45;color:var(--ink);margin:.2em 0 .6em}
+.md-typeset p.varning-kort{font-size:.7rem;line-height:1.5;background:var(--soft);border-radius:12px;padding:.5em .8em;margin:.6em 0}
+.zoom--pa .zoom-steg.forsta{justify-content:flex-start;padding-top:1rem;min-height:calc(100vh - 12rem)}
+.md-typeset .zoom--pa .zoom-steg.forsta p.lofte{font-size:1rem;line-height:1.45}
+.md-typeset .zoom--pa .zoom-steg.forsta p{font-size:.78rem}
+.md-typeset .zoom--pa .zoom-steg.forsta p.liten,.md-typeset .zoom--pa .zoom-steg.forsta p.varning-kort{font-size:.7rem}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>figure.kd{order:0}
+.md-typeset ol.vinst-lista{font-size:.74rem;margin:.4em 0 .8em;padding-left:1.4em}
+.md-typeset ol.vinst-lista li{margin:.15em 0}
+.zoom--pa ol.vinst-lista{display:none}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>p.lofte{order:-3}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>figure.kd{order:-2;margin:.4em 0}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>ol.vinst-lista{order:-1}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>figure.kd>svg{min-width:640px}

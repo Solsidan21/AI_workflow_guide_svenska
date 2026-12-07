@@ -6,26 +6,34 @@ hide:
 
 # Anställd: ett projekt per uppdrag
 
-*Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.*
-
-<p class="fakta"><span><b>En chatt</b> för att sätta upp</span><span><b>Hela uppdraget</b> i samma projekt</span><span><b>Jobbets data</b> stannar på jobbet</span></p>
-
-För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.
-
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
-
-!!! warning "Först: vad får du göra?"
-    Kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto.
-
 <div class="sidordning" markdown>
 
 <div class="sek-diagram" markdown>
 
-## Så fungerar det
+<div class="zoom zoom-forst" markdown>
 
-Ett projekt är en plats i Claude-appen där uppdraget redan finns. Scrolla, så visar diagrammet vad det innehåller. Exemplet är påhittat: en analytiker med ett kunduppdrag.
+<div class="zoom-steg forsta" id="anstalld-oversikt" markdown>
 
-<div class="zoom" markdown>
+<p class="lofte">Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.</p>
+
+Siffrorna i bilden är vad du får. Scrolla, så öppnar vi projektet och visar hur.
+
+<p class="liten">För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.</p>
+
+<p class="varning-kort"><b>Först:</b> kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto.</p>
+
+<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "anstalld/anstalld-oversikt.html"
+
+<ol class="vinst-lista">
+<li><b>Slipper förklara bakgrunden.</b> Projektet kan redan uppdraget.</li>
+<li><b>Svar i ert format,</b> med era begrepp.</li>
+<li><b>Hela uppdraget på ett ställe,</b> en ny chatt per uppgift.</li>
+<li><b>Jobbets data stannar på jobbet,</b> allt ligger på jobbets konto.</li>
+</ol>
+
+</div>
 
 <div class="zoom-steg" id="anstalld-projekt" markdown>
 
@@ -36,6 +44,8 @@ Ett projekt är en plats i Claude-appen där uppdraget redan finns. Scrolla, så
 **Instruktionerna** säger hur Claude ska arbeta, med bolagets format och dina regler. **Minnet** håller kunden, frågan och vem som granskar. **Arbetsytan** är där du arbetar. **Uppdragsmappen** har underlaget som text. Den är uppdragets project brain.
 
 Till höger bolagets eget company brain, om arbetsgivaren har ett. Projektet läser det men ändrar inget. Till vänster, streckat, ditt eget second brain om du vill ha ett: hur du jobbar, aldrig bolagets data. Har du inget av dem är uppdragsmappen allt projektet behöver.
+
+<p class="liten">Så uppstår siffrorna från översikten: minnet och mappen gör att du slipper förklara (1), instruktionerna ger ert format (2), en chatt per uppgift håller ihop uppdraget (3) och jobbkontot håller datan på jobbet (4).</p>
 
 --8<-- "anstalld/anstalld-projekt-n2-start.html"
 
