@@ -8,16 +8,9 @@ hide:
 
 *Samma AI för alla. Skillnaden är vad den får att arbeta med.*
 
-<div class="vem" markdown="0">
-<h2 id="valj-ditt-exempel">Vem är du?</h2>
-<p>Välj det som passar bäst. Du ser hur ett upplägg kan se ut för dig, nivå för nivå, och får en färdig prompt att börja med.</p>
-<div class="exempel-val">
-<a href="kursprojekt/"><b>Jag pluggar</b><span>Kurser med tentor, inlämningar och presentationer.</span><i>Se exemplet →</i></a>
-<a href="jobbprojekt/"><b>Jag jobbar</b><span>Uppdrag och möten, med jobbets regler och konto.</span><i>Se exemplet →</i></a>
-<a href="eget-bolag/"><b>Jag driver eget företag</b><span>Kunder, ekonomi och leverans i ett litet företag.</span><i>Se exemplet →</i></a>
-<a href="privatliv/"><b>Mitt privatliv</b><span>Jobbsök, maten och privatekonomin.</span><i>Se exemplet →</i></a>
-</div>
-</div>
+<div class="topp" markdown>
+
+<div class="topp-problem" markdown>
 
 ## Känner du igen dig?
 
@@ -25,7 +18,11 @@ hide:
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
 
-Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning, och det tar bara några minuter att komma igång. Du behöver inget system för att börja: vet du vad du vill ha, till exempel en kurs, väljer du ditt exempel ovan.
+Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det tar några minuter.
+
+</div>
+
+<div class="topp-vaxer" markdown>
 
 ## Ett system växer i steg
 
@@ -39,7 +36,7 @@ Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning,
 <text class="s" x="160" y="124" text-anchor="middle">resultat</text>
 <text class="s" x="160" y="144" text-anchor="middle">minne</text>
 </svg>
-<figcaption><span class="step">Steg 1</span><b>Ett projekt</b>Här börjar alla. För många räcker det.</figcaption>
+<figcaption><span class="step">Steg 1</span><b>Ett projekt</b>Här börjar alla, för det du gör mest. För många räcker det.</figcaption>
 </figure>
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v2t"><title id="v2t">Två projekt som läser från ett gemensamt second brain</title>
@@ -73,7 +70,22 @@ Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning,
 </figure>
 </div>
 
-Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig själva, och först då behövs ett second brain och någon som förvaltar det.
+
+</div>
+
+</div>
+
+<div class="vem" markdown="0">
+<h2 id="valj-ditt-exempel">Vad beskriver dig bäst, för det du vill göra i Claude?</h2>
+<p>Du kan känna igen dig i flera. Välj det du vill börja med och bygga först, så får du se hur det kan se ut och en färdig prompt.</p>
+<div class="exempel-val">
+<a href="kursprojekt/"><b>Student</b><span>Kurser, tentor, inlämningar och presentationer.</span></a>
+<a href="jobbprojekt/"><b>Anställd</b><span>Uppdrag och möten, med jobbets regler och konto.</span></a>
+<a href="eget-bolag/"><b>Företagare</b><span>Driver eget eller leder ett mindre företag: kunder, ekonomi, leverans.</span></a>
+<a href="privatliv/"><b>Privatperson</b><span>Jobbsök, vardag och privatekonomi.</span></a>
+</div>
+</div>
+
 
 <div class="startprompt" markdown>
 

@@ -20,7 +20,7 @@
 
 ## Setup-sessionen
 
-- Läsarens första steg är prompten på startsidan och sidan Kom igång, eller, för den som vet vad hen vill ha, startprompten på ett exempel (Jag pluggar, Jag jobbar, Jag driver eget företag, Mitt privatliv). Den första pekar på `setup/setup-session.md`, som är instruktionen läsarens AI följer. Filerna i `setup/` är skrivna till AI:n, inte till läsaren.
+- Läsarens första steg är prompten på startsidan och sidan Kom igång, eller, för den som vet vad hen vill ha, startprompten på ett exempel (Student, Anställd, Företagare, Privatperson). Den första pekar på `setup/setup-session.md`, som är instruktionen läsarens AI följer. Filerna i `setup/` är skrivna till AI:n, inte till läsaren.
 - Prompterna på exempelsidorna (avsnittet "Så kommer du igång") är korta startprompter som börjar med "Hjälp mig sätta upp det här projektet för ..." och inte förutsätter ett upplägg. De pekar på `setup/kursprojekt.md` (student) eller `setup/fokusprojekt.md` (övriga). Setup-sessionen känner igen den som bara vill ha ett projekt för en sak och ger då rätt startprompt ordagrant, ifylld med det den vet.
 - `setup/kursprojekt.md` är snabbspåret för kursprojekt: några minuter av användarens tid. AI:n tar själv reda på lärplattform, kursinfo och examinationsform, och användaren loggar bara in på lärplattformen själv. Fråga inte användaren om sådant AI:n kan ta reda på.
 - Lokala mappar med CLAUDE.md eller AGENTS.md räknas som samma byggsten som projekt. En läsare som arbetar så har inte gjort fel.

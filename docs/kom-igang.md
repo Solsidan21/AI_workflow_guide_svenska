@@ -4,7 +4,7 @@
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Jag pluggar](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 

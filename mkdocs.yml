@@ -100,11 +100,11 @@ extra:
 nav:
   - Start: index.md
   - Kom igång: kom-igang.md
-  - "Vem är du?":
-      - "Jag pluggar": kursprojekt.md
-      - "Jag jobbar": jobbprojekt.md
-      - "Jag driver eget företag": eget-bolag.md
-      - "Mitt privatliv": privatliv.md
+  - "Exempel":
+      - "Student": kursprojekt.md
+      - "Anställd": jobbprojekt.md
+      - "Företagare": eget-bolag.md
+      - "Privatperson": privatliv.md
   - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":

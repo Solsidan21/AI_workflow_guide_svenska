@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Jag pluggar: ett projekt per kurs
+# Student: ett projekt per kurs
 
 *En kurs, ett projekt och materialet i en form som Claude läser bra. Några minuter av din tid, sedan arbetar Claude själv. Det håller hela terminen.*
 
@@ -139,7 +139,7 @@ Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det gör
 - **Handledaren ger respons på frågan, metoden och tolkningen.** Utkasten till texten läser hen sist, före inlämning och presentation.
 - **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
 
-Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Jag jobbar](jobbprojekt.md) och [Mitt privatliv](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
+Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatperson](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
 
 ## Sammanfattning
 

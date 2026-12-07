@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Jag jobbar: ett projekt per uppdrag
+# Anställd: ett projekt per uppdrag
 
 *Ett uppdrag, ett projekt och underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
 
@@ -143,7 +143,7 @@ Mappen är allt projektet arbetar utifrån: originalen orörda och samma innehå
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
-I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Jag driver eget företag](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
+I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
 
 ??? begrepp "Begrepp: Project brain"
     --8<-- "project-brain.md"

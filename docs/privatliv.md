@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Mitt privatliv: jobbsök, mat och pengar
+# Privatperson: jobbsök, mat och pengar
 
 *Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
 
@@ -127,7 +127,7 @@ Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifte
 
 ## Samma flöde för stora beslut
 
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Jag pluggar](kursprojekt.md#ett-storre-arbete) och [Jag jobbar](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
 
 ## Sammanfattning
 

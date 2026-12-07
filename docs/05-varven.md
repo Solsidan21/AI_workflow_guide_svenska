@@ -22,7 +22,7 @@
 </div>
 </div>
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Varje exempel har en prompt för första varvet.
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Varje exempel har en prompt för första varvet.
 
 
 ## Två steg kommer av sig själva

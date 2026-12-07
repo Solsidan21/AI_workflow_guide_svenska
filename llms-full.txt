@@ -16,16 +16,9 @@ hide:
 
 *Samma AI för alla. Skillnaden är vad den får att arbeta med.*
 
-<div class="vem" markdown="0">
-<h2 id="valj-ditt-exempel">Vem är du?</h2>
-<p>Välj det som passar bäst. Du ser hur ett upplägg kan se ut för dig, nivå för nivå, och får en färdig prompt att börja med.</p>
-<div class="exempel-val">
-<a href="kursprojekt/"><b>Jag pluggar</b><span>Kurser med tentor, inlämningar och presentationer.</span><i>Se exemplet →</i></a>
-<a href="jobbprojekt/"><b>Jag jobbar</b><span>Uppdrag och möten, med jobbets regler och konto.</span><i>Se exemplet →</i></a>
-<a href="eget-bolag/"><b>Jag driver eget företag</b><span>Kunder, ekonomi och leverans i ett litet företag.</span><i>Se exemplet →</i></a>
-<a href="privatliv/"><b>Mitt privatliv</b><span>Jobbsök, maten och privatekonomin.</span><i>Se exemplet →</i></a>
-</div>
-</div>
+<div class="topp" markdown>
+
+<div class="topp-problem" markdown>
 
 ## Känner du igen dig?
 
@@ -33,7 +26,11 @@ hide:
 - Du förklarar vem du är och vad som gäller, **varje gång**.
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
 
-Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning, och det tar bara några minuter att komma igång. Du behöver inget system för att börja: vet du vad du vill ha, till exempel en kurs, väljer du ditt exempel ovan.
+Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det tar några minuter.
+
+</div>
+
+<div class="topp-vaxer" markdown>
 
 ## Ett system växer i steg
 
@@ -47,7 +44,7 @@ Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning,
 <text class="s" x="160" y="124" text-anchor="middle">resultat</text>
 <text class="s" x="160" y="144" text-anchor="middle">minne</text>
 </svg>
-<figcaption><span class="step">Steg 1</span><b>Ett projekt</b>Här börjar alla. För många räcker det.</figcaption>
+<figcaption><span class="step">Steg 1</span><b>Ett projekt</b>Här börjar alla, för det du gör mest. För många räcker det.</figcaption>
 </figure>
 <figure>
 <svg viewBox="0 0 320 200" role="img" aria-labelledby="v2t"><title id="v2t">Två projekt som läser från ett gemensamt second brain</title>
@@ -81,7 +78,22 @@ Räcker det med en punkt? Ja. Då hjälper ett projekt med materialet i ordning,
 </figure>
 </div>
 
-Du börjar med ett projekt för det du gör mest. Fler projekt kommer av sig själva, och först då behövs ett second brain och någon som förvaltar det.
+
+</div>
+
+</div>
+
+<div class="vem" markdown="0">
+<h2 id="valj-ditt-exempel">Vad beskriver dig bäst, för det du vill göra i Claude?</h2>
+<p>Du kan känna igen dig i flera. Välj det du vill börja med och bygga först, så får du se hur det kan se ut och en färdig prompt.</p>
+<div class="exempel-val">
+<a href="kursprojekt/"><b>Student</b><span>Kurser, tentor, inlämningar och presentationer.</span></a>
+<a href="jobbprojekt/"><b>Anställd</b><span>Uppdrag och möten, med jobbets regler och konto.</span></a>
+<a href="eget-bolag/"><b>Företagare</b><span>Driver eget eller leder ett mindre företag: kunder, ekonomi, leverans.</span></a>
+<a href="privatliv/"><b>Privatperson</b><span>Jobbsök, vardag och privatekonomi.</span></a>
+</div>
+</div>
+
 
 <div class="startprompt" markdown>
 
@@ -132,7 +144,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Jag pluggar](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) eller [Mitt privatliv](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte setup-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Student](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) eller [Privatperson](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 
@@ -201,7 +213,7 @@ hide:
   - toc
 ---
 
-# Jag pluggar: ett projekt per kurs
+# Student: ett projekt per kurs
 
 *En kurs, ett projekt och materialet i en form som Claude läser bra. Några minuter av din tid, sedan arbetar Claude själv. Det håller hela terminen.*
 
@@ -336,7 +348,7 @@ Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det gör
 - **Handledaren ger respons på frågan, metoden och tolkningen.** Utkasten till texten läser hen sist, före inlämning och presentation.
 - **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
 
-Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Jag jobbar](jobbprojekt.md) och [Mitt privatliv](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
+Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatperson](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
 
 ## Sammanfattning
 
@@ -390,7 +402,7 @@ hide:
   - toc
 ---
 
-# Jag jobbar: ett projekt per uppdrag
+# Anställd: ett projekt per uppdrag
 
 *Ett uppdrag, ett projekt och underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
 
@@ -529,7 +541,7 @@ Mappen är allt projektet arbetar utifrån: originalen orörda och samma innehå
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
-I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Jag driver eget företag](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
+I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
 
 ??? begrepp "Begrepp: Project brain"
     **Vad det är:** Allt ett projekt arbetar utifrån, i en form som Claude läser bra: originalen som kvitton, samma innehåll som Markdown och det som byggts ovanpå, till exempel ett tentaindex. För en kurs är det kurslitteraturen, föreläsningarna och gamla tentor. På ett jobb är det kundens eller uppdragets underlag. Det etablerade ordet är kunskapsbas (knowledge base), eller projektets enda källa till sanning.
@@ -554,7 +566,7 @@ hide:
   - toc
 ---
 
-# Jag driver eget företag
+# Företagare: eget företag eller ledning
 
 *Ett arbetsflöde i taget, och ett company brain som växer fram när fler delar behöver samma sak.*
 
@@ -718,7 +730,7 @@ hide:
   - toc
 ---
 
-# Mitt privatliv: jobbsök, mat och pengar
+# Privatperson: jobbsök, mat och pengar
 
 *Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
 
@@ -841,7 +853,7 @@ Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifte
 
 ## Samma flöde för stora beslut
 
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Jag pluggar](kursprojekt.md#ett-storre-arbete) och [Jag jobbar](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
 
 ## Sammanfattning
 
@@ -1080,7 +1092,7 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md).
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md).
 
 
 ## Lager av regler
@@ -1373,7 +1385,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
 
 
 ## Steg 1: ett projekt
@@ -1506,7 +1518,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 </div>
 </div>
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Varje exempel har en prompt för första varvet.
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Varje exempel har en prompt för första varvet.
 
 
 ## Två steg kommer av sig själva
@@ -1607,7 +1619,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 Står samma regel på tre ställen kommer de förr eller senare att säga olika saker. Ge därför varje sort ett original och låt resten peka dit.
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Diagrammen visar var arbetet sker i varje exempel.
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Diagrammen visar var arbetet sker i varje exempel.
 
 
 ## Platstabellen
@@ -1675,7 +1687,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ---
 
-Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
+Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Företagare](eget-bolag.md) · [Privatperson](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
 
 
 ## Ordningen
@@ -2190,7 +2202,7 @@ Känsligt material hör hemma i projekt med begränsad åtkomst, aldrig i repot.
 
 ## När hjärnorna ska prata med varandra
 
-Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [Jag driver eget företag](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
+Även om varje anställd har ett eget system behöver de prata med varandra. Beslut, kunder och status behöver en gemensam nivå som allas Claude läser från och skriver till enligt tydliga regler, med en skrivare per del. Annars blir varje system en egen ö. Hur ett sådant **company brain** kan se ut, med vem som skriver vad och var det kan ligga, visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Vilket verktyg som passar beror mest på vad bolaget redan använder: SharePoint, Drive, Notion, en wiki eller GitHub.
 
 På Team och Enterprise kan projekt i Claude delas. Alla får samma instruktioner och material, men var och en har sina egna chattar, så ett delat projekt är en gemensam utgångspunkt, inte ett gemensamt minne.
 
@@ -2258,7 +2270,7 @@ Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojek
 
 Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 
-Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. De streckade rutorna, **Vardag** och **Privatekonomi**, är projekt jag ska skapa. De passar in som de andra: de läser profilen och reglerna i Second Brain, skriver sina egna rader och lämnar förslag till förvaltaren. Hur sådana projekt kan se ut visar exemplet [Mitt privatliv](privatliv.md).
+Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. De streckade rutorna, **Vardag** och **Privatekonomi**, är projekt jag ska skapa. De passar in som de andra: de läser profilen och reglerna i Second Brain, skriver sina egna rader och lämnar förslag till förvaltaren. Hur sådana projekt kan se ut visar exemplet [Privatperson](privatliv.md).
 
 Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
 
@@ -2349,7 +2361,7 @@ Flera projektinstruktioner upprepar fortfarande arket, planen för plugget sakna
 
 ## Exemplen i samma form
 
-Exemplen är byggda på samma sätt, med samma zoom: [Jag pluggar](kursprojekt.md), [Jag jobbar](jobbprojekt.md), [Jag driver eget företag](eget-bolag.md) och [Mitt privatliv](privatliv.md).
+Exemplen är byggda på samma sätt, med samma zoom: [Student](kursprojekt.md), [Anställd](jobbprojekt.md), [Företagare](eget-bolag.md) och [Privatperson](privatliv.md).
 
 Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md)
 

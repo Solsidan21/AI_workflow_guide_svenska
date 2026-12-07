@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Jag driver eget företag
+# Företagare: eget företag eller ledning
 
 *Ett arbetsflöde i taget, och ett company brain som växer fram när fler delar behöver samma sak.*
 
