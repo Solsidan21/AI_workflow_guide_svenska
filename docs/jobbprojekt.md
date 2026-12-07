@@ -165,7 +165,7 @@ Tre uppgifter i exemplet, var och en ett spår från underlag till leverans. Cla
 <details class="note" markdown>
 <summary>Så kan det se ut när det har vuxit</summary>
 
-Flera projekt, arbetsanteckningar som bara du läser och schemalagda uppgifter som veckorapporten. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
+Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som veckorapporten. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
 
 --8<-- "anstalld/n1.html"
 
@@ -181,7 +181,7 @@ Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude 
 
 <div markdown>
 
-**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: gemensamma arbetsanteckningar.
+**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: ett eget second brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

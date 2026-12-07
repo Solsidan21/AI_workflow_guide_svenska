@@ -63,23 +63,23 @@ Det tunga arbetet, att skriva om materialet, tar ofta under en halvtimme med sub
 
 ## Jobbprojekt
 
-Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: ett uppdrag, en kund eller en roll. Prompten kommer ofta från sidan "Anställd: ett jobbprojekt" och bakgrunden är då kort, så fråga det som saknas en fråga i taget. Följ stegen nedan som vanligt, med de här tilläggen:
+Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: ett uppdrag, en kund eller en roll. Prompten kommer ofta från sidan "Anställd: ett projekt per uppdrag" och bakgrunden är då kort, så fråga det som saknas en fråga i taget. Följ stegen nedan som vanligt, med de här tilläggen:
 
 1. **Vad är tillåtet, först av allt.** Fråga om arbetsplatsen har regler för AI och om jobbet har ett eget konto, till exempel Claude Team eller Enterprise. Finns ett jobbkonto ska projektet ligga där, inte i användarens privata konto. Vet hen inte, föreslå att hen frågar sin chef innan ni lägger in kunduppgifter eller interna dokument. Skriv in reglerna i instruktionerna.
 2. **Originalen ligger kvar.** Bolagets filer ligger ofta i SharePoint, OneDrive, Drive eller mejl. Kopiera bara det användaren får kopiera till en egen mapp, och skriv om det till Markdown där. Det som inte får flyttas läser du där det ligger, om du har en koppling, annars inte alls.
 3. **Underlaget är uppdragets project brain:** riktlinjer, mallar, tidigare leveranser och det uppdraget bygger på, strukturerat så att du hittar rätt. Märk det du själv lägger till.
 4. **Instruktionerna** säger vad uppdraget är, bolagets begrepp och format, vad du inte får göra och var underlaget ligger.
-5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (se sidan Småföretagare: ditt bolag) som en idé till senare.
+5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (se sidan "Företagare: eget företag eller ledning") som en idé till senare.
 
 ## Bolagsprojekt
 
-Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett bolag och vill börja med ett arbetsflöde, till exempel offerter, kundfrågor eller rapporter. Prompten kommer ofta från sidan "Småföretagare: ditt bolag". Följ stegen nedan som vanligt, med de här tilläggen:
+Står det "Mall: bolagsprojekt" i bakgrunden äger eller driver användaren ett bolag och vill börja med ett arbetsflöde, till exempel offerter, kundfrågor eller rapporter. Prompten kommer ofta från sidan "Företagare: eget företag eller ledning". Följ stegen nedan som vanligt, med de här tilläggen:
 
 1. **Ett arbetsflöde.** Bakgrunden har en rad "Uppgifter" (till exempel löpande bokföring, fakturering, moms). Utgå från den: ta reda på vad varje uppgift innebär, hur ofta den görs och vilket material den bygger på, och låt materialets struktur och instruktionerna följa uppgifterna. Saknas raden eller är den inte ifylld, fråga vilka uppgifter arbetsflödet består av. Vill användaren ta hela bolaget på en gång, föreslå att ni börjar med det arbetsflöde som tar mest tid eller där misstag kostar mest, och att resten kommer efter hand.
 2. **Konto och personer.** Fråga hur många som ska använda projektet och vilket konto bolaget har. Att dela ett projekt kräver Team eller Enterprise (steg 3).
 3. **Originalen som kvitton.** PDF:er och andra original sparas orörda och innehållet skrivs om till Markdown, med samma struktur för varje kund eller ärende. Ark behålls som ark.
 4. **En skrivare per del.** Skriv in i instruktionerna vem som äger vad, till exempel prislistan eller mallarna, och att andra föreslår ändringar i stället för att skriva själva.
-5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till avsnittet om company brain på sidan "Småföretagare: ditt bolag". Användarens eget system som person hålls skilt från bolagets.
+5. **Bygg inget company brain nu.** Säg att det gemensamma för flera arbetsflöden och personer kan bli bolagets company brain senare, och hänvisa till avsnittet om company brain på sidan "Företagare: eget företag eller ledning". Användarens eget system som person hålls skilt från bolagets.
 
 ## Privat projekt
 

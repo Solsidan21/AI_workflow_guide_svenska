@@ -64,7 +64,7 @@ open(os.path.join(OUT, "stor.html"), "w").write(stor)
 
 SIDOR = {
     "student": ("kursprojektet", "second brain"),
-    "anstalld": ("uppdraget", "arbetsanteckningar"),
+    "anstalld": ("uppdraget", "second brain"),
     "foretagare": ("ett arbetsflöde", "company brain"),
     "privatliv": ("ett område", "second brain"),
 }
