@@ -6,12 +6,12 @@ hide:
 
 # Jag pluggar: ett projekt per kurs
 
-*En kurs, ett projekt och materialet i en form som Claude läser bra. Det tar en eftermiddag och håller hela terminen.*
+*En kurs, ett projekt och materialet i en form som Claude läser bra. Några minuter av din tid, sedan arbetar Claude själv. Det håller hela terminen.*
 
 !!! abstract "Kort version"
     - Skapa ett projekt med kursens namn. Inget mer.
-    - Välj hur kursen examineras och klistra in prompten längst ner i en ny chatt i projektet. Claude tar dig igenom resten.
-    - Kursens PDF:er görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp dem igen.
+    - Klistra in prompten i [Så kommer du igång](#sa-kommer-du-igang) i en ny chatt i projektet. Du behöver bara skriva kurs och lärosäte. Claude hittar resten, och du loggar in på lärplattformen.
+    - Kursens material görs om till Markdown en gång, i en mapp på din dator. Sedan laddar du aldrig upp PDF:er igen.
 
 ## Känner du igen dig?
 
@@ -129,7 +129,7 @@ Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma
 
 ## Så kommer du igång
 
-Det tar några minuter av din tid. Claude letar själv upp lärplattformen och kursen, och du behöver bara logga in.
+Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen och examinationen, och du behöver bara logga in.
 
 1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
 2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
@@ -148,7 +148,7 @@ Lärosäte:
 
 </div>
 
-När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där.
+När Claude är klar har du kursens material som Markdown i en mapp på datorn, instruktioner att klistra in och en prompt för första pluggchatten. Det fungerar bäst i Claude-appen på datorn, eftersom materialet hamnar i en mapp där. Använder du bara webbläsaren går det också, men då laddar du själv ned filerna från lärplattformen och upp dem i projektet.
 
 **Har du redan ett projekt för kursen?** Använd samma prompt där och skriv det i chatten. Claude går först igenom det som finns och frågar innan den ändrar något. När projektet läser Markdown-filerna kan du ta bort PDF:erna.
 
