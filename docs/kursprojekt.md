@@ -16,11 +16,23 @@ hide:
 
 <p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "student/student-oversikt-utan.html"
+
+</div>
+
+<div class="zoom-steg" id="student-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per kurs, i samma form
+
+Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. Har du flera kurser kan det som gäller alla, som hur du lär dig bäst, ligga på ett ställe som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 --8<-- "student/student-oversikt.html"
 

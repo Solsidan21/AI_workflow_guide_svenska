@@ -155,7 +155,7 @@ OVERSIKT = {
         ut_utan=[("Svar", "gäller bara där")],
         vinster=[("Nästa ansökan från förra", ["CV och brev finns redan", "i stället för att börja om"], ["Varje ansökan", "börjar från noll"], 3),
                  ("Du bestämmer", ["Claude förbereder,", "inget skickas utan ditt ja"], ["Inga regler för vad", "Claude får göra"], 0),
-                 ("Samma form för mat och pengar", ["Vardag och Privatekonomi", "byggs likadant, senare"], ["Varje område", "uppfinns på nytt"], "projekt"),
+                 ("Samma form för mat och pengar", ["Vardag och Privatekonomi", "byggs likadant, senare"], ["Varje område", "uppfinns på nytt"], "syskon"),
                  ("Privat i ditt eget konto", ["inga bankinloggningar,", "inget på jobbets konto"], ["Privat och jobb", "blandas lätt"], "konto")])),
 }
 for persona, (namn, d) in OVERSIKT.items():

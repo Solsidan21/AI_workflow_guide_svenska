@@ -16,11 +16,23 @@ hide:
 
 <p class="lofte">Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "smaforetagare/smaforetagare-oversikt-utan.html"
+
+</div>
+
+<div class="zoom-steg" id="smaforetagare-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per arbetsflöde, i samma form
+
+Varje arbetsflöde i bolaget får ett eget projekt, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. När fler flöden behöver samma regler, priser och mallar samlas de i ett company brain som du äger och som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 --8<-- "smaforetagare/smaforetagare-oversikt.html"
 

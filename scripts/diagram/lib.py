@@ -490,7 +490,7 @@ def oversikt(d, smal=False):
     # fler projekt i samma form: en bunt bakom och en rad under
     for o in ((12, 6) if smal else (18, 9)):
         D_.a(f'<rect x="{PX + o}" y="{PY - o}" width="{PW}" height="{PH}" rx="20" fill="#f6f8fd" stroke="{P}" stroke-opacity=".45" stroke-width="1.6"/>')
-    px_ = PX
+    px_ = PX + (34 if any(x[3] == "syskon" for x in v) else 0)
     for k, namn in enumerate(d.get("syskon", []) + ["+ nästa"]):
         w_ = 30 + len(namn) * 8.4
         sista = k == len(d.get("syskon", []))
@@ -536,6 +536,8 @@ def oversikt(d, smal=False):
         for m in malen:
             if m == "konto":
                 bx, by = (KX + 26 if vanster or smal else KX + KW - 26), KY + KH - 22
+            elif m == "syskon":
+                bx, by = PX + 14, PY + PH + 27
             elif m == "projekt":
                 bx, by = (PX + 4 if vanster else PX + PW - 4), PY + 4
             elif isinstance(m, tuple):  # ("in", i): en ruta som går in

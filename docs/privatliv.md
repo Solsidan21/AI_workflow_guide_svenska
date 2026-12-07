@@ -16,11 +16,23 @@ hide:
 
 <p class="lofte">Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "privatliv/privat-oversikt-utan.html"
+
+</div>
+
+<div class="zoom-steg" id="privat-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per område, i samma form
+
+Varje område i livet får ett eget projekt, här Karriär, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. När flera områden behöver samma sak, som din profil, kan den ligga i ett second brain som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 --8<-- "privatliv/privat-oversikt.html"
 

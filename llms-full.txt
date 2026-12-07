@@ -235,11 +235,23 @@ hide:
 
 <p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+(Diagram: Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.)
+
+</div>
+
+<div class="zoom-steg" id="student-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per kurs, i samma form
+
+Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. Har du flera kurser kan det som gäller alla, som hur du lär dig bäst, ligga på ett ställe som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 (Diagram: Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.)
 
@@ -700,11 +712,23 @@ hide:
 
 <p class="lofte">Claude som kan ett arbetsflöde i ditt bolag. Du börjar med det som tar mest tid, och resten växer fram när det behövs.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som klistrar in samma offertmall, prislista eller kundinfo i chatten varje gång, eller där det viktigaste om hur ni gör sitter i ditt huvud.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+(Diagram: Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.)
+
+</div>
+
+<div class="zoom-steg" id="smaforetagare-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per arbetsflöde, i samma form
+
+Varje arbetsflöde i bolaget får ett eget projekt, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. När fler flöden behöver samma regler, priser och mallar samlas de i ett company brain som du äger och som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 (Diagram: Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.)
 
@@ -910,11 +934,23 @@ hide:
 
 <p class="lofte">Claude som kan ditt jobbsök, din mat eller dina pengar. Börja med ett område. Claude förbereder, och du bestämmer.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som skriver om samma ansökan från noll, tänker ut middag varje dag eller stänger kontoutdraget utan att bli klokare.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+(Diagram: Översikt: du och ett projekt för ett område i livet, här Karriär, i ditt eget konto. Ditt material och annonser går in. Ansökningar och förslag som du godkänner kommer ut. Vinsterna: 1 nästa ansökan börjar från förra, 2 du bestämmer, Claude förbereder, 3 samma form för mat och pengar, 4 privat i ditt eget konto.)
+
+</div>
+
+<div class="zoom-steg" id="privat-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per område, i samma form
+
+Varje område i livet får ett eget projekt, här Karriär, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. När flera områden behöver samma sak, som din profil, kan den ligga i ett second brain som varje projekt läser. Så blir projekten ett system i stället för lösa chattar.
 
 (Diagram: Översikt: du och ett projekt för ett område i livet, här Karriär, i ditt eget konto. Ditt material och annonser går in. Ansökningar och förslag som du godkänner kommer ut. Vinsterna: 1 nästa ansökan börjar från förra, 2 du bestämmer, Claude förbereder, 3 samma form för mat och pengar, 4 privat i ditt eget konto.)
 
