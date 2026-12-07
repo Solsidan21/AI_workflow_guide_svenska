@@ -5,17 +5,18 @@ hide:
 
 # Min setup
 
-*Min egen setup som fallstudie, december 2026. Ett exempel, inte en mall.*
+*Min egen setup i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
 
 !!! abstract "Kort version"
     - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och tre schemalagda uppgifter.
     - Utanför ligger tjänsterna (Gmail, Kalender, GitHub, Drive, webben, trafikverktygen). Varje tjänst nås genom en **koppling**.
     - Inga linjer går från tjänsterna in i Second Brain. Arket får bara det projekten och uppgifterna skriver dit.
+    - Den är under arbete. Vardag och Privatekonomi är planerade projekt och står streckade.
     - Jag kom dit genom en gapanalys, och schemalagda uppgifter hittar aldrig på.
 
 ## Så ser det ut
 
-Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, och det är byggt i samma form som exemplen i de andra kapitlen.
+Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojekt, arbetsytan i kursprojektet. Det är mitt eget upplägg, ritat i samma form som exemplen.
 
 <div class="zoom" markdown>
 
@@ -27,7 +28,9 @@ Scrolla, så zoomar diagrammet in en nivå i taget: hela setupen, ett kursprojek
 
 Second Brain ägs av en förvaltare (Second Brain Admin), som fastställer de förslag som kommer från andra projekt. Fyra projekt och tre schemalagda uppgifter arbetar mot arket: de läser, skriver sina egna rader eller lämnar förslag. Till höger kopplingarna till tjänsterna utanför.
 
-Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
+Arket får bara det som projekten och uppgifterna skriver dit. Det är skillnaden mot ett upplägg där allt som kommer in landar i mitten. De streckade rutorna, **Vardag** och **Privatekonomi**, är projekt jag ska skapa. De passar in som de andra: de läser profilen och reglerna i Second Brain, skriver sina egna rader och lämnar förslag till förvaltaren. Hur sådana projekt kan se ut visar exemplet [Privatliv](privatliv.md).
+
+Hur systemet växer steg för steg: [kapitel 04](04-hur-systemet-vaxer.md).
 
 --8<-- "min-setup/n1.html"
 

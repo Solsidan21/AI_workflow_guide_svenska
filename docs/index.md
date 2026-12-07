@@ -27,8 +27,6 @@ Se hur ett upplägg ser ut för någon som du. Diagrammet zoomar in en nivå i t
 <a href="privatliv/"><b>Privatliv</b><span>Karriär, vardag och privatekonomi.</span></a>
 </div>
 
-Vill du se ett riktigt upplägg? [Så ser min setup ut](09-mitt-system.md).
-
 ## Ett system växer i steg
 
 <div class="diagram tre steg" markdown="0">
@@ -114,4 +112,4 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Guiden visar mitt eget upplägg som en mall, inget facit. [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min setup](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)

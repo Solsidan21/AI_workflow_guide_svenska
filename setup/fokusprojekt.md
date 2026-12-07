@@ -225,7 +225,7 @@ Avsluta kort:
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 | Privatliv: karriär, vardag och privatekonomi, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
-| Min setup: författarens system före och efter, ett kontextdiagram | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min setup: författarens eget system under arbete, som kontextdiagram (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
 
 ## Kom ihåg

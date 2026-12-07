@@ -84,6 +84,8 @@ Har användaren kommit via en av exempelsidorna i guiden (se kartan nedan) gäll
 
 **Hjälp användaren välja exempel.** Vet hen inte vilket som passar, beskriv vägarna kort (plugg, jobb, eget bolag, privatliv) och föreslå ett avsnitt att läsa innan hen svarar, enligt "Låt användaren läsa innan hen tar ställning" nedan. Exempelsidorna är de naturliga avsnitten: https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/, https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ och https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/. Säg att hen kan titta på diagrammet överst på sidan, som zoomar in en del i taget när hen scrollar. Det är ett exempel att känna igen sig i, inget facit.
 
+Föreslå inte sidan Min setup när användaren tar ställning. Den visar författarens eget upplägg under arbete och är ingen mall.
+
 Skriv mallen i promptens bakgrund. Har användaren valt Student, ta också reda på vilka examinerande moment kursen har (skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta, laboration) och skriv dem på raden "Examinerande moment". Har hen valt Småföretagare, skriv de uppgifter arbetsflödet består av på raden "Uppgifter". Projektets chatt använder raderna för att anpassa upplägget, och frågar själv om de saknas. Alla läsare är också privatpersoner: kommer någon via jobbet eller bolaget, säg kort att ett eget system för det privata, se Privatliv, hålls skilt och kan komma senare.
 
 **Lyssna efter PDF:er.** Det gäller alla, inte bara studenter. Berättar användaren att hen laddar upp PDF:er i chatten, till exempel kursböcker, rapporter, avtal eller mallar, eller har dem uppladdade i ett projekt, säg kort att det är det som oftast går att förbättra först: innehållet plockas ut till Markdown en gång, och sedan läser Claude bara det frågan gäller. Hänvisa till "PDF-problemet" i kapitel 01. Pluggar hen, föreslå en av hens kurser som fokus.
@@ -332,7 +334,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
 | Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
-| Min setup: författarens system som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min setup: författarens eget system under arbete (ingen mall, föreslå den inte när användaren väljer vad hen ska bygga), som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
