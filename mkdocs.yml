@@ -42,6 +42,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/zoom.js
+  - javascripts/stegen.js
 
 not_in_nav: |
   /integritet.md

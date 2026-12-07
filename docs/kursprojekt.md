@@ -201,13 +201,13 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jo
 
 ## Nästa steg
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
---8<-- "varv/liten-student.html"
+--8<-- "stegen/student.html"
 
 <div markdown>
 
-**Kursprojektet är ditt första varv.** Du sätter upp det, pluggar i det, ser vad som skaver och justerar. Nästa varv kommer när du har flera kurser: ett second brain som de delar.
+**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela en mapp med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

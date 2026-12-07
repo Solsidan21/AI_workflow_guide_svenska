@@ -185,15 +185,15 @@ Tre projekt, ett second brain i mitten som alla läser, en förvaltare som håll
 
 </details>
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
---8<-- "varv/liten-privatliv.html"
+--8<-- "stegen/privatliv.html"
 
 <div markdown>
 
-**Det första området är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när flera områden behöver samma sak: ett second brain.
+**Du börjar med steg 1.** Du sätter upp det första området, använder det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när flera områden behöver samma sak om dig: ett second brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

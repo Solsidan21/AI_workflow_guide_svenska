@@ -127,7 +127,7 @@ Tre saker kan kallas hjärnor. Bara den första behövs.
 | **Company brain**, om det finns | Bolaget | Gemensamma mallar, rutiner och läget i bolaget | Projektet läser, men ändrar inget |
 | **Second brain**, valfritt | Du | Hur du jobbar och vill ha hjälp | Dina egna projekt |
 
-Inget kopieras från jobbet till ditt eget. De flesta arbetsgivare har inget company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
+Inget kopieras från jobbet till ditt eget. Alla arbetsgivare har inte ett company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
 
 ## Det här får du
 
@@ -173,15 +173,15 @@ Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som
 
 Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
---8<-- "varv/liten-anstalld.html"
+--8<-- "stegen/anstalld.html"
 
 <div markdown>
 
-**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: ett eget second brain.
+**Du börjar med steg 1.** Du sätter upp uppdraget, arbetar i det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när flera uppdrag behöver samma sak om dig: ett eget second brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

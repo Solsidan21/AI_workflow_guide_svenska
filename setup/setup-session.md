@@ -311,7 +311,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ämne | Länk för användaren |
 |---|---|
 | Vad användaren lägger grunden till | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/ |
-| Hur ett system växer, kort på startsidan | https://solsidan21.github.io/AI_workflow_guide_svenska/#ett-system-vaxer-i-steg |
+| Hur ett system växer, steg för steg (exempelsidorna har samma steg animerade, per spår) | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
 | Varför instruktioner och kontext slår långa prompter | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#kort-fraga-ratt-svar |
 | Varför stora PDF:er ger sämre svar | https://solsidan21.github.io/AI_workflow_guide_svenska/01-fran-chatt-till-system/#pdf-problemet |
 | Byggstenarna, vad ett projekt är och att mappar med CLAUDE.md är samma sak | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#byggstenarna |

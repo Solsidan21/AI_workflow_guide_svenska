@@ -126,3 +126,49 @@ path.varv{fill:none}
 .md-typeset .nasta-varv p{margin:.3em 0}
 .varv-etikett{paint-order:stroke;stroke:var(--bg)!important;stroke-width:7px;stroke-linejoin:round}
 .md-typeset .nasta-varv .varv-etikett{stroke:var(--proj-bg)!important}
+
+/* Så växer det: mappar med innehållet synligt, ett steg i taget (scripts/build_stegen.py, stegen.js) */
+.md-typeset .stegen{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:8px;max-width:36rem;margin:1.2rem 0}
+.md-typeset .stegen .st-rubrik{margin:4px 6px 0;font:600 1rem/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
+.stegen .st-yta{position:relative;background:var(--soft);border-radius:14px;overflow:hidden}
+.stegen .st-yta>svg{width:100%;max-height:320px;height:auto;display:block;margin:0 auto;transition:opacity .4s}
+.stegen text{font-family:Inter,system-ui,sans-serif;fill:var(--ink)}
+.stegen .st-lag{opacity:0;transition:opacity .6s ease,transform .7s cubic-bezier(.3,.7,.2,1);transform:translateY(10px);transform-box:fill-box}
+.stegen[data-steg="1"] .st-s1,.stegen[data-steg="2"] .st-s2,.stegen[data-steg="3"] .st-s3{opacity:1;transform:none}
+.st-f{stroke-width:1.6}.st-f-proj{fill:var(--proj-bg);stroke:var(--proj)}.st-f-sb{fill:var(--sb-bg);stroke:var(--sb)}.st-f-forv{fill:var(--forv-bg);stroke:var(--forv)}
+.st-tab-proj{fill:var(--proj)}.st-tab-sb{fill:var(--sb)}.st-tab-forv{fill:var(--forv)}
+.stegen .st-h-proj{fill:var(--proj-t)}.stegen .st-h-sb{fill:var(--sb-t)}.stegen .st-h-forv{fill:var(--forv-t)}
+.st-hd{font-size:15px;font-weight:700}.st-14{font-size:14px}.st-12{font-size:12px}.st-fil{font-size:13px}.st-b{font-weight:600}
+.stegen .st-sm{font-size:11.5px;fill:var(--mute)}
+.stegen .st-sm.st-h-forv{fill:var(--forv-t)}
+.st-doc{fill:var(--card);stroke:var(--mute);stroke-width:1.2}
+.st-read{stroke:var(--mute);stroke-width:2;stroke-dasharray:5 4;fill:none}
+.st-own{stroke:var(--forv);stroke-width:3.5;fill:none;stroke-linecap:round}
+.st-prop{stroke:var(--forv);stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round;fill:none}
+.st-ovan{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:6 4}
+.st-forslag{fill:var(--forv-bg)}
+.stegen .st-varv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0;pointer-events:none;transition:opacity .35s}
+.stegen .st-varv svg{width:56px;height:56px}
+.stegen .st-varv span{font-weight:600;font-size:15px}
+.stegen .st-varv small{font-size:13px;color:var(--mute)}
+.st-ring{fill:none;stroke-width:4;stroke-linecap:round}.st-ring-a{stroke:var(--ink)}.st-ring-b{stroke:var(--mute)}
+.st-pil{fill:none;stroke:var(--mute);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.stegen.varvar .st-varv{opacity:1}
+.stegen.varvar .st-yta>svg{opacity:.05}
+.stegen.varvar .st-varv svg{animation:st-snurr 1.3s ease-in-out}
+@keyframes st-snurr{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.md-typeset .stegen .st-bild{margin:0 6px;font-size:.78rem;line-height:1.45;color:var(--mute);min-height:2.9em}
+.md-typeset .stegen .st-bild b{color:var(--ink)}
+.stegen .st-knappar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:0 2px}
+.stegen .st-knappar button{font:600 13px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.stegen .st-knappar button i{width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.5}
+.stegen .st-knappar button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.stegen .st-knappar button[aria-pressed=true] i{opacity:1}
+.stegen .st-knappar button[data-n="1"][aria-pressed=true] i{background:var(--proj)}
+.stegen .st-knappar button[data-n="2"][aria-pressed=true] i{background:var(--sb)}
+.stegen .st-knappar button[data-n="3"][aria-pressed=true] i{background:var(--forv)}
+.stegen .st-knappar .st-igen{margin-left:auto;border:0;padding:0 6px;text-decoration:underline;text-underline-offset:3px}
+.stegen .st-knappar button:focus-visible{outline:2px solid var(--proj);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.stegen .st-lag,.stegen .st-yta>svg,.stegen .st-varv{transition:none}.stegen.varvar .st-varv svg{animation:none}}
+.md-typeset .vaxer-sa{display:grid;gap:.6rem 1.8rem;align-items:center}
+@media(min-width:60em){.md-typeset .vaxer-sa{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.md-typeset .vaxer-sa .stegen{margin:0}}

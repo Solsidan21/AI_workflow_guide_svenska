@@ -169,15 +169,15 @@ Ett projekt per del av bolaget, och i mitten ett company brain med en förvaltar
 
 </details>
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
---8<-- "varv/liten-foretagare.html"
+--8<-- "stegen/foretagare.html"
 
 <div markdown>
 
-**Det första arbetsflödet är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när fler delar av bolaget behöver samma regler: ett company brain.
+**Du börjar med steg 1.** Du sätter upp det första arbetsflödet, använder det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när fler delar av bolaget behöver samma regler: ett company brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

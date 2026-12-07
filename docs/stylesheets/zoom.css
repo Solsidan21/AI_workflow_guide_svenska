@@ -62,20 +62,14 @@
 
 /* Startsidan på en skärm: problembild och växande bredvid varandra, valet under */
 .md-typeset .topp{display:grid;grid-template-columns:minmax(0,1fr);gap:0 2.4rem;align-items:start}
-@media(min-width:60em){.md-typeset .topp{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr)}}
+.md-typeset .topp-problem{max-width:44rem}
+.md-typeset p.borjar{font-size:.95rem;margin:1.2em 0 0;max-width:44rem}
 .md-typeset .topp h2{margin-top:.4em;font-size:1.15rem}
 .md-typeset .topp ul{margin-top:.4em}
-.md-typeset .topp-vaxer .diagram.tre{margin:.6em 0;gap:.6rem}
-.md-typeset .topp-vaxer .diagram figure{padding:.4rem}
-.md-typeset .topp-vaxer .diagram figcaption{font-size:.62rem}
-.md-typeset .topp-vaxer>p{font-size:.72rem;color:var(--mute);margin:.2em 0 0}
 .md-typeset .vem{margin:1.2rem 0 1.6rem;padding:1.1rem 1.3rem 1.2rem}
 .md-typeset .vem h2{font-size:1.25rem}
 .md-typeset .vem .exempel-val{margin:.8em 0 0}
 .md-typeset .vem .exempel-val a{min-height:0;padding:.8em 1em}
-.md-typeset .topp-vaxer .diagram.tre{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:30em){.md-typeset .topp-vaxer .diagram.tre{grid-template-columns:minmax(0,1fr)}}
-.md-typeset .topp-vaxer .diagram figcaption b{font-size:.68rem}
 .md-typeset .topp-problem li,.md-typeset .topp-problem p{font-size:.78rem}
 .md-typeset .topp+.vem{margin-top:.6rem}
 .md-typeset .vem>p{font-size:.75rem}

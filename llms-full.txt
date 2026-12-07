@@ -30,58 +30,9 @@ Räcker det med en punkt? Då hjälper ett projekt med materialet i ordning. Det
 
 </div>
 
-<div class="topp-vaxer" markdown>
-
-## Ett system växer i steg
-
-<div class="diagram tre steg" markdown="0">
-<figure>
-<svg viewBox="0 0 320 200" role="img" aria-labelledby="v1t"><title id="v1t">Ett projekt med regler, material, resultat och minne inuti</title>
-<rect class="box proj" x="70" y="26" width="180" height="148" rx="14"/>
-<text class="tb proj-t" x="160" y="54" text-anchor="middle">Projekt</text>
-<text class="s" x="160" y="84" text-anchor="middle">regler</text>
-<text class="s" x="160" y="104" text-anchor="middle">material</text>
-<text class="s" x="160" y="124" text-anchor="middle">resultat</text>
-<text class="s" x="160" y="144" text-anchor="middle">minne</text>
-</svg>
-<figcaption><span class="step">Steg 1</span><b>Ett projekt</b>Här börjar alla, för det du gör mest. För många räcker det.</figcaption>
-</figure>
-<figure>
-<svg viewBox="0 0 320 200" role="img" aria-labelledby="v2t"><title id="v2t">Två projekt som läser från ett gemensamt second brain</title>
-<rect class="box proj" x="16" y="20" width="120" height="56" rx="12"/>
-<text class="t proj-t" x="76" y="53" text-anchor="middle">Projekt A</text>
-<rect class="box proj" x="184" y="20" width="120" height="56" rx="12"/>
-<text class="t proj-t" x="244" y="53" text-anchor="middle">Projekt B</text>
-<rect class="box sb" x="30" y="108" width="260" height="84" rx="14"/>
-<text class="tb sb-t" x="160" y="138" text-anchor="middle">Second brain</text>
-<text class="s" x="160" y="158" text-anchor="middle">profil · gemensamma regler</text>
-<text class="s" x="160" y="175" text-anchor="middle">uppgifter · läge · logg</text>
-<path class="read" d="M86 78L120 114M234 78L200 114"/>
-</svg>
-<figcaption><span class="step">Steg 2</span><b>Ett second brain</b>När flera projekt behöver samma sak.</figcaption>
-</figure>
-<figure>
-<svg viewBox="0 0 320 200" role="img" aria-labelledby="v3t"><title id="v3t">En förvaltare äger second brain, de andra projekten lämnar förslag</title>
-<rect class="box forv" x="90" y="14" width="140" height="50" rx="12"/>
-<text class="t forv-t" x="160" y="44" text-anchor="middle">Förvaltare</text>
-<rect class="box proj" x="10" y="72" width="80" height="44" rx="10"/>
-<text class="t proj-t" x="50" y="99" text-anchor="middle">A</text>
-<rect class="box proj" x="230" y="72" width="80" height="44" rx="10"/>
-<text class="t proj-t" x="270" y="99" text-anchor="middle">B</text>
-<rect class="box sb" x="30" y="128" width="260" height="68" rx="14"/>
-<text class="tb sb-t" x="160" y="160" text-anchor="middle">Second brain</text>
-<text class="s" x="160" y="178" text-anchor="middle">+ förslag från A och B</text>
-<path class="own" d="M160 66V134"/>
-<path class="prop" d="M60 118L110 134M260 118L210 134"/>
-</svg>
-<figcaption><span class="step">Steg 3</span><b>En förvaltare</b>Någon som håller ordning på det.</figcaption>
-</figure>
 </div>
 
-
-</div>
-
-</div>
+<p class="borjar">Allt börjar med <b>ett projekt</b>. Resten, som ett second brain, växer fram när du behöver det.</p>
 
 <div class="vem" markdown="0">
 <h2 id="valj-ditt-exempel">Vad beskriver dig bäst, för det du vill göra i Claude?</h2>
@@ -420,13 +371,13 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Anställd](jo
 
 ## Nästa steg
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
-(Diagram: Spiral med tre varv där det första är markerat: kursprojektet. Nästa varv är second brain.)
+(Diagram: Steg 1: Kursprojekt med regler, material, resultat, minne. Steg 2: Kurs A och Kurs B läser från Gemensam mapp (valfri) med profil.md, terminen.md. Mellan stegen ett varv: använd, utvärdera, städa.)
 
 <div markdown>
 
-**Kursprojektet är ditt första varv.** Du sätter upp det, pluggar i det, ser vad som skaver och justerar. Nästa varv kommer när du har flera kurser: ett second brain som de delar.
+**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela en mapp med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 
@@ -571,7 +522,7 @@ Tre saker kan kallas hjärnor. Bara den första behövs.
 | **Company brain**, om det finns | Bolaget | Gemensamma mallar, rutiner och läget i bolaget | Projektet läser, men ändrar inget |
 | **Second brain**, valfritt | Du | Hur du jobbar och vill ha hjälp | Dina egna projekt |
 
-Inget kopieras från jobbet till ditt eget. De flesta arbetsgivare har inget company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
+Inget kopieras från jobbet till ditt eget. Alla arbetsgivare har inte ett company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Företagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
 
 ## Det här får du
 
@@ -617,15 +568,15 @@ Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som
 
 Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
-(Diagram: Spiral med tre varv där det första är markerat: uppdraget. Nästa varv är second brain.)
+(Diagram: Steg 1 (Company brain, om det finns: du läser): Uppdragsmappen med regler, material, resultat, minne. Steg 2: Uppdrag A och Uppdrag B läser från Second brain (ditt eget, aldrig bolagets data) med profil, hur du jobbar, mallar, läge. Steg 3: en förvaltare äger Second brain, och projekten lämnar förslag. Mellan stegen ett varv: använd, utvärdera, städa.)
 
 <div markdown>
 
-**Uppdraget är ditt första varv.** Du sätter upp det, arbetar i det, ser vad som skaver och justerar. Nästa varv kommer när flera uppdrag behöver samma sak: ett eget second brain.
+**Du börjar med steg 1.** Du sätter upp uppdraget, arbetar i det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när flera uppdrag behöver samma sak om dig: ett eget second brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 
@@ -808,15 +759,15 @@ Ett projekt per del av bolaget, och i mitten ett company brain med en förvaltar
 
 </details>
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
-(Diagram: Spiral med tre varv där det första är markerat: ett arbetsflöde. Nästa varv är company brain.)
+(Diagram: Steg 1: Ett arbetsflöde med regler, material, resultat, minne. Steg 2: Offerter och Kundfrågor läser från Company brain (du äger det) med kunder, priser, rutiner, mallar, läge. Steg 3: en förvaltare äger Company brain, och projekten lämnar förslag. Mellan stegen ett varv: använd, utvärdera, städa.)
 
 <div markdown>
 
-**Det första arbetsflödet är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när fler delar av bolaget behöver samma regler: ett company brain.
+**Du börjar med steg 1.** Du sätter upp det första arbetsflödet, använder det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när fler delar av bolaget behöver samma regler: ett company brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 
@@ -1015,15 +966,15 @@ Tre projekt, ett second brain i mitten som alla läser, en förvaltare som håll
 
 </details>
 
-## Nästa varv
+## Så växer det
 
-<div class="nasta-varv" markdown>
+<div class="vaxer-sa" markdown>
 
-(Diagram: Spiral med tre varv där det första är markerat: ett område. Nästa varv är second brain.)
+(Diagram: Steg 1: Karriär med regler, material, resultat, minne. Steg 2: Karriär och Vardag läser från Second brain (bara ditt) med profil, mål, regler, läge. Steg 3: en förvaltare äger Second brain, och projekten lämnar förslag. Mellan stegen ett varv: använd, utvärdera, städa.)
 
 <div markdown>
 
-**Det första området är ditt första varv.** Du sätter upp det, använder det, ser vad som skaver och justerar. Nästa varv kommer när flera områden behöver samma sak: ett second brain.
+**Du börjar med steg 1.** Du sätter upp det första området, använder det, ser vad som skaver och justerar. Det är ett varv. Nästa steg kommer när flera områden behöver samma sak om dig: ett second brain.
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 
