@@ -418,7 +418,7 @@ def oversikt(d, smal=False):
     Utan projekt: lösa chattar som får samma bakgrund om och om igen. zoom.js växlar
     mellan lägena (knapparna i figuren). Projektrutan länkar till nästa steg i zoomen.
     smal=True ger en stående version för mobilen."""
-    W, H = (420, 690) if smal else (1100, 600)
+    W, H = (420, 720) if smal else (1100, 600)
     D_ = D(W, H, d["aria"])
     v = d["vinster"]  # [(rubrik, i_stallet_for, utan, mal)], mal = radindex eller "konto"
     C = W / 2
@@ -428,17 +428,17 @@ def oversikt(d, smal=False):
     D_.t(C, 51, d["du"], 14, op=".7", anchor="middle")
     if smal:
         PX, PY, PW = 24, 204, 372
-        KX, KY, KW, KH = 8, 180, 404, 384
+        KX, KY, KW, KH = 8, 180, 404, 414
     else:
         PX, PY, PW = 360, 124, 380
-        KX, KY, KW, KH = 336, 100, 428, 380
+        KX, KY, KW, KH = 336, 96, 428, 414
     RY0, RH, RS = PY + 76, 46, 56
     PH = 76 + 4 * RS + 10
     rader = [RY0 + i * RS + RH / 2 for i in range(4)]
     # in och ut
     if smal:
         inpos = [(8 + i * 208, 88) for i in range(len(d["in"]))]
-        utpos = [(8 + i * 208, 612) for i in range(len(d["ut"]))]
+        utpos = [(8 + i * 208, 640) for i in range(len(d["ut"]))]
         BW, BH = 196, 70
     else:
         inpos = [(14, 116 + i * 92) for i in range(len(d["in"]))]
@@ -487,6 +487,17 @@ def oversikt(d, smal=False):
     D_.you(f"M{C} 62 V {PY - 4}")
     D_.a(f'<rect x="{KX}" y="{KY}" width="{KW}" height="{KH}" rx="26" fill="none" stroke="{G}" stroke-width="2" stroke-dasharray="8 6"/>')
     D_.t(C, KY + KH - 12, d["konto"], 14, "600", fill="#535c6e", anchor="middle")
+    # fler projekt i samma form: en bunt bakom och en rad under
+    for o in ((12, 6) if smal else (18, 9)):
+        D_.a(f'<rect x="{PX + o}" y="{PY - o}" width="{PW}" height="{PH}" rx="20" fill="#f6f8fd" stroke="{P}" stroke-opacity=".45" stroke-width="1.6"/>')
+    px_ = PX
+    for k, namn in enumerate(d.get("syskon", []) + ["+ nästa"]):
+        w_ = 30 + len(namn) * 8.4
+        sista = k == len(d.get("syskon", []))
+        dash = ' stroke-dasharray="5 4"' if sista else ""
+        D_.a(f'<rect x="{px_}" y="{PY + PH + 10}" width="{w_}" height="34" rx="17" fill="{"#ffffff" if sista else "#eef3fd"}" stroke="{P}" stroke-opacity=".55" stroke-width="1.5"{dash}/>')
+        D_.t(px_ + w_ / 2, PY + PH + 32.5, namn, 15, "600", fill="#1b3f9e", anchor="middle")
+        px_ += w_ + 8
     D_.a(f'<a href="#{d["nasta"]}"><rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" rx="20" fill="#eef3fd" stroke="{P}" stroke-width="3"/>')
     D_.t(PX + 24, PY + 36, d["projekt"], 21, "700", fill="#1b3f9e")
     D_.t(PX + 24, PY + 58, d["projekt_sub"], 14, fill="#1b3f9e", op=".8")
@@ -502,7 +513,7 @@ def oversikt(d, smal=False):
     for (x, y), (namn, sub) in zip(utpos, d["ut"]):
         ruta(x, y, namn, sub, P)
         if smal:
-            D_.write(f"M{x + BW/2} {PY + PH} V {y - 4}")
+            D_.write(f"M{x + BW/2} {PY + PH + (52 if d.get('syskon') else 0)} V {y - 4}")
         else:
             D_.write(f"M{PX + PW} {y + BH/2} H {x - 4}")
     D_.a('</g>')

@@ -102,6 +102,7 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Uppdragsmappen"],
         **{"in": [("Bolagets filer", "SharePoint eller Drive", False), ("Company brain", "om arbetsgivaren har ett", True)]},
         ut=[("Leveranser", "rapporter och utkast"), ("Svar", "på en kort fråga")],
+        syskon=["Uppdrag 2", "Uppdrag 3"],
         klistras=["bakgrunden", "riktlinjerna", "förra rapporten"],
         platser=[0, 1, 3, 2],
         utan_rubrik="Utan projekt: varje chatt börjar från noll",
@@ -117,6 +118,7 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Kursmappen"],
         **{"in": [("Lärplattformen", "till exempel Canvas", False), ("Kursens webbsida", "kursplan och gamla tentor", False)]},
         ut=[("Studieplan", "efter hur kursen examineras"), ("Svar", "som följer kursboken")],
+        syskon=["Kurs 2", "Kurs 3"],
         klistras=["kursinfo", "PDF:erna", "gamla tentor"],
         utan_rubrik="Utan projekt: varje chatt börjar från noll",
         ut_utan=[("Svar", "gäller bara där")],
@@ -131,6 +133,7 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Underlaget"],
         **{"in": [("Kvitton och fakturor", "som PDF, mejl eller foto", False), ("Company brain", "senare, du äger det", True)]},
         ut=[("Bokföringsunderlag", "med källa till varje rad"), ("Svar", "på en kort fråga")],
+        syskon=["Offerter", "Personal"],
         klistras=["prislistan", "kunderna", "kvittot"],
         utan_rubrik="Utan projekt: varje chatt börjar från noll",
         ut_utan=[("Svar", "gäller bara där")],
@@ -146,6 +149,7 @@ OVERSIKT = {
         inuti=["Instruktioner", "Minne", "Arbetsytan", "Dokumenten"],
         **{"in": [("Ditt material", "CV, betyg och intyg", False), ("Annonser", "som du hittar", False)]},
         ut=[("Ansökningar", "anpassade per annons"), ("Förslag", "som du godkänner")],
+        syskon=["Vardag", "Privatekonomi"],
         klistras=["CV:t", "förra brevet", "annonsen"],
         utan_rubrik="Utan projekt: varje chatt börjar från noll",
         ut_utan=[("Svar", "gäller bara där")],
@@ -159,12 +163,11 @@ for persona, (namn, d) in OVERSIKT.items():
         continue
     svg = (lib.oversikt(d).replace('<svg ', '<svg class="ov-bred" ', 1)
            + lib.oversikt(d, smal=True).replace('<svg ', '<svg class="ov-smal" ', 1))
-    vaxel = ('<div class="ov-vaxel" role="group" aria-label="Jämför">'
-             '<button type="button" data-lage="utan">Utan projekt</button>'
-             '<button type="button" data-lage="med" aria-pressed="true">Med projekt</button></div>')
     # Korten som HTML för mobilen, där bilden är för smal för dem.
     kort = "".join(f'<li><span class="ov-nr">{n}</span><span class="ov-med"><b>{lib.esc(r)}</b> {lib.esc(" ".join(ist))}</span>'
                    f'<span class="ov-utan">{lib.esc(" ".join(ut))}</span></li>'
                    for n, (r, ist, ut, mal) in enumerate(d["vinster"], 1))
-    html = fig(vaxel + svg + f'<ol class="ov-kort">{kort}</ol>', cls="kd ov", legend=False)
-    open(os.path.join(OUT, persona, f"{namn}.html"), "w").write(html)
+    # Två figurer, ett scrollsteg var: först utan projekt, sedan med (systemet). Utan-läget tonar över i med-läget.
+    for lage, fil in (("utan", f"{namn}-utan.html"), ("med", f"{namn}.html")):
+        html = fig(svg + f'<ol class="ov-kort">{kort}</ol>', cls=f"kd ov lage-{lage}", legend=False, attrs=' data-tona="1"' if lage == "utan" else "")
+        open(os.path.join(OUT, persona, fil), "w").write(html)

@@ -16,13 +16,25 @@ hide:
 
 <p class="lofte">Claude som kan ditt uppdrag, i ert format och med era begrepp. Du sätter upp det en gång och slipper förklara bakgrunden i varje chatt.</p>
 
-Jämför utan och med projekt i bilden. Scrolla, så öppnar vi projektet och visar hur.
+Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.</p>
 
 <p class="varning-kort"><b>Först:</b> kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+
+--8<-- "anstalld/anstalld-oversikt-utan.html"
+
+</div>
+
+<div class="zoom-steg" id="anstalld-med" markdown>
+
+<p class="niva">Med projekt</p>
+
+### Ett projekt per uppdrag, i samma form
+
+Varje uppdrag får ett eget projekt, och alla är byggda likadant. Siffrorna sitter på den del som ger vinsten. Det som gäller alla uppdrag, som bolagets regler, ligger i company brain och läses av varje projekt. Så blir projekten ett system i stället för lösa chattar.
 
 --8<-- "anstalld/anstalld-oversikt.html"
 

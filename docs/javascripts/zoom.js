@@ -29,6 +29,7 @@
 
     // Rutan i lager i som leder till steg i+1, som bråkdelar av ramen.
     var rutor = [];
+    var tona = figs.map(function (f) { return f.hasAttribute("data-tona"); });
     function mat() {
       lager.forEach(function (l) { l.style.transition = "none"; l.style.transform = "none"; });
       var r = ram.getBoundingClientRect();
@@ -61,8 +62,9 @@
       lager.forEach(function (l, i) {
         l.classList.toggle("pa", i === n);
         if (i === n) l.style.transform = "none";
-        else if (i < n) l.style.transform = rutor[i] ? in_(rutor[i], W, H) : "scale(1.4)";
-        else l.style.transform = rutor[i - 1] ? ut(rutor[i - 1], W, H) : "scale(.7)";
+        // Ett lager med data-tona tonar över i nästa i stället för att zooma (översikten utan, sedan med projekt).
+        else if (i < n) l.style.transform = tona[i] ? "none" : rutor[i] ? in_(rutor[i], W, H) : "scale(1.4)";
+        else l.style.transform = tona[i - 1] ? "none" : rutor[i - 1] ? ut(rutor[i - 1], W, H) : "scale(.7)";
       });
       steg.forEach(function (s, i) { s.classList.toggle("pa", i === n); });
       Array.prototype.forEach.call(prickar.children, function (p, i) { p.classList.toggle("pa", i === n); });
@@ -119,30 +121,7 @@
     });
   }
 
-  // Översikten: växla mellan utan och med projekt. Första gången bilden syns visas
-  // utan-läget en stund och går sedan över till med-läget, om läsaren inte vill ha minskad rörelse.
-  function initOv(f) {
-    if (f.dataset.ovKlar) return; f.dataset.ovKlar = "1";
-    f.classList.add("ov-js");
-    var knappar = Array.prototype.slice.call(f.querySelectorAll(".ov-vaxel button"));
-    var styrd = false;
-    function lage(l) {
-      f.classList.toggle("lage-utan", l === "utan");
-      knappar.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lage === l ? "true" : "false"); });
-    }
-    knappar.forEach(function (b) { b.addEventListener("click", function (e) { e.stopPropagation(); styrd = true; lage(b.dataset.lage); }); });
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-    lage("utan");
-    var io = new IntersectionObserver(function (poster) {
-      if (!poster.some(function (p) { return p.isIntersecting; })) return;
-      io.disconnect();
-      setTimeout(function () { if (!styrd) lage("med"); }, 2600);
-    }, { threshold: 0.2 });
-    io.observe(f);
-  }
-
   function start() {
-    document.querySelectorAll("figure.kd.ov").forEach(initOv);
     document.querySelectorAll(".zoom").forEach(init);
     document.querySelectorAll(".moment-val").forEach(initVal);
     // En länk till ett hopfällt avsnitt öppnar det.
