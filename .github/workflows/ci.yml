@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+  # Går att starta för hand om ett push inte startar bygget.
+  workflow_dispatch:
 
 permissions:
   contents: write
