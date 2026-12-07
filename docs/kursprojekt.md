@@ -24,11 +24,11 @@ Då får Claude kursen som stora PDF:er, gång på gång. En PDF är gjord för 
 
 ## Så kommer du igång
 
-Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen och examinationen, och du behöver bara logga in.
+Det tar några minuter av din tid. Claude letar själv upp lärplattformen, kursen, examinationen och filerna. Du loggar in och klickar på länkarna Claude ger dig.
 
 1. **Skapa ett projekt** i Claude-appen på datorn och döp det efter kursen. Lägg inte in några filer eller instruktioner.
 2. **Klistra in prompten** i en ny chatt i projektet och fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det. Sedan hämtar och sorterar Claude materialet medan du gör annat.
+3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Varje fil laddas ned i din webbläsare. Sedan sorterar Claude materialet medan du gör annat.
 
 <div class="startprompt" markdown>
 

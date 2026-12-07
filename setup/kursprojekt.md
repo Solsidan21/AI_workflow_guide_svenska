@@ -7,7 +7,7 @@ Användaren har skapat ett nytt projekt för en kurs och klistrat in en kort pro
 På några minuter av användarens tid ska projektet ha kursens material som Markdown i en mapp på datorn och instruktioner som säger var allt ligger. Användaren ska bara behöva:
 
 1. säga vilken kurs och vilket lärosäte (står ofta redan i prompten),
-2. koppla en mapp och logga in på lärplattformen,
+2. koppla en mapp, logga in på lärplattformen och klicka på länkarna du ger för att ladda ned filerna,
 3. klistra in instruktionerna du skriver.
 
 Allt annat tar du reda på själv. Det tunga, att skriva om materialet, sköter du medan användaren gör annat.
@@ -39,18 +39,23 @@ Materialet ska ligga i en mapp på användarens dator, så att du kan läsa file
 - Kan du inte se någon mapp: be användaren skapa en mapp som heter Plugg (inte på skrivbordet eller i en mapp som synkas av OneDrive eller iCloud) och koppla den i Claude-appen på datorn. Beskriv kort var hen gör det och be hen säga till när det är klart.
 - Har användaren inte Claude-appen på datorn: säg det rakt ut, att det är det som gör att det går snabbt, och att den finns att ladda ned gratis från claude.ai. Vill hen inte installera den nu, gå vidare med steg 3 men be hen ladda upp filerna i chatten, och skriv Markdown-filerna som du sedan ber hen lägga i projektet.
 
-## Steg 3: Hämta kursen från lärplattformen (användaren loggar in, du hämtar)
+## Steg 3: Hämta kursen från lärplattformen (användaren loggar in och klickar, du letar)
 
-**Har du en webbläsare du kan styra** (till exempel den inbyggda webbläsaren i Claude-appen eller Claude i Chrome): öppna lärplattformens inloggningssida och be användaren logga in där själv. Säg att du väntar, och fortsätt när hen säger att det är klart. Hitta sedan kursen på kursnamn och kurskod för innevarande termin (kurser med nästan samma namn kan vara andra kurser, och koder kan ha ändrats). Hämta till undermappen `_original/` i kursmappen:
+En student har ingen åtkomstnyckel (API-token) till lärplattformen och kan inte skaffa en. Försök därför inte hämta filerna via lärplattformens API, och be aldrig om lösenord eller nycklar. Det som fungerar är att du hittar filerna och användaren laddar ned dem med ett klick.
 
-- kurssidan, kursplanen eller kurs-PM och schemat,
-- alla sidor och filer i modulerna,
-- uppgifter och inlämningar med instruktioner, datum och bedömningskriterier,
-- information om examinationen: tentadatum, tillåtna hjälpmedel, formelsamling,
-- gamla tentor med lösningar, även de som ligger som bilagor i meddelanden,
-- kursboken om den finns som fil, annars bara titel och upplaga.
+1. **Användaren loggar in.** Har du en webbläsare du kan styra (till exempel den inbyggda webbläsaren i Claude-appen eller Claude i Chrome), öppna lärplattformens inloggningssida och be användaren logga in där själv. Annars: ge hen länken och be hen logga in i sin vanliga webbläsare och klistra in adressen till kurssidan.
+2. **Du hittar kursen och filerna.** Hitta kursen på kursnamn och kurskod för innevarande termin (kurser med nästan samma namn kan vara andra kurser, och koder kan ha ändrats). Gå igenom kurssidan, moduler, filer, uppgifter, meddelanden och kursplanen, och läs det som står direkt på sidorna själv. Leta efter:
+   - kursplanen eller kurs-PM och schemat,
+   - alla filer i modulerna (föreläsningsbilder, kompendier, övningar med lösningar),
+   - uppgifter och inlämningar med instruktioner, datum och bedömningskriterier,
+   - information om examinationen: tentadatum, tillåtna hjälpmedel, formelsamling,
+   - gamla tentor med lösningar, även de som ligger som bilagor i meddelanden,
+   - kursboken om den finns som fil, annars bara titel och upplaga.
+3. **Ge användaren en klicklista.** Skriv en lista med en direkt nedladdningslänk per fil (på Canvas oftast filens adress med `/download` på slutet), grupperad efter de rubrikerna, med filens namn som länktext. Säg: "Klicka på länkarna i tur och ordning. Varje fil laddas ned i din webbläsare där du är inloggad." Är listan lång, dela den i omgångar om högst tjugo länkar.
+4. **Filerna in i kursmappen.** Be användaren flytta de nedladdade filerna från mappen för hämtade filer till `_original/` i kursmappen, eller ändra webbläsarens nedladdningsmapp till `_original/` innan hen klickar, så hamnar de rätt direkt. Har du åtkomst till mappen för hämtade filer kan du flytta dem själv om användaren säger ja. Finns ingen mapp på datorn: be hen ladda upp filerna i chatten.
+5. **Kontrollera.** Se efter att filerna finns och säg kort om något saknas.
 
-**Har du ingen webbläsare:** ge användaren bara det som inte redan är hämtat från öppna sidor, som en kort checklista (oftast gamla tentor med lösningar, kursbok eller föreläsningsbilder, och tillåtna hjälpmedel). Be hen ladda ned filerna till `_original/`, eller ladda upp dem i chatten om det inte finns någon mapp, och säga till när det är klart. Föreslå inte vägar runt inloggningen.
+Text som står direkt på sidorna (kursplan, schema, uppgiftsbeskrivningar) behöver inte laddas ned. Spara den själv som Markdown i kursmappen.
 
 Läs ut de **examinerande momenten** och deras datum själv ur kursplanen och uppgifterna (till exempel skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta, laboration). Har prompten en rad "Examinerande moment", jämför med den. Bekräfta i en mening.
 
