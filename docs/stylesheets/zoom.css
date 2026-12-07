@@ -116,12 +116,6 @@
 .ill-txt,.ill-txt-v,.ill-txt-m,.ill-txt-b{font:600 9.5px Inter,system-ui,sans-serif}
 .ill-txt{fill:#3a4252}.ill-txt-v{fill:#fff}.ill-txt-m{fill:#6b7385}.ill-txt-b{fill:var(--proj-t)}
 
-/* Smal skärm: prompten före diagrammet, och länken dit behövs inte */
-@media(max-width:59.9375em){
-.md-typeset .sidordning{display:flex;flex-direction:column}
-.md-typeset .sidordning>.sek-start{order:-1}
-.md-typeset p.hoppa{display:none}
-}
 /* Startsidan på en skärm även på 800 px höga skärmar */
 @media(min-width:60em){
 .md-typeset .topp-problem li,.md-typeset .topp-problem p{font-size:.74rem;line-height:1.45}
@@ -147,3 +141,24 @@
 .md-typeset .topp-vaxer .diagram figcaption .step{font-size:.55rem}
 .md-typeset .topp-vaxer .diagram figcaption b{font-size:.62rem;line-height:1.25}
 }
+
+/* Exempelsidorna: kompakt topp så att diagrammet syns tidigt (Arvid 7/12), på alla skärmar */
+.md-typeset h1:has(+ p + .fakta){font-size:2rem;margin-bottom:.2em}
+.md-typeset h1:has(+ p + .fakta)+p{margin:0 0 .3em}
+.md-typeset h1:has(+ p + .fakta)+p>em{font-size:.95em;line-height:1.45}
+.md-typeset .fakta{gap:.35rem;margin:.3rem 0 .5rem}
+.md-typeset .fakta span{font-size:.66rem;padding:.2rem .65rem}
+.md-typeset .fakta+p{font-size:.74rem;color:var(--mute);margin:.2em 0}
+.md-typeset p.hoppa{margin:.1em 0 .4em}
+.md-typeset .fakta~.admonition{font-size:.68rem;margin:.6em 0;padding:.1rem .8rem .2rem}
+.md-typeset .fakta~.admonition>.admonition-title{display:inline;font-size:inherit;padding:0;margin:0;background:none}
+.md-typeset .fakta~.admonition>.admonition-title::before{display:none}
+.md-typeset .fakta~.admonition>.admonition-title+p{display:inline;margin:0}
+.md-typeset .fakta~.admonition>.admonition-title::after{content:" "}
+.md-typeset .sek-diagram>h2{margin:.6em 0 .2em}
+.md-typeset .sek-diagram>h2+p{font-size:.74rem;color:var(--mute);margin:0 0 .4em}
+@media(max-width:44.9375em){.md-typeset h1:has(+ p + .fakta){font-size:1.5rem}}
+/* Utan scroll-zoom (smal skärm): diagrammet först i varje steg, före texten */
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg{display:flex;flex-direction:column}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg>.niva{order:-2;margin-bottom:.3em}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg>figure.kd{order:-1;margin-top:0}

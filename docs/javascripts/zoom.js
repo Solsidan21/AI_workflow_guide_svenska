@@ -122,6 +122,10 @@
   function start() {
     document.querySelectorAll(".zoom").forEach(init);
     document.querySelectorAll(".moment-val").forEach(initVal);
+    // Smal skärm: breda diagram börjar mitt i, där projektet står, i stället för i vänsterkanten.
+    document.querySelectorAll("figure.kd").forEach(function (f) {
+      if (f.scrollWidth > f.clientWidth + 20 && !f.dataset.mitt) { f.dataset.mitt = "1"; f.scrollLeft = (f.scrollWidth - f.clientWidth) / 2; }
+    });
   }
   if (window.document$ && window.document$.subscribe) window.document$.subscribe(start);
   else if (document.readyState !== "loading") start();
