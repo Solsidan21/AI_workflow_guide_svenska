@@ -215,3 +215,10 @@
 .md-typeset figure.kd.ov.lage-utan>ol.ov-kort .ov-utan{display:inline}
 .md-typeset figure.kd.ov.lage-utan>ol.ov-kort .ov-nr{background:#c3cad8}
 }
+/* Valet på startsidan: fyra lika stora kort på bred skärm, två i mitten, ett i mobilen */
+.md-typeset .vem .exempel-val{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:60em){.md-typeset .vem .exempel-val{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:30em){.md-typeset .vem .exempel-val{grid-template-columns:minmax(0,1fr)}}
+.md-typeset .vem .exempel-val a{padding:.85em 1em .95em;gap:.35em;justify-content:flex-start}
+.md-typeset .vem .exempel-val b{font-size:1rem;line-height:1.2}
+.md-typeset .vem .exempel-val span{font-size:.68rem;line-height:1.45}
