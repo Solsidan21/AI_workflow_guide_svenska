@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Student: ett kursprojekt
+# Jag pluggar: ett projekt per kurs
 
 *En kurs, ett projekt och materialet i en form som Claude läser bra. Det tar en eftermiddag och håller hela terminen.*
 
@@ -57,7 +57,7 @@ Det här är det enda du sätter upp från början. Delarna förklaras i [Byggst
 
 <div class="zoom-steg" id="student-yta" markdown>
 
-<p class="niva">Nivå 3 · arbetsytan</p>
+<p class="niva">Nivå 3 · där arbetet sker</p>
 
 ### Var arbetet sker
 
@@ -86,7 +86,7 @@ Varje moment är ett spår från underlag till slutprodukt. Etiketten säger var
 --8<-- "student/student-projekt-moment-muntlig-tenta.html"
 --8<-- "student/student-projekt-moment-laboration.html"
 
-## Så skapas det
+## Vem gör vad, steg för steg
 
 Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
@@ -113,9 +113,9 @@ Ett examensarbete eller en uppsats är ett större arbete än en tenta. Det gör
 - **Handledaren ger respons på frågan, metoden och tolkningen.** Utkasten till texten läser hen sist, före inlämning och presentation.
 - **I grupp** har var och en sitt eget projekt och styr sin del. Den gemensamma arbetsytan har jag inget färdigt svar på än.
 
-Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Anställd](jobbprojekt.md) och [Privatliv](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
+Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma: se [Jag jobbar](jobbprojekt.md) och [Mitt privatliv](privatliv.md). Prompten nedan sätter upp ett kursprojekt. Be din Claude lägga in faserna när du börjar på ett större arbete.
 
-## Sammanställning
+## Sammanfattning
 
 | Nivå | Det du ser | Det du gör |
 |---|---|---|
@@ -126,7 +126,7 @@ Samma form, med färre faser, passar rapporter på jobbet och stora beslut hemma
 
 **Det här får du efter första chatten:** en mapp per kurs med kursinfo, boken kapitel för kapitel och gamla tentor med lösningar, ett **tentaindex** som visar vilka ämnen som återkommer, instruktioner som säger var allt ligger och en prompt för din första riktiga pluggchatt.
 
-## Prompten
+## Så kommer du igång
 
 1. **Skapa ett projekt** i Claude och döp det efter kursen. Lägg inte in några filer eller instruktioner än.
 2. **Välj momenten** ovan, eller skriv dem själv på raden i prompten.

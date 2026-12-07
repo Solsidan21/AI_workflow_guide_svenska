@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Småföretagare: ditt bolag
+# Jag driver eget företag
 
 *Ett arbetsflöde i taget, och ett company brain som växer fram när fler delar behöver samma sak.*
 
@@ -59,7 +59,7 @@ Det här är det enda du sätter upp från början, för det arbetsflöde som ta
 
 <div class="zoom-steg" id="smaforetagare-yta" markdown>
 
-<p class="niva">Nivå 3 · arbetsytan</p>
+<p class="niva">Nivå 3 · där arbetet sker</p>
 
 ### Var arbetet sker
 
@@ -86,7 +86,7 @@ Varje uppgift är ett spår från underlag till slutprodukt. Etiketten säger va
 --8<-- "smaforetagare/smaforetagare-projekt-moment-moms.html"
 --8<-- "smaforetagare/smaforetagare-projekt-moment-manadens-siffror.html"
 
-## Så görs det
+## Vem gör vad, steg för steg
 
 Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
@@ -103,7 +103,7 @@ Det som inte syns i diagrammen:
 - **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och kunskapen har en förvaltare som tar emot förslag. Det är så en gemensam resurs hålls i ordning.
 - **Var det ligger beror på vem som läser.** Kvitton och färdiga resultat hör hemma där människor redan är, som Drive eller SharePoint. Regler och kunskap som Claude ändrar fungerar bäst som Markdown med historik, och data som ska räknas på i ett ark eller en databas. Se [platstabellen](06-var-saker-ligger.md).
 
-## Sammanställning
+## Sammanfattning
 
 | Nivå | Det du ser | Det du gör |
 |---|---|---|
@@ -120,7 +120,7 @@ Det som inte syns i diagrammen:
 | **Fler arbetsflöden** | Samma regler behövs på flera ställen, till exempel tonen mot kunder och priserna. De flyttar till en gemensam plats. |
 | **Fler personer** | Den gemensamma platsen blir bolagets company brain, med en skrivare per del och någon som förvaltar den. Varje person har kvar sitt eget system. |
 
-## Prompten
+## Så kommer du igång
 
 1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
 2. **Skapa ett projekt** och döp det efter arbetsflödet. Lägg inte in några filer eller instruktioner än.

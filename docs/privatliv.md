@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Privatliv: karriär, vardag och ekonomi
+# Mitt privatliv: jobbsök, mat och pengar
 
 *Tre projekt för det som är ditt eget: jobbsök, maten och pengarna. Börja med ett, de andra kommer när du vill ha dem.*
 
@@ -57,7 +57,7 @@ Mejl och LinkedIn används bara efter ditt ja. Delarna förklaras i [Byggstenarn
 
 <div class="zoom-steg" id="privat-karriar-yta" markdown>
 
-<p class="niva">Nivå 3 · arbetsytan</p>
+<p class="niva">Nivå 3 · där arbetet sker</p>
 
 ### Var arbetet sker
 
@@ -126,9 +126,9 @@ Samma form, kortare. Varje flik har projektet i stora drag, arbetsytan, uppgifte
 
 ## Samma flöde för stora beslut
 
-Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Student](kursprojekt.md#ett-storre-arbete) och [Anställd](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
+Behöver du ta reda på något inför ett större val, till exempel elavtal, bostad eller resa, passar faserna i [Jag pluggar](kursprojekt.md#ett-storre-arbete) och [Jag jobbar](jobbprojekt.md). Privat går det ofta snabbare: ibland räcker ett ark med en jämförelse, och beslutet fattar du utan något dokument alls. Kolla uppgifterna mot källan, fråga någon som kan om det är stort och sov på saken.
 
-## Sammanställning
+## Sammanfattning
 
 | Projekt | Det du ger Claude | Det Claude gör | Det du bestämmer |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Behöver du ta reda på något inför ett större val, till exempel elavtal, bos
 
 Privata uppgifter som ekonomi stannar i ditt eget konto, i ditt eget ark på din Drive. Claude får aldrig dina bankinloggningar: du laddar ner kontoutdraget själv och lägger upp filen. Läs [Integritet](integritet.md) innan du lägger in något känsligt.
 
-## Prompten
+## Så kommer du igång
 
 1. **Välj ett projekt**: Karriär, Vardag eller Privatekonomi. Ta det som skaver mest.
 2. **Skapa ett projekt** i Claude och döp det efter området. Lägg inte in några filer eller instruktioner än.

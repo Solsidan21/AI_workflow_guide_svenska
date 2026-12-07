@@ -73,7 +73,7 @@
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
-Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
 
 
 ## Steg 1: ett projekt

@@ -25,7 +25,7 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 **Exempel**
 
-[Student](docs/kursprojekt.md), [Anställd](docs/jobbprojekt.md), [Småföretagare](docs/eget-bolag.md) och [Privatliv](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min setup](docs/09-mitt-system.md) visar mitt eget.
+[Jag pluggar](docs/kursprojekt.md), [Jag jobbar](docs/jobbprojekt.md), [Jag driver eget företag](docs/eget-bolag.md) och [Mitt privatliv](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min setup](docs/09-mitt-system.md) visar mitt eget.
 
 **Del 1: Varför**
 

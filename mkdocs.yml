@@ -100,11 +100,11 @@ extra:
 nav:
   - Start: index.md
   - Kom igång: kom-igang.md
-  - "Exempel":
-      - "Student": kursprojekt.md
-      - "Anställd": jobbprojekt.md
-      - "Småföretagare": eget-bolag.md
-      - "Privatliv": privatliv.md
+  - "Vem är du?":
+      - "Jag pluggar": kursprojekt.md
+      - "Jag jobbar": jobbprojekt.md
+      - "Jag driver eget företag": eget-bolag.md
+      - "Mitt privatliv": privatliv.md
   - "Del 1: Varför":
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":
@@ -120,5 +120,5 @@ nav:
       - "09 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
       - "10 Användningen och priset": 12-anvandningen-och-priset.md
       - "Bilaga: Arbetslivet": bilaga-arbetsliv.md
-  - "Fallstudie: min setup": 09-mitt-system.md
+  - "Så ser min setup ut": 09-mitt-system.md
   - Ordlista: ordlista.md

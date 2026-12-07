@@ -10,7 +10,7 @@
 
 ---
 
-Se det i ett exempel: [Student](kursprojekt.md) · [Anställd](jobbprojekt.md) · [Småföretagare](eget-bolag.md) · [Privatliv](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
+Se det i ett exempel: [Jag pluggar](kursprojekt.md) · [Jag jobbar](jobbprojekt.md) · [Jag driver eget företag](eget-bolag.md) · [Mitt privatliv](privatliv.md). Varje sida har en startprompt som sätter upp projektet.
 
 
 ## Ordningen

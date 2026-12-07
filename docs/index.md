@@ -8,6 +8,17 @@ hide:
 
 *Samma AI för alla. Skillnaden är vad den får att arbeta med.*
 
+<div class="vem" markdown="0">
+<h2 id="valj-ditt-exempel">Vem är du?</h2>
+<p>Välj det som passar bäst. Du ser hur ett upplägg kan se ut för dig, nivå för nivå, och får en färdig prompt att börja med.</p>
+<div class="exempel-val">
+<a href="kursprojekt/"><b>Jag pluggar</b><span>Kurser med tentor, inlämningar och presentationer.</span><i>Se exemplet →</i></a>
+<a href="jobbprojekt/"><b>Jag jobbar</b><span>Uppdrag och möten, med jobbets regler och konto.</span><i>Se exemplet →</i></a>
+<a href="eget-bolag/"><b>Jag driver eget företag</b><span>Kunder, ekonomi och leverans i ett litet företag.</span><i>Se exemplet →</i></a>
+<a href="privatliv/"><b>Mitt privatliv</b><span>Jobbsök, maten och privatekonomin.</span><i>Se exemplet →</i></a>
+</div>
+</div>
+
 ## Känner du igen dig?
 
 - Du laddar upp **PDF:er**, i chatten eller i ett projekt.
@@ -15,17 +26,6 @@ hide:
 - Du stannar i **samma chatt i veckor**, och svaren blir sämre.
 
 Räcker det med en punkt? Ja. Då saknar du ett system, och det är enklare än det låter.
-
-## Välj ditt exempel
-
-Se hur ett upplägg ser ut för någon som du. Diagrammet zoomar in en nivå i taget när du scrollar, och sist får du en färdig prompt.
-
-<div class="exempel-val" markdown="0">
-<a href="kursprojekt/"><b>Student</b><span>Kurser med tentor och inlämningar. Börja med ett kursprojekt.</span></a>
-<a href="jobbprojekt/"><b>Anställd</b><span>Ett uppdrag i taget, med jobbets regler och konto.</span></a>
-<a href="eget-bolag/"><b>Småföretagare</b><span>Kunder och ekonomi, med ett company brain i mitten.</span></a>
-<a href="privatliv/"><b>Privatliv</b><span>Karriär, vardag och privatekonomi.</span></a>
-</div>
 
 ## Ett system växer i steg
 

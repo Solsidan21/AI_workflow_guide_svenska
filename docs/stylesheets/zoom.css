@@ -44,3 +44,14 @@
 .zoom--pa .zoom-steg{min-height:62vh;padding-bottom:12vh;opacity:.35;transition:opacity .4s}
 .zoom--pa .zoom-steg.pa{opacity:1}
 .zoom--pa .zoom-steg:last-child{min-height:40vh}
+
+/* Valet överst på startsidan */
+.md-typeset .vem{background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1.4rem 1.4rem 1.2rem;margin:1.2rem 0 2rem}
+.md-typeset .vem h2{margin:0 0 .3em;font-size:1.5rem}
+.md-typeset .vem>p{margin:0 0 .4em;color:var(--mute)}
+.md-typeset .vem .exempel-val a{border-color:transparent;box-shadow:0 2px 10px rgba(20,26,38,.07);min-height:7.5rem}
+.md-typeset .vem .exempel-val b{font-size:1.05rem;color:var(--proj-t)}
+.md-typeset .vem .exempel-val i{font-style:normal;font-weight:600;font-size:.7rem;color:var(--proj);margin-top:auto}
+.md-typeset .vem .exempel-val{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:60em){.md-typeset .vem .exempel-val{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:30em){.md-typeset .vem .exempel-val{grid-template-columns:minmax(0,1fr)}}

@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Anställd: ett jobbprojekt
+# Jag jobbar: ett projekt per uppdrag
 
 *Ett uppdrag, ett projekt och underlaget i en form som Claude läser bra. Samma upplägg som en kurs, med jobbets regler.*
 
@@ -67,7 +67,7 @@ Det här är det enda du sätter upp från början, och projektet slutar när up
 
 <div class="zoom-steg" id="anstalld-yta" markdown>
 
-<p class="niva">Nivå 3 · arbetsytan</p>
+<p class="niva">Nivå 3 · där arbetet sker</p>
 
 ### Var arbetet sker
 
@@ -91,7 +91,7 @@ Tre återkommande uppgifter. Varje uppgift är ett spår från underlag till slu
 
 --8<-- "anstalld/anstalld-projekt-moment-mote.html"
 
-## Så skapas det
+## Vem gör vad, steg för steg
 
 Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vilken ordning. Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
@@ -101,7 +101,7 @@ Diagrammen ovan visar vad som finns. Simbanorna visar vem som gör vad, och i vi
 
 Arbetet går i faser, och alla behövs inte alltid. Först uppdraget: vad som ska fram och för vem, bekräftat av chefen eller kunden. Sedan underlaget: siffror från systemen, rapporter och intervjuer, där en kollega kan säga om det räcker. Därefter bearbetning och slutsats, en kalkyl eller jämförelse och en rekommendation som chefen prövar. Sist utformning och leverans: rapport, presentation eller mejl, och mötet eller beslutet. I varje fas bestämmer du och Claude föreslår, förklarar och gör utkast. Ni bollar tills du är nöjd, sedan får någon annan titta innan du går vidare.
 
-## Sammanställning
+## Sammanfattning
 
 | Nivå | Det du ser | Det du gör |
 |---|---|---|
@@ -112,7 +112,7 @@ Arbetet går i faser, och alla behövs inte alltid. Först uppdraget: vad som sk
 
 **Det här får du efter första chatten:** underlaget som Markdown (riktlinjer, mallar och det uppdraget bygger på), instruktioner med era begrepp, ert format och vad Claude inte får göra, och en prompt för din första riktiga arbetschatt.
 
-## Prompten
+## Så kommer du igång
 
 1. **Skapa ett projekt** och döp det efter uppdraget, kunden eller rollen. Lägg inte in några filer eller instruktioner än.
 2. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
@@ -149,7 +149,7 @@ Mappen är allt projektet arbetar utifrån: originalen som kvitton och samma inn
 
 Det som gäller dig som person, till exempel hur du vill ha svar och vad du håller på med privat, hör till ditt eget system. Det som gäller jobbet stannar på jobbet. Inget kopieras mellan dem.
 
-I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Småföretagare](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
+I dag har oftast bara du ett eget system. Bolagets källor är inte strukturerade för det, och kollegorna arbetar inte mot samma underlag. När fler vill arbeta så här behöver ni en gemensam nivå. Hur det kan se ut visar [Jag driver eget företag](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop).
 
 ??? begrepp "Begrepp: Project brain"
     --8<-- "project-brain.md"
