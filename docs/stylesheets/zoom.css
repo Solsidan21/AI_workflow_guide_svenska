@@ -34,7 +34,7 @@
    Som en produktsida: diagrammet står still till höger, texten går i en egen spalt
    till vänster, ett steg per skärm. Texten ligger aldrig ovanpå diagrammet. */
 .md-typeset .zoom.zoom--pa{--zw:min(calc(100vw - 4rem),90rem);width:var(--zw);margin-left:calc((100% - var(--zw)) / 2);display:grid;grid-template-columns:minmax(17rem,1fr) minmax(0,2.3fr);column-gap:clamp(2rem,4vw,4rem);align-items:start}
-.zoom--pa .zoom-scen{grid-column:2;position:sticky;top:max(5rem,calc(50vh - 18rem));aspect-ratio:16/10;max-height:calc(100vh - 7rem);width:100%;justify-self:center;z-index:1}
+.zoom--pa .zoom-scen{grid-column:2;position:sticky;top:max(5rem,calc(50vh - 18rem));aspect-ratio:16/9;max-height:calc(100vh - 7rem);width:100%;justify-self:center;z-index:1}
 .zoom--pa .zoom-ram{position:relative;height:100%;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--r-card,20px);box-shadow:0 8px 30px rgba(20,26,38,.06)}
 .zoom--pa .zoom-lager{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:18px 22px;box-sizing:border-box;opacity:0;pointer-events:none;transform-origin:0 0;transition:transform .9s cubic-bezier(.65,0,.25,1),opacity .6s ease}
 .zoom--pa .zoom-lager.pa{opacity:1;pointer-events:auto}
