@@ -43,6 +43,12 @@ Har second brain i dag ingen flik för förslag eller logg, föreslå att lägga
 
 Se "Läget december 2026" i README.md för hur schemalagda uppgifter fungerar.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Morgonbrevet.** En egen schemalagd uppgift utanför projekten som läser second brain och kalendern. Den kommer efter förvaltaren, när det finns något städat att läsa.
+
 ## Gränser
 
 Skriv in de här i projektinstruktionerna:

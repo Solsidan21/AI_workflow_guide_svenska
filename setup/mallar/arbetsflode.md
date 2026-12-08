@@ -49,6 +49,13 @@ Går det inte, fungerar samma flöde för hand: användaren klistrar in veckans 
 
 Källor: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), lästa 8 december 2026.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Projektverktyg.** Jobbar teamet i Jira, Asana eller Linear finns färdiga kopplingar, så att veckans ärenden kan komma med i utkastet. Samma regel: arbetsplatsen bestämmer.
+- **Det som återkommer oftare.** Samma mönster fungerar för en daglig sammanfattning av mejl eller ett utkast inför ett möte som finns i kalendern.
+
 ## Gränser
 
 - Claude skickar ingen rapport, inget mejl och ingen mötesinbjudan. Utkast väntar på användaren.

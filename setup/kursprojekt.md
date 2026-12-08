@@ -90,3 +90,10 @@ En schemalagd uppgift som körs varje söndag kväll med kursmappen vald:
 Sätt upp den så här: skapa uppgiften under Scheduled i sidomenyn i Claude-appen på datorn, välj kursmappen som mapp och skriv instruktionen ovan med kursens namn. Säg att den bara körs när datorn är vaken och Claude-appen på datorn är öppen, och att den syns under Scheduled där den kan pausas eller tas bort. Kontrollera reglerna i "Läget"-rutan i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/README.md om något inte stämmer med vad användaren ser.
 
 Har användaren flera kurser blir en plan per kurs fel, eftersom planerna inte vet om varandra. Föreslå i stället en plan för hela veckan där terminens datum ligger, se https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md, och sätt bara upp den om användaren vill.
+
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Kursens kalender.** Lärplattformar som Canvas har ett kalenderflöde (iCal) som studenten själv kan prenumerera på, och schemat i TimeEdit har en prenumerationslänk. Då kommer inlämningar och föreläsningar in i kalendern och veckoplanen utan att användaren skriver av dem.
+- **Meddelanden från läraren.** Aviseringsmejl från lärplattformen kan läsas via Gmail-kopplingen och bli rader i studieplanen.

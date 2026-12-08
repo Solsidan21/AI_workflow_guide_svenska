@@ -149,7 +149,8 @@ SPEC = {
                  tradar=["studieplan", "tentaplugg", "inlämning", "en tråd per sak"],
                  art="sammanfattningar · övningstentor · studieplanen",
                  note="PDF:er blir text en gång. Sedan räcker en kort fråga.",
-                 auto=[("Söndagar, valfritt", "läser schemat, momenten och kalendern", "veckoplanen i kursmappen", "du justerar")]),
+                 auto=[("Söndagar, valfritt", "läser schemat, momenten och kalendern", "veckoplanen i kursmappen", "du justerar")],
+                 kan="kursens kalender och schemat i TimeEdit"),
     "exjobb": dict(titel="Examensarbetet", sub="ett projekt för hela arbetet, i faser med respons emellan",
                  src=("Lärplattformen", ["riktlinjer, mall,", "bedömningskriterier"], "ext"), src_l="laddas ned, blir text",
                  ctx=("Källor och data", ["artiklar som text,", "rådata orörd"], "ext"),
@@ -159,7 +160,8 @@ SPEC = {
                  tradar=["en tråd per fas", "inför handledning", "källor och metod"],
                  art="planen · analys och figurer · respons på din text",
                  note="Claude föreslår och förklarar. Du skriver och är författaren.",
-                 auto=[("Söndagar", "läser planen, loggen och kalendern", "veckans steg före nästa grind", "du justerar")]),
+                 auto=[("Söndagar", "läser planen, loggen och kalendern", "veckans steg före nästa grind", "du justerar")],
+                 kan="nya artiklar på dina sökord, referenser i Zotero"),
     "veckorapport": dict(titel="Ett arbetsflöde: veckorapporten", sub="ett projekt för något du gör varje vecka, där jobbet tillåter",
                  src=("Mejl och kalender", ["veckans möten och", "beslut, via koppling"], "ext"), src_l="hämtas fredag morgon",
                  src_auto=True,
@@ -170,7 +172,8 @@ SPEC = {
                  tradar=["en tråd per vecka", "förbereda ett möte", "öppna punkter"],
                  art="veckans rapport · utkast",
                  note="Kolla först vad arbetsplatsen tillåter. Utan koppling klistrar du in veckans punkter.",
-                 auto=[("Fre 07", "läser veckans mejl, kalender och anteckningar", "utkast i formatet", "du granskar")]),
+                 auto=[("Fre 07", "läser veckans mejl, kalender och anteckningar", "utkast i formatet", "du granskar")],
+                 kan="ärenden i Jira, Asana eller Linear"),
     "jobbsok": dict(titel="Jobbsök", sub="ett projekt i området Karriär, CV och nätverk ingår",
                  src=("Annonser", ["Platsbanken och jobbmejl,", "blir rader i arket"], "ext"), src_l="hämtas mån och tors",
                  src_auto=True,
@@ -182,7 +185,8 @@ SPEC = {
                  art="anpassat CV · brev · förberedelser",
                  note="Allt om dig finns redan. Varje ansökan börjar inte från noll.",
                  auto=[("Mån och tors 07", "Platsbanken och jobbmejl", "nya rader i Annonser", "du väljer"),
-                       ("Varje morgon", "mejl från bolagen", "status i Sökta", None)]),
+                       ("Varje morgon", "mejl från bolagen", "status i Sökta", None)],
+                 kan="intervjutider till kalendern, efter ditt ja"),
     "mat": dict(titel="Mat och inköp", sub="ett projekt i området Vardag",
                  src=("Det som tar slut", ["från vilken chatt som helst,", "blir en rad i loggen"], "ext"), src_l="du säger till",
                  ctx=("Second brain", ["profil · hushållet", "allergier, budget"], "sb"),
@@ -193,7 +197,8 @@ SPEC = {
                  art="veckomeny · recept med egen twist",
                  note="Arket ligger i molnet, så att mobilen når det. Claude föreslår, du bestämmer.",
                  auto=[("Sön 16", "läser lagret och kalendern", "menyförslag och inköpslista", "du väljer"),
-                       ("Mån 18", "läser den godkända listan", "fyller korgen, datorn på", "du beställer")]),
+                       ("Mån 18", "läser den godkända listan", "fyller korgen, datorn på", "du beställer")],
+                 kan="digitala kvitton som uppdaterar lagret"),
     "ekonomi": dict(titel="Privatekonomi", sub="ett projekt i området Vardag, med dina egna siffror",
                  src=("Kontoutdrag", ["du laddar ned, eller en", "egen koppling hämtar"], "ext"), src_l="laddas ned eller hämtas",
                  ctx=("Second brain", ["profil · mål", "det som är viktigt för dig"], "sb"),
@@ -204,7 +209,8 @@ SPEC = {
                  art="månadsrapport · budget · lägesrapport",
                  note="Claude flyttar inga pengar. Ändringar i banken gör du.",
                  auto=[("Den 25:e", "läser kontoutdraget i mappen", "kategorier och avvikelser i arket", "du förklarar"),
-                       ("Varje måndag", "läser fakturor i mejlen", "förfallodagar i arket", "du betalar")]),
+                       ("Varje måndag", "läser fakturor i mejlen", "förfallodagar i arket", "du betalar")],
+                 kan="kontoutdragen direkt från banken (PSD2)"),
     "forv": dict(k="forvk", tk="ft", titel="Förvaltaren", sub="ett eget projekt som äger second brain",
                  src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="samlas in varje natt",
                  src_auto=True,
@@ -215,7 +221,8 @@ SPEC = {
                  tradar=["städrunda", "fastställ förslag", "självvärdering"],
                  art="städförslag · lägesrapport",
                  note="Bara förvaltaren skriver i second brain. Det kallas en skrivare per dokument.",
-                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer")]),
+                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer")],
+                 kan="morgonbrevet, utanför projekten, läser det städade"),
 }
 TAGG = {"instr": "systemprompt", "mapp": "kunskapsbas", "tradar": "chattar", "art": "resultat"}
 
@@ -296,11 +303,11 @@ def inner_bred(s, X, Y, W, sp):
         # noten flyttar till vänsterkolumnen, raden Av sig själv tar botten
         for i, r_ in enumerate(bryt(sp["note"], 26)):
             s.t(30, 500 + i * 22, r_, 15, "s", w="600")
-        s.r(30, 616, 1060, 30 + 30 * len(auto), "auto", rx=16)
-        klocka(s, 60, 646, 13)
-        s.t(84, 652, "Av sig själv", 18, "pt", w="700")
+        s.r(30, 608, 1060, 30 + 28 * len(auto), "auto", rx=16)
+        klocka(s, 60, 638, 13)
+        s.t(84, 644, "Av sig själv", 18, "pt", w="700")
         for i, (nar, las, skr, vant) in enumerate(auto):
-            y = 652 + i * 30
+            y = 644 + i * 28
             s.t(220, y, nar, 15, w="600")
             s.t(370, y, f"{las}  →  {skr}", 15, "s")
             if vant:
@@ -309,6 +316,11 @@ def inner_bred(s, X, Y, W, sp):
                 s.t(1074 - bw / 2, y, vant, 14, "vt", anchor="middle", w="600")
     else:
         s.t(320, 640, sp["note"], 17, "s", w="600")
+    if sp.get("kan"):
+        # det som också går att koppla, under mottagaren till höger
+        s.t(850, 566, "Går också att koppla", 15, "pt", w="700")
+        for i, r_ in enumerate(bryt(sp["kan"], 30)[:2]):
+            s.t(850, 584 + i * 17, r_, 14, "s")
     s.line("M272 210 C 300 210 296 330 318 330", "write auto" if sp.get("src_auto") else "write")
     s.t(150, 140, sp["src_l"], 15, "s", anchor="middle")
     if sp.get("src_auto"):

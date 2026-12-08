@@ -56,6 +56,13 @@ Så fungerar månadskollen:
 
 Den andra raden kräver att användaren har kopplat Gmail och vill att projektet läser fakturamejl. Den läser bara, betalar inget och svarar inte på mejl.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Fler källor till arket.** Bekräftelsemejl om abonnemang och prenumerationer kan läsas via Gmail-kopplingen, så att listan med fasta kostnader håller sig aktuell.
+- **Kontoutdragen.** Den egna kopplingen till banken står under "Så kommer kontoutdragen in".
+
 ## Gränser
 
 Skriv in de här i projektinstruktionerna:

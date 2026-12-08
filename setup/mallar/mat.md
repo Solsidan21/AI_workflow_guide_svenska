@@ -47,6 +47,13 @@ Föreslå de här först när projektet har använts några veckor och användar
 - Den andra behöver webbläsaren på datorn, eftersom matbutikerna inte har öppna gränssnitt för varukorgen (se Läget nedan). Den kan schemaläggas i Claude in Chrome, men då bara när datorn är vaken och Chrome är öppet, och användaren är själv inloggad i butiken. Den läser bara en lista som användaren har godkänt i arket, och den slutar alltid före betalningen. Många vill hellre säga "fyll korgen" i en tråd när det passar. Föreslå det först.
 - Vill användaren hellre ha förslagen i ett morgonbrev än i arket, skriv dem dit i stället.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Digitala kvitton.** Skickar butiken kvitton som mejl kan en schemalagd uppgift läsa dem via Gmail-kopplingen och föreslå vad som ska in i lagret.
+- **Kalendern.** Vilka som äter hemma kan läsas ur kalendern i stället för att användaren säger det varje vecka.
+
 ## Gränser
 
 - **Claude köper aldrig.** Claude lägger inga beställningar, betalar inget och väljer ingen leveranstid åt användaren. Varukorgen väntar på användarens ja.

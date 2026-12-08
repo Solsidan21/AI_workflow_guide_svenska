@@ -21,7 +21,7 @@ Varje mall har samma avsnitt, i den här ordningen:
 |---|---|
 | Vad projektet brukar innehålla | Material, mappar och ark. Vad som är original (orörda) och vad som blir Markdown eller ark. |
 | Det man kan göra | En meny med vanliga uppgifter i projektet, var och en på en rad. |
-| Det som kan gå av sig självt | Schemalagda uppgifter: när de körs, vad de läser, vad de skriver och vad som väntar på användarens ja. |
+| Det som kan gå av sig självt | Schemalagda uppgifter: när de körs, vad de läser, vad de skriver och vad som väntar på användarens ja. Sist ett kort underavsnitt "Det som också går att koppla": fler källor som kan kopplas in, som AI:n nämner men inte bygger. |
 | Gränser | Det Claude aldrig gör i projektet, till exempel skickar, köper eller loggar in åt användaren. |
 | Fråga först | Frågorna till användaren, en i taget, och det du tar reda på själv. |
 

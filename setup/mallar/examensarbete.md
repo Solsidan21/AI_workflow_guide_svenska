@@ -68,6 +68,13 @@ Föreslås när arbetet har pågått en tid, byggs inte i set-upen. Båda körs 
 
 Uppgifterna skriver bara i sina egna filer. De rör aldrig texten, planen eller loggen, och de skickar inget till handledaren.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Ny litteratur.** Öppna API:er som arXiv och Semantic Scholar kan bevakas med användarens sökord. En schemalagd uppgift skriver nya träffar i en lista, och användaren väljer vad som läses.
+- **Referenserna.** Zotero har ett API som läser användarens eget bibliotek med en nyckel som hen skapar själv, så att källorna i mappen och i Zotero stämmer överens.
+
 ## Gränser
 
 - Du skriver inte uppsatsen och väljer inte ämne, metod eller slutsats. Utkast är underlag som användaren skriver om.

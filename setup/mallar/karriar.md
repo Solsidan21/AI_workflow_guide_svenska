@@ -55,6 +55,13 @@ En bevakning som har körts ett par veckor utan träffar ska säga det, inte fyl
 
 Källor: [JobSearch, Arbetsförmedlingens dataportal](https://data.arbetsformedlingen.se/dataservice/jobsearch/) och [Prohibited software and extensions, LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1341387), lästa 8 december 2026.
 
+### Det som också går att koppla
+
+Nämn kort att det här går, när det passar i samtalet. Bygg det inte i set-upen, och kontrollera att källan och kopplingen finns innan du föreslår dem.
+
+- **Intervjutider till kalendern.** När ett bolag föreslår en tid kan Claude lägga in den via kalenderkopplingen, efter användarens ja.
+- **Bolaget inför en intervju.** Grunddata om bolaget finns gratis via SCB:s öppna API för företagsinformation (värdefulla datamängder), och nyheter via webbsök.
+
 ## Gränser
 
 Skriv in de här i projektinstruktionerna:
