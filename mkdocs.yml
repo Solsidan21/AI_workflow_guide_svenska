@@ -42,11 +42,13 @@ extra_css:
   - stylesheets/zoom.css
   - stylesheets/navigering.css
   - stylesheets/hela.css
+  - stylesheets/om-mig.css
 
 extra_javascript:
   - javascripts/zoom.js
   - javascripts/stegen.js
   - javascripts/hela.js
+  - javascripts/om-mig.js
 
 not_in_nav: |
   /integritet.md

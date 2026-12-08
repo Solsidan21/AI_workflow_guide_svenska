@@ -1,0 +1,16 @@
+{#- Rutan "Det här är jag" på startsidan. Text och länkar här, bilden i docs/assets/arvid.jpg.
+    Stängs med krysset och hålls stängd (localStorage). Stil i om-mig.css, beteende i om-mig.js. -#}
+<aside class="om-mig" id="om-mig" aria-labelledby="om-mig-rubrik" hidden>
+  <button class="om-mig__stang" type="button" aria-label="Stäng">&times;</button>
+  <img class="om-mig__bild" src="{{ 'assets/arvid.jpg' | url }}" alt="Arvid Brenner" width="64" height="64">
+  <div class="om-mig__text">
+    <p class="om-mig__hej">Hej, det här är jag</p>
+    <h2 id="om-mig-rubrik">Arvid Brenner</h2>
+    <p>Jag läser nationalekonomi i Lund och blir ekonomie kandidat våren 2027. Guiden är byggd på hur jag själv arbetar med AI, och jag vill jobba med hur bolag gör det.</p>
+    <p>Har du tankar eller feedback på guiden? Skriv gärna till mig, jag tar emot allt.</p>
+    <p class="om-mig__lankar">
+      <a href="https://www.linkedin.com/in/arvid-brenner-9964a2220/" target="_blank" rel="noopener">Skriv på LinkedIn</a>
+      <a href="{{ '09-mitt-system/' | url }}">Min set-up</a>
+    </p>
+  </div>
+</aside>
