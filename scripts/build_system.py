@@ -187,10 +187,9 @@ SPEC = {
                  du="fastställer, säger ja", instr="vad som får ändras, hur förslag prövas",
                  mapp=("Loggen", ["vad som ändrats och varför", "upphävt markeras,", "raderas aldrig"]),
                  tradar=["städrunda", "fastställ förslag", "självvärdering"],
-                 art="städförslag · morgonbrev",
+                 art="städförslag · lägesrapport",
                  note="Bara förvaltaren skriver i second brain. Det kallas en skrivare per dokument.",
-                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer"),
-                       ("Vardagar 07", "läser second brain och kalendern", "morgonbrevet", None)]),
+                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer")]),
 }
 TAGG = {"instr": "systemprompt", "mapp": "kunskapsbas", "tradar": "chattar", "art": "resultat"}
 

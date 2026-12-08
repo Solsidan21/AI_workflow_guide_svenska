@@ -1,6 +1,6 @@
 # Mall: förvaltaren, projektet som håller ordning på second brain
 
-Läs [README.md](README.md) först. Den här mallen gäller ett projekt som äger användarens second brain: det fastställer förslag från de andra projekten, städar och kan skriva ett morgonbrev. I guiden är det steg 3 i hur systemet växer (kapitel 04, https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#steg-3-en-forvaltare). Inom datahantering heter rollen data steward.
+Läs [README.md](README.md) först. Den här mallen gäller ett projekt som äger användarens second brain: det fastställer förslag från de andra projekten och städar. I guiden är det steg 3 i hur systemet växer (kapitel 04, https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/#steg-3-en-forvaltare). Inom datahantering heter rollen data steward.
 
 Förvaltaren behövs först när det finns ett second brain och minst två projekt som läser det. Har användaren inget second brain, säg det i en mening och ge prompten för det i stället: Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md. Bygg inte båda i samma chatt.
 
@@ -26,7 +26,6 @@ Har second brain i dag ingen flik för förslag eller logg, föreslå att lägga
 - **Fastställa förslag:** gå igenom öppna förslag från projekten, fastställ eller avvisa med ett skäl, och skriv in det fastställda.
 - **Hålla strukturen:** ge något som saknar hem en plats, byt en rubrik, slå ihop två flikar.
 - **Ge projekten rätt rad:** när strukturen ändras, skriv den rad varje projekt ska ha i sina instruktioner, som en prompt att klistra in där.
-- **Morgonbrev:** dagens uppgifter, kalendern och det som väntar på användarens ja, på ett ställe.
 - **Självvärdering:** ett projekt i taget bedömer vad som skaver, och förvaltaren samlar det som förslag.
 - **Gallra minnet:** sådant som projektens minne har sparat men som borde stå öppet i second brain blir förslag.
 
@@ -35,12 +34,12 @@ Har second brain i dag ingen flik för förslag eller logg, föreslå att lägga
 | När | Läser | Skriver | Väntar på |
 |---|---|---|---|
 | Varje natt | öppna förslag, lägesrapporterna och uppgifterna i second brain | städförslag och en kort sammanfattning av läget i loggen | användaren fastställer i nästa städrunda |
-| Varje morgon, till exempel vardagar 07 | uppgifter och läge i second brain, dagens kalender via koppling | morgonbrevet, som körningens resultat under Scheduled i Claude-appen | inget, det är bara att läsa |
 
 - **Natten förbereder, användaren fastställer.** Nattkörningen markerar inget som upphävt och ändrar inget som en människa har skrivit. Den skriver förslag som användaren tar ställning till.
-- **Morgonbrevet påstår bara det som står i källorna.** Är kalendern tom eller second brain oläsligt, skriver det det. Det hittar aldrig på uppgifter, möten eller läge.
-- **Second brain måste nås utan datorn.** En schemalagd uppgift i molnet når inte filer på datorn. Ligger second brain i en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen. Föreslå då ett ark i Google Drive eller OneDrive om användaren vill ha nattkörningen eller morgonbrevet.
-- **Kopplingar som behövs:** Google Drive eller OneDrive för second brain, Google Kalender eller Outlook för kalendern. Gmail bara om användaren vill att morgonbrevet tar med mejl.
+- **Sammanfattningen påstår bara det som står i källorna.** Hittar den inget att städa, skriver den det.
+- **Morgonbrevet hör inte hit.** Ett morgonbrev är en egen schemalagd uppgift utanför projekten, som läser second brain och kalendern. Förvaltaren ser bara till att det som brevet läser är i ordning. Vill användaren ha ett, säg det och ta det efter förvaltaren.
+- **Second brain måste nås utan datorn.** En schemalagd uppgift i molnet når inte filer på datorn. Ligger second brain i en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen. Föreslå då ett ark i Google Drive eller OneDrive om användaren vill ha nattkörningen.
+- **Kopplingar som behövs:** Google Drive eller OneDrive för second brain.
 
 Se "Läget december 2026" i README.md för hur schemalagda uppgifter fungerar.
 
@@ -67,7 +66,6 @@ Fråga sedan, en i taget och bara det du inte vet:
 1. Vilka projekt läser second brain i dag, och skriver något av dem direkt i det?
 2. Vad skaver: samma sak på flera ställen, gamla rader, att du inte ser helheten, eller något annat?
 3. Vad får förvaltaren göra utan att fråga, och vad vill du alltid säga ja till? Föreslå ett svar: förvaltaren städar och skriver förslag själv, och fastställer bara med ditt ja.
-4. Vill du ha ett morgonbrev? Fråga bara om användaren har nämnt det. Annars nämns det i slutet som ett nästa steg.
 
 Avsluta med två saker: raden som varje projekt ska ha i sina instruktioner, i ett kodblock, och en prompt för förvaltarens första städrunda i en ny chatt. Raden kan se ut så här, med rätt namn och plats ifyllda:
 
