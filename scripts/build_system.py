@@ -180,14 +180,17 @@ SPEC = {
                  art="veckomeny · inköpslista",
                  note="Claude föreslår. Du bestämmer och beställer."),
     "forv": dict(k="forvk", tk="ft", titel="Förvaltaren", sub="ett eget projekt som äger second brain",
-                 src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="kommer in",
-                 ctx=("Schemalagt", ["varje natt: städar,", "sammanfattar läget"], "forv"),
-                 dst=("Second brain", ["det som är", "fastställt"], "sb"), dst_l="skriver",
-                 du="godkänner det viktiga", instr="vad som får ändras, hur förslag prövas",
+                 src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="samlas in varje natt",
+                 src_auto=True,
+                 ctx=("Lägesrapporter", ["projektens läge,", "läses, ändras inte"], "proj"),
+                 dst=("Second brain", ["det som är", "fastställt"], "sb"), dst_l="du fastställer",
+                 du="fastställer, säger ja", instr="vad som får ändras, hur förslag prövas",
                  mapp=("Loggen", ["vad som ändrats och varför", "upphävt markeras,", "raderas aldrig"]),
                  tradar=["städrunda", "fastställ förslag", "självvärdering"],
-                 art="lägesrapporter · morgonbrev",
-                 note="Bara förvaltaren skriver. Det kallas en skrivare per dokument."),
+                 art="städförslag · morgonbrev",
+                 note="Bara förvaltaren skriver i second brain. Det kallas en skrivare per dokument.",
+                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer"),
+                       ("Vardagar 07", "läser second brain och kalendern", "morgonbrevet", None)]),
 }
 TAGG = {"instr": "systemprompt", "mapp": "kunskapsbas", "tradar": "chattar", "art": "resultat"}
 
@@ -797,6 +800,9 @@ def mall(vad, fil, rader):
             f"Bakgrund:\n- Mall: {GUIDE_RAW}/setup/mallar/{fil}\n" + "\n".join("- " + r for r in rader))
 
 
+# Second brain är inget projekt, så prompten pekar direkt på second-brain.md i stället för på mall().
+SB = (f"Hjälp mig sätta upp ett second brain som mina projekt delar. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/second-brain.md\n\n"
+      "Bakgrund:\n- Mina projekt:\n- Det som behövs i flera av dem:")
 NY_UTANFOR = "Klistra in i en ny chatt utanför alla projekt."
 NYTT_PROJ = "Skapa ett nytt projekt och klistra in i en ny chatt där."
 I_PROJ = "Klistra in i en ny chatt i det projekt du använder mest."
@@ -817,10 +823,10 @@ PROMPTER = {
     "vardag": ("Vardag", NYTT_PROJ, privat("Vardag", "")),
     "mat": ("Mat och inköp", NYTT_PROJ, privat("Vardag", "matplanering och inköp")),
     "ekonomi": ("Privatekonomi", NYTT_PROJ, privat("Privatekonomi", "")),
-    "sb": ("Second brain", "För dig som redan har några projekt som behöver samma sak. " + I_PROJ,
-           BYGGA + "ett second brain som mina projekt delar"),
-    "forv": ("Förvaltare", "För dig som redan har ett second brain. " + I_PROJ,
-             BYGGA + "en förvaltare som håller ordning på mitt second brain"),
+    "sb": ("Second brain", "För dig som har flera projekt som behöver samma sak. " + I_PROJ, SB),
+    "forv": ("Förvaltare", "För dig som har ett second brain och flera projekt som läser det. " + NYTT_PROJ,
+             mall("att förvalta mitt second brain", "forvaltare.md",
+                  ["Var mitt second brain ligger:", "Projekten som läser det:", "Det som skaver:"])),
     "bolag": ("Bolagets AI-system", "För dig som driver eller leder ett företag. Börja med ett arbetsflöde, company brain växer ur projekten. " + NYTT_PROJ, BOLAG),
     "cb": ("Company brain", "Company brain växer ur bolagets projekt. Börja med ett arbetsflöde. " + NYTT_PROJ, BOLAG),
     "bforv": ("Bolagets förvaltare", "Kommer när bolaget har flera projekt. Börja med ett arbetsflöde. " + NYTT_PROJ, BOLAG),
