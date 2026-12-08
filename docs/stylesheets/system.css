@@ -153,3 +153,4 @@
 .sy-svg .b.auto{fill:var(--proj-bg);stroke:var(--proj);stroke-opacity:.45;stroke-width:1.5}
 .sy-svg .vantar{fill:var(--wait);fill-opacity:.22;stroke:var(--wait);stroke-width:1.5}
 .sy-svg text.vt{fill:var(--ink)}
+.sy-svg .bakom{fill:var(--card);stroke:none;pointer-events:none}

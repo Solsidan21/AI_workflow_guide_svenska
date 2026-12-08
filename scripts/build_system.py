@@ -216,6 +216,12 @@ def bryt(txt, n):
     return rader + [rad]
 
 
+def bakgrund(s, w, h):
+    """En stor ogenomskinlig yta bakom ett öppet kort, så att syskonprojekten runt om inte syns igenom
+    när kameran tar med mer än kortet. Tonas med kortet och släpper igenom klick."""
+    s.a(f'<rect class="bakom" x="{-w * 2}" y="{-h * 2}" width="{w * 5}" height="{h * 5}"/>')
+
+
 def kort_lod(w, aspect, x=0, y=0):
     return f'data-fr="0.6,0.82" data-w="{w}" data-h="{w / aspect:.1f}" data-c="{x + w / 2:.1f},{y + w / aspect / 2:.1f}"'
 
@@ -224,6 +230,7 @@ def inner_bred(s, X, Y, W, sp):
     """Ett projekt inifrån i lokala koordinater 1120 x 700."""
     sc = W / 1120
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1.6, X, Y)} class="niva3">')
+    bakgrund(s, 1120, 700)
     s.r(0, 0, 1120, 700, "kort " + sp.get("k", ""), rx=40)
     s.t(40, 62, sp["titel"], 34, sp.get("tk", "pt"), w="700")
     s.t(40, 96, sp["sub"], 18, "s")
@@ -291,6 +298,7 @@ def inner_smal(s, X, Y, W, sp):
     """Ett projekt inifrån för mobilen i lokala koordinater 600 x 750."""
     sc = W / 600
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    bakgrund(s, 600, 750)
     s.r(0, 0, 600, 750, "kort " + sp.get("k", ""), rx=30)
     s.t(24, 46, sp["titel"] if len(sp["titel"]) < 26 else sp["titel"].split(": ")[-1].capitalize(), 28, sp.get("tk", "pt"), w="700")
     (sn, ss, sk), (cn, cs, ck), (dn, ds, dk) = sp["src"], sp["ctx"], sp["dst"]
@@ -347,6 +355,7 @@ def sb_bred(s, X, Y, W):
     """Second brain inifrån, lokala koordinater 1000 x 900."""
     sc = W / 1000
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1000 / 900, X, Y)} class="niva3">')
+    bakgrund(s, 1000, 900)
     s.r(0, 0, 1000, 900, "kort sbk", rx=40)
     s.t(40, 64, "Second brain", 36, "sbt", w="700")
     s.t(40, 100, "delad kontext: det alla projekt läser innan Claude svarar", 19, "s")
@@ -383,6 +392,7 @@ def sb_smal(s, X, Y, W):
     """Second brain inifrån för mobilen, lokala koordinater 600 x 750."""
     sc = W / 600
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    bakgrund(s, 600, 750)
     s.r(0, 0, 600, 750, "kort sbk", rx=30)
     s.t(24, 48, "Second brain", 30, "sbt", w="700")
     s.t(24, 78, "delad kontext för alla projekt", 16, "s")
