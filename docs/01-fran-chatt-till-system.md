@@ -8,6 +8,8 @@
     - En stor PDF är dyr och läses sämre än samma innehåll som Markdown.
     - Börja där det skaver, inte med ett verktyg.
 
+    Vill du först se skillnaden i praktiken? [Skillnaden: lösa chattar eller ett system](skillnaden.md).
+
 ---
 
 <div class="ordning" markdown="0" role="img" aria-label="Samma information, först utspridd i chattar, sedan sorterad i ett projekt under regler, material och minne">

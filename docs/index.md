@@ -21,6 +21,7 @@ hide:
 <div class="sy-losning">
 <p class="sy-losning-rubrik">Stämmer något av det?</p>
 <p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
+<p class="sy-skillnad"><a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
 </div>
 <div class="sy-inled" markdown="0">

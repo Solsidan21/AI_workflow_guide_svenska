@@ -14,6 +14,7 @@ Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): http
 - [Jobbet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/jobbprojekt.md)
 - [Eget företag](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/eget-bolag.md)
 - [Privatlivet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/privatliv.md)
+- [Skillnaden](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/skillnaden.md)
 - [01 Från chatt till system](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md)
 - [02 Byggstenarna](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md)
 - [03 Tio sorters information](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/03-tio-sorters-information.md)
