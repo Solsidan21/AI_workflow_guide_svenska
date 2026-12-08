@@ -59,6 +59,7 @@ def main():
         "",
         f"Instruktion för en setup-session, där en AI hjälper läsaren att sätta upp sitt upplägg: {RAW}setup/setup-session.md",
         f"Instruktion för set-upen av ett fokusprojekt: {RAW}setup/fokusprojekt.md",
+        f"Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): {RAW}setup/mallar/README.md",
         "",
     ]
     full = [

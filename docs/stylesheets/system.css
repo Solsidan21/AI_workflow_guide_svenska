@@ -145,3 +145,11 @@
 .sy.interaktiv .sy-etikett{opacity:0}
 .md-typeset .sy-steg .sy-start{background:var(--proj-bg);border-left:3px solid var(--proj);border-radius:0 var(--r-inner,14px) var(--r-inner,14px) 0;padding:.5rem .8rem}
 .md-typeset .sy-steg .sy-start b{color:var(--proj-t)}
+/* det som går av sig självt: schemalagda uppgifter. Klockan och den prickade, flödande pilen är Claudes arbete
+   utan dig; det som väntar på ditt ja får mintgrönt, samma färg som du. */
+.sy-svg .klocka circle{fill:var(--card);stroke:var(--proj);stroke-width:2}
+.sy-svg .klocka path{fill:none;stroke:var(--proj);stroke-width:2;stroke-linecap:round}
+.sy-svg .l.write.auto{stroke-dasharray:2 7;stroke-linecap:round;stroke-width:3.4;animation:sy-flod 1.2s linear infinite}
+.sy-svg .b.auto{fill:var(--proj-bg);stroke:var(--proj);stroke-opacity:.45;stroke-width:1.5}
+.sy-svg .vantar{fill:var(--wait);fill-opacity:.22;stroke:var(--wait);stroke-width:1.5}
+.sy-svg text.vt{fill:var(--ink)}

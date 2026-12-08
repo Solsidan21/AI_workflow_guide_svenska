@@ -4,6 +4,8 @@ Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt
 
 Gäller det en kurs, följ snabbspåret i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md i stället för stegen här, läs inte resten av den här filen, och använd avsnittet "Kursprojekt som i guiden" nedan bara för de punkter den filen hänvisar till.
 
+Har bakgrunden en rad `Mall:` som pekar på en fil i `setup/mallar/`, läs först https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/README.md och sedan mallfilen. Mallen är ett tillägg till stegen här: den säger vad den sortens projekt brukar innehålla, vad man kan göra i det och vad som kan gå av sig självt.
+
 Filen hör till AI-workflowguide på svenska, en guide om att bygga ett eget upplägg med Claude (och ChatGPT). Projektet ni sitter i ska bli, eller är redan, användarens arbetsrum för något hen vill få gjort, till exempel ett examensarbete, en kurs, ett jobb eller ett eget projekt.
 
 Prompten säger vilket av två lägen det är:
