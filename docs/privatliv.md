@@ -176,7 +176,7 @@ Arbetsytan har två spår: att planera maten och att beställa hem. Vilken chatt
 <details class="note" id="privat-ekonomi" markdown>
 <summary>Privatekonomi: kontoutdrag, budget och sparande</summary>
 
-**Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil.
+**Instruktionerna** har kategorier och målet. **Minnet** har fasta kostnader och abonnemang. **Ekonomiarket** har transaktioner och budget. Kontoutdraget laddar du ner själv som fil, eller så hämtar en egen koppling det åt dig.
 
 --8<-- "privatliv/privat-ekonomi-n2.html"
 
