@@ -11,7 +11,7 @@
     var steg = Array.prototype.slice.call(rot.querySelectorAll(".sy-steg"));
     var sista = steg[steg.length - 1];
     var lugn = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var svg, kam, lod, grupper, vbAlla, nu = null, val = "alla", interaktiv = false, tween = null;
+    var svg, kam, lod, inre = [], grupper, vbAlla, nu = null, val = "alla", interaktiv = false, tween = null;
 
     function valjSvg() {
       var alla = rot.querySelectorAll(".sy-svg");
@@ -21,11 +21,13 @@
     function ladda() {
       svg = valjSvg();
       kam = JSON.parse(svg.dataset.kam);
-      lod = Array.prototype.slice.call(svg.querySelectorAll("[data-in],[data-ut]")).map(function (e) {
-        var i = e.dataset.in ? e.dataset.in.split(",").map(Number) : null;
-        var u = e.dataset.ut ? e.dataset.ut.split(",").map(Number) : null;
-        return { e: e, i: i, u: u };
+      // data-in/data-ut: efter förstoring mot hela bilden. data-fr/data-frut: efter hur stor del av
+      // scenens bredd en ruta tar (data-w), så att ett kort tonas in när just den rutan fyller bilden.
+      var tal = function (v) { return v ? v.split(",").map(Number) : null; };
+      lod = Array.prototype.slice.call(svg.querySelectorAll("[data-in],[data-ut],[data-fr],[data-frut]")).map(function (e) {
+        return { e: e, i: tal(e.dataset.in), u: tal(e.dataset.ut), fi: tal(e.dataset.fr), fu: tal(e.dataset.frut), w: Number(e.dataset.w || 0), h: Number(e.dataset.h || 0), c: tal(e.dataset.c) };
       });
+      inre = (svg.dataset.inre || "").split(" ");
       grupper = Array.prototype.slice.call(svg.querySelectorAll("[data-f]"));
       vbAlla = pass(kam.alla, 1.02);
     }
@@ -38,11 +40,15 @@
     }
     function ramFor(namn) {
       var r = kam[namn] || kam.alla;
-      return pass(r, namn === "alla" ? 1.02 : (namn === "kurs" ? 1.1 : 1.3));
+      return pass(r, namn === "alla" ? 1.02 : (inre.indexOf(namn) > -1 ? 1.08 : 1.3));
     }
     // Zoom som känns jämn: mitten glider linjärt, storleken geometriskt.
     function blanda(a, b, t) {
       var w = a[2] * Math.pow(b[2] / a[2], t), h = a[3] * Math.pow(b[3] / a[3], t);
+      // Långt mellan två inzoomade lägen: zooma ut en bit på vägen, så att man ser var man är.
+      var d = Math.hypot((b[0] + b[2] / 2) - (a[0] + a[2] / 2), (b[1] + b[3] / 2) - (a[1] + a[3] / 2));
+      var lyft = Math.min(2.2, d / Math.max(a[2], b[2]));
+      if (lyft > 0.6) { var f = 1 + (lyft - 0.6) * Math.sin(Math.PI * t); w *= f; h *= f; }
       var cx = (a[0] + a[2] / 2) + ((b[0] + b[2] / 2) - (a[0] + a[2] / 2)) * t;
       var cy = (a[1] + a[3] / 2) + ((b[1] + b[3] / 2) - (a[1] + a[3] / 2)) * t;
       return [cx - w / 2, cy - h / 2, w, h];
@@ -56,6 +62,16 @@
         var op = 1;
         if (o.i) op *= mjuk((z - o.i[0]) / (o.i[1] - o.i[0]));
         if (o.u) op *= 1 - mjuk((z - o.u[0]) / (o.u[1] - o.u[0]));
+        if (o.fi || o.fu) {
+          var fr = Math.max(o.w / vb[2], o.h / vb[3]), nara = 1;
+          // Bara den ruta kameran står över öppnas, inte grannar som råkar vara lika stora.
+          if (o.c) {
+            var dx = Math.abs(o.c[0] - (vb[0] + vb[2] / 2)) / vb[2], dy = Math.abs(o.c[1] - (vb[1] + vb[3] / 2)) / vb[3];
+            nara = 1 - mjuk((Math.max(dx, dy) - 0.12) / 0.16);
+          }
+          if (o.fi) op *= mjuk((fr - o.fi[0]) / (o.fi[1] - o.fi[0])) * nara;
+          if (o.fu) op *= 1 - mjuk((fr - o.fu[0]) / (o.fu[1] - o.fu[0])) * nara;
+        }
         o.e.style.opacity = op.toFixed(3);
         o.e.style.visibility = op < 0.02 ? "hidden" : "";
       });
@@ -139,12 +155,16 @@
       }
       if (val !== "alla") barn.appendChild(knapp(FOR[val], "Zooma ut", "ut"));
       svg.querySelectorAll(".mal").forEach(function (g) { g.classList.toggle("vald", g.dataset.mal === val); });
+      rot.querySelectorAll("[data-valj]").forEach(function (b) { b.setAttribute("aria-pressed", vag(val).indexOf(b.dataset.valj) > -1 ? "true" : "false"); });
     }
     function valj(n) {
       if (!kam[n]) n = "alla";
       val = n; visaVal(); aka(ramFor(n), 750);
       if (!interaktiv) sista.scrollIntoView({ behavior: lugn ? "auto" : "smooth", block: "start" });
     }
+    rot.querySelectorAll("[data-valj]").forEach(function (b) {
+      b.addEventListener("click", function () { valj(b.dataset.valj); });
+    });
     ram.addEventListener("click", function (e) {
       if (!interaktiv) return;
       var g = e.target.closest && e.target.closest(".mal");

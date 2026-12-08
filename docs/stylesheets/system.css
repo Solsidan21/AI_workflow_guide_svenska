@@ -6,12 +6,12 @@
 
 .md-typeset .sy{display:grid;grid-template-columns:minmax(0,1fr);position:relative;margin:1rem 0 2rem}
 .sy-scen{position:sticky;top:2.4rem;z-index:2;background:var(--bg);padding:.5rem 0 .4rem;box-shadow:0 -1.5rem 0 var(--bg)}
-.sy-ram{position:relative;height:52vh;min-height:300px;border:1px solid var(--line);border-radius:var(--r-card,20px);background:var(--card);overflow:hidden}
+.sy-ram{position:relative;height:57vh;min-height:300px;border:1px solid var(--line);border-radius:var(--r-card,20px);background:var(--card);overflow:hidden}
 .sy-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .sy-svg.sy-bred{display:none}
 @media(min-width:60em){
   .md-typeset .sy{grid-template-columns:minmax(0,.62fr) minmax(0,1.7fr);gap:0 2.2rem}
-  .sy-scen{grid-column:2;grid-row:1;align-self:start;top:5.6rem;padding:0}
+  .sy-scen{grid-column:2;grid-row:1;align-self:start;top:5.6rem;padding:0;box-shadow:none}
   .sy-text{grid-column:1;grid-row:1}
   .sy-ram{height:calc(100vh - 7.4rem);max-height:52rem}
   .sy-svg.sy-bred{display:block}.sy-svg.sy-smal{display:none}
@@ -99,3 +99,27 @@
 .sy.interaktiv .sy-tips{opacity:1}
 @media(prefers-reduced-motion:reduce){.sy-svg *{animation:none!important}}
 .md-typeset .sy-ruta .md-clipboard{display:none}
+.sy-svg .tagg{fill:var(--soft);stroke:var(--line)}
+.sy-svg .tagg.sbtag{fill:var(--sb-bg);stroke:var(--sb);stroke-opacity:.5}
+.sy-svg text.tg{fill:var(--mute);font-weight:500}
+.sy-svg .b.sort{fill:var(--sb-bg);stroke:var(--sb);stroke-opacity:.6;stroke-width:1.5}
+.sy-svg .b.kort.sbk{stroke:var(--sb)}
+/* toppen: problembilden, kort */
+.md-typeset .sy-topp{display:grid;gap:.4rem 2.2rem;margin:.2rem 0 .6rem}
+@media(min-width:60em){.md-typeset .sy-topp{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}}
+.md-typeset .sy-topp h2{margin:.2em 0 .3em;font-size:1.2rem}
+.md-typeset .sy-topp ul{margin:0;padding-left:1.1em}
+.md-typeset .sy-topp li,.md-typeset .sy-topp p{font-size:.78rem;margin:.25em 0}
+.md-typeset .sy-losning{background:var(--proj-bg);border-radius:var(--r-inner,14px);padding:.6rem .9rem}
+.md-typeset .sy-hoppa{font-weight:600}
+/* snabbvalen i sista steget */
+.md-typeset .sy-snabb{margin:.4rem 0 .8rem}
+.md-typeset .sy-snabb-fraga{font-size:.74rem;color:var(--mute);margin:0 0 .4rem}
+.md-typeset .sy-snabb-fraga b{color:var(--ink)}
+.md-typeset .sy-snabb-val{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem}
+.md-typeset .sy-snabb-val button{font:inherit;text-align:left;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:var(--r-inner,14px);padding:.5rem .7rem;color:var(--ink);transition:border-color .15s,transform .15s}
+.md-typeset .sy-snabb-val button:hover{border-color:var(--proj);transform:translateY(-1px)}
+.md-typeset .sy-snabb-val button[aria-pressed=true]{border-color:var(--wait);box-shadow:0 0 0 2px var(--wait) inset}
+.md-typeset .sy-snabb-val b{display:block;font-size:.76rem}
+.md-typeset .sy-snabb-val span{display:block;font-size:.64rem;color:var(--mute);line-height:1.35;margin-top:.1rem}
+.sy-svg .b.kort.forvk{stroke:var(--forv)}

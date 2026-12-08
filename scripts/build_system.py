@@ -49,7 +49,7 @@ class W:
     """En ritning med kameraramar."""
 
     def __init__(s, w, h, cls):
-        s.w, s.h, s.cls, s.o, s.kam = w, h, cls, [], {"alla": [0, 0, w, h]}
+        s.w, s.h, s.cls, s.o, s.kam, s.inre, s.later = w, h, cls, [], {"alla": [0, 0, w, h]}, [], []
 
     def a(s, x):
         s.o.append(x)
@@ -85,22 +85,39 @@ class W:
             + "".join(f'<rect class="mapp-rad" x="5" y="{13 + k * 5}" width="{26 - k * 6}" height="2" rx="1"/>' for k in range(3))
             + '</g>')
 
-    def proj(s, mal, x, y, w, h, title, size, sub=None, kind="proj", lod_text=None, kam=True):
-        """Ett projekt: blå ruta med namn och en liten mapp (projektets material)."""
+    def proj(s, mal, x, y, w, h, title, size, sub=None, kind="proj", lod_text=None, kam=True, inner=None, cw=None):
+        """Ett projekt: blå ruta med namn och en liten mapp (projektets material).
+        Med inner öppnas rutan till ett kort när man zoomar in (kortet får rutans bredd)."""
         s.g(mal=mal)
         s.r(x, y, w, h, kind, rx=12)
-        s.t(x + size * .8, y + size * 1.55, title, size, "pt", lod=lod_text, w="700")
+        ut = f'data-frut="0.5,0.68" data-w="{w}" data-h="{h}" data-c="{x + w / 2:.1f},{y + h / 2:.1f}"' if inner else lod_text
+        s.t(x + size * .8, y + size * 1.55, title, size, "pt", lod=ut, w="700")
         if sub:
-            s.t(x + size * .8, y + size * 2.75, sub, size * .78, "s", lod='data-in="1.3,1.7"')
-        s.mapp(x + w - size * 2.9, y + size * .7, size / 17, lod=lod_text)
+            s.t(x + size * .8, y + size * 2.75, sub, size * .78, "s", lod=(ut + ' ' if inner else '') + 'data-in="1.3,1.7"' if not inner else ut)
+        s.mapp(x + w - size * 2.9, y + size * .7, size / 17, lod=ut)
+        if inner:
+            fn, aspect, sp = inner
+            cw = cw or w
+            cx = x + w / 2 - cw / 2
+            ch = cw / aspect
+            cy = y + h / 2 - ch / 2
+            s.later.append((mal, fn, (cx, cy, cw) + ((sp,) if sp is not None else ())))
+            s.kam[mal] = [cx, cy, cw, ch]
+            s.inre.append(mal)
         s.end()
-        if kam:
+        if kam and not inner:
             s.kam[mal] = [x, y, w, h]
 
     def svg(s):
+        # Korten för projekt inifrån ritas sist, så att de ligger överst när man zoomat in.
+        for mal, fn, args in s.later:
+            s.a(f'<g class="mal" data-mal="{mal}">')
+            fn(s, *args)
+            s.a('</g>')
+        s.later = []
         body = "\n".join(s.o)
         kam = esc(json.dumps(s.kam, separators=(",", ":")))
-        return (f'<svg class="sy-svg {s.cls}" viewBox="0 0 {s.w} {s.h}" data-kam=\'{kam}\' '
+        return (f'<svg class="sy-svg {s.cls}" viewBox="0 0 {s.w} {s.h}" data-kam=\'{kam}\' data-inre="{" ".join(s.inre)}" '
                 f'preserveAspectRatio="xMidYMid meet" role="img" aria-label="{ARIA}">\n'
                 f'<defs>'
                 + "".join(f'<marker id="{s.cls}-{k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil {k}" d="M0 0 L10 5 L0 10 z"/></marker>'
@@ -116,102 +133,243 @@ def marker(svg_cls, html):
     return html
 
 
-# ---------------------------------------------------------------- nivå 3: kursprojektet inifrån
+# ---------------------------------------------------------------- nivå 3: projekt inifrån
 
-def kurs_bred(s, X, Y, sc):
-    """Kursprojektet i lokala koordinater 1120 x 700, skalat till rutan i Plugget."""
-    L3 = 'data-in="3.2,4.6"'
-    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {L3} class="niva3">')
-    s.r(0, 0, 1120, 700, "kort", rx=40)
-    s.t(40, 62, "Kursprojektet", 34, "pt", w="700")
-    s.t(40, 96, "ett projekt för en kurs, i ditt konto", 18, "s")
-    # Du
+# Ett projekt inifrån följer samma mall: något som kommer in (src), sammanhang som läses (ctx),
+# dit resultatet går (dst), och projektets insida. Små etiketter ger AI-begreppen.
+SPEC = {
+    "kurs": dict(titel="Kursprojektet", sub="ett projekt för en kurs, i ditt konto",
+                 src=("Lärplattformen", ["kursplan, föreläsningar,", "gamla tentor"], "ext"), src_l="laddas ned, blir text",
+                 ctx=("Second brain", ["profil · terminen", "om du har ett, valfritt"], "sb"),
+                 dst=("Examination", ["tenta, inlämning,", "presentation"], "ext"), dst_l="du lämnar in",
+                 du="frågar, skriver, lämnar in", instr="vem du är, hur kursen examineras, vad Claude gör",
+                 mapp=("Kursmappen", ["föreläsningar som text", "boken, ett kapitel per fil", "gamla tentor", "_original/ orörda"]),
+                 tradar=["studieplan", "tentaplugg", "inlämning", "en tråd per sak"],
+                 art="sammanfattningar · övningstentor · studieplanen",
+                 note="PDF:er blir text en gång. Sedan räcker en kort fråga."),
+    "veckorapport": dict(titel="Ett arbetsflöde: veckorapporten", sub="ett projekt i ditt konto, för något du gör varje vecka",
+                 src=("Mejl och kalender", ["veckans möten och", "beslut, via koppling"], "ext"), src_l="kopplingar hämtar",
+                 ctx=("Company brain", ["bolagets mallar, regler", "läses, kopieras inte"], "cb"),
+                 dst=("Chefen", ["läser rapporten", "varje fredag"], "ext"), dst_l="du skickar",
+                 du="granskar och skickar", instr="rollen, formatet, vem som läser",
+                 mapp=("Arbetsmappen", ["förra veckornas rapporter", "egna anteckningar", "_original/ orörda"]),
+                 tradar=["en tråd per vecka", "frågor om ett möte"],
+                 art="veckans rapport · utkast",
+                 note="Kolla först vad arbetsplatsen tillåter."),
+    "jobbsok": dict(titel="Jobbsök", sub="ett projekt i området Karriär",
+                 src=("Annonser", ["jobbsajter och LinkedIn,", "sparas som text"], "ext"), src_l="klistras in, blir text",
+                 ctx=("Second brain", ["profil · erfarenheter", "vad du lärt dig"], "sb"),
+                 dst=("Arbetsgivaren", ["ansökan och", "intervju"], "ext"), dst_l="du skickar",
+                 du="väljer, skriver, skickar", instr="vad du söker, din ton, vad Claude gör",
+                 mapp=("Jobbmappen", ["CV och betyg", "personliga brev", "annonserna", "_original/ orörda"]),
+                 tradar=["en tråd per ansökan", "intervjuträning"],
+                 art="anpassat CV · brev · förberedelser",
+                 note="Allt om dig finns redan. Varje ansökan börjar inte från noll."),
+    "mat": dict(titel="Mat och inköp", sub="ett projekt i området Vardag",
+                 src=("Recept", ["sparade recept och", "favoriter, som text"], "ext"), src_l="samlas, blir text",
+                 ctx=("Second brain", ["profil · hushållet", "allergier, budget"], "sb"),
+                 dst=("Matbutiken", ["du beställer", "själv"], "ext"), dst_l="du beställer",
+                 du="väljer och beställer", instr="hushållet, budget, vad ni inte äter",
+                 mapp=("Matmappen", ["recept", "veckomenyer", "det som brukar finnas hemma"]),
+                 tradar=["veckans meny", "inköpslistan"],
+                 art="veckomeny · inköpslista",
+                 note="Claude föreslår. Du bestämmer och beställer."),
+    "forv": dict(k="forvk", tk="ft", titel="Förvaltaren", sub="ett eget projekt som äger second brain",
+                 src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="kommer in",
+                 ctx=("Schemalagt", ["varje natt: städar,", "sammanfattar läget"], "forv"),
+                 dst=("Second brain", ["det som är", "fastställt"], "sb"), dst_l="skriver",
+                 du="godkänner det viktiga", instr="vad som får ändras, hur förslag prövas",
+                 mapp=("Loggen", ["vad som ändrats och varför", "upphävt markeras,", "raderas aldrig"]),
+                 tradar=["städrunda", "fastställ förslag", "självvärdering"],
+                 art="lägesrapporter · morgonbrev",
+                 note="Bara förvaltaren skriver. Det kallas en skrivare per dokument."),
+}
+TAGG = {"instr": "systemprompt", "mapp": "kunskapsbas", "tradar": "chattar", "art": "resultat"}
+
+
+def tagg(s, xr, y, txt, size):
+    w = len(txt) * size * .56 + size * 1.2
+    s.a(f'<rect class="tagg" x="{xr - w}" y="{y - size * 1.05}" width="{w}" height="{size * 1.5}" rx="{size * .75}"/>')
+    s.t(xr - w / 2, y, txt, size, "tg", anchor="middle")
+
+
+def kort_lod(w, aspect, x=0, y=0):
+    return f'data-fr="0.6,0.82" data-w="{w}" data-h="{w / aspect:.1f}" data-c="{x + w / 2:.1f},{y + w / aspect / 2:.1f}"'
+
+
+def inner_bred(s, X, Y, W, sp):
+    """Ett projekt inifrån i lokala koordinater 1120 x 700."""
+    sc = W / 1120
+    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1.6, X, Y)} class="niva3">')
+    s.r(0, 0, 1120, 700, "kort " + sp.get("k", ""), rx=40)
+    s.t(40, 62, sp["titel"], 34, sp.get("tk", "pt"), w="700")
+    s.t(40, 96, sp["sub"], 18, "s")
     s.r(800, 22, 290, 74, "du", rx=16)
     s.t(945, 54, "Du", 24, anchor="middle", w="700")
-    s.t(945, 82, "frågar, skriver, lämnar in", 16, "s", anchor="middle")
-    # utanför projektet
-    s.r(30, 150, 240, 120, "ext", rx=16)
-    s.t(50, 190, "Lärplattformen", 22, w="700")
-    s.t(50, 218, "kursplan, föreläsningar,", 16, "s")
-    s.t(50, 240, "gamla tentor", 16, "s")
-    s.r(30, 310, 240, 120, "sb", rx=16)
-    s.t(50, 350, "Second brain", 22, "sbt", w="700")
-    s.t(50, 378, "profil · terminen", 16, "s")
-    s.t(50, 400, "om du har ett, valfritt", 16, "s")
-    s.r(850, 430, 240, 120, "ext", rx=16)
-    s.t(870, 470, "Examination", 22, w="700")
-    s.t(870, 498, "tenta, inlämning,", 16, "s")
-    s.t(870, 520, "presentation", 16, "s")
-    # projektets insida
+    s.t(945, 82, sp["du"], 16, "s", anchor="middle")
+    for (n, subs, k), y, x in ((sp["src"], 150, 30), (sp["ctx"], 310, 30), (sp["dst"], 430, 850)):
+        s.r(x, y, 240, 120, k, rx=16)
+        s.t(x + 20, y + 40, n, 22, {"sb": "sbt", "cb": "cbt", "forv": "ft", "proj": "pt"}.get(k, ""), w="700")
+        for i, t in enumerate(subs):
+            s.t(x + 20, y + 68 + i * 22, t, 16, "s")
     s.a('<rect class="b grans" x="300" y="130" width="520" height="540" rx="26"/>')
     s.t(322, 162, "I projektet", 17, "s", w="600")
     s.r(320, 178, 480, 84, "inre", rx=14)
     s.t(340, 212, "Instruktioner", 22, "pt", w="700")
-    s.t(340, 240, "vem du är, hur kursen examineras, vad Claude gör", 15, "s")
+    tagg(s, 786, 212, TAGG["instr"], 13)
+    s.t(340, 240, sp["instr"], 15, "s")
     s.r(320, 278, 232, 214, "inre", rx=14)
-    s.t(340, 312, "Kursmappen", 22, "pt", w="700")
-    s.mapp(492, 290, 1.1)
-    for i, t in enumerate(["föreläsningar som text", "boken, ett kapitel per fil", "gamla tentor", "_original/ orörda"]):
-        s.t(340, 346 + i * 30, t, 15, "s")
+    s.t(340, 312, sp["mapp"][0], 22, "pt", w="700")
+    tagg(s, 540, 342, TAGG["mapp"], 13)
+    for i, t in enumerate(sp["mapp"][1]):
+        s.t(340, 376 + i * 28, t, 15, "s")
     s.r(568, 278, 232, 214, "inre", rx=14)
     s.t(588, 312, "Trådar", 22, "pt", w="700")
-    for i, t in enumerate(["studieplan", "tentaplugg", "inlämning", "en tråd per sak"]):
-        s.a(f'<rect class="bubbla" x="588" y="{330 + i * 30}" width="18" height="14" rx="4"/>')
-        s.t(614, 342 + i * 30, t, 15, "s")
+    tagg(s, 788, 312, TAGG["tradar"], 13)
+    for i, t in enumerate(sp["tradar"]):
+        s.a(f'<rect class="bubbla" x="588" y="{336 + i * 30}" width="18" height="14" rx="4"/>')
+        s.t(614, 348 + i * 30, t, 15, "s")
     s.r(320, 508, 480, 84, "inre", rx=14)
     s.t(340, 542, "Artefakter", 22, "pt", w="700")
-    s.t(340, 570, "sammanfattningar · övningstentor · studieplanen", 15, "s")
-    s.t(320, 640, "PDF:er blir text en gång. Sedan räcker en kort fråga.", 17, "s", w="600")
-    # pilar
+    tagg(s, 786, 542, TAGG["art"], 13)
+    s.t(340, 570, sp["art"], 15, "s")
+    s.t(320, 640, sp["note"], 17, "s", w="600")
     s.line("M272 210 C 300 210 296 330 318 330", "write")
-    s.t(150, 140, "laddas ned, blir text", 15, "s", anchor="middle")
+    s.t(150, 140, sp["src_l"], 15, "s", anchor="middle")
     s.line("M272 370 C 292 370 296 230 318 224", "read")
+    s.t(150, 456, "läses", 15, "s", anchor="middle")
     s.line("M900 98 C 900 200 860 320 803 330", "you")
     s.line("M802 550 C 830 550 830 490 848 490", "write")
     s.line("M1040 98 V 428", "you")
-    s.t(1028, 280, "du lämnar in", 15, "s", anchor="end")
+    s.t(1028, 280, sp["dst_l"], 15, "s", anchor="end")
     s.a('</g>')
 
 
-def kurs_smal(s, X, Y, sc):
-    """Kursprojektet för mobilen i lokala koordinater 600 x 750."""
-    L3 = 'data-in="2.6,3.8"'
-    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {L3} class="niva3">')
-    s.r(0, 0, 600, 750, "kort", rx=30)
-    s.t(24, 46, "Kursprojektet", 28, "pt", w="700")
-    s.r(24, 70, 300, 74, "ext", rx=14)
-    s.t(40, 100, "Lärplattformen", 21, w="700")
-    s.t(40, 126, "kursplan, föreläsningar, tentor", 15, "s")
+def inner_smal(s, X, Y, W, sp):
+    """Ett projekt inifrån för mobilen i lokala koordinater 600 x 750."""
+    sc = W / 600
+    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    s.r(0, 0, 600, 750, "kort " + sp.get("k", ""), rx=30)
+    s.t(24, 46, sp["titel"] if len(sp["titel"]) < 26 else sp["titel"].split(": ")[-1].capitalize(), 28, sp.get("tk", "pt"), w="700")
+    (sn, ss, sk), (cn, cs, ck), (dn, ds, dk) = sp["src"], sp["ctx"], sp["dst"]
+    cls = {"sb": "sbt", "cb": "cbt", "forv": "ft", "proj": "pt"}
+    s.r(24, 70, 300, 74, sk, rx=14)
+    s.t(40, 100, sn, 21, cls.get(sk, ""), w="700")
+    s.t(40, 126, ss[0].strip(", "), 14, "s")
     s.r(344, 70, 232, 74, "du", rx=14)
     s.t(460, 100, "Du", 21, anchor="middle", w="700")
-    s.t(460, 126, "frågar, lämnar in", 15, "s", anchor="middle")
+    s.t(460, 126, sp["du"], 14, "s", anchor="middle")
     s.a('<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>')
     s.r(42, 190, 516, 72, "inre", rx=12)
     s.t(60, 220, "Instruktioner", 21, "pt", w="700")
-    s.t(60, 246, "vem du är, hur kursen examineras", 15, "s")
+    tagg(s, 544, 220, TAGG["instr"], 13)
+    s.t(60, 246, sp["instr"][:44], 14, "s")
     s.r(42, 276, 250, 184, "inre", rx=12)
-    s.t(60, 306, "Kursmappen", 21, "pt", w="700")
-    for i, t in enumerate(["föreläsningar", "boken", "gamla tentor", "_original/"]):
-        s.t(60, 338 + i * 28, t, 15, "s")
+    s.t(60, 306, sp["mapp"][0], 21, "pt", w="700")
+    tagg(s, 280, 334, TAGG["mapp"], 12)
+    for i, t in enumerate(sp["mapp"][1][:3]):
+        s.t(60, 364 + i * 26, t[:24], 14, "s")
     s.r(308, 276, 250, 184, "inre", rx=12)
     s.t(326, 306, "Trådar", 21, "pt", w="700")
-    for i, t in enumerate(["studieplan", "tentaplugg", "inlämning"]):
-        s.a(f'<rect class="bubbla" x="326" y="{326 + i * 28}" width="16" height="13" rx="4"/>')
-        s.t(350, 338 + i * 28, t, 15, "s")
+    tagg(s, 546, 306, TAGG["tradar"], 12)
+    for i, t in enumerate(sp["tradar"][:3]):
+        s.a(f'<rect class="bubbla" x="326" y="{334 + i * 28}" width="16" height="13" rx="4"/>')
+        s.t(350, 346 + i * 28, t[:22], 14, "s")
     s.r(42, 474, 516, 72, "inre", rx=12)
     s.t(60, 504, "Artefakter", 21, "pt", w="700")
-    s.t(60, 530, "sammanfattningar · övningstentor", 15, "s")
-    s.t(42, 586, "PDF:er blir text en gång.", 16, "s", w="600")
-    s.r(24, 640, 262, 90, "sb", rx=14)
-    s.t(40, 674, "Second brain", 21, "sbt", w="700")
-    s.t(40, 700, "profil · terminen", 15, "s")
-    s.r(314, 640, 262, 90, "ext", rx=14)
-    s.t(330, 674, "Examination", 21, w="700")
-    s.t(330, 700, "tenta, inlämning", 15, "s")
+    tagg(s, 544, 504, TAGG["art"], 13)
+    s.t(60, 530, sp["art"][:48], 14, "s")
+    s.t(42, 586, sp["note"][:50], 15, "s", w="600")
+    s.r(24, 640, 262, 90, ck, rx=14)
+    s.t(40, 674, cn, 21, cls.get(ck, ""), w="700")
+    s.t(40, 700, cs[0][:30], 14, "s")
+    s.r(314, 640, 262, 90, dk, rx=14)
+    s.t(330, 674, dn, 21, cls.get(dk, ""), w="700")
+    s.t(330, 700, " ".join(ds)[:30], 14, "s")
     s.line("M120 146 V 158 H 33 V 366 H 40", "write")
     s.line("M500 146 V 158 H 567 V 366 H 560", "you")
     s.line("M155 638 V 612", "read")
     s.line("M445 548 V 638", "write")
+    s.a('</g>')
+
+
+SB_SORTER = [("Profil", "vem du är, mål,", "hur du lär dig"), ("Regler", "hur Claude arbetar,", "i alla projekt"),
+             ("Uppgifter", "att göra, från", "alla områden"), ("Läge", "en lägesrapport", "per område"),
+             ("Anteckningar", "idéer och det", "du lärt dig"), ("Förslag", "projekten föreslår,", "förvaltaren beslutar")]
+BEGREPP = [("Kontext", "det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar."),
+           ("Minne", "det som finns kvar mellan chattar. Här ligger det öppet, så du kan läsa och rätta det."),
+           ("Var", "ett ark eller en mapp i molnet, så att du når det från datorn och mobilen.")]
+
+
+def sb_bred(s, X, Y, W):
+    """Second brain inifrån, lokala koordinater 1000 x 900."""
+    sc = W / 1000
+    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1000 / 900, X, Y)} class="niva3">')
+    s.r(0, 0, 1000, 900, "kort sbk", rx=40)
+    s.t(40, 64, "Second brain", 36, "sbt", w="700")
+    s.t(40, 100, "delad kontext: det alla projekt läser innan Claude svarar", 19, "s")
+    s.r(30, 150, 170, 170, "proj", rx=16)
+    s.t(48, 190, "Projekten", 23, "pt", w="700")
+    for i, t in enumerate(["kurs, jobb,", "karriär,", "vardag"]):
+        s.t(48, 222 + i * 24, t, 16, "s")
+    s.r(800, 150, 170, 170, "forv", rx=16)
+    s.t(818, 190, "Förvaltaren", 23, "ft", w="700")
+    for i, t in enumerate(["fastställer", "förslag och", "städar"]):
+        s.t(818, 222 + i * 24, t, 16, "s")
+    for i, (n, a, b) in enumerate(SB_SORTER):
+        x, y = 270 + (i % 2) * 248, 140 + (i // 2) * 146
+        s.r(x, y, 232, 130, "sort", rx=14)
+        s.t(x + 18, y + 38, n, 21, "sbt", w="700")
+        s.t(x + 18, y + 72, a, 15, "s")
+        s.t(x + 18, y + 94, b, 15, "s")
+    s.line("M268 210 H 204", "read")
+    s.t(236, 196, "läser", 15, "s", anchor="middle")
+    s.line("M204 290 C 236 290 236 360 268 360", "write")
+    s.t(236, 344, "föreslår", 15, "s", anchor="end")
+    s.line("M752 235 H 796", "own")
+    s.t(775, 220, "äger", 15, "s", anchor="middle")
+    s.r(30, 600, 940, 270, "not", rx=18)
+    for i, (n, t) in enumerate(BEGREPP):
+        y = 660 + i * 76
+        s.a(f'<rect class="tagg sbtag" x="54" y="{y - 24}" width="120" height="36" rx="18"/>')
+        s.t(114, y, n, 17, "sbt", anchor="middle", w="700")
+        s.t(196, y, t, 17)
+    s.a('</g>')
+
+
+def sb_smal(s, X, Y, W):
+    """Second brain inifrån för mobilen, lokala koordinater 600 x 750."""
+    sc = W / 600
+    s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    s.r(0, 0, 600, 750, "kort sbk", rx=30)
+    s.t(24, 48, "Second brain", 30, "sbt", w="700")
+    s.t(24, 78, "delad kontext för alla projekt", 16, "s")
+    s.r(24, 100, 262, 70, "proj", rx=12)
+    s.t(40, 132, "Projekten", 20, "pt", w="700")
+    s.t(40, 156, "läser och föreslår", 14, "s")
+    s.r(314, 100, 262, 70, "forv", rx=12)
+    s.t(330, 132, "Förvaltaren", 20, "ft", w="700")
+    s.t(330, 156, "fastställer och städar", 14, "s")
+    s.line("M155 172 V 196", "read")
+    s.line("M445 172 V 196", "own")
+    for i, (n, a, b) in enumerate(SB_SORTER):
+        x, y = 24 + (i % 2) * 290, 198 + (i // 2) * 104
+        s.r(x, y, 262, 92, "sort", rx=12)
+        s.t(x + 14, y + 30, n, 19, "sbt", w="700")
+        s.t(x + 14, y + 56, a, 13.5, "s")
+        s.t(x + 14, y + 76, b, 13.5, "s")
+    s.r(24, 518, 552, 212, "not", rx=14)
+    for i, (n, t) in enumerate(BEGREPP):
+        y = 556 + i * 64
+        s.t(40, y, n, 16, "sbt", w="700")
+        words, rad, rader = t.split(), "", []
+        for w_ in words:
+            if len(rad) + len(w_) > 54:
+                rader.append(rad); rad = ""
+            rad += (" " if rad else "") + w_
+        rader.append(rad)
+        for k, r_ in enumerate(rader[:2]):
+            s.t(40, y + 22 + k * 19, r_, 13.5, "s")
     s.a('</g>')
 
 
@@ -248,19 +406,21 @@ def bred():
     # Plugget
     s.g("omr", mal="plugget")
     s.r(80, 280, 300, 470, "omrade hit", rx=22)
-    s.t(100, 320, "Plugget", 26, lod=UT3, w="700")
+    s.t(100, 320, "Plugget", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["plugget"] = [80, 280, 300, 470]
     s.g("omr")
     s.g(None, mal="kurs")
     s.r(100, 340, 260, 162.5, "proj start", rx=12)
-    s.t(116, 372, "Kurs A", 19, "pt", lod=UT3, w="700")
-    s.t(116, 398, "ett projekt per kurs", 15, "s", lod='data-in="1.3,1.7" data-ut="2.6,3.6"')
-    s.mapp(306, 352, 1.1, lod=UT3)
-    s.t(116, 488, "börja här", 15, "pt", lod=UT3, w="600")
-    kurs_bred(s, 100, 340, 260 / 1120)
+    KU = 'data-frut="0.5,0.68" data-w="260" data-h="162.5" data-c="230,421"'
+    s.t(116, 372, "Kurs A", 19, "pt", lod=KU, w="700")
+    s.t(116, 398, "ett projekt per kurs", 15, "s", lod='data-in="1.3,1.7" ' + KU)
+    s.mapp(306, 352, 1.1, lod=KU)
+    s.t(116, 488, "börja här", 15, "pt", lod=KU, w="600")
+    s.later.append(("kurs", inner_bred, (100, 340, 260, SPEC["kurs"])))
     s.end()
     s.kam["kurs"] = [100, 340, 260, 162.5]
+    s.inre.append("kurs")
     s.proj("kursb", 100, 520, 260, 90, "Kurs B", 19)
     s.proj("exjobb", 100, 628, 260, 90, "Examensarbete", 19, sub="när det är dags", kind="proj streck")
     s.end()
@@ -268,56 +428,62 @@ def bred():
     # Karriär
     s.g("omr", mal="karriar")
     s.r(80, 780, 300, 250, "omrade hit", rx=22)
-    s.t(100, 820, "Karriär", 26, lod=UT3, w="700")
+    s.t(100, 820, "Karriär", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["karriar"] = [80, 780, 300, 250]
     s.g("omr")
-    s.proj("jobbsok", 100, 836, 260, 80, "Jobbsök", 19)
+    s.proj("jobbsok", 100, 836, 260, 80, "Jobbsök", 19, inner=(inner_bred, 1.6, SPEC["jobbsok"]))
     s.proj("cv", 100, 928, 260, 80, "CV och nätverk", 19)
     s.end()
 
     # förvaltare och second brain
     s.g("sb", mal="forv")
     s.r(410, 280, 300, 150, "forv", rx=18)
-    s.t(430, 324, "Förvaltare", 26, "ft", w="700")
-    s.t(430, 354, "projektet Second Brain Admin", 16, "s")
-    s.t(430, 380, "städar och fastställer", 16, "s", lod=L2)
-    s.t(430, 402, "förslag från projekten", 16, "s", lod=L2)
+    FU = 'data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355"'
+    s.t(430, 324, "Förvaltare", 26, "ft", lod=FU, w="700")
+    s.t(430, 354, "projektet Second Brain Admin", 16, "s", lod=FU)
+    s.t(430, 380, "städar och fastställer", 16, "s", lod=L2 + " " + FU)
+    s.t(430, 402, "förslag från projekten", 16, "s", lod=L2 + " " + FU)
+    s.later.append(("forv", inner_bred, (410, 355 - 93.75, 300, SPEC["forv"])))
     s.end()
-    s.kam["forv"] = [410, 280, 300, 150]
+    s.kam["forv"] = [410, 355 - 93.75, 300, 187.5]
+    s.inre.append("forv")
     s.g("sb")
     s.line("M560 430 V 480", "own")
     s.end()
     s.g("sb", mal="sb")
     s.r(410, 480, 300, 270, "sb", rx=20)
-    s.t(430, 526, "Second brain", 30, "sbt", w="700")
-    s.t(430, 560, "det projekten delar", 17, "s")
+    SU = 'data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615"'
+    s.t(430, 526, "Second brain", 30, "sbt", lod=SU, w="700")
+    s.t(430, 560, "det projekten delar", 17, "s", lod=SU)
     for i, t in enumerate(["profil · regler", "uppgifter · läge", "anteckningar och idéer"]):
-        s.t(430, 600 + i * 28, t, 17, lod=L2)
-    s.t(430, 726, "ett ark eller en mapp i molnet", 15, "s", lod=L2)
+        s.t(430, 600 + i * 28, t, 17, lod=L2 + " " + SU)
+    s.t(430, 726, "ett ark eller en mapp i molnet", 15, "s", lod=L2 + " " + SU)
+    s.later.append(("sb", sb_bred, (410, 480, 300)))
     s.end()
     s.kam["sb"] = [410, 480, 300, 270]
+    s.inre.append("sb")
 
     # Vardag
     s.g("omr", mal="vardag")
     s.r(410, 780, 300, 250, "omrade hit", rx=22)
-    s.t(430, 820, "Vardag", 26, lod=UT3, w="700")
+    s.t(430, 820, "Vardag", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["vardag"] = [410, 780, 300, 250]
     s.g("omr")
-    s.proj("mat", 430, 836, 260, 80, "Mat och inköp", 19)
+    s.proj("mat", 430, 836, 260, 80, "Mat och inköp", 19, inner=(inner_bred, 1.6, SPEC["mat"]))
     s.proj("ekonomi", 430, 928, 260, 80, "Privatekonomi", 19)
     s.end()
 
     # Jobbet
     s.g("jobb", mal="jobbet")
     s.r(740, 280, 300, 750, "omrade hit", rx=22)
-    s.t(760, 320, "Jobbet", 26, lod=UT3, w="700")
+    s.t(760, 320, "Jobbet", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.t(760, 346, "dina egna arbetsflöden", 16, "s", lod=L2)
     s.end()
     s.kam["jobbet"] = [740, 280, 300, 750]
     s.g("jobb")
-    s.proj("veckorapport", 760, 366, 260, 90, "Veckorapport", 19)
+    s.proj("veckorapport", 760, 366, 260, 90, "Veckorapport", 19, inner=(inner_bred, 1.6, SPEC["veckorapport"]))
     s.proj("kundanalys", 760, 474, 260, 90, "Kundanalys", 19)
     s.proj("delat", 760, 582, 260, 90, "Kund A, delat", 19, sub="ligger hos bolaget", kind="proj spok")
     s.r(760, 700, 260, 300, "not", rx=14, lod=L2)
@@ -425,19 +591,21 @@ def smal():
     # Plugget
     s.g("omr", mal="plugget")
     s.r(50, 280, 430, 680, "omrade hit", rx=28)
-    s.t(74, 332, "Plugget", 40, lod=UT3, w="700")
+    s.t(74, 332, "Plugget", 40, lod='data-frut="0.85,1.05" data-w="430"', w="700")
     s.end()
     s.kam["plugget"] = [50, 280, 430, 680]
     s.g("omr")
     s.g(None, mal="kurs")
     s.r(65, 350, 400, 500, "proj start", rx=16)
-    s.t(90, 400, "Kurs A", 34, "pt", lod=UT3, w="700")
-    s.t(90, 440, "ett projekt per kurs", 24, "s", lod='data-in="1.25,1.6" data-ut="2.2,3.0"')
-    s.mapp(380, 370, 1.8, lod=UT3)
-    s.t(90, 820, "börja här", 26, "pt", lod=UT3, w="600")
-    kurs_smal(s, 65, 350, 400 / 600)
+    KU = 'data-frut="0.5,0.68" data-w="400" data-h="500" data-c="265,600"'
+    s.t(90, 400, "Kurs A", 34, "pt", lod=KU, w="700")
+    s.t(90, 440, "ett projekt per kurs", 24, "s", lod='data-in="1.25,1.6" ' + KU)
+    s.mapp(380, 370, 1.8, lod=KU)
+    s.t(90, 820, "börja här", 26, "pt", lod=KU, w="600")
+    s.later.append(("kurs", inner_smal, (65, 350, 400, SPEC["kurs"])))
     s.end()
     s.kam["kurs"] = [65, 350, 400, 500]
+    s.inre.append("kurs")
     s.proj("kursb", 65, 866, 195, 80, "Kurs B", 26)
     s.proj("exjobb", 270, 866, 195, 80, "Exjobb", 26, kind="proj streck")
     s.end()
@@ -445,49 +613,55 @@ def smal():
     # förvaltare, second brain, karriär
     s.g("sb", mal="forv")
     s.r(510, 280, 440, 140, "forv", rx=22)
-    s.t(534, 336, "Förvaltare", 38, "ft", w="700")
-    s.t(534, 376, "Second Brain Admin", 24, "s")
+    FU = 'data-frut="0.5,0.68" data-w="440" data-h="140" data-c="730,350"'
+    s.t(534, 336, "Förvaltare", 38, "ft", lod=FU, w="700")
+    s.t(534, 376, "Second Brain Admin", 24, "s", lod=FU)
+    s.later.append(("forv", inner_smal, (510, 350 - 275, 440, SPEC["forv"])))
     s.end()
-    s.kam["forv"] = [510, 280, 440, 140]
+    s.kam["forv"] = [510, 350 - 275, 440, 550]
+    s.inre.append("forv")
     s.g("sb")
     s.line("M730 420 V 446", "own")
     s.end()
     s.g("sb", mal="sb")
     s.r(510, 446, 440, 254, "sb", rx=24)
-    s.t(534, 504, "Second brain", 42, "sbt", w="700")
-    s.t(534, 544, "det projekten delar", 24, "s")
-    s.t(534, 596, "profil · regler", 24, lod=L2)
-    s.t(534, 632, "uppgifter · läge", 24, lod=L2)
-    s.t(534, 668, "anteckningar", 24, lod=L2)
+    SU = 'data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573"'
+    s.t(534, 504, "Second brain", 42, "sbt", lod=SU, w="700")
+    s.t(534, 544, "det projekten delar", 24, "s", lod=SU)
+    s.t(534, 596, "profil · regler", 24, lod=L2 + " " + SU)
+    s.t(534, 632, "uppgifter · läge", 24, lod=L2 + " " + SU)
+    s.t(534, 668, "anteckningar", 24, lod=L2 + " " + SU)
+    s.later.append(("sb", sb_smal, (510, 573 - 275, 440)))
     s.end()
-    s.kam["sb"] = [510, 446, 440, 254]
+    s.kam["sb"] = [510, 573 - 275, 440, 550]
+    s.inre.append("sb")
     s.g("omr", mal="karriar")
     s.r(510, 730, 440, 230, "omrade hit", rx=28)
-    s.t(534, 780, "Karriär", 38, lod=UT3, w="700")
+    s.t(534, 780, "Karriär", 38, lod='data-frut="0.85,1.05" data-w="440"', w="700")
     s.end()
     s.kam["karriar"] = [510, 730, 440, 230]
     s.g("omr")
-    s.proj("jobbsok", 526, 806, 200, 130, "Jobbsök", 25)
+    s.proj("jobbsok", 526, 806, 200, 130, "Jobbsök", 25, inner=(inner_smal, .8, SPEC["jobbsok"]), cw=420)
     s.proj("cv", 736, 806, 200, 130, "CV", 25)
     s.end()
 
     # Vardag och Jobbet
     s.g("omr", mal="vardag")
     s.r(50, 990, 430, 400, "omrade hit", rx=28)
-    s.t(74, 1042, "Vardag", 40, lod=UT3, w="700")
+    s.t(74, 1042, "Vardag", 40, lod='data-frut="0.85,1.05" data-w="430"', w="700")
     s.end()
     s.kam["vardag"] = [50, 990, 430, 400]
     s.g("omr")
-    s.proj("mat", 70, 1066, 390, 140, "Mat och inköp", 28)
+    s.proj("mat", 70, 1066, 390, 140, "Mat och inköp", 28, inner=(inner_smal, .8, SPEC["mat"]))
     s.proj("ekonomi", 70, 1224, 390, 140, "Privatekonomi", 28)
     s.end()
     s.g("jobb", mal="jobbet")
     s.r(510, 990, 440, 400, "omrade hit", rx=28)
-    s.t(534, 1042, "Jobbet", 40, lod=UT3, w="700")
+    s.t(534, 1042, "Jobbet", 40, lod='data-frut="0.85,1.05" data-w="440"', w="700")
     s.end()
     s.kam["jobbet"] = [510, 990, 440, 400]
     s.g("jobb")
-    s.proj("veckorapport", 526, 1062, 408, 92, "Veckorapport", 27)
+    s.proj("veckorapport", 526, 1062, 408, 92, "Veckorapport", 27, inner=(inner_smal, .8, SPEC["veckorapport"]))
     s.proj("kundanalys", 526, 1168, 408, 92, "Kundanalys", 27)
     s.proj("delat", 526, 1274, 408, 100, "Kund A, delat", 27, kind="proj spok")
     s.end()
