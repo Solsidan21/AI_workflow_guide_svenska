@@ -54,4 +54,5 @@
     {% endif %}
   {% endfor %}
   {{ super() }}
+  {% if page.is_homepage %}{% include "partials/om-mig.html" %}{% endif %}
 {% endblock %}
