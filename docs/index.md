@@ -17,11 +17,14 @@ hide:
 <li>Du stannar i <b>samma chatt i veckor</b>, och svaren blir sämre.</li>
 </ul>
 </div>
+<div class="sy-pil" aria-hidden="true"></div>
 <div class="sy-losning">
-<p><b>Stämmer något av det?</b> Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
-<p><b>Du behöver inte bygga allt det här.</b> Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
-<p><a class="sy-hoppa" href="#vad-vill-du-bygga">Hoppa direkt till valet</a></p>
+<p class="sy-losning-rubrik">Stämmer något av det?</p>
+<p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
 </div>
+</div>
+<div class="sy-inled" markdown="0">
+<p><b>Du behöver inte bygga allt det här.</b> Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt. <a class="sy-hoppa" href="#vad-vill-du-bygga">Hoppa direkt till valet</a></p>
 </div>
 
 <div class="sy" markdown="0">

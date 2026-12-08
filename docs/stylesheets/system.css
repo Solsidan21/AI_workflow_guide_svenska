@@ -114,14 +114,21 @@
 .sy-svg text.tg{fill:var(--mute);font-weight:500}
 .sy-svg .b.sort{fill:var(--sb-bg);stroke:var(--sb);stroke-opacity:.6;stroke-width:1.5}
 .sy-svg .b.kort.sbk{stroke:var(--sb)}
-/* toppen: problembilden, kort */
-.md-typeset .sy-topp{display:grid;gap:.4rem 2.2rem;margin:.2rem 0 .6rem}
-@media(min-width:60em){.md-typeset .sy-topp{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}}
-.md-typeset .sy-topp h2{margin:.2em 0 .3em;font-size:1.2rem}
+/* toppen: problembilden och svaret i ett kort, sedan en rad in i bilden */
+.md-typeset .sy-topp{display:grid;gap:.6rem;margin:.4rem 0 .5rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card,20px);padding:.9rem 1rem}
+@media(min-width:60em){.md-typeset .sy-topp{grid-template-columns:minmax(0,1fr) 2.2rem minmax(0,1fr);align-items:stretch;padding:1rem 1.2rem}}
+.md-typeset .sy-topp h2{margin:0 0 .35em;font-size:1.2rem}
 .md-typeset .sy-topp ul{margin:0;padding-left:1.1em}
 .md-typeset .sy-topp li,.md-typeset .sy-topp p{font-size:.78rem;margin:.25em 0}
-.md-typeset .sy-losning{background:var(--proj-bg);border-radius:var(--r-inner,14px);padding:.6rem .9rem}
-.md-typeset .sy-hoppa{font-weight:600}
+.md-typeset .sy-pil{display:flex;align-items:center;justify-content:center}
+.md-typeset .sy-pil::before{content:"";width:2.2rem;height:2.2rem;border-radius:50%;background:var(--proj);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12'/%3E%3C/svg%3E");background:var(--proj) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12h12M13 7l5 5-5 5'/%3E%3C/svg%3E") center/1.2rem no-repeat}
+@media(max-width:59.99em){.md-typeset .sy-pil::before{transform:rotate(90deg);width:1.8rem;height:1.8rem}}
+.md-typeset .sy-losning{background:var(--proj-bg);border-radius:var(--r-inner,14px);padding:.7rem .95rem;display:flex;flex-direction:column;justify-content:center}
+.md-typeset .sy-losning-rubrik{font-family:var(--md-heading-font,inherit);font-weight:700;font-size:1rem!important;color:var(--proj-t);margin:0 0 .15em!important}
+.md-typeset .sy-inled{margin:0 0 .8rem}
+.md-typeset .sy-inled p{font-size:.76rem;color:var(--mute);margin:0}
+.md-typeset .sy-inled b{color:var(--ink)}
+.md-typeset .sy-hoppa{font-weight:600;white-space:nowrap}
 /* snabbvalen i sista steget */
 .md-typeset .sy-snabb{margin:.4rem 0 .8rem}
 .md-typeset .sy-snabb-fraga{font-size:.74rem;color:var(--mute);margin:0 0 .4rem}
