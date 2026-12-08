@@ -1,0 +1,101 @@
+/* Zoombart systemdiagram (docs/system.md). Färg betyder byggsten: projekt blått, second brain grönt,
+   förvaltare orange, company brain violett. Mintgrönt för dig och det som väntar på dig. */
+.md-main__inner:has(.sy){max-width:88rem}
+.md-main__inner:has(.sy) .md-content{max-width:none}
+.md-typeset .sy-intro{max-width:40rem}
+
+.md-typeset .sy{display:grid;grid-template-columns:minmax(0,1fr);position:relative;margin:1rem 0 2rem}
+.sy-scen{position:sticky;top:2.4rem;z-index:2;background:var(--bg);padding:.5rem 0 .4rem;box-shadow:0 -1.5rem 0 var(--bg)}
+.sy-ram{position:relative;height:52vh;min-height:300px;border:1px solid var(--line);border-radius:var(--r-card,20px);background:var(--card);overflow:hidden}
+.sy-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sy-svg.sy-bred{display:none}
+@media(min-width:60em){
+  .md-typeset .sy{grid-template-columns:minmax(0,.62fr) minmax(0,1.7fr);gap:0 2.2rem}
+  .sy-scen{grid-column:2;grid-row:1;align-self:start;top:5.6rem;padding:0}
+  .sy-text{grid-column:1;grid-row:1}
+  .sy-ram{height:calc(100vh - 7.4rem);max-height:52rem}
+  .sy-svg.sy-bred{display:block}.sy-svg.sy-smal{display:none}
+}
+
+/* stegen */
+.md-typeset .sy-steg{min-height:62vh;padding:1.2rem 0 2rem;opacity:.35;transition:opacity .3s}
+.md-typeset .sy-steg.pa{opacity:1}
+.md-typeset .sy-steg:first-child{padding-top:.6rem}
+@media(min-width:60em){.md-typeset .sy-steg{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:0}}
+.md-typeset .sy-steg h2{margin:0 0 .4em;font-size:1.35rem}
+.md-typeset .sy-steg p,.md-typeset .sy-steg li{font-size:.8rem;line-height:1.55}
+.md-typeset .sy-steg ul{margin:.4em 0;padding-left:1.1em}
+.md-typeset .sy-steg .niva{font-size:.62rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 .5em}
+.md-typeset .sy-steg .tecken{display:inline-block;width:.8em;height:.8em;border-radius:3px;vertical-align:-.05em;margin-right:.35em}
+.tecken.proj{background:var(--proj)}.tecken.sb{background:var(--sb)}.tecken.forv{background:var(--forv)}.tecken.cb{background:var(--cb,#7048c8)}
+
+/* sista steget: valet och prompten */
+.md-typeset .sy-steg.sy-sista{min-height:100vh;justify-content:flex-start;padding-top:1rem}
+@media(min-width:60em){.md-typeset .sy-steg.sy-sista{padding-top:6vh}}
+.md-typeset .sy-vag{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .4rem;font-size:.72rem;margin:.6rem 0 .3rem;color:var(--mute)}
+.md-typeset .sy-vag button{all:unset;cursor:pointer;color:var(--proj);font-weight:500}
+.md-typeset .sy-vag button:hover{text-decoration:underline}
+.md-typeset .sy-vag b{color:var(--ink)}
+.md-typeset .sy-barn{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.3rem 0 .9rem}
+.md-typeset .sy-barn .lbl{font-size:.66rem;color:var(--mute);margin-right:.2rem}
+.md-typeset .sy-barn button{font:inherit;font-size:.68rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:.25rem .7rem;cursor:pointer}
+.md-typeset .sy-barn button.chip:hover{border-color:var(--proj);color:var(--proj)}
+.md-typeset .sy-barn button.ut{background:var(--soft)}
+.md-typeset .sy-ruta{background:var(--prompt);color:#e8ebf2;border-radius:var(--r-card,20px);padding:1rem 1.2rem 1.1rem}
+.md-typeset .sy-ruta .sy-valt{color:#fff;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:1.05rem;margin:0 0 .2em}
+.md-typeset .sy-ruta .sy-rad{color:#c9cfdb;font-size:.74rem;margin:0 0 .6em}
+.md-typeset .sy-ruta pre{margin:0;background:rgba(255,255,255,.05);border-radius:var(--r-inner,14px)}
+.md-typeset .sy-ruta pre code{background:transparent;color:var(--prompt-t);white-space:pre-wrap;word-break:break-word;font-size:.66rem;line-height:1.6;display:block;padding:.8em 1em}
+.md-typeset .sy-ruta pre code::after{content:"▍";color:var(--wait);animation:blink 1.05s step-end infinite}
+.md-typeset .sy-ruta .sy-kopiera{margin-top:.7rem;font:inherit;font-size:.72rem;font-weight:600;border:0;border-radius:10px;background:var(--wait);color:#06281d;padding:.45rem .9rem;cursor:pointer}
+.md-typeset .sy-ledtrad{font-size:.7rem;color:var(--mute);margin:.2rem 0 0}
+
+/* ritningen */
+.sy-svg text{font-family:Inter,system-ui,sans-serif;fill:var(--ink)}
+.sy-svg text.s{fill:var(--mute)}
+.sy-svg text.pt{fill:var(--proj-t)}.sy-svg text.sbt{fill:var(--sb-t)}.sy-svg text.ft{fill:var(--forv-t)}.sy-svg text.cbt{fill:var(--cb-t,#4b2a9e)}
+.sy-svg text.rot{fill:var(--mute)}
+.sy-svg .b{stroke-width:2;fill:var(--card);stroke:var(--ink)}
+.sy-svg .b.region{fill:transparent;stroke:var(--line);stroke-width:2.5;stroke-dasharray:10 8}
+.sy-svg .b.region.bolag{stroke:var(--cb,#7048c8);stroke-opacity:.45}
+.sy-svg .b.omrade{fill:var(--soft);stroke:var(--line);stroke-width:1.5}
+.sy-svg .b.proj{fill:var(--proj-bg);stroke:var(--proj);stroke-opacity:.7;stroke-width:1.6}
+.sy-svg .b.proj.start{stroke-opacity:1;stroke-width:3}
+.sy-svg .b.proj.streck{stroke-dasharray:6 5}
+.sy-svg .b.proj.spok{fill:var(--card);stroke-dasharray:6 5}
+.sy-svg .b.sb{fill:var(--sb-bg);stroke:var(--sb)}
+.sy-svg .b.forv{fill:var(--forv-bg);stroke:var(--forv)}
+.sy-svg .b.cb{fill:var(--cb-bg,#f3effc);stroke:var(--cb,#7048c8)}
+.sy-svg .b.du{fill:var(--card);stroke:var(--wait);stroke-width:2.5}
+.sy-svg .b.ext{fill:var(--card);stroke:var(--mute);stroke-opacity:.7;stroke-dasharray:6 5}
+.sy-svg .b.not{fill:var(--card);stroke:var(--line)}
+.sy-svg .b.kollega{fill:var(--card);stroke:var(--line);stroke-dasharray:6 5}
+.sy-svg .b.kort{fill:var(--card);stroke:var(--proj);stroke-width:3}
+.sy-svg .b.grans{fill:var(--proj-bg);stroke:var(--proj);stroke-opacity:.5;stroke-dasharray:8 6}
+.sy-svg .b.inre{fill:var(--card);stroke:var(--proj);stroke-opacity:.6;stroke-width:1.5}
+.sy-svg .chip{fill:var(--card);stroke:var(--cb,#7048c8);stroke-opacity:.5}
+.sy-svg .bubbla{fill:var(--wait);opacity:.55}
+.sy-svg .mapp{fill:var(--card);stroke:var(--proj);stroke-opacity:.6;stroke-width:1.3}
+.sy-svg .mapp-rad{fill:var(--proj);opacity:.45}
+.sy-svg .l{fill:none;stroke-width:2.2}
+.sy-svg .l.read{stroke:var(--mute);stroke-opacity:.75;stroke-dasharray:7 5}
+.sy-svg .l.write{stroke:var(--proj);stroke-width:2.6}
+.sy-svg .l.you{stroke:var(--wait);stroke-width:2.6;stroke-dasharray:8 6}
+.sy-svg .l.own{stroke:var(--forv);stroke-width:6;stroke-linecap:round}
+.sy-svg .pil.read{fill:var(--mute)}.sy-svg .pil.write{fill:var(--proj)}.sy-svg .pil.you{fill:var(--wait)}
+.sy-svg [data-f]{transition:opacity .4s}
+.sy-svg [data-f].dim{opacity:.18}
+.sy-svg .hit{pointer-events:all}
+/* flöde på kopplingarna när de är i fokus */
+.sy[data-fokus=koppling] .sy-svg [data-f~=koppling] .l.read,.sy[data-fokus=koppling] .sy-svg [data-f~=koppling] .l.you{animation:sy-flod 1.2s linear infinite}
+@keyframes sy-flod{to{stroke-dashoffset:-24}}
+
+/* interaktivt: det som går att klicka på */
+.sy.interaktiv .sy-ram{cursor:zoom-out}
+.sy.interaktiv .sy-svg .mal{cursor:zoom-in}
+.sy.interaktiv .sy-svg .mal:hover>.b{stroke-width:4;stroke:var(--wait);stroke-opacity:1}
+.sy.interaktiv .sy-svg .mal.vald>.b{stroke:var(--wait);stroke-opacity:1;stroke-width:4}
+.sy-tips{white-space:nowrap;font-size:.56rem!important;position:absolute;left:.8rem;right:.8rem;width:max-content;max-width:calc(100% - 1.6rem);bottom:.7rem;font-size:.62rem;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem .65rem;opacity:0;transition:opacity .3s;pointer-events:none}
+.sy.interaktiv .sy-tips{opacity:1}
+@media(prefers-reduced-motion:reduce){.sy-svg *{animation:none!important}}
+.md-typeset .sy-ruta .md-clipboard{display:none}
