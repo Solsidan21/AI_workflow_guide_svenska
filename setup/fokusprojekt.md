@@ -72,6 +72,8 @@ Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: 
 3. **Underlaget är uppdragets project brain:** riktlinjer, mallar, tidigare leveranser och det uppdraget bygger på, strukturerat så att du hittar rätt. Märk det du själv lägger till.
 4. **Instruktionerna** säger vad uppdraget är, bolagets begrepp och format, vad du inte får göra och var underlaget ligger.
 5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (se sidan "Eget företag: driva eller leda ett företag") som en idé till senare.
+6. **Något som återkommer är ett arbetsflöde.** Visar det sig att projektet gäller något som görs om och om igen i samma format, till exempel en veckorapport eller en uppföljning efter varje möte, läs mallen https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/arbetsflode.md och använd den som tillägg. Där står vad som kan gå av sig självt och vad det kräver av arbetsplatsen.
+7. **Ett delat projekt** skapas i jobbets konto av den som äger projektet, och kollegorna bjuds in. Står det i bakgrunden vilka som delar projektet, följ steg 3 och skriv instruktionerna så att de fungerar för alla. Användaren skapar inget delat projekt med jobbets material i sitt privata konto.
 
 ## Bolagsprojekt
 
