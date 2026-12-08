@@ -492,7 +492,7 @@ def bred():
     s.r(410, 280, 300, 150, "forv", rx=18)
     FU = 'data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355"'
     s.t(430, 324, "Förvaltare", 26, "ft", lod=FU, w="700")
-    s.t(430, 354, "projektet Second Brain Admin", 16, "s", lod=FU)
+    s.t(430, 354, "ett eget projekt som äger second brain", 16, "s", lod=FU)
     s.t(430, 380, "städar och fastställer", 16, "s", lod=L2 + " " + FU)
     s.t(430, 402, "förslag från projekten", 16, "s", lod=L2 + " " + FU)
     s.later.append(("forv", inner_bred, (410, 355 - 93.75, 300, SPEC["forv"])))
@@ -666,7 +666,7 @@ def smal():
     s.r(510, 280, 440, 140, "forv", rx=22)
     FU = 'data-frut="0.5,0.68" data-w="440" data-h="140" data-c="730,350"'
     s.t(534, 336, "Förvaltare", 38, "ft", lod=FU, w="700")
-    s.t(534, 376, "Second Brain Admin", 24, "s", lod=FU)
+    s.t(534, 376, "äger second brain", 24, "s", lod=FU)
     s.later.append(("forv", inner_smal, (510, 350 - 275, 440, SPEC["forv"])))
     s.end()
     s.kam["forv"] = [510, 350 - 275, 440, 550]
