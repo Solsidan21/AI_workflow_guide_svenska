@@ -115,6 +115,8 @@
         else for (var k = 0; k < c.length - 1; k++) if (L >= c[k] && L < c[k + 1]) { i = k; t = (L - c[k]) / (c[k + 1] - c[k]); }
         var narmast = t < 0.5 ? i : i + 1;
         steg.forEach(function (s, k) { s.classList.toggle("pa", k === narmast); });
+        var et = rot.querySelector(".sy-etikett"), txt = steg[narmast].dataset.etikett || "";
+        if (et && et.textContent !== txt) { et.textContent = txt; et.classList.toggle("pa", !!txt); }
         var arInter = narmast === steg.length - 1;
         if (arInter !== interaktiv) {
           interaktiv = arInter;
