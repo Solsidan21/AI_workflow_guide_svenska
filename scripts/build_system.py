@@ -179,6 +179,17 @@ SPEC = {
                  tradar=["veckans meny", "inköpslistan"],
                  art="veckomeny · inköpslista",
                  note="Claude föreslår. Du bestämmer och beställer."),
+    "ekonomi": dict(titel="Privatekonomi", sub="ett projekt i området Vardag, med dina egna siffror",
+                 src=("Kontoutdrag", ["filer du laddar ned", "från banken, en per månad"], "ext"), src_l="du laddar ned, blir rader",
+                 ctx=("Second brain", ["profil · mål", "det som är viktigt för dig"], "sb"),
+                 dst=("Banken", ["sparande, betalningar,", "uppsägningar"], "ext"), dst_l="du gör själv",
+                 du="laddar ned, förklarar, bestämmer", instr="kategorier, målet, ingen bank, inga råd",
+                 mapp=("Ekonomimappen", ["ekonomiarket", "fasta kostnader", "_original/ kontoutdrag"]),
+                 tradar=["månadskollen", "budgeten", "inför ett stort köp"],
+                 art="månadsrapport · budget · lägesrapport",
+                 note="Claude flyttar inga pengar. Ändringar i banken gör du.",
+                 auto=[("Den 25:e", "läser kontoutdraget i mappen", "kategorier och avvikelser i arket", "du förklarar"),
+                       ("Varje måndag", "läser fakturor i mejlen", "förfallodagar i arket", "du betalar")]),
     "forv": dict(k="forvk", tk="ft", titel="Förvaltaren", sub="ett eget projekt som äger second brain",
                  src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="kommer in",
                  ctx=("Schemalagt", ["varje natt: städar,", "sammanfattar läget"], "forv"),
@@ -523,7 +534,7 @@ def bred():
     s.kam["vardag"] = [410, 780, 300, 250]
     s.g("omr")
     s.proj("mat", 430, 836, 260, 80, "Mat och inköp", 19, inner=(inner_bred, 1.6, SPEC["mat"]))
-    s.proj("ekonomi", 430, 928, 260, 80, "Privatekonomi", 19)
+    s.proj("ekonomi", 430, 928, 260, 80, "Privatekonomi", 19, inner=(inner_bred, 1.6, SPEC["ekonomi"]))
     s.end()
 
     # Jobbet
@@ -816,7 +827,8 @@ PROMPTER = {
     "jobbsok": ("Jobbsök", "CV, LinkedIn och nätverk ingår. " + NYTT_PROJ, privat("Karriär", "jobbsök, CV och nätverk")),
     "vardag": ("Vardag", NYTT_PROJ, privat("Vardag", "")),
     "mat": ("Mat och inköp", NYTT_PROJ, privat("Vardag", "matplanering och inköp")),
-    "ekonomi": ("Privatekonomi", NYTT_PROJ, privat("Privatekonomi", "")),
+    "ekonomi": ("Privatekonomi", "Överblick, budget och månadskoll med dina egna kontoutdrag. Ingen bankinloggning. " + NYTT_PROJ,
+                mall("min privatekonomi", "privatekonomi.md", ["Hur jag håller koll på pengarna i dag:", "Det jag vill ha hjälp med först:"])),
     "sb": ("Second brain", "För dig som redan har några projekt som behöver samma sak. " + I_PROJ,
            BYGGA + "ett second brain som mina projekt delar"),
     "forv": ("Förvaltare", "För dig som redan har ett second brain. " + I_PROJ,
