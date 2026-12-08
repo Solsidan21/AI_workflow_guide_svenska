@@ -94,9 +94,19 @@
 .sy.interaktiv .sy-ram{cursor:zoom-out}
 .sy.interaktiv .sy-svg .mal{cursor:zoom-in}
 .sy.interaktiv .sy-svg .mal:hover>.b{stroke-width:4;stroke:var(--wait);stroke-opacity:1}
+.sy.interaktiv .sy-svg .mal.demo>.b{stroke-width:4;stroke:var(--wait);stroke-opacity:1;transition:stroke-width .2s}
 .sy.interaktiv .sy-svg .mal.vald>.b{stroke:var(--wait);stroke-opacity:1;stroke-width:4}
 .sy-tips{white-space:nowrap;font-size:.56rem!important;position:absolute;left:.8rem;right:.8rem;width:max-content;max-width:calc(100% - 1.6rem);bottom:.7rem;font-size:.62rem;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem .65rem;opacity:0;transition:opacity .3s;pointer-events:none}
 .sy.interaktiv .sy-tips{opacity:1}
+.sy.interaktiv .sy-tips{color:var(--ink);font-weight:600;font-size:.66rem!important;background:var(--wait-bg,#e3f7ef);border-color:var(--wait);padding:.3rem .8rem}
+/* pekfingret som visar att man kan trycka */
+.sy-hand{position:absolute;left:0;top:0;width:0;height:0;z-index:2;pointer-events:none;opacity:0;transition:transform .8s cubic-bezier(.45,0,.25,1),opacity .35s}
+.sy-hand.pa{opacity:1}
+.sy-hand svg{position:absolute;width:44px!important;height:44px!important;max-width:none;left:-19px;top:-5px;transform-origin:19px 5px;fill:#fff;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 3px 4px rgba(0,0,0,.22));transition:transform .15s}
+.sy-hand.tryck svg{transform:scale(.86) translateY(2px)}
+.sy-ring{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;border:3px solid var(--wait);opacity:0}
+.sy-hand.tryck .sy-ring{animation:sy-ring .8s ease-out}
+@keyframes sy-ring{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.6);opacity:0}}
 @media(prefers-reduced-motion:reduce){.sy-svg *{animation:none!important}}
 .md-typeset .sy-ruta .md-clipboard{display:none}
 .sy-svg .tagg{fill:var(--soft);stroke:var(--line)}

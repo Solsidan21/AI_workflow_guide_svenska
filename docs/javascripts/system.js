@@ -121,7 +121,8 @@
         if (arInter !== interaktiv) {
           interaktiv = arInter;
           rot.classList.toggle("interaktiv", interaktiv);
-          if (interaktiv) { visaVal(); aka(ramFor(val), 600); fokus(""); return; }
+          if (interaktiv) { visaVal(); aka(ramFor(val), 600); fokus(""); visaHand(); return; }
+          gomHand();
         }
         if (interaktiv) return;
         var a = ramFor(steg[i].dataset.kam), b = steg[i + 1] ? ramFor(steg[i + 1].dataset.kam) : a;
@@ -130,6 +131,41 @@
         satt(blanda(a, b, mjuk((t - 0.2) / 0.6)));
         fokus(steg[narmast].dataset.fokus);
       });
+    }
+
+    // ----- pekfingret: visar att bilden går att trycka på, tills läsaren har tryckt själv
+    var hand = rot.querySelector(".sy-hand"), provat = false, handTid = [], handMal = ["plugget", "sb", "jobbet"];
+    function gomHand() {
+      handTid.forEach(clearTimeout); handTid = [];
+      if (hand) hand.classList.remove("pa", "tryck");
+      svg.querySelectorAll(".mal.demo").forEach(function (g) { g.classList.remove("demo"); });
+    }
+    function handTill(n) {
+      var g = svg.querySelector('.mal[data-mal="' + n + '"]'), b = g && g.querySelector(".b");
+      if (!b) return false;
+      var r = b.getBoundingClientRect(), f = ram.getBoundingClientRect();
+      hand.style.transform = "translate(" + (r.left - f.left + Math.min(r.width * 0.5, 70)) + "px," + (r.top - f.top + Math.min(r.height * 0.5, 22)) + "px)";
+      return g;
+    }
+    function visaHand() {
+      gomHand();
+      if (!hand || provat || lugn) return;
+      var k = 0;
+      function nasta() {
+        if (!interaktiv || provat || val !== "alla") return gomHand();
+        var g = handTill(handMal[k % handMal.length]);
+        hand.classList.add("pa");
+        handTid.push(setTimeout(function () {
+          hand.classList.add("tryck"); if (g) g.classList.add("demo");
+        }, 900));
+        handTid.push(setTimeout(function () {
+          hand.classList.remove("tryck"); if (g) g.classList.remove("demo");
+        }, 1700));
+        k++;
+        // Tre tryck, en paus, sedan igen.
+        handTid.push(setTimeout(nasta, k % handMal.length ? 2100 : 4200));
+      }
+      handTid.push(setTimeout(nasta, 900));
     }
 
     // ----- det interaktiva steget
@@ -160,6 +196,7 @@
       rot.querySelectorAll("[data-valj]").forEach(function (b) { b.setAttribute("aria-pressed", vag(val).indexOf(b.dataset.valj) > -1 ? "true" : "false"); });
     }
     function valj(n) {
+      provat = true; gomHand();
       if (!kam[n]) n = "alla";
       val = n; visaVal(); aka(ramFor(n), 750);
       if (!interaktiv) sista.scrollIntoView({ behavior: lugn ? "auto" : "smooth", block: "start" });
@@ -192,7 +229,7 @@
     function omstart() {
       var gammal = svg; ladda();
       if (gammal !== svg) nu = null;
-      if (interaktiv) { satt(ramFor(val)); visaVal(); } else { nu = null; scroll(); }
+      if (interaktiv) { satt(ramFor(val)); visaVal(); visaHand(); } else { nu = null; scroll(); }
     }
     ladda(); satt(ramFor("alla")); visaVal();
     window.addEventListener("scroll", scroll, { passive: true });

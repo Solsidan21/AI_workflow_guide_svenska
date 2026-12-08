@@ -30,7 +30,8 @@ hide:
 <div class="sy-ram">
 --8<-- "system/ritning.html"
 <span class="sy-etikett" aria-live="polite"></span>
-<span class="sy-tips">Tryck på en del för att zooma in, utanför för att zooma ut</span>
+<span class="sy-tips">Tryck på en del i bilden för att zooma in</span>
+<span class="sy-hand" aria-hidden="true"><i class="sy-ring"></i><svg viewBox="0 0 24 24" width="34" height="34"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V10.5m0-1a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a7 7 0 0 1-7 7h-1.2a6 6 0 0 1-4.6-2.2L4.6 15.6a1.6 1.6 0 0 1 2.4-2.1L9 15.5"/></svg></span>
 </div>
 </div>
 <div class="sy-text">
