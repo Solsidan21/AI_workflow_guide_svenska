@@ -1,4 +1,4 @@
-"""Bygger det zoombara systemdiagrammet (förhandsvisning, docs/system.md).
+"""Bygger det zoombara systemdiagrammet (startsidan, docs/index.md).
 
 En enda ritning ("världen") med tre nivåer inuti varandra: två AI-system
 (ditt personliga och bolagets), det personliga systemet med områden och projekt,

@@ -54,7 +54,6 @@ extra_javascript:
 
 not_in_nav: |
   /integritet.md
-  /system.md
 
 plugins:
   - search:

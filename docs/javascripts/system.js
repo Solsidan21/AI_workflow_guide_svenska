@@ -1,4 +1,4 @@
-/* Zoombart systemdiagram (docs/system.md, ritningen från scripts/build_system.py).
+/* Zoombart systemdiagram (startsidan, docs/index.md, ritningen från scripts/build_system.py).
    En kamera (SVG:ns viewBox) flyttas med scrollen mellan stegens ramar (data-kam).
    I sista steget blir bilden interaktiv: klick på en del zoomar in så att den hamnar i mitten,
    klick på bakgrunden zoomar ut ett steg, och promptrutan byter prompt efter valet. */

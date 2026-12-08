@@ -1,4 +1,4 @@
-/* Zoombart systemdiagram (docs/system.md). Färg betyder byggsten: projekt blått, second brain grönt,
+/* Zoombart systemdiagram (startsidan, docs/index.md). Färg betyder byggsten: projekt blått, second brain grönt,
    förvaltare orange, company brain violett. Mintgrönt för dig och det som väntar på dig. */
 .md-main__inner:has(.sy){max-width:88rem}
 .md-main__inner:has(.sy) .md-content{max-width:none}
