@@ -18,9 +18,8 @@ hide:
 </ul>
 </div>
 <div class="sy-losning">
-<p><b>Räcker det med en punkt?</b> Då hjälper ett projekt med materialet i ordning. Det tar några minuter.</p>
-<p><b>Du behöver inte bygga allt det här.</b> Bilden nedan är en målbild, inte en startpunkt. För många räcker ett enda projekt, till exempel ett för en kurs.</p>
-<p>Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
+<p><b>Känner du igen något av det?</b> Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
+<p><b>Du behöver inte bygga allt det här.</b> Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
 <p><a class="sy-hoppa" href="#vad-vill-du-bygga">Hoppa direkt till valet</a></p>
 </div>
 </div>
