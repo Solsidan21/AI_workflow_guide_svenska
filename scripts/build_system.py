@@ -148,7 +148,18 @@ SPEC = {
                  mapp=("Kursmappen", ["föreläsningar som text", "boken, ett kapitel per fil", "gamla tentor", "_original/ orörda"]),
                  tradar=["studieplan", "tentaplugg", "inlämning", "en tråd per sak"],
                  art="sammanfattningar · övningstentor · studieplanen",
-                 note="PDF:er blir text en gång. Sedan räcker en kort fråga."),
+                 note="PDF:er blir text en gång. Sedan räcker en kort fråga.",
+                 auto=[("Söndagar, valfritt", "läser schemat, momenten och kalendern", "veckoplanen i kursmappen", "du justerar")]),
+    "exjobb": dict(titel="Examensarbetet", sub="ett projekt för hela arbetet, i faser med respons emellan",
+                 src=("Lärplattformen", ["riktlinjer, mall,", "bedömningskriterier"], "ext"), src_l="laddas ned, blir text",
+                 ctx=("Källor och data", ["artiklar som text,", "rådata orörd"], "ext"),
+                 dst=("Handledaren", ["respons efter varje fas,", "sist examinator"], "ext"), dst_l="du lämnar till",
+                 du="väljer, skriver, bestämmer", instr="kraven, faserna, du är författaren",
+                 mapp=("Exjobbsmappen", ["kraven som text", "planen och loggen", "källor, data, skript", "_original/ orörda"]),
+                 tradar=["en tråd per fas", "inför handledning", "källor och metod"],
+                 art="planen · analys och figurer · respons på din text",
+                 note="Claude föreslår och förklarar. Du skriver och är författaren.",
+                 auto=[("Söndagar", "läser planen, loggen och kalendern", "veckans steg före nästa grind", "du justerar")]),
     "veckorapport": dict(titel="Ett arbetsflöde: veckorapporten", sub="ett projekt för något du gör varje vecka, där jobbet tillåter",
                  src=("Mejl och kalender", ["veckans möten och", "beslut, via koppling"], "ext"), src_l="hämtas fredag morgon",
                  src_auto=True,
@@ -489,7 +500,7 @@ def bred():
     s.kam["kurs"] = [100, 340, 260, 162.5]
     s.inre.append("kurs")
     s.proj("kursb", 100, 520, 260, 90, "Kurs B", 19)
-    s.proj("exjobb", 100, 628, 260, 90, "Examensarbete", 19, sub="när det är dags", kind="proj streck")
+    s.proj("exjobb", 100, 628, 260, 90, "Examensarbete", 19, sub="när det är dags", kind="proj streck", inner=(inner_bred, 1.6, SPEC["exjobb"]))
     s.end()
 
     # Karriär
@@ -673,7 +684,7 @@ def smal():
     s.kam["kurs"] = [65, 350, 400, 500]
     s.inre.append("kurs")
     s.proj("kursb", 65, 866, 195, 80, "Kurs B", 26)
-    s.proj("exjobb", 270, 866, 195, 80, "Exjobb", 26, kind="proj streck")
+    s.proj("exjobb", 270, 866, 195, 80, "Exjobb", 26, kind="proj streck", inner=(inner_smal, .8, SPEC["exjobb"]))
     s.end()
 
     # förvaltare, second brain, karriär
@@ -822,7 +833,8 @@ PROMPTER = {
     "plugget": ("Plugget", "Ett projekt per kurs, klart på några minuter. " + NYTT_PROJ, KURS),
     "kurs": ("Ett kursprojekt", "Claude hittar lärplattformen och kursinfon själv. Du loggar bara in. " + NYTT_PROJ, KURS),
     "kursb": ("Ett kursprojekt till", "Samma prompt för varje kurs. " + NYTT_PROJ, KURS),
-    "exjobb": ("Examensarbetet", "Börja som ett kursprojekt. Faserna kommer när du är där. " + NYTT_PROJ, KURS),
+    "exjobb": ("Examensarbetet", "Ett projekt för hela arbetet. Claude hämtar kraven och gör planen med dig, du är författaren. " + NYTT_PROJ,
+               mall("ett examensarbete", "examensarbete.md", ["Lärosäte och program:", "Ensam eller i grupp:", "Var jag är i arbetet:"])),
     "jobbet": ("Jobbet", "Ett projekt per uppdrag eller arbetsflöde, med det arbetsplatsen tillåter. " + NYTT_PROJ, JOBB),
     "veckorapport": ("Ett eget arbetsflöde", "Det du gör varje vecka, som ett projekt. Claude frågar först vad arbetsplatsen tillåter. " + NYTT_PROJ,
                      mall("något som återkommer på mitt jobb", "arbetsflode.md",
