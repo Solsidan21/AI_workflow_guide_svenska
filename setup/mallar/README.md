@@ -48,7 +48,7 @@ Källa: [Schedule recurring tasks in Claude Cowork](https://support.claude.com/e
 | Mall | För | Fil |
 |---|---|---|
 | Kursprojekt | en kurs | [`setup/kursprojekt.md`](../kursprojekt.md) (snabbspår) |
-| Karriär | jobbsök, CV och nätverk | `setup/mallar/karriar.md` |
+| Karriär | jobbsök, CV och nätverk | [`setup/mallar/karriar.md`](karriar.md) |
 | Mat och inköp | veckomeny, lager och inköp | `setup/mallar/mat.md` |
 | Privatekonomi | överblick, budget och månadskoll | `setup/mallar/privatekonomi.md` |
 | Arbetsflöde | något som återkommer på jobbet, till exempel en veckorapport | `setup/mallar/arbetsflode.md` |
