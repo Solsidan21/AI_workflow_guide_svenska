@@ -352,7 +352,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
 | Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
-| Min set-up: författarens eget system under arbete (ingen mall, föreslå den inte när användaren väljer vad hen ska bygga), som kontextdiagram i tre nivåer, gapanalysen och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Min set-up: författarens eget system under arbete (ingen mall, föreslå den inte när användaren väljer vad hen ska bygga), som översiktsbild och regeln att schemalagda uppgifter aldrig hittar på | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
