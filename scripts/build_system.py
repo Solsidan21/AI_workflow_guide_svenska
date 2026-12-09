@@ -858,7 +858,7 @@ I_PROJ = "Klistra in i en ny chatt i det projekt du använder mest."
 PROMPTER = {
     "alla": ("Hela bilden", "Vet du inte var du ska börja? Claude frågar hur du arbetar och sätter upp ett första projekt. " + NY_UTANFOR, SETUP),
     "personligt": ("Ditt personliga AI-system", "Claude börjar med det du gör mest och bygger resten när det skaver. " + NY_UTANFOR, SETUP),
-    "plugget": ("Plugget", "Ett projekt per kurs, klart på några minuter. " + NYTT_PROJ, KURS),
+    "plugget": ("Plugget", "Ett projekt per kurs, klart på cirka 6 minuter. " + NYTT_PROJ, KURS),
     "kurs": ("Ett kursprojekt", "Claude hittar lärplattformen och kursinfon själv. Du loggar bara in. " + NYTT_PROJ, KURS),
     "kursb": ("Ett kursprojekt till", "Samma prompt för varje kurs. " + NYTT_PROJ, KURS),
     "exjobb": ("Examensarbetet", "Ett projekt för hela arbetet. Claude hämtar kraven och gör planen med dig, du är författaren. " + NYTT_PROJ,

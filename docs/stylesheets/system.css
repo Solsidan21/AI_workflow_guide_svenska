@@ -169,3 +169,5 @@
 .sy-svg text.vt{fill:var(--ink)}
 .sy-svg .bakom{fill:var(--card);stroke:none;pointer-events:none}
 .md-typeset .sy-snabb .sy-skillnad{font-size:.68rem;color:var(--mute);margin:.5rem 0 0}
+.md-typeset .sy-losning .sy-tid{margin-top:.5em!important;padding-top:.5em;border-top:1px solid var(--proj);border-top-color:color-mix(in srgb,var(--proj) 30%,transparent)}
+.md-typeset .sy-losning .sy-tid b{color:var(--proj-t)}

@@ -20,7 +20,8 @@ hide:
 <div class="sy-pil" aria-hidden="true"></div>
 <div class="sy-losning">
 <p class="sy-losning-rubrik">Stämmer något av det?</p>
-<p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
+<p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning.</p>
+<p class="sy-tid"><b>Ett kursprojekt tar cirka 6 minuter att sätta upp.</b> Sedan pluggar du vidare med en Claude som kan din kurs.</p>
 </div>
 </div>
 <div class="sy-dorrar" markdown="0">
