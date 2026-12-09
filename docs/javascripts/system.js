@@ -39,7 +39,9 @@
       return [r[0] + r[2] / 2 - w / 2, r[1] + r[3] / 2 - h / 2, w, h];
     }
     function ramFor(namn) {
-      var r = kam[namn] || kam.alla;
+      // Val utan egen del i bilden (som "Analysera min setup") visar hela bilden.
+      if (!kam[namn]) namn = "alla";
+      var r = kam[namn];
       return pass(r, namn === "alla" ? 1.02 : (inre.indexOf(namn) > -1 ? 1.08 : 1.3));
     }
     // Zoom som känns jämn: mitten glider linjärt, storleken geometriskt.
@@ -197,12 +199,13 @@
     }
     function valj(n) {
       provat = true; gomHand();
-      if (!kam[n]) n = "alla";
+      if (!kam[n] && !PR[n]) n = "alla";
       val = n; visaVal(); aka(ramFor(n), 750);
       if (!interaktiv) sista.scrollIntoView({ behavior: lugn ? "auto" : "smooth", block: "start" });
     }
-    rot.querySelectorAll("[data-valj]").forEach(function (b) {
-      b.addEventListener("click", function () { valj(b.dataset.valj); });
+    // Snabbvalen i sista steget och dörrarna överst på sidan (utanför .sy).
+    document.querySelectorAll("[data-valj]").forEach(function (b) {
+      b.addEventListener("click", function (e) { if (b.tagName === "A") e.preventDefault(); valj(b.dataset.valj); });
     });
     ram.addEventListener("click", function (e) {
       if (!interaktiv) return;

@@ -24,8 +24,14 @@ hide:
 <p class="sy-skillnad"><a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
 </div>
+<div class="sy-dorrar" markdown="0">
+<p class="sy-dorrar-lbl">Gå direkt till valen</p>
+<a class="sy-dorr" href="#vad-vill-du-bygga" data-valj="alla"><b>Börja med ett projekt</b><span>Plugget, jobbet, eget företag eller privatlivet.</span></a>
+<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera min setup</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
+</div>
 <div class="sy-inled" markdown="0">
-<p><b>Du behöver inte bygga allt det här.</b> Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt. <a class="sy-hoppa" href="#vad-vill-du-bygga">Hoppa direkt till valet</a></p>
+<p class="sy-inled-rubrik">Du behöver inte bygga allt det här.</p>
+<p>Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
 </div>
 
 <div class="sy" markdown="0">
@@ -133,6 +139,7 @@ hide:
 <button type="button" data-valj="veckorapport"><b>Jobbet</b><span>Uppdrag och arbetsflöden.</span></button>
 <button type="button" data-valj="bolag"><b>Eget företag</b><span>Kunder, ekonomi och leverans.</span></button>
 <button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
+<button type="button" class="sy-analys" data-valj="analys"><b>Analysera min setup</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
 </div>
 </div>
 <nav class="sy-vag" aria-label="Var du är i bilden"></nav>

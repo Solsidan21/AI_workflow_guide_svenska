@@ -37,7 +37,7 @@ FORALDER = {
     "veckorapport": "jobbet", "kundanalys": "jobbet", "delat": "jobbet",
     "jobbsok": "karriar", "mat": "vardag", "ekonomi": "vardag",
     "cb": "bolag", "bforv": "bolag", "delade": "bolag", "kunda": "delade", "kundb": "delade", "intern": "delade",
-    "kollegor": "bolag",
+    "kollegor": "bolag", "analys": "alla",
 }
 
 
@@ -844,6 +844,10 @@ def mall(vad, fil, rader):
             f"Bakgrund:\n- Mall: {GUIDE_RAW}/setup/mallar/{fil}\n" + "\n".join("- " + r for r in rader))
 
 
+# Analysera min setup: för den som redan har ett AI-system. Börjar ordagrant med bygga-vidare-prompten.
+ANALYS = (BYGGA + "Analysera min setup. Jämför den med hela bilden på guidens startsida (projekt, second brain, förvaltare) "
+          "och säg vad jag redan har, vad som saknas och vad som är värt att bygga härnäst. Allt behöver inte byggas.")
+
 # Second brain är inget projekt, så prompten pekar direkt på second-brain.md i stället för på mall().
 SB = (f"Hjälp mig sätta upp ett second brain som mina projekt delar. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/second-brain.md\n\n"
       "Bakgrund:\n- Mina projekt:\n- Det som behövs i flera av dem:")
@@ -889,6 +893,7 @@ PROMPTER = {
     "kunda": ("Ett delat kundprojekt", NYTT_PROJ, JOBB),
     "kundb": ("Ett delat kundprojekt", NYTT_PROJ, JOBB),
     "intern": ("Ett internt projekt", NYTT_PROJ, JOBB),
+    "analys": ("Analysera min setup", "Claude frågar hur ditt upplägg ser ut, jämför det med hela bilden och föreslår ett nästa steg. " + NY_UTANFOR, ANALYS),
     "kollegor": ("Kollegornas system", "Varje kollega bygger sitt eget, precis som du. " + NY_UTANFOR, SETUP),
 }
 
