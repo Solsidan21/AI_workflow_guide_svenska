@@ -539,7 +539,7 @@ def bred():
     s.r(410, 280, 300, 150, "forv", rx=18)
     FU = 'data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355"'
     s.t(430, 324, "Förvaltare", 26, "ft", lod=FU, w="700")
-    s.t(430, 354, "ett eget projekt som äger second brain", 16, "s", lod=FU)
+    s.t(430, 354, "ett eget projekt som äger second brain", 15, "s", lod=FU)
     s.t(430, 380, "städar och fastställer", 16, "s", lod=L2 + " " + FU)
     s.t(430, 402, "förslag från projekten", 16, "s", lod=L2 + " " + FU)
     s.later.append(("forv", inner_bred, (410, 355 - 93.75, 300, SPEC["forv"])))

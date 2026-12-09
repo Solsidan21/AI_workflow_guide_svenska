@@ -133,3 +133,11 @@ nav:
       - "Bilaga: Arbetslivet": bilaga-arbetsliv.md
   - "Så ser min set-up ut": 09-mitt-system.md
   - Ordlista: ordlista.md
+
+# Döda länkar och ankare blir varningar, och `mkdocs build --strict`
+# (kontrollen på PR:er) gör varningar till fel.
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
