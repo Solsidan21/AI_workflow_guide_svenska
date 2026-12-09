@@ -1223,6 +1223,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
     - Nu tar en ny kurs några minuter av min tid. Sedan vet Claude kursen, tentorna och hur jag lär mig.
     - Jag skriver "hur gör jag nu?" och får svar på rätt uppgift, förklarat så att jag förstår första gången.
     - I jobbsöket hittar Claude annonserna och gör CV och brev. Jag läser, justerar och skickar.
+    - Jag byggde det för att slippa det som är tråkigt och tar energi.
     - Det är samma modell. Skillnaden är vad den har att arbeta med.
 
 ---
@@ -1241,6 +1242,21 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 </figure>
 </div>
 <p class="diagram-kalla">Samma fråga, samma modell. Till höger vet Claude redan kursen, planen och hur jag tänker.</p>
+
+## Varför jag byggde det
+
+Jag byggde inte systemet för att det är roligt att bygga system. Jag byggde det för att slippa det som är tråkigt.
+
+Så fort något tar energi eller tid utan att ge något tillbaka frågar jag mig: kan Claude göra det här åt mig? Det kan vara stort eller litet:
+
+- **Att skriva samma långa prompt** varje gång. Då skriver jag den en gång, i projektets instruktioner.
+- **Att peka och rätta** gång på gång för att svaret blev fel. Då lägger jag in en regel, så att det blir rätt nästa gång.
+- **Att söka jobb**, som är mycket arbete och tar lång tid. Då frågar jag om det går att automatisera, och det mesta gick.
+
+Varje gång något skaver blir systemet lite bättre. Det är hela metoden.
+
+??? note "Så kan du tänka själv"
+    Lägg märke till när du suckar. Upprepar du dig, rättar du samma fel eller gör du samma sak varje vecka? Det är där ett projekt, en regel eller en schemalagd uppgift gör mest nytta. Listan finns i [kapitel 01](01-fran-chatt-till-system.md#borja-dar-det-skaver).
 
 ## Förr och nu
 
