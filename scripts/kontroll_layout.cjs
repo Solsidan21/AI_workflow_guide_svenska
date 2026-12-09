@@ -103,8 +103,17 @@ function prova() {
     const ctx = await browser.newContext({ viewport: lage.viewport, isMobile: lage.isMobile, hasTouch: lage.hasTouch });
     const page = await ctx.newPage();
     for (const sida of sidor) {
-      await page.goto(bas + sida, { waitUntil: 'load' });
-      await page.evaluate(() => document.fonts && document.fonts.ready);
+      await page.goto(bas + sida, { waitUntil: 'networkidle' });
+      // Inter laddas från Google Fonts och bara när texten behöver den. Utan att vänta på den mäts
+      // diagrammen med en bredare reservfont, och provet blir olika på olika datorer.
+      const inter = await page.evaluate(async () => {
+        try {
+          await Promise.all(['400', '500', '600', '700'].map(w => document.fonts.load(`${w} 16px Inter`)));
+        } catch (e) { /* kontrolleras nedan */ }
+        await document.fonts.ready;
+        return document.fonts.check('600 16px Inter');
+      });
+      if (!inter) { console.log(`  ${lage.namn} /${sida}: typsnittet Inter gick inte att ladda, provet mäter fel`); antal++; continue; }
       const fynd = await page.evaluate(prova);
       for (const f of fynd) { console.log(`  ${lage.namn} /${sida}: ${f}`); antal++; }
     }
