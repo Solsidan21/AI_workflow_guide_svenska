@@ -333,7 +333,14 @@ def sb_bred(s, X, Y, W):
         y = 660 + i * 76
         s.a(f'<rect class="tagg sbtag" x="54" y="{y - 24}" width="120" height="36" rx="18"/>')
         s.t(114, y, n, 17, "sbt", anchor="middle", w="700")
-        s.t(196, y, t, 17)
+        words, rad, rader = t.split(), "", []
+        for w_ in words:
+            if len(rad) + len(w_) > 72:
+                rader.append(rad); rad = ""
+            rad += (" " if rad else "") + w_
+        rader.append(rad)
+        for j, r_ in enumerate(rader):
+            s.t(196, y - (len(rader) - 1) * 11 + j * 23, r_, 17)
     s.a('</g>')
 
 
@@ -405,7 +412,7 @@ def bred():
 
     # Plugget
     s.g("omr", mal="plugget")
-    s.r(80, 280, 300, 470, "omrade hit", rx=22)
+    s.r(80, 280, 300, 470, "omrade valfri hit", rx=22)
     s.t(100, 320, "Plugget", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["plugget"] = [80, 280, 300, 470]
@@ -427,7 +434,7 @@ def bred():
 
     # Karriär
     s.g("omr", mal="karriar")
-    s.r(80, 780, 300, 250, "omrade hit", rx=22)
+    s.r(80, 780, 300, 250, "omrade valfri hit", rx=22)
     s.t(100, 820, "Karriär", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["karriar"] = [80, 780, 300, 250]
@@ -466,7 +473,7 @@ def bred():
 
     # Vardag
     s.g("omr", mal="vardag")
-    s.r(410, 780, 300, 250, "omrade hit", rx=22)
+    s.r(410, 780, 300, 250, "omrade valfri hit", rx=22)
     s.t(430, 820, "Vardag", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.end()
     s.kam["vardag"] = [410, 780, 300, 250]
@@ -477,7 +484,7 @@ def bred():
 
     # Jobbet
     s.g("jobb", mal="jobbet")
-    s.r(740, 280, 300, 750, "omrade hit", rx=22)
+    s.r(740, 280, 300, 750, "omrade valfri hit", rx=22)
     s.t(760, 320, "Jobbet", 26, lod='data-frut="0.85,1.05" data-w="300"', w="700")
     s.t(760, 346, "dina egna arbetsflöden", 16, "s", lod=L2)
     s.end()
@@ -590,7 +597,7 @@ def smal():
 
     # Plugget
     s.g("omr", mal="plugget")
-    s.r(50, 280, 430, 680, "omrade hit", rx=28)
+    s.r(50, 280, 430, 680, "omrade valfri hit", rx=28)
     s.t(74, 332, "Plugget", 40, lod='data-frut="0.85,1.05" data-w="430"', w="700")
     s.end()
     s.kam["plugget"] = [50, 280, 430, 680]
@@ -636,7 +643,7 @@ def smal():
     s.kam["sb"] = [510, 573 - 275, 440, 550]
     s.inre.append("sb")
     s.g("omr", mal="karriar")
-    s.r(510, 730, 440, 230, "omrade hit", rx=28)
+    s.r(510, 730, 440, 230, "omrade valfri hit", rx=28)
     s.t(534, 780, "Karriär", 38, lod='data-frut="0.85,1.05" data-w="440"', w="700")
     s.end()
     s.kam["karriar"] = [510, 730, 440, 230]
@@ -647,7 +654,7 @@ def smal():
 
     # Vardag och Jobbet
     s.g("omr", mal="vardag")
-    s.r(50, 990, 430, 400, "omrade hit", rx=28)
+    s.r(50, 990, 430, 400, "omrade valfri hit", rx=28)
     s.t(74, 1042, "Vardag", 40, lod='data-frut="0.85,1.05" data-w="430"', w="700")
     s.end()
     s.kam["vardag"] = [50, 990, 430, 400]
@@ -656,7 +663,7 @@ def smal():
     s.proj("ekonomi", 70, 1224, 390, 140, "Privatekonomi", 28)
     s.end()
     s.g("jobb", mal="jobbet")
-    s.r(510, 990, 440, 400, "omrade hit", rx=28)
+    s.r(510, 990, 440, 400, "omrade valfri hit", rx=28)
     s.t(534, 1042, "Jobbet", 40, lod='data-frut="0.85,1.05" data-w="440"', w="700")
     s.end()
     s.kam["jobbet"] = [510, 990, 440, 400]

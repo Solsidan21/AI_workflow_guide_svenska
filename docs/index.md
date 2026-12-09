@@ -61,7 +61,7 @@ hide:
 <p class="niva">Ditt personliga system</p>
 <h2>Områden med projekt</h2>
 <p>Ett område per del av livet: plugget, jobbet, karriären, vardagen. I varje område finns ett eller flera projekt, ett för varje sak du gör ofta.</p>
-<p>Du behöver inte alla områden. Börja med ett projekt i det område du använder Claude mest.</p>
+<p>Alla har inte plugg eller jobb, därför är områdena streckade: du har bara de som finns i ditt liv. Börja med ett projekt i det område du använder Claude mest.</p>
 </section>
 
 <section class="sy-steg" data-etikett="Här börjar du: ett projekt" data-kam="kurs" data-fokus="">
