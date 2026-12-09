@@ -1,0 +1,44 @@
+name: Kontroll
+
+# Körs på varje PR mot main. PR:en mergas av sig själv (auto-merge) när jobbet
+# "check" är grönt, eftersom main kräver det. Samma kontroll körs lokalt med
+# python3 scripts/kontroll.py.
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# En ny push till samma PR avbryter den gamla körningen.
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - run: pip install mkdocs-material
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Installera Playwright och Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+
+      - name: Kontroll
+        env:
+          NO_MKDOCS_2_WARNING: "1"
+        run: python3 scripts/kontroll.py

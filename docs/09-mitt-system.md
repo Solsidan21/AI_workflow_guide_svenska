@@ -6,7 +6,7 @@ hide:
 
 # Min set-up
 
-*Min egen set-up i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#valj-ditt-exempel).*
+*Min egen set-up i december 2026, som den ser ut medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
 
 !!! abstract "Kort version"
     - Innanför systemgränsen ligger **Second Brain**, ett Google-ark med en **förvaltare**, och de som arbetar: fyra projekt och tre schemalagda uppgifter.

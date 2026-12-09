@@ -1,5 +1,16 @@
 # CLAUDE.md — Projektstilregler
 
+## Git och PR:er
+
+Från och med 2026-12-09 går alla ändringar via PR. Ingen pushar direkt till main, och main är skyddad så att det inte går.
+
+- Arbeta på en egen gren. Öppna en PR mot main och slå på auto-merge direkt: `gh api repos/Solsidan21/AI_workflow_guide_svenska/pulls/<nr>/ccr/auto_merge -X PUT -f merge_method=squash`. PR:en mergas av sig själv när kontrollen `check` är grön. Arvid granskar inte PR:er.
+- Kör `python3 scripts/kontroll.py` innan du pushar (kräver `pip install mkdocs-material` och Playwright för Node, `--snabb` hoppar över webbläsarprovet). Det är samma kontroll som körs på PR:en: `mkdocs build --strict` med döda länkar och ankare som fel, att genererade filer (llms.txt, llms-full.txt, diagrammen) är aktuella, att länkar till repots råfiler pekar på filer som finns, inga tankstreck i löpande text, och ett webbläsarprov på dator och mobil som fångar sidor som scrollar i sidled och text som sticker ut ur rutor, även i diagrammen.
+- Röd kontroll: tråden som äger PR:en lagar och pushar igen. Går det inte, förklarar den för Arvid. Kontrollen stängs aldrig av och inget hoppas över för att bli grön.
+- Många trådar arbetar mot main samtidigt. Har main gått vidare: hämta main och merga in den i grenen. Konflikter i genererade filer (llms*.txt, diagram/) löses genom att köra generatorerna igen, inte genom att välja en sida.
+- Grenen raderas när PR:en mergats. Fortsätter arbetet, börja en ny gren från main.
+- Actions: repot är publikt, så körningarna kostar inget, men kontrollen körs bara på PR:er och en ny push avbryter den äldre körningen. Deployen (ci.yml) körs vid varje merge till main.
+
 ## Skrivregler
 
 ### Tankstreck (em dash)
