@@ -4,6 +4,8 @@ Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt
 
 Gäller det en kurs, följ snabbspåret i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md i stället för stegen här, läs inte resten av den här filen, och använd avsnittet "Kursprojekt som i guiden" nedan bara för de punkter den filen hänvisar till.
 
+Har bakgrunden en rad `Mall:` som pekar på en fil i `setup/mallar/`, läs först https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/README.md och sedan mallfilen. Mallen är ett tillägg till stegen här: den säger vad den sortens projekt brukar innehålla, vad man kan göra i det och vad som kan gå av sig självt.
+
 Filen hör till AI-workflowguide på svenska, en guide om att bygga ett eget upplägg med Claude (och ChatGPT). Projektet ni sitter i ska bli, eller är redan, användarens arbetsrum för något hen vill få gjort, till exempel ett examensarbete, en kurs, ett jobb eller ett eget projekt.
 
 Prompten säger vilket av två lägen det är:
@@ -70,6 +72,8 @@ Står det "Mall: jobbprojekt" i bakgrunden gäller projektet användarens jobb: 
 3. **Underlaget är uppdragets project brain:** riktlinjer, mallar, tidigare leveranser och det uppdraget bygger på, strukturerat så att du hittar rätt. Märk det du själv lägger till.
 4. **Instruktionerna** säger vad uppdraget är, bolagets begrepp och format, vad du inte får göra och var underlaget ligger.
 5. **Håll isär jobbet och det privata.** Det som gäller användaren som person hör till hens eget system. Kopiera inget från jobbet dit. Vill fler på jobbet arbeta så, nämn att de behöver en gemensam nivå (se sidan "Eget företag: driva eller leda ett företag") som en idé till senare.
+6. **Något som återkommer är ett arbetsflöde.** Visar det sig att projektet gäller något som görs om och om igen i samma format, till exempel en veckorapport eller en uppföljning efter varje möte, läs mallen https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/arbetsflode.md och använd den som tillägg. Där står vad som kan gå av sig självt och vad det kräver av arbetsplatsen.
+7. **Ett delat projekt** skapas i jobbets konto av den som äger projektet, och kollegorna bjuds in. Står det i bakgrunden vilka som delar projektet, följ steg 3 och skriv instruktionerna så att de fungerar för alla. Användaren skapar inget delat projekt med jobbets material i sitt privata konto.
 
 ## Bolagsprojekt
 
@@ -87,7 +91,7 @@ Står det "Mall: privat projekt som i guiden" i bakgrunden gäller projektet anv
 
 1. **Fråga först hur det går till i dag.** Hur användaren söker jobb, planerar veckan eller håller koll på pengarna avgör vad projektet behöver. Bygg inte ett arbetssätt åt hen, det tas fram i projektet.
 2. **Originalen som kvitton.** Dokument som CV, brev, avtal, kontoutdrag och scheman sparas orörda, och innehållet skrivs om till Markdown i en egen mapp. Listor och uppföljningar som ska fortsätta skrivas, till exempel sökta jobb eller månadens utgifter, kan ligga i ett ark.
-3. **Ekonomiska uppgifter stannar i användarens eget konto.** Be aldrig om bankinloggningar, BankID, kortnummer eller åtkomstnycklar, och föreslå ingen koppling som loggar in i en bank. Kontoutdrag och kvitton laddar användaren själv ned som filer och lägger i en mapp. Lägg dem bara i användarens egna projekt, aldrig i ett delat projekt eller ett jobbkonto. Minimera det som lagras: det som behövs för frågan, inte hela historiken.
+3. **Ekonomiska uppgifter stannar i användarens eget konto.** Be aldrig om bankinloggningar, BankID, kortnummer eller åtkomstnycklar, och logga aldrig in i en bank. Kontoutdrag och kvitton laddar användaren själv ned som filer och lägger i en mapp. En egen koppling som bara läser, via en tjänst med tillstånd som användaren själv godkänner hos banken, är ett senare steg (se `setup/mallar/privatekonomi.md`). Lägg dem bara i användarens egna projekt, aldrig i ett delat projekt eller ett jobbkonto. Minimera det som lagras: det som behövs för frågan, inte hela historiken.
 4. **Karriär:** CV, personligt brev, urval av tjänster och förberedelse inför intervjuer. Vilka annonser som bevakas och hur är något användaren bestämmer. Skriv inte text åt hen som hen inte står för.
 5. **Vardag:** planering av veckan, hushållet och det som återkommer. Börja med det som tar mest tid, inte med ett fullständigt system.
 6. **Privatekonomi:** överblick, budget och beslut, med användarens egna siffror. Du är ett bollplank och ger inga placeringsråd eller skatteråd som om du var rådgivare. Ska budgeten användas av andra områden, till exempel en resa, nämn att en kort lägesrapport med datum kan delas dit (kapitel 03 under "Dela resultat, inte innehåll"), och bygg den inte nu.

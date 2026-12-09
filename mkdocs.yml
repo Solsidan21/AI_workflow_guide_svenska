@@ -44,6 +44,7 @@ extra_css:
   - stylesheets/hela.css
   - stylesheets/om-mig.css
   - stylesheets/system.css
+  - stylesheets/skillnaden.css
 
 extra_javascript:
   - javascripts/zoom.js
@@ -115,6 +116,7 @@ nav:
       - "Eget företag": eget-bolag.md
       - "Privatlivet": privatliv.md
   - "Del 1: Varför":
+      - "Skillnaden": skillnaden.md
       - "01 Från chatt till system": 01-fran-chatt-till-system.md
   - "Del 2: Modellen":
       - "02 Byggstenarna": 02-byggstenarna.md

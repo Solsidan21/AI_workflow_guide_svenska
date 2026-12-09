@@ -35,7 +35,7 @@ FORALDER = {
     "sb": "personligt", "forv": "personligt",
     "kurs": "plugget", "kursb": "plugget", "exjobb": "plugget",
     "veckorapport": "jobbet", "kundanalys": "jobbet", "delat": "jobbet",
-    "jobbsok": "karriar", "cv": "karriar", "mat": "vardag", "ekonomi": "vardag",
+    "jobbsok": "karriar", "mat": "vardag", "ekonomi": "vardag",
     "cb": "bolag", "bforv": "bolag", "delade": "bolag", "kunda": "delade", "kundb": "delade", "intern": "delade",
     "kollegor": "bolag",
 }
@@ -95,6 +95,8 @@ class W:
         if sub:
             s.t(x + size * .8, y + size * 2.75, sub, size * .78, "s", lod=(ut + ' ' if inner else '') + 'data-in="1.3,1.7"' if not inner else ut)
         s.mapp(x + w - size * 2.9, y + size * .7, size / 17, lod=ut)
+        if inner and inner[2].get("auto"):
+            klocka(s, x + w - size * 3.9, y + size * 1.55, size * .5, lod=ut)
         if inner:
             fn, aspect, sp = inner
             cw = cw or w
@@ -146,43 +148,81 @@ SPEC = {
                  mapp=("Kursmappen", ["föreläsningar som text", "boken, ett kapitel per fil", "gamla tentor", "_original/ orörda"]),
                  tradar=["studieplan", "tentaplugg", "inlämning", "en tråd per sak"],
                  art="sammanfattningar · övningstentor · studieplanen",
-                 note="PDF:er blir text en gång. Sedan räcker en kort fråga."),
-    "veckorapport": dict(titel="Ett arbetsflöde: veckorapporten", sub="ett projekt i ditt konto, för något du gör varje vecka",
-                 src=("Mejl och kalender", ["veckans möten och", "beslut, via koppling"], "ext"), src_l="kopplingar hämtar",
+                 note="PDF:er blir text en gång. Sedan räcker en kort fråga.",
+                 auto=[("Söndagar, valfritt", "läser schemat, momenten och kalendern", "veckoplanen i kursmappen", "du justerar")],
+                 kan="kursens kalender och schemat i TimeEdit"),
+    "exjobb": dict(titel="Examensarbetet", sub="ett projekt för hela arbetet, i faser med respons emellan",
+                 src=("Lärplattformen", ["riktlinjer, mall,", "bedömningskriterier"], "ext"), src_l="laddas ned, blir text",
+                 ctx=("Källor och data", ["artiklar som text,", "rådata orörd"], "ext"),
+                 dst=("Handledaren", ["respons efter varje fas,", "sist examinator"], "ext"), dst_l="du lämnar till",
+                 du="väljer, skriver, bestämmer", instr="kraven, faserna, du är författaren",
+                 mapp=("Exjobbsmappen", ["kraven som text", "planen och loggen", "källor, data, skript", "_original/ orörda"]),
+                 tradar=["en tråd per fas", "inför handledning", "källor och metod"],
+                 art="planen · analys och figurer · respons på din text",
+                 note="Claude föreslår och förklarar. Du skriver och är författaren.",
+                 auto=[("Söndagar", "läser planen, loggen och kalendern", "veckans steg före nästa grind", "du justerar")],
+                 kan="nya artiklar på dina sökord, referenser i Zotero"),
+    "veckorapport": dict(titel="Ett arbetsflöde: veckorapporten", sub="ett projekt för något du gör varje vecka, där jobbet tillåter",
+                 src=("Mejl och kalender", ["veckans möten och", "beslut, via koppling"], "ext"), src_l="hämtas fredag morgon",
+                 src_auto=True,
                  ctx=("Company brain", ["bolagets mallar, regler", "läses, kopieras inte"], "cb"),
                  dst=("Chefen", ["läser rapporten", "varje fredag"], "ext"), dst_l="du skickar",
-                 du="granskar och skickar", instr="rollen, formatet, vem som läser",
-                 mapp=("Arbetsmappen", ["förra veckornas rapporter", "egna anteckningar", "_original/ orörda"]),
-                 tradar=["en tråd per vecka", "frågor om ett möte"],
+                 du="granskar och skickar", instr="jobbets regler för AI, formatet, vem som läser",
+                 mapp=("Arbetsmappen", ["förra veckornas rapporter", "veckans anteckningar", "mallen, _original/ orörda"]),
+                 tradar=["en tråd per vecka", "förbereda ett möte", "öppna punkter"],
                  art="veckans rapport · utkast",
-                 note="Kolla först vad arbetsplatsen tillåter."),
-    "jobbsok": dict(titel="Jobbsök", sub="ett projekt i området Karriär",
-                 src=("Annonser", ["jobbsajter och LinkedIn,", "sparas som text"], "ext"), src_l="klistras in, blir text",
+                 note="Kolla först vad arbetsplatsen tillåter. Utan koppling klistrar du in veckans punkter.",
+                 auto=[("Fre 07", "läser veckans mejl, kalender och anteckningar", "utkast i formatet", "du granskar")],
+                 kan="ärenden i Jira, Asana eller Linear"),
+    "jobbsok": dict(titel="Jobbsök", sub="ett projekt i området Karriär, CV och nätverk ingår",
+                 src=("Annonser", ["Platsbanken och jobbmejl,", "blir rader i arket"], "ext"), src_l="hämtas mån och tors",
+                 src_auto=True,
                  ctx=("Second brain", ["profil · erfarenheter", "vad du lärt dig"], "sb"),
-                 dst=("Arbetsgivaren", ["ansökan och", "intervju"], "ext"), dst_l="du skickar",
-                 du="väljer, skriver, skickar", instr="vad du söker, din ton, vad Claude gör",
-                 mapp=("Jobbmappen", ["CV och betyg", "personliga brev", "annonserna", "_original/ orörda"]),
-                 tradar=["en tråd per ansökan", "intervjuträning"],
+                 dst=("Arbetsgivaren", ["ansökan, intervju", "och kontakter"], "ext"), dst_l="du skickar",
+                 du="väljer, skriver, skickar", instr="vad du söker, din ton, inget skickas utan ditt ja",
+                 mapp=("Jobbmappen", ["grund-CV och erfarenheter", "brev och mallar", "skickat, per ansökan", "_original/ orörda"]),
+                 tradar=["en tråd per ansökan", "intervjuträning", "nätverk och kontakter"],
                  art="anpassat CV · brev · förberedelser",
-                 note="Allt om dig finns redan. Varje ansökan börjar inte från noll."),
+                 note="Allt om dig finns redan. Varje ansökan börjar inte från noll.",
+                 auto=[("Mån och tors 07", "Platsbanken och jobbmejl", "nya rader i Annonser", "du väljer"),
+                       ("Varje morgon", "mejl från bolagen", "status i Sökta", None)],
+                 kan="intervjutider till kalendern, efter ditt ja"),
     "mat": dict(titel="Mat och inköp", sub="ett projekt i området Vardag",
-                 src=("Recept", ["sparade recept och", "favoriter, som text"], "ext"), src_l="samlas, blir text",
+                 src=("Det som tar slut", ["från vilken chatt som helst,", "blir en rad i loggen"], "ext"), src_l="du säger till",
                  ctx=("Second brain", ["profil · hushållet", "allergier, budget"], "sb"),
-                 dst=("Matbutiken", ["du beställer", "själv"], "ext"), dst_l="du beställer",
-                 du="väljer och beställer", instr="hushållet, budget, vad ni inte äter",
-                 mapp=("Matmappen", ["recept", "veckomenyer", "det som brukar finnas hemma"]),
-                 tradar=["veckans meny", "inköpslistan"],
-                 art="veckomeny · inköpslista",
-                 note="Claude föreslår. Du bestämmer och beställer."),
+                 dst=("Matbutiken", ["Claude fyller korgen,", "du beställer"], "ext"), dst_l="väntar på ditt ja",
+                 du="väljer, ändrar, beställer", instr="hushållet, vad ni inte äter, inget köps utan ditt ja",
+                 mapp=("Matarket", ["lagret och loggen", "veckomeny · inköpslista", "recept som text", "_original/ orörda"]),
+                 tradar=["vad ska jag laga i dag", "veckans meny", "fyll korgen"],
+                 art="veckomeny · recept med egen twist",
+                 note="Arket ligger i molnet, så att mobilen når det. Claude föreslår, du bestämmer.",
+                 auto=[("Sön 16", "läser lagret och kalendern", "menyförslag och inköpslista", "du väljer"),
+                       ("Mån 18", "läser den godkända listan", "fyller korgen, datorn på", "du beställer")],
+                 kan="digitala kvitton som uppdaterar lagret"),
+    "ekonomi": dict(titel="Privatekonomi", sub="ett projekt i området Vardag, med dina egna siffror",
+                 src=("Kontoutdrag", ["du laddar ned, eller en", "egen koppling hämtar"], "ext"), src_l="laddas ned eller hämtas",
+                 ctx=("Second brain", ["profil · mål", "det som är viktigt för dig"], "sb"),
+                 dst=("Banken", ["sparande, betalningar,", "uppsägningar"], "ext"), dst_l="du gör själv",
+                 du="laddar ned, förklarar, bestämmer", instr="kategorier, målet, bara läsa, inga råd",
+                 mapp=("Ekonomimappen", ["ekonomiarket", "fasta kostnader", "_original/ kontoutdrag"]),
+                 tradar=["månadskollen", "budgeten", "inför ett stort köp"],
+                 art="månadsrapport · budget · lägesrapport",
+                 note="Claude flyttar inga pengar. Ändringar i banken gör du.",
+                 auto=[("Den 25:e", "läser kontoutdraget i mappen", "kategorier och avvikelser i arket", "du förklarar"),
+                       ("Varje måndag", "läser fakturor i mejlen", "förfallodagar i arket", "du betalar")],
+                 kan="kontoutdragen direkt från banken (PSD2)"),
     "forv": dict(k="forvk", tk="ft", titel="Förvaltaren", sub="ett eget projekt som äger second brain",
-                 src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="kommer in",
-                 ctx=("Schemalagt", ["varje natt: städar,", "sammanfattar läget"], "forv"),
-                 dst=("Second brain", ["det som är", "fastställt"], "sb"), dst_l="skriver",
-                 du="godkänner det viktiga", instr="vad som får ändras, hur förslag prövas",
+                 src=("Förslag", ["från projekten,", "väntar på beslut"], "proj"), src_l="samlas in varje natt",
+                 src_auto=True,
+                 ctx=("Lägesrapporter", ["projektens läge,", "läses, ändras inte"], "proj"),
+                 dst=("Second brain", ["det som är", "fastställt"], "sb"), dst_l="du fastställer",
+                 du="fastställer, säger ja", instr="vad som får ändras, hur förslag prövas",
                  mapp=("Loggen", ["vad som ändrats och varför", "upphävt markeras,", "raderas aldrig"]),
                  tradar=["städrunda", "fastställ förslag", "självvärdering"],
-                 art="lägesrapporter · morgonbrev",
-                 note="Bara förvaltaren skriver. Det kallas en skrivare per dokument."),
+                 art="städförslag · lägesrapport",
+                 note="Bara förvaltaren skriver i second brain. Det kallas en skrivare per dokument.",
+                 auto=[("Varje natt", "läser förslag och lägesrapporter", "städförslag i loggen", "du fastställer")],
+                 kan="morgonbrevet, utanför projekten, läser det städade"),
 }
 TAGG = {"instr": "systemprompt", "mapp": "kunskapsbas", "tradar": "chattar", "art": "resultat"}
 
@@ -193,6 +233,30 @@ def tagg(s, xr, y, txt, size):
     s.t(xr - w / 2, y, txt, size, "tg", anchor="middle")
 
 
+def klocka(s, cx, cy, r, lod=None):
+    """En liten klocka: det som går av sig självt (schemalagda uppgifter)."""
+    l_ = f' {lod}' if lod else ""
+    s.a(f'<g class="klocka"{l_}><circle cx="{cx}" cy="{cy}" r="{r}"/>'
+        f'<path d="M{cx} {cy - r * .55} V {cy} L {cx + r * .45} {cy + r * .3}"/></g>')
+
+
+def bryt(txt, n):
+    """Radbryter en text till rader på högst n tecken."""
+    rader, rad = [], ""
+    for w_ in txt.split():
+        if rad and len(rad) + len(w_) + 1 > n:
+            rader.append(rad)
+            rad = ""
+        rad += (" " if rad else "") + w_
+    return rader + [rad]
+
+
+def bakgrund(s, w, h):
+    """En stor ogenomskinlig yta bakom ett öppet kort, så att syskonprojekten runt om inte syns igenom
+    när kameran tar med mer än kortet. Tonas med kortet och släpper igenom klick."""
+    s.a(f'<rect class="bakom" x="{-w * 2}" y="{-h * 2}" width="{w * 5}" height="{h * 5}"/>')
+
+
 def kort_lod(w, aspect, x=0, y=0):
     return f'data-fr="0.6,0.82" data-w="{w}" data-h="{w / aspect:.1f}" data-c="{x + w / 2:.1f},{y + w / aspect / 2:.1f}"'
 
@@ -201,6 +265,7 @@ def inner_bred(s, X, Y, W, sp):
     """Ett projekt inifrån i lokala koordinater 1120 x 700."""
     sc = W / 1120
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1.6, X, Y)} class="niva3">')
+    bakgrund(s, 1120, 700)
     s.r(0, 0, 1120, 700, "kort " + sp.get("k", ""), rx=40)
     s.t(40, 62, sp["titel"], 34, sp.get("tk", "pt"), w="700")
     s.t(40, 96, sp["sub"], 18, "s")
@@ -212,7 +277,8 @@ def inner_bred(s, X, Y, W, sp):
         s.t(x + 20, y + 40, n, 22, {"sb": "sbt", "cb": "cbt", "forv": "ft", "proj": "pt"}.get(k, ""), w="700")
         for i, t in enumerate(subs):
             s.t(x + 20, y + 68 + i * 22, t, 16, "s")
-    s.a('<rect class="b grans" x="300" y="130" width="520" height="540" rx="26"/>')
+    auto = sp.get("auto")
+    s.a(f'<rect class="b grans" x="300" y="130" width="520" height="{474 if auto else 540}" rx="26"/>')
     s.t(322, 162, "I projektet", 17, "s", w="600")
     s.r(320, 178, 480, 84, "inre", rx=14)
     s.t(340, 212, "Instruktioner", 22, "pt", w="700")
@@ -233,9 +299,32 @@ def inner_bred(s, X, Y, W, sp):
     s.t(340, 542, "Artefakter", 22, "pt", w="700")
     tagg(s, 786, 542, TAGG["art"], 13)
     s.t(340, 570, sp["art"], 15, "s")
-    s.t(320, 640, sp["note"], 17, "s", w="600")
-    s.line("M272 210 C 300 210 296 330 318 330", "write")
+    if auto:
+        # noten flyttar till vänsterkolumnen, raden Av sig själv tar botten
+        for i, r_ in enumerate(bryt(sp["note"], 26)):
+            s.t(30, 500 + i * 22, r_, 15, "s", w="600")
+        s.r(30, 608, 1060, 30 + 28 * len(auto), "auto", rx=16)
+        klocka(s, 60, 638, 13)
+        s.t(84, 644, "Av sig själv", 18, "pt", w="700")
+        for i, (nar, las, skr, vant) in enumerate(auto):
+            y = 644 + i * 28
+            s.t(220, y, nar, 15, w="600")
+            s.t(370, y, f"{las}  →  {skr}", 15, "s")
+            if vant:
+                bw = len(vant) * 8.4 + 30
+                s.a(f'<rect class="vantar" x="{1074 - bw}" y="{y - 17}" width="{bw}" height="24" rx="12"/>')
+                s.t(1074 - bw / 2, y, vant, 14, "vt", anchor="middle", w="600")
+    else:
+        s.t(320, 640, sp["note"], 17, "s", w="600")
+    if sp.get("kan"):
+        # det som också går att koppla, under mottagaren till höger
+        s.t(850, 566, "Går också att koppla", 15, "pt", w="700")
+        for i, r_ in enumerate(bryt(sp["kan"], 30)[:2]):
+            s.t(850, 584 + i * 17, r_, 14, "s")
+    s.line("M272 210 C 300 210 296 330 318 330", "write auto" if sp.get("src_auto") else "write")
     s.t(150, 140, sp["src_l"], 15, "s", anchor="middle")
+    if sp.get("src_auto"):
+        klocka(s, 150 - len(sp["src_l"]) * 4.2 - 16, 135, 9)
     s.line("M272 370 C 292 370 296 230 318 224", "read")
     s.t(150, 456, "läses", 15, "s", anchor="middle")
     s.line("M900 98 C 900 200 860 320 803 330", "you")
@@ -249,6 +338,7 @@ def inner_smal(s, X, Y, W, sp):
     """Ett projekt inifrån för mobilen i lokala koordinater 600 x 750."""
     sc = W / 600
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    bakgrund(s, 600, 750)
     s.r(0, 0, 600, 750, "kort " + sp.get("k", ""), rx=30)
     s.t(24, 46, sp["titel"] if len(sp["titel"]) < 26 else sp["titel"].split(": ")[-1].capitalize(), 28, sp.get("tk", "pt"), w="700")
     (sn, ss, sk), (cn, cs, ck), (dn, ds, dk) = sp["src"], sp["ctx"], sp["dst"]
@@ -305,6 +395,7 @@ def sb_bred(s, X, Y, W):
     """Second brain inifrån, lokala koordinater 1000 x 900."""
     sc = W / 1000
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, 1000 / 900, X, Y)} class="niva3">')
+    bakgrund(s, 1000, 900)
     s.r(0, 0, 1000, 900, "kort sbk", rx=40)
     s.t(40, 64, "Second brain", 36, "sbt", w="700")
     s.t(40, 100, "delad kontext: det alla projekt läser innan Claude svarar", 19, "s")
@@ -348,6 +439,7 @@ def sb_smal(s, X, Y, W):
     """Second brain inifrån för mobilen, lokala koordinater 600 x 750."""
     sc = W / 600
     s.a(f'<g transform="translate({X},{Y}) scale({sc})" {kort_lod(W, .8, X, Y)} class="niva3">')
+    bakgrund(s, 600, 750)
     s.r(0, 0, 600, 750, "kort sbk", rx=30)
     s.t(24, 48, "Second brain", 30, "sbt", w="700")
     s.t(24, 78, "delad kontext för alla projekt", 16, "s")
@@ -429,7 +521,7 @@ def bred():
     s.kam["kurs"] = [100, 340, 260, 162.5]
     s.inre.append("kurs")
     s.proj("kursb", 100, 520, 260, 90, "Kurs B", 19)
-    s.proj("exjobb", 100, 628, 260, 90, "Examensarbete", 19, sub="när det är dags", kind="proj streck")
+    s.proj("exjobb", 100, 628, 260, 90, "Examensarbete", 19, sub="när det är dags", kind="proj streck", inner=(inner_bred, 1.6, SPEC["exjobb"]))
     s.end()
 
     # Karriär
@@ -439,8 +531,7 @@ def bred():
     s.end()
     s.kam["karriar"] = [80, 780, 300, 250]
     s.g("omr")
-    s.proj("jobbsok", 100, 836, 260, 80, "Jobbsök", 19, inner=(inner_bred, 1.6, SPEC["jobbsok"]))
-    s.proj("cv", 100, 928, 260, 80, "CV och nätverk", 19)
+    s.proj("jobbsok", 100, 836, 260, 172, "Jobbsök", 19, sub="CV och nätverk ingår", inner=(inner_bred, 1.6, SPEC["jobbsok"]))
     s.end()
 
     # förvaltare och second brain
@@ -448,7 +539,7 @@ def bred():
     s.r(410, 280, 300, 150, "forv", rx=18)
     FU = 'data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355"'
     s.t(430, 324, "Förvaltare", 26, "ft", lod=FU, w="700")
-    s.t(430, 354, "projektet Second Brain Admin", 16, "s", lod=FU)
+    s.t(430, 354, "ett eget projekt som äger second brain", 16, "s", lod=FU)
     s.t(430, 380, "städar och fastställer", 16, "s", lod=L2 + " " + FU)
     s.t(430, 402, "förslag från projekten", 16, "s", lod=L2 + " " + FU)
     s.later.append(("forv", inner_bred, (410, 355 - 93.75, 300, SPEC["forv"])))
@@ -479,7 +570,7 @@ def bred():
     s.kam["vardag"] = [410, 780, 300, 250]
     s.g("omr")
     s.proj("mat", 430, 836, 260, 80, "Mat och inköp", 19, inner=(inner_bred, 1.6, SPEC["mat"]))
-    s.proj("ekonomi", 430, 928, 260, 80, "Privatekonomi", 19)
+    s.proj("ekonomi", 430, 928, 260, 80, "Privatekonomi", 19, inner=(inner_bred, 1.6, SPEC["ekonomi"]))
     s.end()
 
     # Jobbet
@@ -614,7 +705,7 @@ def smal():
     s.kam["kurs"] = [65, 350, 400, 500]
     s.inre.append("kurs")
     s.proj("kursb", 65, 866, 195, 80, "Kurs B", 26)
-    s.proj("exjobb", 270, 866, 195, 80, "Exjobb", 26, kind="proj streck")
+    s.proj("exjobb", 270, 866, 195, 80, "Exjobb", 26, kind="proj streck", inner=(inner_smal, .8, SPEC["exjobb"]))
     s.end()
 
     # förvaltare, second brain, karriär
@@ -622,7 +713,7 @@ def smal():
     s.r(510, 280, 440, 140, "forv", rx=22)
     FU = 'data-frut="0.5,0.68" data-w="440" data-h="140" data-c="730,350"'
     s.t(534, 336, "Förvaltare", 38, "ft", lod=FU, w="700")
-    s.t(534, 376, "Second Brain Admin", 24, "s", lod=FU)
+    s.t(534, 376, "äger second brain", 24, "s", lod=FU)
     s.later.append(("forv", inner_smal, (510, 350 - 275, 440, SPEC["forv"])))
     s.end()
     s.kam["forv"] = [510, 350 - 275, 440, 550]
@@ -648,8 +739,7 @@ def smal():
     s.end()
     s.kam["karriar"] = [510, 730, 440, 230]
     s.g("omr")
-    s.proj("jobbsok", 526, 806, 200, 130, "Jobbsök", 25, inner=(inner_smal, .8, SPEC["jobbsok"]), cw=420)
-    s.proj("cv", 736, 806, 200, 130, "CV", 25)
+    s.proj("jobbsok", 526, 806, 410, 130, "Jobbsök", 25, sub="CV och nätverk ingår", inner=(inner_smal, .8, SPEC["jobbsok"]), cw=420)
     s.end()
 
     # Vardag och Jobbet
@@ -747,6 +837,16 @@ def privat(omr, mal):
             f"Bakgrund:\n- Mall: privat projekt som i guiden\n- Området: {omr}\n- Det jag vill ha hjälp med: {mal}")
 
 
+def mall(vad, fil, rader):
+    """Prompt för ett projekt med en mall i setup/mallar/. Prompten är kort, mallen bär resten.
+    rader: bakgrundsrader att fylla i, till exempel ["Det jag vill ha hjälp med:"]."""
+    return (f"Hjälp mig sätta upp det här projektet för {vad}. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/fokusprojekt.md\n\n"
+            f"Bakgrund:\n- Mall: {GUIDE_RAW}/setup/mallar/{fil}\n" + "\n".join("- " + r for r in rader))
+
+
+# Second brain är inget projekt, så prompten pekar direkt på second-brain.md i stället för på mall().
+SB = (f"Hjälp mig sätta upp ett second brain som mina projekt delar. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/second-brain.md\n\n"
+      "Bakgrund:\n- Mina projekt:\n- Det som behövs i flera av dem:")
 NY_UTANFOR = "Klistra in i en ny chatt utanför alla projekt."
 NYTT_PROJ = "Skapa ett nytt projekt och klistra in i en ny chatt där."
 I_PROJ = "Klistra in i en ny chatt i det projekt du använder mest."
@@ -757,21 +857,31 @@ PROMPTER = {
     "plugget": ("Plugget", "Ett projekt per kurs, klart på några minuter. " + NYTT_PROJ, KURS),
     "kurs": ("Ett kursprojekt", "Claude hittar lärplattformen och kursinfon själv. Du loggar bara in. " + NYTT_PROJ, KURS),
     "kursb": ("Ett kursprojekt till", "Samma prompt för varje kurs. " + NYTT_PROJ, KURS),
-    "exjobb": ("Examensarbetet", "Börja som ett kursprojekt. Faserna kommer när du är där. " + NYTT_PROJ, KURS),
+    "exjobb": ("Examensarbetet", "Ett projekt för hela arbetet. Claude hämtar kraven och gör planen med dig, du är författaren. " + NYTT_PROJ,
+               mall("ett examensarbete", "examensarbete.md", ["Lärosäte och program:", "Ensam eller i grupp:", "Var jag är i arbetet:"])),
     "jobbet": ("Jobbet", "Ett projekt per uppdrag eller arbetsflöde, med det arbetsplatsen tillåter. " + NYTT_PROJ, JOBB),
-    "veckorapport": ("Ett eget arbetsflöde", "Det du gör varje vecka, som ett projekt. " + NYTT_PROJ, JOBB),
-    "kundanalys": ("Ett uppdrag", NYTT_PROJ, JOBB),
-    "delat": ("Ett delat projekt", "Delade projekt ligger i jobbets konto. " + NYTT_PROJ, JOBB),
-    "karriar": ("Karriär", NYTT_PROJ, privat("Karriär", "")),
-    "jobbsok": ("Jobbsök", NYTT_PROJ, privat("Karriär", "jobbsök")),
-    "cv": ("CV och nätverk", NYTT_PROJ, privat("Karriär", "CV, LinkedIn och nätverk")),
-    "vardag": ("Vardag", NYTT_PROJ, privat("Vardag", "")),
-    "mat": ("Mat och inköp", NYTT_PROJ, privat("Vardag", "matplanering och inköp")),
-    "ekonomi": ("Privatekonomi", NYTT_PROJ, privat("Privatekonomi", "")),
-    "sb": ("Second brain", "För dig som redan har några projekt som behöver samma sak. " + I_PROJ,
-           BYGGA + "ett second brain som mina projekt delar"),
-    "forv": ("Förvaltare", "För dig som redan har ett second brain. " + I_PROJ,
-             BYGGA + "en förvaltare som håller ordning på mitt second brain"),
+    "veckorapport": ("Ett eget arbetsflöde", "Det du gör varje vecka, som ett projekt. Claude frågar först vad arbetsplatsen tillåter. " + NYTT_PROJ,
+                     mall("något som återkommer på mitt jobb", "arbetsflode.md",
+                          ["Det som återkommer: (till exempel veckorapporten till chefen)",
+                           "Arbetsplatsens regler för AI och om jobbet har ett eget Claude-konto, om jag vet:"])),
+    "kundanalys": ("Ett uppdrag", "Ett projekt per uppdrag eller kund, med det arbetsplatsen tillåter. " + NYTT_PROJ, JOBB),
+    "delat": ("Ett delat projekt", "Delade projekt skapas i jobbets konto (Team eller Enterprise) av den som äger projektet, "
+              "och kollegorna bjuds in. Är det du, skapa det där och klistra in i en ny chatt i projektet.",
+              JOBB + "\n- Vi som delar projektet:"),
+    "karriar": ("Karriär", "Ett projekt för jobbsök, CV och nätverk. " + NYTT_PROJ,
+                mall("min karriär", "karriar.md", ["Det jag vill ha hjälp med: (jobbsök, CV, nätverk eller intervjuer)"])),
+    "jobbsok": ("Jobbsök", "CV, LinkedIn och nätverk ingår. " + NYTT_PROJ,
+                mall("mitt jobbsök", "karriar.md", ["Det jag söker: (roll, ort, när)", "Det som skaver mest i dag:"])),
+    "vardag": ("Vardag", "Börja med det som tar mest tid, oftast maten. " + NYTT_PROJ,
+               mall("vardagen", "mat.md", ["Det som tar mest tid i vardagen:"])),
+    "mat": ("Mat och inköp", "Veckomeny, lagret och inköpslistan, nåbart från mobilen. " + NYTT_PROJ,
+            mall("maten och inköpen", "mat.md", ["Vilka som äter hemma:", "Det jag vill ha hjälp med: (till exempel veckomeny, inköpslista, beställa hem)"])),
+    "ekonomi": ("Privatekonomi", "Överblick, budget och månadskoll med dina egna kontoutdrag, nedladdade eller via en egen koppling. " + NYTT_PROJ,
+                mall("min privatekonomi", "privatekonomi.md", ["Hur jag håller koll på pengarna i dag:", "Det jag vill ha hjälp med först:"])),
+    "sb": ("Second brain", "För dig som har flera projekt som behöver samma sak. " + I_PROJ, SB),
+    "forv": ("Förvaltare", "För dig som har ett second brain och flera projekt som läser det. " + NYTT_PROJ,
+             mall("att förvalta mitt second brain", "forvaltare.md",
+                  ["Var mitt second brain ligger:", "Projekten som läser det:", "Det som skaver:"])),
     "bolag": ("Bolagets AI-system", "För dig som driver eller leder ett företag. Börja med ett arbetsflöde, company brain växer ur projekten. " + NYTT_PROJ, BOLAG),
     "cb": ("Company brain", "Company brain växer ur bolagets projekt. Börja med ett arbetsflöde. " + NYTT_PROJ, BOLAG),
     "bforv": ("Bolagets förvaltare", "Kommer när bolaget har flera projekt. Börja med ett arbetsflöde. " + NYTT_PROJ, BOLAG),
@@ -786,7 +896,7 @@ PROMPTER = {
 NAMN = {
     "alla": "Hela bilden", "personligt": "Ditt system", "bolag": "Bolagets system", "plugget": "Plugget",
     "kurs": "Kurs A", "kursb": "Kurs B", "exjobb": "Examensarbete", "jobbet": "Jobbet", "veckorapport": "Veckorapport",
-    "kundanalys": "Kundanalys", "delat": "Kund A, delat", "karriar": "Karriär", "jobbsok": "Jobbsök", "cv": "CV och nätverk",
+    "kundanalys": "Kundanalys", "delat": "Kund A, delat", "karriar": "Karriär", "jobbsok": "Jobbsök",
     "vardag": "Vardag", "mat": "Mat och inköp", "ekonomi": "Privatekonomi", "sb": "Second brain", "forv": "Förvaltare",
     "cb": "Company brain", "bforv": "Bolagets förvaltare", "delade": "Delade projekt", "kunda": "Kund A", "kundb": "Kund B",
     "intern": "Intern", "kollegor": "Kollegorna",

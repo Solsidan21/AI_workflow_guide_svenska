@@ -31,6 +31,22 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
+??? info "Exempel: det här kan gå av sig självt"
+    Mycket av det du i dag gör för hand kan en schemalagd uppgift eller en koppling göra åt dig: en färdig koppling, ett öppet API eller en egen koppling som bara läser. Claude förbereder, du bestämmer. Börja för hand och automatisera det som visar sig återkomma.
+
+    | Område | Det som kan gå av sig självt | Genom |
+    |---|---|---|
+    | Kurs | Inlämningar och föreläsningar kommer in i studieplanen | lärplattformens kalenderflöde, schemat i TimeEdit |
+    | Examensarbete | Nya artiklar på dina sökord | öppna API:er som arXiv och Semantic Scholar, Zotero |
+    | Jobbsök | Nya annonser i arket, svar från bolagen | Platsbankens öppna API, jobbaviseringar och svar i mejlen |
+    | Mat och inköp | Menyförslag och inköpslista varje söndag | arket och kalendern, digitala kvitton i mejlen |
+    | Privatekonomi | Kontoutdragen kommer in, fakturor får förfallodagar | en egen koppling till banken (PSD2), fakturor i mejlen |
+    | Jobbet | Ett utkast till veckorapporten varje fredag | mejl och kalender, ärenden i Jira, Asana eller Linear |
+    | Kundanalys | Grunddata om ett bolag | SCB:s öppna API för företagsinformation |
+    | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser arket |
+
+    Varje del i [systemet på startsidan](index.md) visar sin rad "Av sig själv" när du zoomar in.
+
 Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md).
 
 
