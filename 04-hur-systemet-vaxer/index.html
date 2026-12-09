@@ -1,0 +1,2015 @@
+
+<!doctype html>
+<html lang="sv" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+      
+      
+      
+        <link rel="canonical" href="https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/">
+      
+      
+        <link rel="prev" href="../03-tio-sorters-information/">
+      
+      
+        <link rel="next" href="../05-varven/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>04 Hur systemet växer - AI-workflowguide på svenska: från chatt till eget system</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/begrepp.css">
+    
+      <link rel="stylesheet" href="../stylesheets/consent.css">
+    
+      <link rel="stylesheet" href="../stylesheets/diagram.css">
+    
+      <link rel="stylesheet" href="../stylesheets/stil.css">
+    
+      <link rel="stylesheet" href="../stylesheets/zoom.css">
+    
+      <link rel="stylesheet" href="../stylesheets/navigering.css">
+    
+      <link rel="stylesheet" href="../stylesheets/hela.css">
+    
+      <link rel="stylesheet" href="../stylesheets/om-mig.css">
+    
+      <link rel="stylesheet" href="../stylesheets/system.css">
+    
+      <link rel="stylesheet" href="../stylesheets/skillnaden.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-YDFX3B82KF"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-YDFX3B82KF",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-YDFX3B82KF",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  
+
+    
+    
+  
+    <meta name="google-site-verification" content="hUEKbQgmLFbhiKHtTyx-k8Jzjp6YFeoOhKEFrp8EBu4">
+  
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="04 Hur systemet växer - AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta property="og:url" content="https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/">
+  <meta property="og:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="04 Hur systemet växer - AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta name="twitter:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png?v=2">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kapitel-04-hur-systemet-vaxer" class="md-skip">
+          Gå till innehållet
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Sidhuvud">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-header__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI-workflowguide på svenska: från chatt till eget system
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              04 Hur systemet växer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Byt till mörkt läge"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Byt till mörkt läge" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Byt till ljust läge"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Byt till ljust läge" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Sök" placeholder="Sök" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Sök">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Rensa" aria-label="Rensa" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialiserar sök
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Flikar" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../kom-igang/" class="md-tabs__link">
+        
+  
+  Kom igång
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="../kursprojekt/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Exempel
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Exempel">
+          
+            <li><a href="../kursprojekt/">Plugget</a></li>
+          
+            <li><a href="../jobbprojekt/">Jobbet</a></li>
+          
+            <li><a href="../eget-bolag/">Eget företag</a></li>
+          
+            <li><a href="../privatliv/">Privatlivet</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="../skillnaden/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 1: Varför
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 1: Varför">
+          
+            <li><a href="../skillnaden/">Skillnaden</a></li>
+          
+            <li><a href="../01-fran-chatt-till-system/">01 Från chatt till system</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active flik-meny">
+        <a href="../02-byggstenarna/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 2: Modellen
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 2: Modellen">
+          
+            <li><a href="../02-byggstenarna/">02 Byggstenarna</a></li>
+          
+            <li><a href="../03-tio-sorters-information/">03 Tio sorters information</a></li>
+          
+            <li><a href="./" aria-current="page" class="aktiv">04 Hur systemet växer</a></li>
+          
+            <li><a href="../05-varven/">05 Varven</a></li>
+          
+            <li><a href="../06-var-saker-ligger/">06 Var saker ligger</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="../07-satta-upp-ett-projekt/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 3: I praktiken
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 3: I praktiken">
+          
+            <li><a href="../07-satta-upp-ett-projekt/">07 Sätta upp ett projekt</a></li>
+          
+            <li><a href="../10-individanpassad-inlarning/">08 Individanpassad inlärning</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="../11-modellerna-och-troskeln/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 4: Bakgrund
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 4: Bakgrund">
+          
+            <li><a href="../11-modellerna-och-troskeln/">09 Modellerna och tröskeln</a></li>
+          
+            <li><a href="../12-anvandningen-och-priset/">10 Användningen och priset</a></li>
+          
+            <li><a href="../bilaga-arbetsliv/">Bilaga: Arbetslivet</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../09-mitt-system/" class="md-tabs__link">
+        
+  
+  Så ser min set-up ut
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../ordlista/" class="md-tabs__link">
+        
+  
+  Ordlista
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI-workflowguide på svenska: från chatt till eget system" class="md-nav__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI-workflowguide på svenska: från chatt till eget system
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kom-igang/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kom igång
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exempel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Exempel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kursprojekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plugget
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../jobbprojekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jobbet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../eget-bolag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eget företag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privatliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privatlivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 1: Varför
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 1: Varför
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../skillnaden/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Skillnaden
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-fran-chatt-till-system/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Från chatt till system
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 2: Modellen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 2: Modellen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-byggstenarna/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 Byggstenarna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-tio-sorters-information/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 Tio sorters information
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Hur systemet växer
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Hur systemet växer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#steg-1-ett-projekt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 1: ett projekt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#steg-2-ett-second-brain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 2: ett second brain
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#steg-3-en-forvaltare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 3: en förvaltare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ett valfritt fjärde steg: ett projekt för ombyggnader
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hur-du-vet-att-det-ar-dags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hur du vet att det är dags
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hur du vet att det är dags">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-forsta-projekt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett första projekt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-second-brain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett second brain
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-en-forvaltare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för en förvaltare
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-projekt-for-ombyggnader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett projekt för ombyggnader
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sa-vaxte-mitt-fram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Så växte mitt fram
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-varven/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 Varven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-var-saker-ligger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 Var saker ligger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 3: I praktiken
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 3: I praktiken
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-satta-upp-ett-projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Sätta upp ett projekt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-individanpassad-inlarning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Individanpassad inlärning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 4: Bakgrund
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 4: Bakgrund
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-modellerna-och-troskeln/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 Modellerna och tröskeln
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../12-anvandningen-och-priset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Användningen och priset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bilaga-arbetsliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bilaga: Arbetslivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-mitt-system/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Så ser min set-up ut
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ordlista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ordlista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#steg-1-ett-projekt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 1: ett projekt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#steg-2-ett-second-brain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 2: ett second brain
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#steg-3-en-forvaltare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Steg 3: en förvaltare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ett valfritt fjärde steg: ett projekt för ombyggnader
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hur-du-vet-att-det-ar-dags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hur du vet att det är dags
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Hur du vet att det är dags">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-forsta-projekt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett första projekt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-second-brain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett second brain
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-en-forvaltare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för en förvaltare
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dags-for-ett-projekt-for-ombyggnader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dags för ett projekt för ombyggnader
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sa-vaxte-mitt-fram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Så växte mitt fram
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    
+  
+  
+                  
+
+
+  
+  
+
+
+<h1 id="kapitel-04-hur-systemet-vaxer">Kapitel 04 — Hur systemet växer<a class="headerlink" href="#kapitel-04-hur-systemet-vaxer" title="Permanent link">&para;</a></h1>
+<p><em>Ingen bygger allt på en gång. Varje steg tas först när det förra skaver.</em></p>
+<div class="admonition abstract">
+<p class="admonition-title">Kort version</p>
+<ul>
+<li>Alla börjar med <strong>ett projekt</strong>. Det räcker länge.</li>
+<li>När samma sak behövs i två projekt flyttar den till ett gemensamt <strong>second brain</strong>.</li>
+<li>Så fort det finns ett second brain behöver det <strong>en förvaltare</strong> som äger det.</li>
+<li>Valfritt: <strong>ett eget projekt för ombyggnader</strong>, när förvaltaren gör för mycket.</li>
+</ul>
+</div>
+<hr />
+<div class="stegen" data-steg="1" data-antal="3" data-text1="&lt;b&gt;Steg 1: Ett projekt.&lt;/b&gt; Här börjar alla, för det du gör mest. För många räcker det." data-text2="&lt;b&gt;Steg 2: Ett second brain.&lt;/b&gt; När flera projekt behöver samma sak. Projekten läser därifrån." data-text3="&lt;b&gt;Steg 3: En förvaltare.&lt;/b&gt; Ett projekt håller ordning. De andra föreslår ändringar.">
+<p class="st-rubrik">Så växer ett system, ett varv i taget</p>
+<div class="st-yta"><svg viewBox="0 0 320 230" role="img" aria-label="Steg 1: Projekt med regler, material, resultat, minne. Steg 2: Projekt A och Projekt B läser från Second brain (delas av projekten) med profil, gemensamma regler, uppgifter, läge, logg. Steg 3: en förvaltare äger Second brain, och projekten lämnar förslag. Mellan stegen ett varv: använd, utvärdera, städa."><g class="st-lag st-s1"><rect class="st-tab-proj" x="24" y="26" width="74" height="18" rx="5"/><rect class="st-f st-f-proj" x="20" y="36" width="280" height="172" rx="14"/><text class="st-hd st-h-proj" x="40" y="64">Projekt</text><path class="st-doc" d="M40 84h8l4 4v10h-12z"/><text class="st-fil st-b" x="60" y="95">regler</text><text class="st-sm" x="130" y="95">hur Claude arbetar</text><path class="st-doc" d="M40 112h8l4 4v10h-12z"/><text class="st-fil st-b" x="60" y="123">material</text><text class="st-sm" x="130" y="123">dina filer</text><path class="st-doc" d="M40 140h8l4 4v10h-12z"/><text class="st-fil st-b" x="60" y="151">resultat</text><text class="st-sm" x="130" y="151">det du tar fram</text><path class="st-doc" d="M40 168h8l4 4v10h-12z"/><text class="st-fil st-b" x="60" y="179">minne</text><text class="st-sm" x="130" y="179">det Claude sparar</text></g><g class="st-lag st-s2"><rect class="st-tab-proj" x="18" y="16" width="44" height="14" rx="5"/><rect class="st-f st-f-proj" x="14" y="22" width="130" height="78" rx="12"/><text class="st-hd st-h-proj st-14" x="28" y="46">Projekt A</text><text class="st-sm" x="28" y="66">regler · material</text><text class="st-sm" x="28" y="84">resultat · minne</text><rect class="st-tab-proj" x="180" y="16" width="44" height="14" rx="5"/><rect class="st-f st-f-proj" x="176" y="22" width="130" height="78" rx="12"/><text class="st-hd st-h-proj st-14" x="190" y="46">Projekt B</text><text class="st-sm" x="190" y="66">regler · material</text><text class="st-sm" x="190" y="84">resultat · minne</text><path class="st-read" d="M80 102V128M240 102V128"/><rect class="st-tab-sb" x="18" y="126" width="64" height="14" rx="5"/><rect class="st-f st-f-sb" x="14" y="132" width="292" height="86" rx="14"/><text class="st-hd st-h-sb" x="30" y="156">Second brain</text><text class="st-sm" x="292" y="156" text-anchor="end">delas av projekten</text><path class="st-doc" d="M30 169h8l4 4v10h-12z"/><text class="st-fil" x="48" y="180">profil</text><path class="st-doc" d="M103.6 169h8l4 4v10h-12z"/><text class="st-fil" x="121.6" y="180">gemensamma regler</text><path class="st-doc" d="M30 193h8l4 4v10h-12z"/><text class="st-fil" x="48" y="204">uppgifter</text><path class="st-doc" d="M123.4 193h8l4 4v10h-12z"/><text class="st-fil" x="141.4" y="204">läge</text><path class="st-doc" d="M183.8 193h8l4 4v10h-12z"/><text class="st-fil" x="201.8" y="204">logg</text></g><g class="st-lag st-s3"><rect class="st-tab-forv" x="104" y="12" width="50" height="14" rx="5"/><rect class="st-f st-f-forv" x="100" y="18" width="120" height="58" rx="12"/><text class="st-hd st-h-forv st-14" x="160" y="42" text-anchor="middle">Förvaltare</text><text class="st-sm" x="160" y="61" text-anchor="middle">äger strukturen</text><rect class="st-tab-proj" x="14" y="81" width="36" height="14" rx="5"/><rect class="st-f st-f-proj" x="10" y="87" width="78" height="46" rx="10"/><text class="st-hd st-h-proj st-12" x="49" y="115" text-anchor="middle">Projekt A</text><rect class="st-tab-proj" x="236" y="81" width="36" height="14" rx="5"/><rect class="st-f st-f-proj" x="232" y="87" width="78" height="46" rx="10"/><text class="st-hd st-h-proj st-12" x="271" y="115" text-anchor="middle">Projekt B</text><path class="st-own" d="M160 78V144"/><path class="st-prop" d="M64 135L96 150M256 135L224 150"/><rect class="st-tab-sb" x="18" y="142" width="64" height="14" rx="5"/><rect class="st-f st-f-sb" x="14" y="148" width="292" height="72" rx="14"/><text class="st-hd st-h-sb" x="30" y="172">Second brain</text><text class="st-sm" x="30" y="192">profil · regler · uppgifter · läge · logg</text><rect class="st-forslag" x="30" y="198" width="150" height="16" rx="5"/><text class="st-sm st-h-forv" x="38" y="210">+ förslag från projekten</text></g></svg><div class="st-varv" aria-hidden="true"><svg viewBox="0 0 44 44"><path class="st-ring st-ring-a" d="M22 6a16 16 0 0 1 16 16"/><path class="st-ring st-ring-a" d="M38 22a16 16 0 0 1-16 16"/><path class="st-ring st-ring-b" d="M22 38A16 16 0 0 1 6 22"/><path class="st-ring st-ring-b" d="M6 22A16 16 0 0 1 18 6.5"/><path class="st-pil" d="M15 2l7 4.5-6.5 5"/></svg><span>Ett varv</span><small>använd · utvärdera · städa</small></div></div>
+<p class="st-bild" aria-live="polite"><b>Steg 1: Ett projekt.</b> Här börjar alla, för det du gör mest. För många räcker det.</p>
+<div class="st-knappar"><button type="button" data-n="1" aria-pressed="true"><i></i>Ett projekt</button><button type="button" data-n="2" aria-pressed="false"><i></i>Second brain</button><button type="button" data-n="3" aria-pressed="false"><i></i>Förvaltare</button><button type="button" class="st-igen">Spela igen</button></div>
+</div>
+
+<p>Mellan stegen går du varv. Varje varv har fyra delar: du sätter upp något, använder det, ser vad som skaver och städar. De två sista måste du bestämma dig för, se <a href="../05-varven/">Varven</a>. Avsnitten nedan tar stegen i den ordning de brukar behövas, och ett fjärde som är valfritt: ett eget projekt för ombyggnader, när förvaltaren gör för mycket.</p>
+<p class="diagram-kalla">Tjock orange linje: äger och skriver. Grå streckad linje: läser. Tunn orange prickad linje: lämnar förslag.</p>
+
+<p>Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.</p>
+<p>Se det i ett exempel: <a href="../kursprojekt/">Plugget</a> · <a href="../jobbprojekt/">Jobbet</a> · <a href="../eget-bolag/">Eget företag</a> · <a href="../privatliv/">Privatlivet</a>. Där syns hela upplägget som diagram som du kan zooma i.</p>
+<h2 id="steg-1-ett-projekt">Steg 1: ett projekt<a class="headerlink" href="#steg-1-ett-projekt" title="Permanent link">&para;</a></h2>
+<p>Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler, material, resultat och minne. Många behöver aldrig mer. Hur du sätter upp det står i <a href="../07-satta-upp-ett-projekt/">kapitel 07</a>.</p>
+<details class="begrepp">
+<summary>Begrepp: Projekt</summary>
+<p><strong>Vad det är:</strong> Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.</p>
+<p><strong>Liknelse:</strong> En pärm per ämne på hyllan, där allt som hör till ämnet redan ligger.</p>
+<p><strong>Varför det spelar roll här:</strong> Ett projekt motsvarar en mapp med en CLAUDE.md: samma byggstenar, olika ingång. Jag har ett projekt per kurs eller område, så att jag kan ställa en fråga utan att först förklara vem jag är och vad kursen handlar om.</p>
+<p><a href="../ordlista/#projekt">Se alla begrepp i ordlistan</a></p>
+</details>
+<h2 id="steg-2-ett-second-brain">Steg 2: ett second brain<a class="headerlink" href="#steg-2-ett-second-brain" title="Permanent link">&para;</a></h2>
+<p>Med två projekt märker du att samma sak behövs i båda: hur du vill ha förklaringar, vad du håller på med, vad som ska göras. Skriver du det två gånger glider versionerna isär. Flytta det i stället till ett gemensamt ställe, ett second brain (efter Tiago Forte), med profil, gemensamma regler, uppgifter, läge och anteckningar.</p>
+<p>Projekten läser därifrån och skriver bara sina egna rader. Var det ligger väljer du i <a href="../06-var-saker-ligger/">kapitel 06</a>.</p>
+<details class="begrepp">
+<summary>Begrepp: Second brain</summary>
+<p><strong>Vad det är:</strong> Ett gemensamt ställe för det som flera projekt behöver: profilen, gemensamma regler, uppgifter, läge och anteckningar. Begreppet kommer från Tiago Forte. Hos mig är det ett Google-ark med en flik per sort, men det kan lika gärna vara Markdown-filer i ett repo.</p>
+<p><strong>Liknelse:</strong> Anslagstavlan i ett kollektiv. Alla läser den, var och en sätter upp sina egna lappar, och någon ser till att gamla lappar tas ned.</p>
+<p><strong>Varför det spelar roll här:</strong> Utan ett gemensamt ställe skriver du samma sak i flera projekt, och versionerna glider isär. Ett second brain behövs först när du har mer än ett projekt.</p>
+<p><a href="../ordlista/#second-brain">Se alla begrepp i ordlistan</a></p>
+</details>
+<h2 id="steg-3-en-forvaltare">Steg 3: en förvaltare<a class="headerlink" href="#steg-3-en-forvaltare" title="Permanent link">&para;</a></h2>
+<p>Utan en ägare lägger varje projekt till det det behöver, och snart står samma sak på tre ställen. Förvaltaren är ett vanligt projekt som äger strukturen och städar. De andra projekten lägger förslag, och förvaltaren fastställer eller avvisar, ungefär som en pull request. Inom datahantering heter rollen data steward.</p>
+<h2 id="ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader">Ett valfritt fjärde steg: ett projekt för ombyggnader<a class="headerlink" href="#ett-valfritt-fjarde-steg-ett-projekt-for-ombyggnader" title="Permanent link">&para;</a></h2>
+<p>Drift ska vara förutsägbar, ombyggnad behöver pröva saker. Märker du att förvaltaren mest bygger om kan ombyggnaderna få ett eget projekt, som lämnar ändringar i andra projekt som förslag eller prompter att klistra in. De flesta behöver det inte.</p>
+<h2 id="hur-du-vet-att-det-ar-dags">Hur du vet att det är dags<a class="headerlink" href="#hur-du-vet-att-det-ar-dags" title="Permanent link">&para;</a></h2>
+<p>Varje steg har sina tecken. Känner du igen ett av dem är det dags för steget. Känner du inte igen något kan du stanna där du är.</p>
+<h3 id="dags-for-ett-forsta-projekt">Dags för ett första projekt<a class="headerlink" href="#dags-for-ett-forsta-projekt" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Du laddar upp PDF:er, i chatten eller i ett projekt, och inget har gjort om dem till text som Claude läser bra. Det kan vara kursboken, en rapport, ett avtal eller en offertmall. Bara det här tecknet räcker.</li>
+<li>Du förklarar vad uppsatsen handlar om, vad kunden vill eller hur ni gör på jobbet, i början av varje chatt.</li>
+<li>Du klistrar in samma offertmall, prislista eller riktlinjer i chatten varje gång.</li>
+<li>Du letar efter "den där chatten" där det bra svaret fanns.</li>
+<li>Du stannar i samma chatt i veckor, och användningsgränsen tar slut tidigare än förr.</li>
+</ul>
+<p><strong>Steget:</strong> ett projekt för det du gör mest, med materialet som Markdown. Det finns färdiga vägar för <a href="../kursprojekt/">en kurs</a>, <a href="../jobbprojekt/">ett jobb</a> och <a href="../eget-bolag/">ett bolag</a>.</p>
+<h3 id="dags-for-ett-second-brain">Dags för ett second brain<a class="headerlink" href="#dags-for-ett-second-brain" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Du har ett projekt per kurs eller kund och skriver hur du vill ha hjälp i vart och ett.</li>
+<li>Samma regel, till exempel "skriv aldrig text åt mig", står i flera projekts instruktioner, och de har börjat skilja sig åt.</li>
+<li>Tentor, inlämningar, jobbpass och privata ärenden ligger i olika projekt, och ingen ser hela veckan.</li>
+</ul>
+<p><strong>Steget:</strong> ett gemensamt second brain med en profil, gemensamma regler och en uppgiftslista. Pluggar du finns en lätt version för flera kurser, med prompt: <a href="../kursprojekt/#har-du-flera-kurser">Har du flera kurser?</a></p>
+<h3 id="dags-for-en-forvaltare">Dags för en förvaltare<a class="headerlink" href="#dags-for-en-forvaltare" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Samma sak står på flera ställen i second brain.</li>
+<li>Projekten skriver i varandras delar, och du vet inte vilken version som gäller.</li>
+<li>Listan växer men ingen städar.</li>
+</ul>
+<p><strong>Steget:</strong> en förvaltare som äger second brain.</p>
+<h3 id="dags-for-ett-projekt-for-ombyggnader">Dags för ett projekt för ombyggnader<a class="headerlink" href="#dags-for-ett-projekt-for-ombyggnader" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Förvaltarens chattar handlar mer om att bygga om än om att sköta.</li>
+</ul>
+<p><strong>Steget:</strong> ett eget projekt för ombyggnader.</p>
+<p>Ett steg som tas för tidigt blir en struktur som ingen använder.</p>
+<h2 id="sa-vaxte-mitt-fram">Så växte mitt fram<a class="headerlink" href="#sa-vaxte-mitt-fram" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Ett projekt per kurs.</strong> Där kom det mesta av nyttan.</li>
+<li><strong>Ett projekt för helheten</strong>, med att göra-lista och morgonbrev. Det gjorde snart för mycket.</li>
+<li><strong>Jobbet och ombyggnaderna bröts ut</strong> till egna projekt.</li>
+<li><strong>Ett riktigt second brain</strong> i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.</li>
+</ol>
+<p>Varje steg blev rätt först när jag hade märkt problemet själv. Mer i <a href="../09-mitt-system/">Min set-up</a>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Gör det med din Claude</p>
+<p>Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Säg vilket steg jag är på, och om något av tecknen under "Hur du vet att det är dags" stämmer på mig.
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Föreslå ett nästa steg bara om det löser ett problem jag redan har. Annars säg att jag kan stanna här.
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>Ställ en fråga i taget.
+</code></pre></div>
+</div>
+<details class="info">
+<summary>Källor</summary>
+<ul>
+<li>John Gall, <em>Systemantics: How Systems Work and Especially How They Fail</em> (1975). Ursprunget till Galls lag.</li>
+<li>Tiago Forte, <em>Building a Second Brain</em> (2022). Begreppet second brain.</li>
+<li>DAMA International, <em>DAMA-DMBOK: Data Management Body of Knowledge</em>, 2:a upplagan (2017). Dataförvaltare och ägarskap av gemensam information.</li>
+</ul>
+</details>
+<p>Nästa: <a href="../05-varven/">Kapitel 05: Varven</a></p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+  
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Tillbaka till toppen
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Sidfot" >
+        
+          
+          <a href="../03-tio-sorters-information/" class="md-footer__link md-footer__link--prev" aria-label="Föregående: 03 Tio sorters information">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Föregående
+              </span>
+              <div class="md-ellipsis">
+                03 Tio sorters information
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../05-varven/" class="md-footer__link md-footer__link--next" aria-label="Nästa: 05 Varven">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Nästa
+              </span>
+              <div class="md-ellipsis">
+                05 Varven
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="#__consent">Ändra cookie-inställningar</a> · <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+
+  
+
+<h4>Cookies</h4>
+<p>Jag respekterar din integritet. Utan cookies räknar jag bara att sidan har besökts och från vilken webbplats besöket kom, inget som kan kopplas till dig. Får jag också använda Google Analytics för att se mer om hur guiden används? Det sätter cookies och skickar uppgifter om ditt besök till Google. Avvisar du laddas det inte. Du kan ändra ditt val när som helst längst ner på sidan. Läs mer på sidan <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>.</p>
+<input class="md-toggle" type="checkbox" id="__settings" checked>
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+    
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="github" checked>
+      <span class="task-list-indicator"></span>
+      GitHub
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Acceptera</button>
+    
+    
+    
+  
+    
+    
+      <button type="reset" class="md-button md-button--primary">Acceptera inte</button>
+    
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopierat till urklipp", "clipboard.copy": "Kopiera till urklipp", "search.result.more.one": "1 till p\u00e5 denna sida", "search.result.more.other": "# till p\u00e5 denna sida", "search.result.none": "Inga s\u00f6kresultat", "search.result.one": "1 s\u00f6kresultat", "search.result.other": "# s\u00f6kresultat", "search.result.placeholder": "Skriv s\u00f6kord", "search.result.term.missing": "Saknas", "select.version": "V\u00e4lj version"}, "version": null}</script>
+    
+    
+  
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/zoom.js"></script>
+      
+        <script src="../javascripts/stegen.js"></script>
+      
+        <script src="../javascripts/hela.js"></script>
+      
+        <script src="../javascripts/om-mig.js"></script>
+      
+        <script src="../javascripts/system.js"></script>
+      
+    
+  
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "082df3d8cc544b5aae1c39e3bb90c79d"}'></script>
+  
+
+  </body>
+</html>
