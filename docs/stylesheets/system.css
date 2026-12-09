@@ -168,3 +168,4 @@
 .sy-svg .vantar{fill:var(--wait);fill-opacity:.22;stroke:var(--wait);stroke-width:1.5}
 .sy-svg text.vt{fill:var(--ink)}
 .sy-svg .bakom{fill:var(--card);stroke:none;pointer-events:none}
+.md-typeset .sy-snabb .sy-skillnad{font-size:.68rem;color:var(--mute);margin:.5rem 0 0}

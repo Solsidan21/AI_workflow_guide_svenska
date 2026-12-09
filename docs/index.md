@@ -21,7 +21,6 @@ hide:
 <div class="sy-losning">
 <p class="sy-losning-rubrik">Stämmer något av det?</p>
 <p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning. Det tar några minuter.</p>
-<p class="sy-skillnad"><a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
 </div>
 <div class="sy-dorrar" markdown="0">
@@ -141,6 +140,7 @@ hide:
 <button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
 <button type="button" class="sy-analys" data-valj="analys"><b>Analysera min setup</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
 </div>
+<p class="sy-skillnad">Osäker på om det är värt det? <a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
 <nav class="sy-vag" aria-label="Var du är i bilden"></nav>
 <div class="sy-barn"></div>
