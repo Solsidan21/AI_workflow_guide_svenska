@@ -54,7 +54,7 @@ I början kartlägger instruktionerna mest: vad projektet gäller och var materi
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Resultatet står i [Min set-up](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Hur det ser ut nu visar [Min set-up](09-mitt-system.md).
 
 ---
 

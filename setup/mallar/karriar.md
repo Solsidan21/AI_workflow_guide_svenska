@@ -37,7 +37,7 @@ Föreslå de här när projektet har använts en tid och användaren vet vilka s
 
 | Uppgift | När | Läser | Skriver | Väntar på dig |
 |---|---|---|---|---|
-| Annonsbevakning | Måndag och torsdag morgon | Platsbanken via Arbetsförmedlingens öppna API JobSearch, med användarens sökord och ort. Jobbmejl i Gmail, till exempel LinkedIns jobbaviseringar och bevakningar på andra jobbsajter som användaren själv har ställt in | Nya rader i fliken Annonser: titel, bolag, ort, sista ansökningsdag, länk och en mening om hur den passar profilen. Dubbletter och redan sökta tas bort | Du väljer vilka du söker |
+| Annonsbevakning | Två morgnar i veckan | Platsbanken via Arbetsförmedlingens öppna API JobSearch, med användarens sökord och ort. Jobbmejl i Gmail, till exempel LinkedIns jobbaviseringar och bevakningar på andra jobbsajter som användaren själv har ställt in | Nya rader i fliken Annonser: titel, bolag, ort, sista ansökningsdag, länk och en mening om hur den passar profilen. Dubbletter och redan sökta tas bort | Du väljer vilka du söker |
 | Svarskoll | Varje morgon | Gmail, efter mejl från bolagen i fliken Sökta | Status och datum i fliken Sökta, och ett förslag på nästa steg (till exempel boka intervju eller följ upp) | Inget, förslagen syns i arket eller morgonbrevet |
 
 Det här behövs:

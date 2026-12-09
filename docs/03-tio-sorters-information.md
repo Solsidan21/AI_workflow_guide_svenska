@@ -21,17 +21,17 @@
 
 Ett dokument som rymmer flera sorter blir svårt att namnge och svårt att säga vem som får ändra. Börjar du i stället med sorten faller platsen nästan ut av sig själv. Inom datahantering är det en vedertagen tanke: stamdata, transaktioner och härledd data hanteras olika.
 
-| Sort | Vad det är | Vem skriver | Hur den ändras | Vem läser | Hos mig |
+| Sort | Vad det är | Vem skriver | Hur den ändras | Vem läser | Exempel |
 |---|---|---|---|---|---|
 | **Original** | Det du får utifrån, i den form det kom | Någon annan, du laddar bara ned | Aldrig, behålls som kvitto | Den som behöver kontrollera något | Kurslitteratur och gamla tentor som PDF |
-| **Regler** | Hur Claude ska bete sig, i lager | Du, gärna efter förslag från Claude | Sällan, och då med avsikt | Alla projekt, i början av varje chatt | Projektinstruktioner, CLAUDE.md, fliken Regler |
-| **Profil** | Vem du är: hur du lär dig, erfarenhet, fakta | Den som har gjort en utvärdering | Sällan | Projekt som behöver känna dig | Fliken Profil |
+| **Regler** | Hur Claude ska bete sig, i lager | Du, gärna efter förslag från Claude | Sällan, och då med avsikt | Alla projekt, i början av varje chatt | Projektinstruktioner, CLAUDE.md |
+| **Profil** | Vem du är: hur du lär dig, erfarenhet, fakta | Den som har gjort en utvärdering | Sällan | Projekt som behöver känna dig | En profil i second brain |
 | **Bearbetat material** | Det som tagits fram ur originalen så att Claude kan använda det | Claude, vid uppsättningen | Sällan, görs om när originalet ändras | Projektet det hör till | Kursmapparna i Markdown |
-| **Anteckningar och idéer** | Tankar som inte är uppgifter eller resultat än | Du, eller Claude när du tänker högt | När en tanke dyker upp | Du och projekt som behöver tankarna | Fliken Anteckningar |
+| **Anteckningar och idéer** | Tankar som inte är uppgifter eller resultat än | Du, eller Claude när du tänker högt | När en tanke dyker upp | Du och projekt som behöver tankarna | En idélista |
 | **Resultat** | Det som produceras: en plan, ett CV, en rapport | Projektet där arbetet görs | Ofta medan det arbetas på, sedan låst med datum | Du, och ibland andra | Pluggplaner, CV |
-| **Läge** | Senaste läget i ett område, kort | Området självt, och bara det | Varje gång något händer | Andra områden och dina vyer | Kursens rad i fliken Plugg |
-| **Uppgifter** | Saker som ska göras | Flera, men var och en sina egna rader | Hela tiden | Du och de schemalagda uppgifterna | Fliken Att göra |
-| **Logg** | Vad som har hänt, en rad per händelse | Den som gjorde det | Växer, men gamla rader rörs aldrig | Den som vill se historik | Fliken Plugglogg |
+| **Läge** | Senaste läget i ett område, kort | Området självt, och bara det | Varje gång något händer | Andra områden och dina vyer | En rad per kurs om var du är |
+| **Uppgifter** | Saker som ska göras | Flera, men var och en sina egna rader | Hela tiden | Du och de schemalagda uppgifterna | En att göra-lista |
+| **Logg** | Vad som har hänt, en rad per händelse | Den som gjorde det | Växer, men gamla rader rörs aldrig | Den som vill se historik | En rad per pluggpass |
 | **Vy** | Ett sätt att visa det andra | Ingen, räknas fram | Följer med det den visar | Du | Översikten, morgonbrevet |
 
 Minnet passar inte i någon låda. Hos mig får det bara innehålla det som saknar annat hem, plus pekare.
@@ -51,14 +51,14 @@ Privatekonomin är ett område jag arbetar *på*, med hela underlaget. Resplaner
 
     [Se alla begrepp i ordlistan](ordlista.md#lagesrapport)
 
-Hos mig skriver varje kursprojekt sin rad i fliken Plugg efter ett pass. Morgonbrevet läser raderna och ser aldrig resten av kursen.
+Ett kursprojekt kan till exempel skriva en rad om läget efter varje pass. Ett morgonbrev läser raderna och ser aldrig resten av kursen.
 
 ## En skrivare per dokument, många läsare
 
 Varje dokument, eller del av ett dokument, har exakt en skrivare. Då skriver ingen över någon annan, och ett fel går att spåra till en källa. Den som läser och ser något fel flaggar i stället för att rätta. Varje rad har ett datum, så att det syns hur gammal den är. Hur förslag fungerar står i [kapitel 04](04-hur-systemet-vaxer.md#steg-3-en-forvaltare).
 
 ??? info "Undantag som hålls smala"
-    Hos mig skriver också en schemalagd mejlkoll i uppgiftslistan. Den läser om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något. Ett undantag utan skrivna gränser blir snabbt en regel som ingen bestämt.
+    En schemalagd uppgift som läser mejlen kan till exempel få skriva i uppgiftslistan. Då läser den om raden precis innan, ändrar bara status, datum och kommentar och tar aldrig bort något. Ett undantag utan skrivna gränser blir snabbt en regel som ingen bestämt.
 
 ---
 

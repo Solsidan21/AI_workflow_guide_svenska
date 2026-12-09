@@ -11,6 +11,14 @@ Från och med 2026-12-09 går alla ändringar via PR. Ingen pushar direkt till m
 - Grenen raderas när PR:en mergats. Fortsätter arbetet, börja en ny gren från main.
 - Actions: repot är publikt, så körningarna kostar inget, men kontrollen körs bara på PR:er och en ny push avbryter den äldre körningen. Deployen (ci.yml) körs vid varje merge till main.
 
+## Vad som är publikt
+
+Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna projekt är inställda.
+
+- Arvids set-up beskrivs bara som överblick: vilka delar som finns och varför. Inga interna projektnamn, flikar, scheman eller projektspecifika regler.
+- Projektspecifika regler, skills och detaljerade arbetssätt från Arvids egna projekt läggs inte in i guiden, inte heller i mallarna. Mallarna är generella.
+- Korta exempel i första person går bra när de visar att något fungerar, inte hur det är inställt.
+
 ## Skrivregler
 
 ### Tankstreck (em dash)
