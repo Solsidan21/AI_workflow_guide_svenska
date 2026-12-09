@@ -58,3 +58,5 @@ I [`templates/`](templates/) finns färdiga mallar med CLAUDE.md och skills för
 ## Teknik
 
 Sajten byggs med MkDocs Material och publiceras automatiskt när main uppdateras. Begreppsförklaringarna skrivs en gång i `begrepp/` och visas både som hopfällbara rutor i kapitlen och i ordlistan. Set-up-instruktionen skrivs en gång i `setup/` och visas även i en hopfälld ruta på sidan Kom igång. Filerna `llms.txt` och `llms-full.txt` samlar hela guiden i ett format som din egen AI kan läsa, och byggs om med `python3 scripts/build_llms.py` efter varje ändring i `docs/` eller `begrepp/`.
+
+Ändringar görs i PR:er mot main. Kontrollen `check` (`.github/workflows/check.yml`, samma som `python3 scripts/kontroll.py`) bygger sajten, letar efter döda länkar och provar sidorna på dator och mobil. PR:en mergas av sig själv när kontrollen är grön.
