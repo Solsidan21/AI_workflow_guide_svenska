@@ -35,7 +35,7 @@ jobs:
 
       - name: Installera Playwright och Chromium
         run: |
-          npm install --no-save --no-package-lock playwright@1
+          npm install --no-save --no-package-lock playwright@1.63
           npx playwright install --with-deps chromium
 
       - name: Kontroll

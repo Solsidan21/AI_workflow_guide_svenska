@@ -75,6 +75,9 @@ function prova() {
     if (!svg.querySelector('text') || !syns(svg)) continue;
     for (const t of svg.querySelectorAll('text')) {
       if (!t.textContent.trim() || !syns(t)) continue;
+      // Text i en ruta är vänsterställd. Centrerad eller högerställd text är etiketter vid pilar,
+      // kopplingar och kolumner, och de får gå över kanter.
+      if (getComputedStyle(t).textAnchor !== 'start') continue;
       const b = t.getBoundingClientRect();
       if (!b.width) continue;
       const cx = b.left + b.width / 2, cy = b.top + b.height / 2;
@@ -88,7 +91,7 @@ function prova() {
       if (!ruta || b.left < ruta.left - TOL) continue;
       const ut = b.right - ruta.right;
       if (ut > TOL)
-        fynd.push(`diagramtext sticker ut ${Math.round(ut)} px ur sin ruta: "${kort(t.textContent)}"`);
+        fynd.push(`diagramtext sticker ut ${Math.round(ut)} px ur sin ruta (${Math.round(ruta.width)}×${Math.round(ruta.height)} px): "${kort(t.textContent)}"`);
     }
   }
   return [...new Set(fynd)];
