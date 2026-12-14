@@ -1546,6 +1546,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
     - Ett projekt i Claude-appen och en mapp med en CLAUDE.md är samma sak. Jobbar du i mappar har du inte gjort fel.
     - Regler gäller i lager: kontot, projektet eller mappen, undermappen. Var du startar avgör vilka som gäller.
     - Det som måste gälla varje gång står i reglerna, inte i minnet.
+    - I den nya sortens projekt är Claude **koordinator** och lämnar arbetet till **trådar**. Byggstenarna är desamma.
 
 ---
 
@@ -1689,7 +1690,77 @@ Projekt i appen ger utöver en mapp ett eget minne per område, chattarna samlad
 
 ## Projekten ser olika ut hos olika användare
 
-Anthropic rullar ut en ny projektvy gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och set-up-sessionen frågar vad du ser innan den säger var du ska klicka.
+Anthropic rullar ut en ny sorts projekt gradvis, och webben och datorappen skiljer sig. Byggstenarna är desamma, bara knapparna sitter på olika ställen. Därför skriver jag inte ut knappnamn, och set-up-sessionen frågar vad du ser innan den säger var du ska klicka. Det som verkligen är nytt är hur du arbetar i projektet: med en koordinator och trådar, se nästa avsnitt.
+
+## Projekt med koordinator och trådar
+
+I ett klassiskt projekt håller du själv ordning på chattarna: varje nytt ämne blir en ny chatt som du startar. I den nya sortens projekt är projektet i stället ett enda långt samtal, där Claude är **koordinator**. Du skriver allt där, och koordinatorn bestämmer vad som händer med det.
+
+- **Koordinatorn** svarar själv på korta frågor och lämnar resten till trådar. Den säger vilken tråd som tog uppgiften och ser vad trådarna rapporterar, men inte varje steg de tar.
+- **En tråd** gör en sak, i ett eget samtal med eget kontextfönster, och rapporterar tillbaka när den är klar. Flera trådar kan arbeta samtidigt, och de fortsätter när du stänger datorn.
+- **Översikten** vid sidan visar vilka trådar som är klara, vilka som arbetar och vilka som väntar på dig.
+
+Byggstenarna är desamma. Projektinstruktionerna går till koordinatorn och till varje ny tråd. Minnet delas av alla trådar, så det en tråd lär sig når nästa. Det trådarna producerar hamnar bland projektets filer.
+
+Vill du styra en tråd direkt öppnar du den och skriver där. Väntar en tråd på ditt godkännande ger du det i tråden: säger du ja i projektets samtal väntar tråden kvar.
+
+??? begrepp "Begrepp: Koordinator och trådar"
+    **Vad det är:** I den nya sortens projekt i Claude-appen är projektet ett enda långt samtal där Claude är koordinator. Koordinatorn tar emot det du skriver, svarar själv på korta frågor och lämnar resten till trådar. En tråd är ett eget samtal som gör en sak och rapporterar tillbaka. Flera trådar kan arbeta samtidigt, även när datorn är stängd.
+
+    **Liknelse:** En arbetsledare som du lämnar allt till, och som delar ut jobben till var sin person och säger till när något är klart eller väntar på dig.
+
+    **Varför det spelar roll här:** Med koordinatorn håller projektet själv ordning på samtalen, så du behöver inte starta en ny chatt för varje ämne.
+
+    [Se alla begrepp i ordlistan](ordlista.md#koordinator)
+
+### När koordinatorn lönar sig
+
+Koordinatorn passar ett område som hela tiden ger nya uppgifter och som du vill lämna saker till och komma tillbaka till. Den passar också ett arbete som är för stort för ett samtal och kan delas i delar. För en enstaka fråga räcker en vanlig chatt.
+
+Trådar drar mer av användningen än en chatt. Varje tråd är ett eget samtal, och koordinatorn läser vad de rapporterar. Be den köra färre trådar samtidigt eller svara själv på små frågor om gränsen tar slut ([kapitel 10](12-anvandningen-och-priset.md#vad-du-kan-gora-at-det)).
+
+### Säg hur koordinatorn ska arbeta
+
+Koordinatorn gör som du säger i samtalet. Exempel:
+
+- "Föreslå trådar och vänta på mitt ja innan du startar dem."
+- "Kör högst två trådar åt gången."
+- "Svara här i stället för att starta en tråd."
+- "Skriv bara när något är klart eller har fastnat."
+
+Den sparar sådant i minnet, men minnet är ingen garanti. Det som alltid ska gälla skriver du i projektinstruktionerna: vad projektet är till för, vad som behöver ditt ja och hur en tråd ska kontrollera sitt arbete innan den säger att den är klar.
+
+### Flytta ett gammalt projekt
+
+Ett klassiskt projekt kan bli ett projekt med koordinator på tre sätt.
+
+1. **Anthropic flyttar det åt dig.** Det rullas ut gradvis. Instruktioner, filer, hela chatthistoriken och schemalagda uppgifter följer med, och inget raderas.
+2. **Du uppgraderar själv** från projektets sida, där appen erbjuder det. Det nya projektet får kopior av instruktioner, filer och minne, och det gamla arkiveras och kan återställas. En fil i det nya projektet listar det som inte kom med.
+3. **Du gör om det för hand** när inget av det andra finns:
+    1. Be det gamla projektet skriva en överlämning: vad projektet är till för, vad som är bestämt, vad som pågår och vad minnet säger.
+    2. Skapa ett nytt projekt med koordinatorn påslagen. Ser du ett reglage för den när du skapar projektet, låt det vara på.
+    3. Klistra in instruktionerna, lägg till materialet och ladda upp överlämningen som en fil. Be koordinatorn spara det viktigaste i minnet.
+    4. Lägg till i instruktionerna vad koordinatorn ska svara på själv, vad som ska bli trådar och vad som behöver ditt ja.
+    5. Chattar som du vill ha med flyttar du in med menyn vid chattens namn om appen erbjuder det. Då blir chatten en tråd och originalet arkiveras. Annars får de ligga kvar i det gamla projektet.
+    6. Pröva med en liten uppgift. Arkivera det gamla projektet först när det nya fungerar.
+
+En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. Projekt med koordinator kan inte heller delas med andra än så länge.
+
+!!! info "Läget december 2026"
+    - Projekt med koordinator är i beta på Pro, Max, Ultra, Team och Enterprise och rullas ut gradvis. Pro, Max och Ultra kan behöva ställa sig i kö.
+    - Anthropic flyttar befintliga projekt för en del Pro, Max och Ultra. Har du använt projektet de senaste 30 dagarna får du ett mejl först.
+    - På Team och Enterprise stannar gamla projekt kvar tills den som skapade dem uppgraderar dem.
+    - Ett projekt med koordinator kan inte delas med andra, och flera trådar samtidigt drar användningen snabbare.
+
+    Källor: [supportsidan om projekt](https://support.claude.com/en/articles/9517075-claude-s-projects), [dokumentationen för projekt](https://code.claude.com/docs/en/claude-projects), [Anthropics presentation](https://claude.com/blog/projects-redesigned). Det ändras, kontrollera själv.
+
+!!! tip "Gör det med din Claude"
+    Vill du flytta ett projekt, klistra in det här i en ny chatt i det gamla projektet.
+
+    ```text
+    Jag vill flytta det här projektet till ett projekt med koordinator och trådar.
+    Följ avsnittet "Flytta projektet till ett projekt med koordinator" i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+    ```
 
 ## Samma ting under olika namn
 
@@ -2990,6 +3061,14 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 **Liknelse:** En projektledare som delar ut var sin del av uppdraget och sedan sätter ihop svaren.
 
 **Varför det spelar roll här:** Subagenter låter en uppgift delas upp utan att huvudsamtalet fylls av detaljer.
+
+### Koordinator och trådar { #koordinator }
+
+**Vad det är:** I den nya sortens projekt i Claude-appen är projektet ett enda långt samtal där Claude är koordinator. Koordinatorn tar emot det du skriver, svarar själv på korta frågor och lämnar resten till trådar. En tråd är ett eget samtal som gör en sak och rapporterar tillbaka. Flera trådar kan arbeta samtidigt, även när datorn är stängd.
+
+**Liknelse:** En arbetsledare som du lämnar allt till, och som delar ut jobben till var sin person och säger till när något är klart eller väntar på dig.
+
+**Varför det spelar roll här:** Med koordinatorn håller projektet själv ordning på samtalen, så du behöver inte starta en ny chatt för varje ämne.
 
 ---
 

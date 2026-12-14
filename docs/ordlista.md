@@ -134,6 +134,10 @@
 
 --8<-- "subagent.md"
 
+### Koordinator och trådar { #koordinator }
+
+--8<-- "koordinator.md"
+
 ---
 
 Tillbaka till [startsidan](index.md).
