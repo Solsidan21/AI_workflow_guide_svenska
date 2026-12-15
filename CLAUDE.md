@@ -19,6 +19,13 @@ Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna 
 - Projektspecifika regler, skills och detaljerade arbetssätt från Arvids egna projekt läggs inte in i guiden, inte heller i mallarna. Mallarna är generella.
 - Korta exempel i första person går bra när de visar att något fungerar, inte hur det är inställt.
 
+## Standardpaketet
+
+- `setup/standardpaket.md` är ett eget spår vid sidan av set-up-sessionen: en färdig uppsättning för den som bara vill ha ett personligt system på plats. Second brain i ett privat GitHub-repo, projekten Second Brain Admin och AI-System (coachen, `setup/coach.md`) och sedan arbetsprojekten. GitHub är obligatoriskt i spåret.
+- Spåret är åsiktsstyrt: ett sätt, alternativ bara där valet spelar roll. Reglerna för set-up-sessionen (minsta som löser problemet, GitHub inte standard, Hjärnan bara på begäran) gäller inte här, och spåret ändrar inte dem.
+- Spåret har ingen sida på sajten än. Det nås med prompten i `standardpaket.md`.
+- Spåret gäller personliga system. Bolagsmallar läggs inte här.
+
 ## Skrivregler
 
 ### Tankstreck (em dash)
