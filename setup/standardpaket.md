@@ -4,7 +4,7 @@ Användaren vill ha ett personligt system på plats och inte lägga tid på att 
 
 Paketet är ett eget spår. Den vanliga set-up-sessionen (`setup-session.md`) är en meny som föreslår det minsta som löser ett problem. Det här spåret är tvärtom en färdig uppsättning: samma delar för alla, och de växer med användningen.
 
-Paketet bygger på mallen https://github.com/Solsidan21/personal-ai-system-template. Mallen är privat och delas med den som har fått tillgång. Reglerna, skillsen och projektens instruktioner står bara där, inte i den här filen. Användaren får sitt eget repo genom att skapa det från mallen, och efter det läser du allt i användarens repo.
+Paketet bygger på mallen https://github.com/Solsidan21/personal-ai-system-template. Mallen är privat och delas med den som har fått tillgång. Reglerna, skillsen, projektens instruktioner och resten av den här instruktionen (Del 2 och framåt) står bara där. Användaren får sitt eget repo genom att skapa det från mallen, och efter det läser du allt i användarens repo.
 
 ## Paketet
 
@@ -29,7 +29,7 @@ GitHub är inget val i paketet. Frågar användaren varför: flera projekt ska k
 ## Var du är
 
 - **I en vanlig chatt, utan repo:** du gör Del 1 och slutar med prompten för AI-System.
-- **I projektet AI-System, med repon tillagda:** gå till Del 2.
+- **I projektet AI-System, med repon tillagda:** följ `setup/standardpaket.md` i användarens repo, som kom med från mallen.
 
 ## Del 1: förutsättningar (i en vanlig chatt)
 
@@ -40,97 +40,12 @@ Fråga först om hen redan har ett GitHub-konto, repon och åtkomst till mallen.
 3. **Koppla GitHub till Claude:** https://claude.ai/connect-github. Installera Claude GitHub App på kontot när sidan frågar, med åtkomst till alla repon.
 4. **Åtkomst till mallen:** be hen öppna https://github.com/Solsidan21/personal-ai-system-template inloggad på GitHub. Ser hen repot har hen åtkomst. Har hen fått en inbjudan men inte tackat ja: https://github.com/Solsidan21/personal-ai-system-template/invitations. Får hen "404" saknar hen åtkomst. Säg då att paketet bygger på en privat mall som delas på förfrågan, att hen kan be den som gav hen länken hit om åtkomst, och att den vanliga set-up-sessionen fungerar utan mallen: `https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md`. Fortsätt inte med paketet utan mallen, och skriv inga egna regler i stället för mallens.
 5. **Repot:** be hen öppna mallen, välja "Use this template" och "Create a new repository", och skapa ett privat repo som heter `personal-ai-system` på sitt eget konto. Har hen redan ett second brain-repo med ett annat namn, behåll det och använd det namnet nedan. Be hen då i stället skapa en privat kopia av mallen som heter `personal-ai-system-mall`, så att AI-System kan läsa mallens filer därifrån.
-6. **AI-System:** be hen skapa projektet AI-System i Claude, med second brain-repot tillagt (och `personal-ai-system-mall` om hen har det), och klistra in prompten nedan i dess första chatt. Övriga repon hittar AI-System själv.
+6. **AI-System:** be hen skapa projektet AI-System i Claude, med second brain-repot tillagt (och `personal-ai-system-mall` om hen har det), och klistra in prompten nedan i dess första chatt, med repots namn ifyllt (`personal-ai-system-mall` om hen har ett eget second brain-repo). Övriga repon hittar AI-System själv.
 
 ```text
-Det här projektet heter AI-System. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2.
+Det här projektet heter AI-System. Läs och följ setup/standardpaket.md i repot <konto>/<repo>.
 ```
 
-## Del 2: nulägesanalysen (i AI-System)
+## Del 2 och framåt
 
-Ta reda på användarens system själv. Fråga inte om det du kan se.
-
-1. **Repona:** lista själv de repon Claude har åtkomst till på användarens konto, om du har ett verktyg för det (till exempel ett som listar och lägger till repon i sessionen). Lägg till dem du behöver läsa och läs dem. Avgör vilket som är second brain (det som har profil, regler eller läget för flera projekt) och vilka som hör till enskilda projekt. Be användaren om något bara när åtkomst saknas: då ska Claudes GitHub-app ha åtkomst till alla repon, vilket ställs in på https://claude.ai/connect-github. Finns inget second brain-repo, säg det och gå till Del 1 steg 4. Mallens filer läser du i användarens repo om det är skapat från mallen, annars i `personal-ai-system-mall`. Finns ingetdera, gå till Del 1 steg 4.
-2. **Kontot och projekten i Claude:** dem ser du inte härifrån. Ge användaren kontoprompten i Del 6 direkt, och inventeringsprompten i Del 5 för varje projekt hen har. Fortsätt med Del 3 och Del 4 medan hen kör dem, och läs resultatet i repot när hen säger att det är klart.
-3. **Läs second brain-repot:** index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Använd repots namn i allt du skriver, i stället för `personal-ai-system`. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
-
-`projects/ai-system.md` finns i mallen. Saknas den i användarens repo, ta den därifrån. Be användaren klistra in raden `Läs projects/ai-system.md i repot <konto>/<repo> och följ den.` där projektets instruktioner ligger i hens app.
-
-## Del 3: det som saknas i repot
-
-Bygg det som saknas direkt på `main`. Är repot nytt finns inget att skydda. Finns det redan innehåll: visa vad du tänker lägga till och fråga en gång innan du gör det. Är repot skapat från mallen finns det mesta redan. Annars hämtar du filerna från `personal-ai-system-mall` och anpassar dem, i stället för att skriva egna.
-
-Lägg in kontrollen först (`scripts/kontroll.py` och `.github/workflows/kontroll.yml` från mallen), direkt på `main`, om den saknas. Utan den kan ingen pull request mergas när kontrollen är grön. Allt som kommer efter går som pull requests enligt reglerna i repot.
-
-```text
-CLAUDE.md          regler för repot, kort
-index.md           vad som finns var, och tabellen över projekt och ägare
-priorities.md      det användaren prioriterar nu
-profile/profil.md  vem användaren är och hur hen vill ha hjälp
-rules/             regler som gäller i alla projekt, en fil per område
-notes/README.md    anteckningar och idéer, en fil per ämne
-status/README.md   en fil per projekt med läget
-projects/          en fil per projekt med projektets instruktioner
-scheduled/         en fil per schemalagd uppgift med prompten ordagrant
-```
-
-- **CLAUDE.md, rules/ och reglerna för ärenden** tar du från mallen som de är. Skriv inga egna regler i stället, och ändra bara det som krockar med något användaren redan har bestämt. Skapa de etiketter som mallen använder.
-- **Profilen:** fyll den från kontoinventeringen (Del 6) och det repona visar. Fråga bara det som fortfarande saknas, högst en fråga.
-- **priorities.md:** härled den från öppna ärenden, statusfiler och kontoinventeringen. Visa listan och be hen rätta den, i stället för att fråga från början.
-
-## Del 4: Second Brain Admin
-
-`projects/second-brain-admin.md` finns i mallen. Saknas den i användarens repo, ta den därifrån.
-
-Finns projektet inte i Claude: be användaren skapa det med repot tillagt och klistra in raden `Läs projects/second-brain-admin.md i repot <konto>/<repo> och följ den.` i projektets instruktioner. Det behöver ingen egen uppsättningschatt.
-
-## Del 5: arbetsprojekten
-
-**Projekt som redan finns:** härifrån ser du inte deras instruktioner, filer, kopplingar, minne eller chattar. Låt varje projekt inventera sig självt. Ge användaren prompten nedan, ifylld med repots namn, och be hen klistra in den i en ny chatt i vart och ett av projekten:
-
-```text
-Inventera det här projektet för mitt AI-system i repot <konto>/<repo>. Läs CLAUDE.md och index.md där först.
-1. Skriv projektets nuvarande instruktioner ordagrant i projects/<projekt>.md, med front matter, via en pull request som du mergar när kontrollen är grön. Har projektet ett eget repo med en CLAUDE.md, låt instruktionerna ligga kvar där och skriv bara vilket repo det är och att projektet läser second brain.
-2. Skriv i status/<projekt>.md, direkt på main: vad projektet används till, vilka filer, kopplingar och repon det har, vad som står i minnet, vilka regler som bara gäller här och vad som skaver.
-3. Sådant i minnet eller instruktionerna som gäller fler projekt än det här: lägg det som ett ärende med etiketten inkorg, och flytta det inte.
-Ändra inget annat. Ge mig sedan raden som ska ersätta projektets instruktioner: Läs projects/<projekt>.md i repot <konto>/<repo> och följ den.
-```
-
-När projekten är klara läser du deras filer i `projects/` och `status/` och tar med det i nulägesanalysen. Skriv inte om något nu. Det tas när något skaver.
-
-**Nya projekt:** föreslå områden utifrån inventeringen, till exempel ett område som tar plats i ett annat projekt eller i chattar utanför projekten. Börja med det viktigaste och ge en prompt per område:
-
-```text
-Hjälp mig sätta upp det här projektet för <område>. Jag använder standardpaketet: mitt AI-system är repot <konto>/<repo>. Projektet läser index.md där, skriver sitt läge i status/ och har sina instruktioner i projects/. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md.
-```
-
-Lägg till en rad för varje projekt i tabellen i `index.md` och en statusfil i `status/`.
-
-## Del 6: kontot
-
-Kontots personliga instruktioner, kontots minne, schemalagda uppgifter, skills och kopplingar ser du inte härifrån. En vanlig chatt utanför projekten ser det mesta av det. Be användaren öppna en ny chatt utanför alla projekt och klistra in:
-
-```text
-Inventera mitt Claude-konto för mitt AI-system i repot <konto>/<repo>. Ta reda på allt själv och fråga mig inte:
-1. Mina personliga instruktioner och det ditt minne säger om mig, ordagrant.
-2. Vilka projekt jag har och vad de används till, så långt du ser i tidigare chattar.
-3. Schemalagda uppgifter: namn, projekt, när de körs och prompten ordagrant, om du har ett verktyg som listar dem.
-4. Skills och kopplingar du har tillgång till.
-5. Vad jag använder Claude till utanför projekten, enligt tidigare chattar.
-Kan du skriva i repot: lägg resultatet i status/konto.md, direkt på main, med front matter. Annars: skriv allt i ett kodblock som jag kopierar tillbaka.
-```
-
-Ta sedan hand om resultatet:
-
-1. **Personliga instruktioner och minne:** det som hör hemma i repot (regler, fakta om hen) flyttas in, regler med hens ja. Ge sedan raden som ska stå i de personliga instruktionerna, så att även chattar utanför projekten hittar systemet:
-
-```text
-Mitt AI-system är repot <konto>/<repo>. Läs index.md där när du ska skapa en uppgift, spara en idé eller avgöra vilket projekt en fråga hör till. Mina regler står i rules/.
-```
-
-2. **Schemalagda uppgifter:** spara varje prompt ordagrant som en fil i `scheduled/`. En uppgifts prompt ändras genom att uppgiften ersätts med en ny, och den gamla stängs av först när den nya har fungerat. Saknades det som inte gick att se, säg vilket och var hen hittar det.
-3. **Skills och kopplingar:** skriv dem kort i `status/ai-system.md`. Har repot ingen `skills/`, hämta den från mallen (`personal-ai-system-mall`). Föreslå de skills där som passar, gör en zip av varje skills mapp som användaren laddar ner och säg hur den laddas upp enligt `skills/README.md`. Kontrollera först att vägen i Claude stämmer, eftersom den ändras mellan versioner.
-
-## Avsluta
-
-Skriv nulägesanalysen kort i `status/ai-system.md`: vad som finns, vad som skaver och ett enda nästa steg. Säg i några meningar vad som finns nu och vad varje del är till för. Säg att nästa gång hen vill ändra något går hen till AI-System, i en ny chatt, och säger vad hen vill. Grundprincipen ska fram: ett strukturerat second brain är ingenting utan tydliga regler, och reglerna blir bra först när de justeras med användning.
+Resten av paketet står i mallen, i filen `setup/standardpaket.md` i användarens repo (eller i `personal-ai-system-mall`). Läs och följ den från början. Finns filen inte, har repot inte skapats från mallen: gå till Del 1 steg 4.
