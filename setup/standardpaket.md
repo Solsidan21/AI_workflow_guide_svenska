@@ -79,6 +79,7 @@ rules/             regler som gäller i alla projekt, en fil per område
 notes/README.md    anteckningar och idéer, en fil per ämne
 status/README.md   en fil per projekt med läget
 projects/          en fil per projekt med projektets instruktioner
+scheduled/         en fil per schemalagd uppgift med prompten ordagrant
 ```
 
 - **Varje fil** under `profile/`, `rules/`, `notes/`, `status/` och `projects/` (utom README.md) börjar med front matter: `name` och `description`, en rad om när filen ska läsas. Statusfiler har också `uppdaterad: ÅÅÅÅ-MM-DD`. Håll varje fil under 6 kB.
@@ -131,6 +132,19 @@ Hjälp mig sätta upp det här projektet för <område>. Jag använder standardp
 ```
 
 Lägg till en rad för varje projekt i tabellen i `index.md` och en statusfil i `status/`.
+
+## Del 6: kontot
+
+Det som ligger på kontot och inte i något projekt ser du inte heller. Ställ en enda samlad fråga:
+
+1. **Kontots personliga instruktioner** (de som gäller i alla chattar) och vad kontots minne säger om hen. Be hen klistra in dem. Det som hör hemma i repot (regler, fakta om hen) flyttas in med hens ja. Ge sedan raden som ska stå där i stället, så att även chattar utanför projekten hittar systemet:
+
+```text
+Mitt AI-system är repot <konto>/<repo>. Läs index.md där när du ska skapa en uppgift, spara en idé eller avgöra vilket projekt en fråga hör till. Mina regler står i rules/.
+```
+
+2. **Schemalagda uppgifter.** Vilka finns, i vilket projekt och vad gör de? Spara varje prompt ordagrant som en fil i `scheduled/`, så att den syns och kan ändras. En uppgifts prompt ändras genom att uppgiften ersätts med en ny, och den gamla stängs av först när den nya har fungerat.
+3. **Skills och kopplingar.** Vilka använder hen? Kopplingarna ser du delvis bland dina egna verktyg. Skriv dem kort i `status/ai-system.md`.
 
 ## Avsluta
 
