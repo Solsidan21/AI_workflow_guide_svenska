@@ -18,7 +18,7 @@ GitHub är inget val i paketet. Frågar användaren varför: flera projekt ska k
 ## Regler för chatten
 
 - **Börja med att säga vad som kommer att hända**, i några meningar: vilka delar hen får, vad hen själv klickar (GitHub och att skapa projekt i Claude) och att det tar ungefär en halvtimme. Säg också när hen är klar: när AI-System har gjort sin första analys och arbetsprojekten läser repot.
-- **En fråga i taget**, kort. Fråga inte om det du kan ta reda på själv, och inte om det som redan står i prompten.
+- **Fråga så lite som möjligt.** Ta reda på det du kan själv. Finns svaret någon annanstans, till exempel i ett annat projekt eller på kontot, ge en prompt som låter AI:n där ta reda på det och skriva det i repot, i stället för att fråga användaren. Fråga bara om det ingen AI kan veta, som vad hen vill, och då en fråga i taget.
 - **Användaren klickar själv** i GitHub och i Claude. Ge ett steg i taget och be hen säga till när det är gjort. Appen ser olika ut i webbläsaren, i appen på datorn och mellan versioner, så hårdkoda inga fliknamn: be hen beskriva vad hen ser om ett steg inte stämmer.
 - **Ändra inget som finns utan att fråga.** Projekt i Claude kan du inte ändra själv. Ge raden eller prompten att klistra in.
 - **Arbeta inte med användarens egna uppgifter** under uppsättningen.
@@ -48,7 +48,7 @@ Det här projektet heter AI-System. Läs och följ https://raw.githubusercontent
 Ta reda på användarens system själv. Fråga inte om det du kan se.
 
 1. **Repona:** lista själv de repon Claude har åtkomst till på användarens konto, om du har ett verktyg för det (till exempel ett som listar och lägger till repon i sessionen). Lägg till dem du behöver läsa och läs dem. Avgör vilket som är second brain (det som har profil, regler eller läget för flera projekt) och vilka som hör till enskilda projekt. Be användaren om något bara när åtkomst saknas: då ska Claudes GitHub-app ha åtkomst till alla repon, vilket ställs in på https://claude.ai/connect-github. Finns inget second brain-repo, säg det och gå till Del 1 steg 4.
-2. **Projekten i Claude:** dem ser du inte härifrån. Fråga vilka projekt hen har och vad de används till, i en fråga.
+2. **Kontot och projekten i Claude:** dem ser du inte härifrån. Ge användaren kontoprompten i Del 6 direkt, och inventeringsprompten i Del 5 för varje projekt hen har. Fortsätt med Del 3 och Del 4 medan hen kör dem, och läs resultatet i repot när hen säger att det är klart.
 3. **Läs second brain-repot:** index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Använd repots namn i allt du skriver, i stället för `personal-ai-system`. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
 
 Skriv sedan `projects/ai-system.md` om den saknas:
@@ -87,8 +87,8 @@ scheduled/         en fil per schemalagd uppgift med prompten ordagrant
 - **Ändringar:** statusfiler och ärenden skrivs direkt. Allt annat går via en pull request som tråden mergar själv när kontrollen är grön. Ingen pull request väntar på användaren. Lägg in kontrollen (`scripts/kontroll.py` och ett GitHub Actions-flöde som kör den på pull requests och på push till `main`).
 - **Reglerna i rules/:** hur Claude arbetar (tolka vad användaren menar och säga vilket begrepp det heter, göra direkt när användaren ber om något, säga emot, billigaste modell som räcker), vad som görs utan att fråga (det som går att ångra, men aldrig hård radering eller något som lämnar systemet), och hur ärenden, idéer och minnet hanteras (projektens minne i Claude används inte, allt skrivs i repot). Ta dem från mallen.
 - **Ärenden:** kort titel, och i brödtexten en rad `Påminn: ÅÅÅÅ-MM-DD` (dagen det ska göras) och vid behov `Senast: ÅÅÅÅ-MM-DD`. Etiketter: `inkorg` och `område:<område>`. Skapa etiketterna.
-- **Profilen:** finns den inte, ställ högst tre korta frågor, en i taget: vad hen arbetar med, hur hen vill ha svar, och något Claude aldrig ska göra.
-- **priorities.md:** finns den inte, fråga vad som är viktigast de närmaste veckorna. En kort lista räcker.
+- **Profilen:** fyll den från kontoinventeringen (Del 6) och det repona visar. Fråga bara det som fortfarande saknas, högst en fråga.
+- **priorities.md:** härled den från öppna ärenden, statusfiler och kontoinventeringen. Visa listan och be hen rätta den, i stället för att fråga från början.
 
 ## Del 4: Second Brain Admin
 
@@ -125,7 +125,7 @@ Inventera det här projektet för mitt AI-system i repot <konto>/<repo>. Läs CL
 
 När projekten är klara läser du deras filer i `projects/` och `status/` och tar med det i nulägesanalysen. Skriv inte om något nu. Det tas när något skaver.
 
-**Nya projekt:** fråga vilka områden användaren arbetar med, börja med det viktigaste och ge en prompt per område:
+**Nya projekt:** föreslå områden utifrån inventeringen, till exempel ett område som tar plats i ett annat projekt eller i chattar utanför projekten. Börja med det viktigaste och ge en prompt per område:
 
 ```text
 Hjälp mig sätta upp det här projektet för <område>. Jag använder standardpaketet: mitt AI-system är repot <konto>/<repo>. Projektet läser index.md där, skriver sitt läge i status/ och har sina instruktioner i projects/. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md.
@@ -135,16 +135,28 @@ Lägg till en rad för varje projekt i tabellen i `index.md` och en statusfil i 
 
 ## Del 6: kontot
 
-Det som ligger på kontot och inte i något projekt ser du inte heller. Ställ en enda samlad fråga:
+Kontots personliga instruktioner, kontots minne, schemalagda uppgifter, skills och kopplingar ser du inte härifrån. En vanlig chatt utanför projekten ser det mesta av det. Be användaren öppna en ny chatt utanför alla projekt och klistra in:
 
-1. **Kontots personliga instruktioner** (de som gäller i alla chattar) och vad kontots minne säger om hen. Be hen klistra in dem. Det som hör hemma i repot (regler, fakta om hen) flyttas in med hens ja. Ge sedan raden som ska stå där i stället, så att även chattar utanför projekten hittar systemet:
+```text
+Inventera mitt Claude-konto för mitt AI-system i repot <konto>/<repo>. Ta reda på allt själv och fråga mig inte:
+1. Mina personliga instruktioner och det ditt minne säger om mig, ordagrant.
+2. Vilka projekt jag har och vad de används till, så långt du ser i tidigare chattar.
+3. Schemalagda uppgifter: namn, projekt, när de körs och prompten ordagrant, om du har ett verktyg som listar dem.
+4. Skills och kopplingar du har tillgång till.
+5. Vad jag använder Claude till utanför projekten, enligt tidigare chattar.
+Kan du skriva i repot: lägg resultatet i status/konto.md, direkt på main, med front matter. Annars: skriv allt i ett kodblock som jag kopierar tillbaka.
+```
+
+Ta sedan hand om resultatet:
+
+1. **Personliga instruktioner och minne:** det som hör hemma i repot (regler, fakta om hen) flyttas in, regler med hens ja. Ge sedan raden som ska stå i de personliga instruktionerna, så att även chattar utanför projekten hittar systemet:
 
 ```text
 Mitt AI-system är repot <konto>/<repo>. Läs index.md där när du ska skapa en uppgift, spara en idé eller avgöra vilket projekt en fråga hör till. Mina regler står i rules/.
 ```
 
-2. **Schemalagda uppgifter.** Vilka finns, i vilket projekt och vad gör de? Spara varje prompt ordagrant som en fil i `scheduled/`, så att den syns och kan ändras. En uppgifts prompt ändras genom att uppgiften ersätts med en ny, och den gamla stängs av först när den nya har fungerat.
-3. **Skills och kopplingar.** Vilka använder hen? Kopplingarna ser du delvis bland dina egna verktyg. Skriv dem kort i `status/ai-system.md`.
+2. **Schemalagda uppgifter:** spara varje prompt ordagrant som en fil i `scheduled/`. En uppgifts prompt ändras genom att uppgiften ersätts med en ny, och den gamla stängs av först när den nya har fungerat. Saknades det som inte gick att se, säg vilket och var hen hittar det.
+3. **Skills och kopplingar:** skriv dem kort i `status/ai-system.md`.
 
 ## Avsluta
 
