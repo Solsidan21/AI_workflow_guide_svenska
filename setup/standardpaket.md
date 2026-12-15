@@ -70,7 +70,7 @@ CLAUDE.md          regler för repot, kort
 index.md           vad som finns var, och tabellen över projekt och ägare
 priorities.md      det användaren prioriterar nu
 profile/profil.md  vem användaren är och hur hen vill ha hjälp
-rules/arbetssatt.md  regler som gäller i alla projekt
+rules/             regler som gäller i alla projekt, en fil per område
 notes/README.md    anteckningar och idéer, en fil per ämne
 status/README.md   en fil per projekt med läget
 projects/          en fil per projekt med projektets instruktioner
@@ -78,6 +78,8 @@ projects/          en fil per projekt med projektets instruktioner
 
 - **Varje fil** under `profile/`, `rules/`, `notes/`, `status/` och `projects/` (utom README.md) börjar med front matter: `name` och `description`, en rad om när filen ska läsas. Statusfiler har också `uppdaterad: ÅÅÅÅ-MM-DD`. Håll varje fil under 6 kB.
 - **CLAUDE.md** säger: läs index.md först och sedan bara det uppgiften behöver. Repot rymmer second brain (det alla projekt läser) och projektens instruktioner. Varje projekt skriver bara sin egen statusfil; uppgifter och inkorg är ärenden; profil och regler ändras bara när användaren har sagt ja i chatten; AI-System skriver i `projects/` med användarens ja. Det som saknar hem blir ett ärende med etiketten `inkorg`.
+- **Ändringar:** statusfiler och ärenden skrivs direkt. Allt annat går via en pull request som tråden mergar själv när kontrollen är grön. Ingen pull request väntar på användaren. Lägg in kontrollen (`scripts/kontroll.py` och ett GitHub Actions-flöde som kör den på pull requests och på push till `main`).
+- **Reglerna i rules/:** hur Claude arbetar (tolka vad användaren menar och säga vilket begrepp det heter, göra direkt när användaren ber om något, säga emot, billigaste modell som räcker), vad som görs utan att fråga (det som går att ångra, men aldrig hård radering eller något som lämnar systemet), och hur ärenden, idéer och minnet hanteras (projektens minne i Claude används inte, allt skrivs i repot). Ta dem från mallen när du kommer åt den.
 - **Ärenden:** kort titel, och i brödtexten en rad `Påminn: ÅÅÅÅ-MM-DD` (dagen det ska göras) och vid behov `Senast: ÅÅÅÅ-MM-DD`. Etiketter: `inkorg` och `område:<område>`. Skapa etiketterna.
 - **Profilen:** finns den inte, ställ högst tre korta frågor, en i taget: vad hen arbetar med, hur hen vill ha svar, och något Claude aldrig ska göra.
 - **priorities.md:** finns den inte, fråga vad som är viktigast de närmaste veckorna. En kort lista räcker.
