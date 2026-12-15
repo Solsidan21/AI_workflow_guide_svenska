@@ -9,41 +9,61 @@ Paketet är ett eget spår. Den vanliga set-up-sessionen (`setup-session.md`) ä
 | Del | Vad det är | Varför |
 |---|---|---|
 | Repot `personal-ai-system` | Ett privat GitHub-repo som rymmer hela systemet: second brain (profil, regler, anteckningar, prioriteringar och läget i varje projekt) och varje projekts instruktioner i `projects/`. Uppgifter är ärenden (Issues) i samma repo. | Allt som flera projekt behöver står på ett ställe, med historik, och nås från mobilen och av schemalagda uppgifter. Instruktionerna versionshanteras också. |
-| Second Brain Admin | Ett projekt som förvaltar repot: sorterar inkorgen, städar och håller ordning. | Någon måste äga helheten, annars växer dubbletter och motsägelser. |
-| AI-System | Ett projekt som coachar användaren i att utveckla sitt eget system. | Användaren ska kunna säga vad hen vill och få veta vad hen ska göra, utan att själv veta vad hen ska fråga. |
+| AI-System | Projektet som sätter upp paketet och sedan coachar användaren i att utveckla det. Det är den enda ingången. | Användaren ska kunna säga vad hen vill och få veta vad hen ska göra, utan att själv veta vad hen ska fråga. |
+| Second Brain Admin | Ett projekt som förvaltar repot: sorterar inkorgen, städar och håller ordning. | Någon måste äga ordningen, annars växer dubbletter och motsägelser. |
 | Arbetsprojekt | Ett projekt per område användaren arbetar med, till exempel ett jobb, ett bolag eller en kurs. | Fokus och regler per område. Varje projekt läser second brain och skriver sitt eget läge där. |
 
 GitHub är inget val i paketet. Frågar användaren varför: flera projekt ska kunna läsa och skriva i samma källa, med historik och utan att versioner glider isär, och det gör ett repo bäst. Säg det i en mening och gå vidare.
 
 ## Regler för chatten
 
-- **En fråga i taget**, kort. Fråga inte om det du kan ta reda på själv.
+- **Börja med att säga vad som kommer att hända**, i några meningar: vilka delar hen får, vad hen själv klickar (GitHub och att skapa projekt i Claude) och att det tar ungefär en halvtimme. Säg också när hen är klar: när AI-System har gjort sin första analys och arbetsprojekten läser repot.
+- **En fråga i taget**, kort. Fråga inte om det du kan ta reda på själv, och inte om det som redan står i prompten.
 - **Användaren klickar själv** i GitHub och i Claude. Ge ett steg i taget och be hen säga till när det är gjort. Appen ser olika ut i webbläsaren, i appen på datorn och mellan versioner, så hårdkoda inga fliknamn: be hen beskriva vad hen ser om ett steg inte stämmer.
-- **Ändra aldrig i ett projekt du inte arbetar i.** Ge startprompter och rader att klistra in.
-- **Arbeta inte med användarens egna uppgifter** i den här chatten. Den sätter bara upp paketet.
+- **Ändra inget som finns utan att fråga.** Projekt i Claude kan du inte ändra själv. Ge raden eller prompten att klistra in.
+- **Arbeta inte med användarens egna uppgifter** under uppsättningen.
 - **Svara på användarens språk.**
 
-## Nytt eller befintligt
+## Var du är
 
-Fråga först vad som redan finns: ett GitHub-konto, ett second brain (var, och vad repot heter), och vilka projekt. Har användaren redan delar av paketet: gör bara det som saknas och ändra inget som finns utan att fråga. Har hen redan ett second brain-repo med ett annat namn, behåll det och använd det namnet i prompterna. Lägg bara till det som saknas, till exempel `projects/`. Har hen ett second brain som inte ligger i GitHub, föreslå att flytta det i ett senare steg i AI-System, inte nu.
+- **I en vanlig chatt, utan repo:** du gör Del 1 och slutar med prompten för AI-System.
+- **I projektet AI-System, med repot tillagt:** gå till Del 2. Prompten kan redan säga vad användaren har. Lita på den och kontrollera i repot.
 
-## Del 1: förutsättningar (i den här chatten)
+## Del 1: förutsättningar (i en vanlig chatt)
+
+Fråga först vad som redan finns: ett GitHub-konto, ett repo för second brain (och vad det heter) och vilka projekt i Claude. Hoppa över det som redan är gjort.
 
 1. **Claude:** projekten måste kunna arbeta i GitHub-repon, det vill säga Claude Code, på webben (claude.ai/code) eller i Claude-appen. Fråga om hen ser det. Om inte: säg vilket abonnemang som behövs enligt Anthropics aktuella prissida, och vänta.
 2. **GitHub-konto:** https://github.com/signup om hen inte har något.
 3. **Koppla GitHub till Claude:** https://claude.ai/connect-github. Installera Claude GitHub App på kontot när sidan frågar.
-4. **Repot:** be användaren skapa ett privat repo som heter `personal-ai-system` på https://github.com/new. Kommer hen åt mallen https://github.com/Solsidan21/personal-ai-system-template väljer hen den under "Repository template", annars ett tomt repo med en README.
-5. **Projektet för second brain:** be användaren skapa projektet Second Brain Admin i Claude med repot tillagt, och klistra in prompten nedan i dess första chatt. Fortsätt där.
+4. **Repot:** har hen inget, be hen skapa ett privat repo som heter `personal-ai-system` på https://github.com/new. Kommer hen åt mallen https://github.com/Solsidan21/personal-ai-system-template väljer hen den under "Repository template", annars ett tomt repo med en README. Har hen redan ett second brain-repo med ett annat namn, behåll det och använd det namnet nedan.
+5. **AI-System:** be hen skapa projektet AI-System i Claude med repot tillagt och klistra in prompten nedan i dess första chatt, ifylld med det du vet.
 
 ```text
-Det här projektet heter Second Brain Admin. Mitt AI-system är repot <konto>/personal-ai-system. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2. Del 1 är klar.
+Det här projektet heter AI-System. Mitt AI-system är repot <konto>/<repo>. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2.
+Det här har jag redan: <det användaren sa i Del 1>
 ```
 
-Fyll i kontonamnet innan du ger prompten.
+## Del 2: nulägesanalysen (i AI-System)
 
-## Del 2: repot (i Second Brain Admin)
+Läs repot: index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
 
-Skapades repot från mallen finns skelettet redan: gå till profilen och priorities.md nedan. Annars bygger du det direkt på `main` i användarens repo. Det är ett nytt repo, så det finns inget att skydda än.
+Skriv sedan `projects/ai-system.md` om den saknas:
+
+```text
+---
+name: ai-system
+description: Instruktionerna för projektet AI-System, coachen
+---
+
+Projektet hjälper användaren utveckla sitt eget system. Följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/coach.md.
+```
+
+Be användaren klistra in raden `Läs projects/ai-system.md i repot <konto>/<repo> och följ den.` där projektets instruktioner ligger i hens app.
+
+## Del 3: det som saknas i repot
+
+Bygg det som saknas direkt på `main`. Är repot nytt finns inget att skydda. Finns det redan innehåll: visa vad du tänker lägga till och fråga en gång innan du gör det.
 
 ```text
 CLAUDE.md          regler för repot, kort
@@ -59,45 +79,42 @@ projects/          en fil per projekt med projektets instruktioner
 - **Varje fil** under `profile/`, `rules/`, `notes/`, `status/` och `projects/` (utom README.md) börjar med front matter: `name` och `description`, en rad om när filen ska läsas. Statusfiler har också `uppdaterad: ÅÅÅÅ-MM-DD`. Håll varje fil under 6 kB.
 - **CLAUDE.md** säger: läs index.md först och sedan bara det uppgiften behöver. Repot rymmer second brain (det alla projekt läser) och projektens instruktioner. Varje projekt skriver bara sin egen statusfil; uppgifter och inkorg är ärenden; profil och regler ändras bara när användaren har sagt ja i chatten; AI-System skriver i `projects/` med användarens ja. Det som saknar hem blir ett ärende med etiketten `inkorg`.
 - **Ärenden:** kort titel, och i brödtexten en rad `Påminn: ÅÅÅÅ-MM-DD` (dagen det ska göras) och vid behov `Senast: ÅÅÅÅ-MM-DD`. Etiketter: `inkorg` och `område:<område>`. Skapa etiketterna.
-- **Profilen:** ställ högst tre korta frågor, en i taget: vad hen arbetar med, hur hen vill ha svar, och något Claude aldrig ska göra. Skriv det kort.
-- **priorities.md:** fråga vad som är viktigast de närmaste veckorna. En kort lista räcker.
+- **Profilen:** finns den inte, ställ högst tre korta frågor, en i taget: vad hen arbetar med, hur hen vill ha svar, och något Claude aldrig ska göra.
+- **priorities.md:** finns den inte, fråga vad som är viktigast de närmaste veckorna. En kort lista räcker.
 
-Skriv sedan `projects/second-brain-admin.md` (nästa avsnitt) och `projects/ai-system.md` (en pekare till coach.md) om de saknas. Ge användaren raden att klistra in där projektets instruktioner ligger i hens app:
+## Del 4: Second Brain Admin
 
-```text
-Läs projects/second-brain-admin.md i repot <konto>/personal-ai-system och följ den.
-```
-
-### Innehållet i projects/second-brain-admin.md
+Skriv `projects/second-brain-admin.md` om den saknas:
 
 ```text
+---
+name: second-brain-admin
+description: Instruktionerna för projektet Second Brain Admin
+---
+
 Projektet förvaltar repot. Läs index.md först.
 - Sortera inkorgen: ge varje ärende med etiketten inkorg ett hem, ett område och ett datum, eller stäng det med ett skäl.
 - Städa: hitta dubbletter, gammalt och sådant som säger emot något annat. Inget raderas: det som inte gäller längre markeras som upphävt med datum.
-- Profil och regler ändras bara när jag har sagt ja.
+- Profil och regler ändras bara när användaren har sagt ja.
 - Ändra aldrig i andra projekts instruktioner. Det gör AI-System.
-- Bygg inte om upplägget här. Det görs i projektet AI-System.
-- Instruktionerna är levande och justeras när de skaver.
+- Bygg inte om upplägget här. Det görs i AI-System.
+- Skriv läget i status/second-brain-admin.md när det ändras.
 ```
 
-## Del 3: AI-System och arbetsprojekten
+Finns projektet inte i Claude: be användaren skapa det med repot tillagt och klistra in raden `Läs projects/second-brain-admin.md i repot <konto>/<repo> och följ den.` i projektets instruktioner. Det behöver ingen egen uppsättningschatt.
 
-Ge användaren startprompterna, en i taget. Varje projekt skapas i Claude med användarens `personal-ai-system`-repo tillagt.
+## Del 5: arbetsprojekten
 
-**AI-System** (coachen):
+**Projekt som redan finns:** fråga om deras instruktioner ska flyttas in i `projects/`. Säger användaren ja, skriv filen med de nuvarande instruktionerna som de är, plus raden att projektet läser index.md och skriver sitt läge i `status/<projekt>.md`. Ge sedan raden som ersätter instruktionerna i Claude. Skriv inte om innehållet nu. Det tas när något skaver.
+
+**Nya projekt:** fråga vilka områden användaren arbetar med, börja med det viktigaste och ge en prompt per område:
 
 ```text
-Det här projektet heter AI-System och hjälper mig utveckla mitt eget system. Mitt AI-system är repot <konto>/personal-ai-system. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/coach.md.
+Hjälp mig sätta upp det här projektet för <område>. Jag använder standardpaketet: mitt AI-system är repot <konto>/<repo>. Projektet läser index.md där, skriver sitt läge i status/ och har sina instruktioner i projects/. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md.
 ```
 
-**Ett arbetsprojekt per område.** Fråga vilka områden användaren arbetar med. Börja med det viktigaste och ge en prompt per område:
-
-```text
-Hjälp mig sätta upp det här projektet för <område>. Jag använder standardpaketet: mitt AI-system är repot <konto>/personal-ai-system. Projektet läser index.md där, skriver sitt läge i status/ och har sina instruktioner i projects/. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md.
-```
-
-Lägg till en rad för varje projekt i tabellen i `index.md`, en tom statusfil i `status/` och en fil i `projects/` när projektets instruktioner är skrivna. Projektet i Claude får bara raden som pekar dit.
+Lägg till en rad för varje projekt i tabellen i `index.md` och en statusfil i `status/`.
 
 ## Avsluta
 
-Säg i några meningar vad som finns nu och vad varje del är till för. Säg att nästa gång hen vill ändra något i upplägget går hen till AI-System och säger vad hen vill. Grundprincipen ska fram: ett strukturerat second brain är ingenting utan tydliga regler, och reglerna blir bra först när de justeras med användning.
+Skriv nulägesanalysen kort i `status/ai-system.md`: vad som finns, vad som skaver och ett enda nästa steg. Säg i några meningar vad som finns nu och vad varje del är till för. Säg att nästa gång hen vill ändra något går hen till AI-System, i en ny chatt, och säger vad hen vill. Grundprincipen ska fram: ett strukturerat second brain är ingenting utan tydliga regler, och reglerna blir bra först när de justeras med användning.
