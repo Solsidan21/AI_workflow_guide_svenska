@@ -66,7 +66,9 @@ Be användaren klistra in raden `Läs projects/ai-system.md i repot <konto>/<rep
 
 ## Del 3: det som saknas i repot
 
-Bygg det som saknas direkt på `main`. Är repot nytt finns inget att skydda. Finns det redan innehåll: visa vad du tänker lägga till och fråga en gång innan du gör det.
+Bygg det som saknas direkt på `main`. Är repot nytt finns inget att skydda. Finns det redan innehåll: visa vad du tänker lägga till och fråga en gång innan du gör det. Hämta filerna från mallen https://github.com/Solsidan21/personal-ai-system-template och anpassa dem, i stället för att skriva egna.
+
+Lägg in kontrollen först (`scripts/kontroll.py` och `.github/workflows/kontroll.yml` från mallen), direkt på `main`. Utan den kan ingen pull request mergas när kontrollen är grön. Allt som kommer efter går som pull requests enligt reglerna i repot.
 
 ```text
 CLAUDE.md          regler för repot, kort
@@ -82,7 +84,7 @@ projects/          en fil per projekt med projektets instruktioner
 - **Varje fil** under `profile/`, `rules/`, `notes/`, `status/` och `projects/` (utom README.md) börjar med front matter: `name` och `description`, en rad om när filen ska läsas. Statusfiler har också `uppdaterad: ÅÅÅÅ-MM-DD`. Håll varje fil under 6 kB.
 - **CLAUDE.md** säger: läs index.md först och sedan bara det uppgiften behöver. Repot rymmer second brain (det alla projekt läser) och projektens instruktioner. Varje projekt skriver bara sin egen statusfil; uppgifter och inkorg är ärenden; profil och regler ändras bara när användaren har sagt ja i chatten; AI-System skriver i `projects/` med användarens ja. Det som saknar hem blir ett ärende med etiketten `inkorg`.
 - **Ändringar:** statusfiler och ärenden skrivs direkt. Allt annat går via en pull request som tråden mergar själv när kontrollen är grön. Ingen pull request väntar på användaren. Lägg in kontrollen (`scripts/kontroll.py` och ett GitHub Actions-flöde som kör den på pull requests och på push till `main`).
-- **Reglerna i rules/:** hur Claude arbetar (tolka vad användaren menar och säga vilket begrepp det heter, göra direkt när användaren ber om något, säga emot, billigaste modell som räcker), vad som görs utan att fråga (det som går att ångra, men aldrig hård radering eller något som lämnar systemet), och hur ärenden, idéer och minnet hanteras (projektens minne i Claude används inte, allt skrivs i repot). Ta dem från mallen när du kommer åt den.
+- **Reglerna i rules/:** hur Claude arbetar (tolka vad användaren menar och säga vilket begrepp det heter, göra direkt när användaren ber om något, säga emot, billigaste modell som räcker), vad som görs utan att fråga (det som går att ångra, men aldrig hård radering eller något som lämnar systemet), och hur ärenden, idéer och minnet hanteras (projektens minne i Claude används inte, allt skrivs i repot). Ta dem från mallen.
 - **Ärenden:** kort titel, och i brödtexten en rad `Påminn: ÅÅÅÅ-MM-DD` (dagen det ska göras) och vid behov `Senast: ÅÅÅÅ-MM-DD`. Etiketter: `inkorg` och `område:<område>`. Skapa etiketterna.
 - **Profilen:** finns den inte, ställ högst tre korta frågor, en i taget: vad hen arbetar med, hur hen vill ha svar, och något Claude aldrig ska göra.
 - **priorities.md:** finns den inte, fråga vad som är viktigast de närmaste veckorna. En kort lista räcker.
