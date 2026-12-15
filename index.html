@@ -1,0 +1,3228 @@
+
+<!doctype html>
+<html lang="sv" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+      
+      
+      
+        <link rel="canonical" href="https://solsidan21.github.io/AI_workflow_guide_svenska/">
+      
+      
+      
+        <link rel="next" href="kom-igang/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>AI-workflowguide på svenska: från chatt till eget system</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/begrepp.css">
+    
+      <link rel="stylesheet" href="stylesheets/consent.css">
+    
+      <link rel="stylesheet" href="stylesheets/diagram.css">
+    
+      <link rel="stylesheet" href="stylesheets/stil.css">
+    
+      <link rel="stylesheet" href="stylesheets/zoom.css">
+    
+      <link rel="stylesheet" href="stylesheets/navigering.css">
+    
+      <link rel="stylesheet" href="stylesheets/hela.css">
+    
+      <link rel="stylesheet" href="stylesheets/om-mig.css">
+    
+      <link rel="stylesheet" href="stylesheets/system.css">
+    
+      <link rel="stylesheet" href="stylesheets/skillnaden.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-YDFX3B82KF"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-YDFX3B82KF",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-YDFX3B82KF",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>if("undefined"!=typeof __md_analytics){var consent=__md_get("__consent");consent&&consent.analytics&&__md_analytics()}</script>
+  
+
+    
+    
+  
+    <meta name="google-site-verification" content="hUEKbQgmLFbhiKHtTyx-k8Jzjp6YFeoOhKEFrp8EBu4">
+  
+    
+  
+  
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta property="og:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta property="og:url" content="https://solsidan21.github.io/AI_workflow_guide_svenska/">
+  <meta property="og:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png?v=2">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI-workflowguide på svenska: från chatt till eget system">
+  <meta name="twitter:description" content="Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel">
+  <meta name="twitter:image" content="https://solsidan21.github.io/AI_workflow_guide_svenska/assets/og-image.png?v=2">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ai-workflowguide-pa-svenska" class="md-skip">
+          Gå till innehållet
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Sidhuvud">
+    <a href="." title="AI-workflowguide på svenska: från chatt till eget system" class="md-header__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI-workflowguide på svenska: från chatt till eget system
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Start
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Byt till mörkt läge"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Byt till mörkt läge" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Byt till ljust läge"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Byt till ljust läge" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Sök" placeholder="Sök" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Sök">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Rensa" aria-label="Rensa" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialiserar sök
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Flikar" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="." class="md-tabs__link">
+        
+  
+  Start
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="kom-igang/" class="md-tabs__link">
+        
+  
+  Kom igång
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="kursprojekt/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Exempel
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Exempel">
+          
+            <li><a href="kursprojekt/">Plugget</a></li>
+          
+            <li><a href="jobbprojekt/">Jobbet</a></li>
+          
+            <li><a href="eget-bolag/">Eget företag</a></li>
+          
+            <li><a href="privatliv/">Privatlivet</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="skillnaden/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 1: Varför
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 1: Varför">
+          
+            <li><a href="skillnaden/">Skillnaden</a></li>
+          
+            <li><a href="01-fran-chatt-till-system/">01 Från chatt till system</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="02-byggstenarna/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 2: Modellen
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 2: Modellen">
+          
+            <li><a href="02-byggstenarna/">02 Byggstenarna</a></li>
+          
+            <li><a href="03-tio-sorters-information/">03 Tio sorters information</a></li>
+          
+            <li><a href="04-hur-systemet-vaxer/">04 Hur systemet växer</a></li>
+          
+            <li><a href="05-varven/">05 Varven</a></li>
+          
+            <li><a href="06-var-saker-ligger/">06 Var saker ligger</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="07-satta-upp-ett-projekt/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 3: I praktiken
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 3: I praktiken">
+          
+            <li><a href="07-satta-upp-ett-projekt/">07 Sätta upp ett projekt</a></li>
+          
+            <li><a href="10-individanpassad-inlarning/">08 Individanpassad inlärning</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item flik-meny">
+        <a href="11-modellerna-och-troskeln/" class="md-tabs__link" aria-haspopup="true">
+          
+  
+  Del 4: Bakgrund
+<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <ul class="flik-meny__lista" aria-label="Del 4: Bakgrund">
+          
+            <li><a href="11-modellerna-och-troskeln/">09 Modellerna och tröskeln</a></li>
+          
+            <li><a href="12-anvandningen-och-priset/">10 Användningen och priset</a></li>
+          
+            <li><a href="bilaga-arbetsliv/">Bilaga: Arbetslivet</a></li>
+          
+        </ul>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="09-mitt-system/" class="md-tabs__link">
+        
+  
+  Så ser min set-up ut
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="ordlista/" class="md-tabs__link">
+        
+  
+  Ordlista
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="AI-workflowguide på svenska: från chatt till eget system" class="md-nav__button md-logo" aria-label="AI-workflowguide på svenska: från chatt till eget system" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI-workflowguide på svenska: från chatt till eget system
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska" title="Gå till datakatalog" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Solsidan21/AI_workflow_guide_svenska
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vet-du-inte-var-du-ska-borja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vet du inte var du ska börja?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nar-du-vill-bygga-vidare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        När du vill bygga vidare
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="kom-igang/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kom igång
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exempel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Exempel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="kursprojekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plugget
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="jobbprojekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jobbet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="eget-bolag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eget företag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="privatliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privatlivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 1: Varför
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 1: Varför
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skillnaden/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Skillnaden
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="01-fran-chatt-till-system/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Från chatt till system
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 2: Modellen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 2: Modellen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="02-byggstenarna/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 Byggstenarna
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="03-tio-sorters-information/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 Tio sorters information
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="04-hur-systemet-vaxer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Hur systemet växer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="05-varven/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 Varven
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="06-var-saker-ligger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 Var saker ligger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 3: I praktiken
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 3: I praktiken
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="07-satta-upp-ett-projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Sätta upp ett projekt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="10-individanpassad-inlarning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Individanpassad inlärning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Del 4: Bakgrund
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Del 4: Bakgrund
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="11-modellerna-och-troskeln/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 Modellerna och tröskeln
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="12-anvandningen-och-priset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10 Användningen och priset
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bilaga-arbetsliv/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bilaga: Arbetslivet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="09-mitt-system/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Så ser min set-up ut
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ordlista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ordlista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Innehållsförteckning">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innehållsförteckning
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vet-du-inte-var-du-ska-borja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vet du inte var du ska börja?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nar-du-vill-bygga-vidare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        När du vill bygga vidare
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+    
+  
+  
+                  
+  
+
+
+
+  
+  
+
+
+<h1 id="ai-workflowguide-pa-svenska">AI-workflowguide på svenska<a class="headerlink" href="#ai-workflowguide-pa-svenska" title="Permanent link">&para;</a></h1>
+<p><em>Samma AI för alla. Skillnaden är vad den får att arbeta med.</em></p>
+<div class="sy-topp" markdown="0">
+<div class="sy-problem">
+<h2 id="kanner-du-igen-dig">Känner du igen dig?</h2>
+<ul>
+<li>Du laddar upp <b>PDF:er</b>, i chatten eller i ett projekt.</li>
+<li>Du förklarar vem du är och vad som gäller, <b>varje gång</b>.</li>
+<li>Du stannar i <b>samma chatt i veckor</b>, och svaren blir sämre.</li>
+</ul>
+</div>
+<div class="sy-pil" aria-hidden="true"></div>
+<div class="sy-losning">
+<p class="sy-losning-rubrik">Stämmer något av det?</p>
+<p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning.</p>
+<p class="sy-tid"><b>Ett kursprojekt tar cirka 6 minuter att sätta upp.</b> Sedan pluggar du vidare med en Claude som kan din kurs.</p>
+</div>
+</div>
+<div class="sy-dorrar" markdown="0">
+<p class="sy-dorrar-lbl">Gå direkt till valen</p>
+<a class="sy-dorr" href="#vad-vill-du-bygga" data-valj="alla"><b>Börja med ett projekt</b><span>Plugget, jobbet, eget företag eller privatlivet.</span></a>
+<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera min setup</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
+</div>
+<div class="sy-inled" markdown="0">
+<p class="sy-inled-rubrik">Du behöver inte bygga allt det här.</p>
+<p>Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
+</div>
+
+<div class="sy" markdown="0">
+<div class="sy-scen" aria-hidden="false">
+<div class="sy-ram">
+<div class="sy-ritning" aria-hidden="false"><svg class="sy-svg sy-bred" viewBox="0 0 2000 1100" data-kam='{"alla":[0,0,2000,1100],"personligt":[40,160,1040,900],"bolag":[1240,160,720,900],"plugget":[80,280,300,470],"kurs":[100,340,260,162.5],"kursb":[100,520,260,90],"exjobb":[100.0,591.75,260,162.5],"karriar":[80,780,300,250],"jobbsok":[100.0,840.75,260,162.5],"forv":[410,261.25,300,187.5],"sb":[410,480,300,270],"vardag":[410,780,300,250],"mat":[430.0,794.75,260,162.5],"ekonomi":[430.0,886.75,260,162.5],"jobbet":[740,280,300,750],"veckorapport":[760.0,329.75,260,162.5],"kundanalys":[760,474,260,90],"delat":[760,582,260,90],"bforv":[1280,280,640,120],"cb":[1280,420,640,220],"delade":[1280,670,640,200],"kunda":[1300,730,190,116],"kundb":[1505,730,190,116],"intern":[1710,730,190,116],"kollegor":[1280,890,640,140],"jobb-bolag":[720,260,1240,800]}' data-inre="kurs exjobb jobbsok forv sb mat ekonomi veckorapport" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Två AI-system som arbetar ihop. Ditt personliga AI-system i ditt eget konto har områden med projekt: plugget med en kurs per projekt, jobbet med dina egna arbetsflöden, karriären och vardagen. Projekten delar ett second brain som en förvaltare håller ordning på. Bolagets AI-system i jobbets konto har ett company brain med kunder, mallar och regler, en förvaltare och delade projekt som flera arbetar i. Dina jobbprojekt läser company brain, du arbetar i de delade projekten och föreslår ändringar som bolagets förvaltare bestämmer om. Bolagets data stannar hos bolaget. Inzoomat: ett kursprojekt med instruktioner, kursmappen som text, trådar och artefakter, som hämtar material från lärplattformen.">
+<defs><marker id="sy-bred-read" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil read" d="M0 0 L10 5 L0 10 z"/></marker><marker id="sy-bred-write" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil write" d="M0 0 L10 5 L0 10 z"/></marker><marker id="sy-bred-you" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil you" d="M0 0 L10 5 L0 10 z"/></marker></defs>
+<g data-f="koppling">
+<rect class="b du" x="860" y="24" width="280" height="72" rx="16"/>
+<text x="1000" y="58" font-size="28" font-weight="700" text-anchor="middle">Du</text>
+<text x="1000" y="84" font-size="17" text-anchor="middle" class="s">en person, flera roller</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M880 70 C 760 70 640 90 600 156"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1120 70 C 1240 70 1420 90 1480 156"/>
+</g>
+<g data-f="" class="mal" data-mal="personligt">
+<rect class="b region hit" x="40" y="160" width="1040" height="900" rx="34"/>
+<text x="80" y="220" font-size="44" font-weight="700" text-anchor="start">Ditt personliga AI-system</text>
+<text x="80" y="252" font-size="19" text-anchor="start" class="s">ditt eget konto · dator och mobil</text>
+</g>
+<g data-f="" class="mal" data-mal="bolag">
+<rect class="b region bolag hit" x="1240" y="160" width="720" height="900" rx="34"/>
+<text x="1280" y="220" font-size="44" font-weight="700" text-anchor="start">Bolagets AI-system</text>
+<text x="1280" y="252" font-size="19" text-anchor="start" class="s">jobbets eller bolagets konto · delas av alla</text>
+</g>
+<g data-f="omr" class="mal" data-mal="plugget">
+<rect class="b omrade valfri hit" x="80" y="280" width="300" height="470" rx="22"/>
+<text x="100" y="320" font-size="26" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="300">Plugget</text>
+</g>
+<g data-f="omr">
+<g class="mal" data-mal="kurs">
+<rect class="b proj start" x="100" y="340" width="260" height="162.5" rx="12"/>
+<text x="116" y="372" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="162.5" data-c="230,421">Kurs A</text>
+<text x="116" y="398" font-size="15" text-anchor="start" class="s" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="260" data-h="162.5" data-c="230,421">ett projekt per kurs</text>
+<g transform="translate(306,352) scale(1.1)" data-frut="0.5,0.68" data-w="260" data-h="162.5" data-c="230,421"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<text x="116" y="488" font-size="15" font-weight="600" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="162.5" data-c="230,421">börja här</text>
+</g>
+<g data-f="" class="mal" data-mal="kursb">
+<rect class="b proj" x="100" y="520" width="260" height="90" rx="12"/>
+<text x="115.2" y="549.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Kurs B</text>
+<g transform="translate(304.9,533.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="exjobb">
+<rect class="b proj streck" x="100" y="628" width="260" height="90" rx="12"/>
+<text x="115.2" y="657.45" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="230.0,673.0">Examensarbete</text>
+<text x="115.2" y="680.25" font-size="14.82" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="230.0,673.0">när det är dags</text>
+<g transform="translate(304.9,641.3) scale(1.1176470588235294)" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="230.0,673.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="230.0,673.0"><circle cx="285.9" cy="657.45" r="9.5"/><path d="M285.9 652.225 V 657.45 L 290.17499999999995 660.3000000000001"/></g>
+</g>
+</g>
+<g data-f="omr" class="mal" data-mal="karriar">
+<rect class="b omrade valfri hit" x="80" y="780" width="300" height="250" rx="22"/>
+<text x="100" y="820" font-size="26" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="300">Karriär</text>
+</g>
+<g data-f="omr">
+<g data-f="" class="mal" data-mal="jobbsok">
+<rect class="b proj" x="100" y="836" width="260" height="172" rx="12"/>
+<text x="115.2" y="865.45" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="172" data-c="230.0,922.0">Jobbsök</text>
+<text x="115.2" y="888.25" font-size="14.82" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="260" data-h="172" data-c="230.0,922.0">CV och nätverk ingår</text>
+<g transform="translate(304.9,849.3) scale(1.1176470588235294)" data-frut="0.5,0.68" data-w="260" data-h="172" data-c="230.0,922.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="260" data-h="172" data-c="230.0,922.0"><circle cx="285.9" cy="865.45" r="9.5"/><path d="M285.9 860.225 V 865.45 L 290.17499999999995 868.3000000000001"/></g>
+</g>
+</g>
+<g data-f="sb" class="mal" data-mal="forv">
+<rect class="b forv" x="410" y="280" width="300" height="150" rx="18"/>
+<text x="430" y="324" font-size="26" font-weight="700" text-anchor="start" class="ft" data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355">Förvaltare</text>
+<text x="430" y="354" font-size="15" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355">ett eget projekt som äger second brain</text>
+<text x="430" y="380" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355">städar och fastställer</text>
+<text x="430" y="402" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="150" data-c="560,355">förslag från projekten</text>
+</g>
+<g data-f="sb">
+<path class="l own" d="M560 430 V 480"/>
+</g>
+<g data-f="sb" class="mal" data-mal="sb">
+<rect class="b sb" x="410" y="480" width="300" height="270" rx="20"/>
+<text x="430" y="526" font-size="30" font-weight="700" text-anchor="start" class="sbt" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">Second brain</text>
+<text x="430" y="560" font-size="17" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">det projekten delar</text>
+<text x="430" y="600" font-size="17" text-anchor="start" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">profil · regler</text>
+<text x="430" y="628" font-size="17" text-anchor="start" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">uppgifter · läge</text>
+<text x="430" y="656" font-size="17" text-anchor="start" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">anteckningar och idéer</text>
+<text x="430" y="726" font-size="15" text-anchor="start" class="s" data-in="1.3,1.7" data-frut="0.5,0.68" data-w="300" data-h="270" data-c="560,615">ett ark eller en mapp i molnet</text>
+</g>
+<g data-f="omr" class="mal" data-mal="vardag">
+<rect class="b omrade valfri hit" x="410" y="780" width="300" height="250" rx="22"/>
+<text x="430" y="820" font-size="26" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="300">Vardag</text>
+</g>
+<g data-f="omr">
+<g data-f="" class="mal" data-mal="mat">
+<rect class="b proj" x="430" y="836" width="260" height="80" rx="12"/>
+<text x="445.2" y="865.45" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,876.0">Mat och inköp</text>
+<g transform="translate(634.9,849.3) scale(1.1176470588235294)" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,876.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,876.0"><circle cx="615.9" cy="865.45" r="9.5"/><path d="M615.9 860.225 V 865.45 L 620.175 868.3000000000001"/></g>
+</g>
+<g data-f="" class="mal" data-mal="ekonomi">
+<rect class="b proj" x="430" y="928" width="260" height="80" rx="12"/>
+<text x="445.2" y="957.45" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,968.0">Privatekonomi</text>
+<g transform="translate(634.9,941.3) scale(1.1176470588235294)" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,968.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="260" data-h="80" data-c="560.0,968.0"><circle cx="615.9" cy="957.45" r="9.5"/><path d="M615.9 952.225 V 957.45 L 620.175 960.3000000000001"/></g>
+</g>
+</g>
+<g data-f="jobb" class="mal" data-mal="jobbet">
+<rect class="b omrade valfri hit" x="740" y="280" width="300" height="750" rx="22"/>
+<text x="760" y="320" font-size="26" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="300">Jobbet</text>
+<text x="760" y="346" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7">dina egna arbetsflöden</text>
+</g>
+<g data-f="jobb">
+<g data-f="" class="mal" data-mal="veckorapport">
+<rect class="b proj" x="760" y="366" width="260" height="90" rx="12"/>
+<text x="775.2" y="395.45" font-size="19" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="890.0,411.0">Veckorapport</text>
+<g transform="translate(964.9,379.3) scale(1.1176470588235294)" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="890.0,411.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="260" data-h="90" data-c="890.0,411.0"><circle cx="945.9" cy="395.45" r="9.5"/><path d="M945.9 390.22499999999997 V 395.45 L 950.175 398.3"/></g>
+</g>
+<g data-f="" class="mal" data-mal="kundanalys">
+<rect class="b proj" x="760" y="474" width="260" height="90" rx="12"/>
+<text x="775.2" y="503.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Kundanalys</text>
+<g transform="translate(964.9,487.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="delat">
+<rect class="b proj spok" x="760" y="582" width="260" height="90" rx="12"/>
+<text x="775.2" y="611.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Kund A, delat</text>
+<text x="775.2" y="634.25" font-size="14.82" text-anchor="start" class="s" data-in="1.3,1.7">ligger hos bolaget</text>
+<g transform="translate(964.9,595.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<rect class="b not" x="760" y="700" width="260" height="300" rx="14" data-in="1.3,1.7"/>
+<text x="778" y="736" font-size="16" font-weight="600" text-anchor="start" data-in="1.3,1.7">Bolagets data stannar</text>
+<text x="778" y="764" font-size="16" font-weight="600" text-anchor="start" data-in="1.3,1.7">i bolagets system.</text>
+<text x="778" y="820" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7">Till ditt second brain</text>
+<text x="778" y="848" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7">går bara dina egna</text>
+<text x="778" y="876" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7">anteckningar, till</text>
+<text x="778" y="904" font-size="16" text-anchor="start" class="s" data-in="1.3,1.7">exempel vad du lärt dig.</text>
+</g>
+<g data-f="sb" data-in="1.3,1.7">
+<path class="l read" marker-end="url(#sy-bred-read)" d="M380 600 H 408"/>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M330 780 L 420 752"/>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M560 780 V 752"/>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M740 520 L 712 560"/>
+</g>
+<g data-f="bolag" class="mal" data-mal="bforv">
+<rect class="b forv" x="1280" y="280" width="640" height="120" rx="18"/>
+<text x="1300" y="324" font-size="26" font-weight="700" text-anchor="start" class="ft">Förvaltare</text>
+<text x="1300" y="356" font-size="17" text-anchor="start" class="s">äger company brain och fastställer förslag</text>
+<text x="1300" y="382" font-size="15" text-anchor="start" class="s" data-in="1.3,1.7">en person eller ett team på bolaget</text>
+</g>
+<g data-f="bolag">
+<path class="l own" d="M1600 400 V 420"/>
+</g>
+<g data-f="bolag" class="mal" data-mal="cb">
+<rect class="b cb" x="1280" y="420" width="640" height="220" rx="20"/>
+<text x="1300" y="468" font-size="30" font-weight="700" text-anchor="start" class="cbt">Company brain</text>
+<text x="1300" y="500" font-size="17" text-anchor="start" class="s">bolagets gemensamma kunskap</text>
+<rect class="chip" x="1300" y="530" width="136" height="40" rx="20" data-in="1.3,1.7"/>
+<text x="1368" y="556" font-size="17" text-anchor="middle" data-in="1.3,1.7">kunder</text>
+<rect class="chip" x="1450" y="530" width="136" height="40" rx="20" data-in="1.3,1.7"/>
+<text x="1518" y="556" font-size="17" text-anchor="middle" data-in="1.3,1.7">mallar</text>
+<rect class="chip" x="1600" y="530" width="136" height="40" rx="20" data-in="1.3,1.7"/>
+<text x="1668" y="556" font-size="17" text-anchor="middle" data-in="1.3,1.7">regler</text>
+<rect class="chip" x="1750" y="530" width="136" height="40" rx="20" data-in="1.3,1.7"/>
+<text x="1818" y="556" font-size="17" text-anchor="middle" data-in="1.3,1.7">beslut</text>
+<text x="1300" y="612" font-size="15" text-anchor="start" class="s" data-in="1.3,1.7">original blir text, sedan sammanställt</text>
+</g>
+<g data-f="bolag" class="mal" data-mal="delade">
+<rect class="b omrade hit" x="1280" y="670" width="640" height="200" rx="22"/>
+<text x="1300" y="708" font-size="26" font-weight="700" text-anchor="start">Delade projekt</text>
+</g>
+<g data-f="bolag">
+<g data-f="" class="mal" data-mal="kunda">
+<rect class="b proj" x="1300" y="730" width="190" height="116" rx="12"/>
+<text x="1315.2" y="759.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Kund A</text>
+<text x="1315.2" y="782.25" font-size="14.82" text-anchor="start" class="s" data-in="1.3,1.7">flera arbetar här</text>
+<g transform="translate(1434.9,743.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="kundb">
+<rect class="b proj" x="1505" y="730" width="190" height="116" rx="12"/>
+<text x="1520.2" y="759.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Kund B</text>
+<g transform="translate(1639.9,743.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="intern">
+<rect class="b proj" x="1710" y="730" width="190" height="116" rx="12"/>
+<text x="1725.2" y="759.45" font-size="19" font-weight="700" text-anchor="start" class="pt">Intern</text>
+<g transform="translate(1844.9,743.3) scale(1.1176470588235294)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+</g>
+<g data-f="bolag" data-in="1.3,1.7">
+<path class="l read" marker-end="url(#sy-bred-read)" d="M1395 728 V 642"/>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M1600 728 V 642"/>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M1805 728 V 642"/>
+</g>
+<g data-f="bolag" class="mal" data-mal="kollegor">
+<text x="1280" y="912" font-size="20" font-weight="600" text-anchor="start" class="s">Kollegornas personliga system</text>
+<rect class="b kollega hit" x="1280" y="930" width="200" height="96" rx="16"/>
+<text x="1300" y="972" font-size="19" font-weight="700" text-anchor="start">Kollega</text>
+<text x="1300" y="998" font-size="15" text-anchor="start" class="s">eget system</text>
+<rect class="b kollega hit" x="1500" y="930" width="200" height="96" rx="16"/>
+<text x="1520" y="972" font-size="19" font-weight="700" text-anchor="start">Kollega</text>
+<text x="1520" y="998" font-size="15" text-anchor="start" class="s">eget system</text>
+<rect class="b kollega hit" x="1720" y="930" width="200" height="96" rx="16"/>
+<text x="1740" y="972" font-size="19" font-weight="700" text-anchor="start">Kollega</text>
+<text x="1740" y="998" font-size="15" text-anchor="start" class="s">eget system</text>
+</g>
+<g data-f="koppling">
+<path class="l write" marker-end="url(#sy-bred-write)" d="M1042 340 H 1276"/>
+<text x="1160" y="312" font-size="21" font-weight="600" text-anchor="middle">föreslår</text>
+<text x="1160" y="334" font-size="21" font-weight="600" text-anchor="middle">ändringar</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M1278 520 H 1044"/>
+<text x="1160" y="494" font-size="21" font-weight="600" text-anchor="middle">läser</text>
+<text x="1160" y="548" font-size="16" text-anchor="middle" class="s">mallar, regler,</text>
+<text x="1160" y="568" font-size="16" text-anchor="middle" class="s">kunder</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1022 627 C 1150 627 1150 788 1296 788"/>
+<text x="1160" y="690" font-size="21" font-weight="600" text-anchor="middle">arbetar i</text>
+</g>
+<g class="mal" data-mal="kurs">
+<g transform="translate(100,340) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="230.0,421.2" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Kursprojektet</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt för en kurs, i ditt konto</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">frågar, skriver, lämnar in</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Lärplattformen</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">kursplan, föreläsningar,</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">gamla tentor</text>
+<rect class="b sb" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">profil · terminen</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">om du har ett, valfritt</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Examination</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">tenta, inlämning,</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">presentation</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">vem du är, hur kursen examineras, vad Claude gör</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Kursmappen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">föreläsningar som text</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">boken, ett kapitel per fil</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">gamla tentor</text>
+<text x="340" y="460" font-size="15" text-anchor="start" class="s">_original/ orörda</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">studieplan</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">tentaplugg</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">inlämning</text>
+<rect class="bubbla" x="588" y="426" width="18" height="14" rx="4"/>
+<text x="614" y="438" font-size="15" text-anchor="start" class="s">en tråd per sak</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">sammanfattningar · övningstentor · studieplanen</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">PDF:er blir text en gång.</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">Sedan räcker en kort</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">fråga.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="58" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Söndagar, valfritt</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser schemat, momenten och kalendern  →  veckoplanen i kursmappen</text>
+<rect class="vantar" x="951.6" y="627" width="122.4" height="24" rx="12"/>
+<text x="1012.8" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du justerar</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">kursens kalender och schemat i</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">TimeEdit</text>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">laddas ned, blir text</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du lämnar in</text>
+</g>
+</g>
+<g class="mal" data-mal="exjobb">
+<g transform="translate(100.0,591.75) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="230.0,673.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Examensarbetet</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt för hela arbetet, i faser med respons emellan</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">väljer, skriver, bestämmer</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Lärplattformen</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">riktlinjer, mall,</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">bedömningskriterier</text>
+<rect class="b ext" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start">Källor och data</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">artiklar som text,</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">rådata orörd</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Handledaren</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">respons efter varje fas,</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">sist examinator</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">kraven, faserna, du är författaren</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Exjobbsmappen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">kraven som text</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">planen och loggen</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">källor, data, skript</text>
+<text x="340" y="460" font-size="15" text-anchor="start" class="s">_original/ orörda</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">en tråd per fas</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">inför handledning</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">källor och metod</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">planen · analys och figurer · respons på din text</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Claude föreslår och</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">förklarar. Du skriver och</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">är författaren.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="58" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Söndagar</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser planen, loggen och kalendern  →  veckans steg före nästa grind</text>
+<rect class="vantar" x="951.6" y="627" width="122.4" height="24" rx="12"/>
+<text x="1012.8" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du justerar</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">nya artiklar på dina sökord,</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">referenser i Zotero</text>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">laddas ned, blir text</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du lämnar till</text>
+</g>
+</g>
+<g class="mal" data-mal="jobbsok">
+<g transform="translate(100.0,840.75) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="230.0,922.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Jobbsök</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt i området Karriär, CV och nätverk ingår</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">väljer, skriver, skickar</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Annonser</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">Platsbanken och jobbmejl,</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">blir rader i arket</text>
+<rect class="b sb" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">profil · erfarenheter</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">vad du lärt dig</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Arbetsgivaren</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">ansökan, intervju</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">och kontakter</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">vad du söker, din ton, inget skickas utan ditt ja</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Jobbmappen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">grund-CV och erfarenheter</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">brev och mallar</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">skickat, per ansökan</text>
+<text x="340" y="460" font-size="15" text-anchor="start" class="s">_original/ orörda</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">en tråd per ansökan</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">intervjuträning</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">nätverk och kontakter</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">anpassat CV · brev · förberedelser</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Allt om dig finns redan.</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">Varje ansökan börjar inte</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">från noll.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="86" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Mån och tors 07</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">Platsbanken och jobbmejl  →  nya rader i Annonser</text>
+<rect class="vantar" x="968.4" y="627" width="105.60000000000001" height="24" rx="12"/>
+<text x="1021.2" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du väljer</text>
+<text x="220" y="672" font-size="15" font-weight="600" text-anchor="start">Varje morgon</text>
+<text x="370" y="672" font-size="15" text-anchor="start" class="s">mejl från bolagen  →  status i Sökta</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">intervjutider till kalendern,</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">efter ditt ja</text>
+<path class="l write auto" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">hämtas mån och tors</text>
+<g class="klocka"><circle cx="54.2" cy="135" r="9"/><path d="M54.2 130.05 V 135 L 58.25 137.7"/></g>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du skickar</text>
+</g>
+</g>
+<g class="mal" data-mal="forv">
+<g transform="translate(410,261.25) scale(0.26785714285714285)" data-fr="0.6,0.82" data-w="300" data-h="187.5" data-c="560.0,355.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort forvk" x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="ft">Förvaltaren</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett eget projekt som äger second brain</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">fastställer, säger ja</text>
+<rect class="b proj" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start" class="pt">Förslag</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">från projekten,</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">väntar på beslut</text>
+<rect class="b proj" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="pt">Lägesrapporter</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">projektens läge,</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">läses, ändras inte</text>
+<rect class="b sb" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">det som är</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">fastställt</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">vad som får ändras, hur förslag prövas</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Loggen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">vad som ändrats och varför</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">upphävt markeras,</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">raderas aldrig</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">städrunda</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">fastställ förslag</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">självvärdering</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">städförslag · lägesrapport</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Bara förvaltaren skriver i</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">second brain. Det kallas</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">en skrivare per dokument.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="58" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Varje natt</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser förslag och lägesrapporter  →  städförslag i loggen</text>
+<rect class="vantar" x="926.4" y="627" width="147.60000000000002" height="24" rx="12"/>
+<text x="1000.2" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du fastställer</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">morgonbrevet, utanför</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">projekten, läser det städade</text>
+<path class="l write auto" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">samlas in varje natt</text>
+<g class="klocka"><circle cx="50.0" cy="135" r="9"/><path d="M50.0 130.05 V 135 L 54.05 137.7"/></g>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du fastställer</text>
+</g>
+</g>
+<g class="mal" data-mal="sb">
+<g transform="translate(410,480) scale(0.3)" data-fr="0.6,0.82" data-w="300" data-h="270.0" data-c="560.0,615.0" class="niva3">
+<rect class="bakom" x="-2000" y="-1800" width="5000" height="4500"/>
+<rect class="b kort sbk" x="0" y="0" width="1000" height="900" rx="40"/>
+<text x="40" y="64" font-size="36" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="40" y="100" font-size="19" text-anchor="start" class="s">delad kontext: det alla projekt läser innan Claude svarar</text>
+<rect class="b proj" x="30" y="150" width="170" height="170" rx="16"/>
+<text x="48" y="190" font-size="23" font-weight="700" text-anchor="start" class="pt">Projekten</text>
+<text x="48" y="222" font-size="16" text-anchor="start" class="s">kurs, jobb,</text>
+<text x="48" y="246" font-size="16" text-anchor="start" class="s">karriär,</text>
+<text x="48" y="270" font-size="16" text-anchor="start" class="s">vardag</text>
+<rect class="b forv" x="800" y="150" width="170" height="170" rx="16"/>
+<text x="818" y="190" font-size="23" font-weight="700" text-anchor="start" class="ft">Förvaltaren</text>
+<text x="818" y="222" font-size="16" text-anchor="start" class="s">fastställer</text>
+<text x="818" y="246" font-size="16" text-anchor="start" class="s">förslag och</text>
+<text x="818" y="270" font-size="16" text-anchor="start" class="s">städar</text>
+<rect class="b sort" x="270" y="140" width="232" height="130" rx="14"/>
+<text x="288" y="178" font-size="21" font-weight="700" text-anchor="start" class="sbt">Profil</text>
+<text x="288" y="212" font-size="15" text-anchor="start" class="s">vem du är, mål,</text>
+<text x="288" y="234" font-size="15" text-anchor="start" class="s">hur du lär dig</text>
+<rect class="b sort" x="518" y="140" width="232" height="130" rx="14"/>
+<text x="536" y="178" font-size="21" font-weight="700" text-anchor="start" class="sbt">Regler</text>
+<text x="536" y="212" font-size="15" text-anchor="start" class="s">hur Claude arbetar,</text>
+<text x="536" y="234" font-size="15" text-anchor="start" class="s">i alla projekt</text>
+<rect class="b sort" x="270" y="286" width="232" height="130" rx="14"/>
+<text x="288" y="324" font-size="21" font-weight="700" text-anchor="start" class="sbt">Uppgifter</text>
+<text x="288" y="358" font-size="15" text-anchor="start" class="s">att göra, från</text>
+<text x="288" y="380" font-size="15" text-anchor="start" class="s">alla områden</text>
+<rect class="b sort" x="518" y="286" width="232" height="130" rx="14"/>
+<text x="536" y="324" font-size="21" font-weight="700" text-anchor="start" class="sbt">Läge</text>
+<text x="536" y="358" font-size="15" text-anchor="start" class="s">en lägesrapport</text>
+<text x="536" y="380" font-size="15" text-anchor="start" class="s">per område</text>
+<rect class="b sort" x="270" y="432" width="232" height="130" rx="14"/>
+<text x="288" y="470" font-size="21" font-weight="700" text-anchor="start" class="sbt">Anteckningar</text>
+<text x="288" y="504" font-size="15" text-anchor="start" class="s">idéer och det</text>
+<text x="288" y="526" font-size="15" text-anchor="start" class="s">du lärt dig</text>
+<rect class="b sort" x="518" y="432" width="232" height="130" rx="14"/>
+<text x="536" y="470" font-size="21" font-weight="700" text-anchor="start" class="sbt">Förslag</text>
+<text x="536" y="504" font-size="15" text-anchor="start" class="s">projekten föreslår,</text>
+<text x="536" y="526" font-size="15" text-anchor="start" class="s">förvaltaren beslutar</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M268 210 H 204"/>
+<text x="236" y="196" font-size="15" text-anchor="middle" class="s">läser</text>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M204 290 C 236 290 236 360 268 360"/>
+<text x="236" y="344" font-size="15" text-anchor="end" class="s">föreslår</text>
+<path class="l own" d="M752 235 H 796"/>
+<text x="775" y="220" font-size="15" text-anchor="middle" class="s">äger</text>
+<rect class="b not" x="30" y="600" width="940" height="270" rx="18"/>
+<rect class="tagg sbtag" x="54" y="636" width="120" height="36" rx="18"/>
+<text x="114" y="660" font-size="17" font-weight="700" text-anchor="middle" class="sbt">Kontext</text>
+<text x="196" y="649" font-size="17" text-anchor="start">det Claude har framför sig när den svarar. Second brain är kontext som</text>
+<text x="196" y="672" font-size="17" text-anchor="start">alla projekt delar.</text>
+<rect class="tagg sbtag" x="54" y="712" width="120" height="36" rx="18"/>
+<text x="114" y="736" font-size="17" font-weight="700" text-anchor="middle" class="sbt">Minne</text>
+<text x="196" y="725" font-size="17" text-anchor="start">det som finns kvar mellan chattar. Här ligger det öppet, så du kan läsa</text>
+<text x="196" y="748" font-size="17" text-anchor="start">och rätta det.</text>
+<rect class="tagg sbtag" x="54" y="788" width="120" height="36" rx="18"/>
+<text x="114" y="812" font-size="17" font-weight="700" text-anchor="middle" class="sbt">Var</text>
+<text x="196" y="801" font-size="17" text-anchor="start">ett ark eller en mapp i molnet, så att du når det från datorn och</text>
+<text x="196" y="824" font-size="17" text-anchor="start">mobilen.</text>
+</g>
+</g>
+<g class="mal" data-mal="mat">
+<g transform="translate(430.0,794.75) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="560.0,876.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Mat och inköp</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt i området Vardag</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">väljer, ändrar, beställer</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Det som tar slut</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">från vilken chatt som helst,</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">blir en rad i loggen</text>
+<rect class="b sb" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">profil · hushållet</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">allergier, budget</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Matbutiken</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">Claude fyller korgen,</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">du beställer</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">hushållet, vad ni inte äter, inget köps utan ditt ja</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Matarket</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">lagret och loggen</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">veckomeny · inköpslista</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">recept som text</text>
+<text x="340" y="460" font-size="15" text-anchor="start" class="s">_original/ orörda</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">vad ska jag laga i dag</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">veckans meny</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">fyll korgen</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">veckomeny · recept med egen twist</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Arket ligger i molnet, så</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">att mobilen når det.</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">Claude föreslår, du</text>
+<text x="30" y="566" font-size="15" font-weight="600" text-anchor="start" class="s">bestämmer.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="86" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Sön 16</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser lagret och kalendern  →  menyförslag och inköpslista</text>
+<rect class="vantar" x="968.4" y="627" width="105.60000000000001" height="24" rx="12"/>
+<text x="1021.2" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du väljer</text>
+<text x="220" y="672" font-size="15" font-weight="600" text-anchor="start">Mån 18</text>
+<text x="370" y="672" font-size="15" text-anchor="start" class="s">läser den godkända listan  →  fyller korgen, datorn på</text>
+<rect class="vantar" x="943.2" y="655" width="130.8" height="24" rx="12"/>
+<text x="1008.6" y="672" font-size="14" font-weight="600" text-anchor="middle" class="vt">du beställer</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">digitala kvitton som</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">uppdaterar lagret</text>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">du säger till</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">väntar på ditt ja</text>
+</g>
+</g>
+<g class="mal" data-mal="ekonomi">
+<g transform="translate(430.0,886.75) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="560.0,968.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Privatekonomi</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt i området Vardag, med dina egna siffror</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">laddar ned, förklarar, bestämmer</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Kontoutdrag</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">du laddar ned, eller en</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">egen koppling hämtar</text>
+<rect class="b sb" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">profil · mål</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">det som är viktigt för dig</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Banken</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">sparande, betalningar,</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">uppsägningar</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">kategorier, målet, bara läsa, inga råd</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Ekonomimappen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">ekonomiarket</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">fasta kostnader</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">_original/ kontoutdrag</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">månadskollen</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">budgeten</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">inför ett stort köp</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">månadsrapport · budget · lägesrapport</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Claude flyttar inga</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">pengar. Ändringar i banken</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">gör du.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="86" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Den 25:e</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser kontoutdraget i mappen  →  kategorier och avvikelser i arket</text>
+<rect class="vantar" x="943.2" y="627" width="130.8" height="24" rx="12"/>
+<text x="1008.6" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du förklarar</text>
+<text x="220" y="672" font-size="15" font-weight="600" text-anchor="start">Varje måndag</text>
+<text x="370" y="672" font-size="15" text-anchor="start" class="s">läser fakturor i mejlen  →  förfallodagar i arket</text>
+<rect class="vantar" x="960.0" y="655" width="114.0" height="24" rx="12"/>
+<text x="1017.0" y="672" font-size="14" font-weight="600" text-anchor="middle" class="vt">du betalar</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">kontoutdragen direkt från</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">banken (PSD2)</text>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">laddas ned eller hämtas</text>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du gör själv</text>
+</g>
+</g>
+<g class="mal" data-mal="veckorapport">
+<g transform="translate(760.0,329.75) scale(0.23214285714285715)" data-fr="0.6,0.82" data-w="260" data-h="162.5" data-c="890.0,411.0" class="niva3">
+<rect class="bakom" x="-2240" y="-1400" width="5600" height="3500"/>
+<rect class="b kort " x="0" y="0" width="1120" height="700" rx="40"/>
+<text x="40" y="62" font-size="34" font-weight="700" text-anchor="start" class="pt">Ett arbetsflöde: veckorapporten</text>
+<text x="40" y="96" font-size="18" text-anchor="start" class="s">ett projekt för något du gör varje vecka, där jobbet tillåter</text>
+<rect class="b du" x="800" y="22" width="290" height="74" rx="16"/>
+<text x="945" y="54" font-size="24" font-weight="700" text-anchor="middle">Du</text>
+<text x="945" y="82" font-size="16" text-anchor="middle" class="s">granskar och skickar</text>
+<rect class="b ext" x="30" y="150" width="240" height="120" rx="16"/>
+<text x="50" y="190" font-size="22" font-weight="700" text-anchor="start">Mejl och kalender</text>
+<text x="50" y="218" font-size="16" text-anchor="start" class="s">veckans möten och</text>
+<text x="50" y="240" font-size="16" text-anchor="start" class="s">beslut, via koppling</text>
+<rect class="b cb" x="30" y="310" width="240" height="120" rx="16"/>
+<text x="50" y="350" font-size="22" font-weight="700" text-anchor="start" class="cbt">Company brain</text>
+<text x="50" y="378" font-size="16" text-anchor="start" class="s">bolagets mallar, regler</text>
+<text x="50" y="400" font-size="16" text-anchor="start" class="s">läses, kopieras inte</text>
+<rect class="b ext" x="850" y="430" width="240" height="120" rx="16"/>
+<text x="870" y="470" font-size="22" font-weight="700" text-anchor="start">Chefen</text>
+<text x="870" y="498" font-size="16" text-anchor="start" class="s">läser rapporten</text>
+<text x="870" y="520" font-size="16" text-anchor="start" class="s">varje fredag</text>
+<rect class="b grans" x="300" y="130" width="520" height="474" rx="26"/>
+<text x="322" y="162" font-size="17" font-weight="600" text-anchor="start" class="s">I projektet</text>
+<rect class="b inre" x="320" y="178" width="480" height="84" rx="14"/>
+<text x="340" y="212" font-size="22" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="683.04" y="198.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="734.52" y="212" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="340" y="240" font-size="15" text-anchor="start" class="s">jobbets regler för AI, formatet, vem som läser</text>
+<rect class="b inre" x="320" y="278" width="232" height="214" rx="14"/>
+<text x="340" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Arbetsmappen</text>
+<rect class="tagg" x="444.32" y="328.35" width="95.68" height="19.5" rx="9.75"/>
+<text x="492.15999999999997" y="342" font-size="13" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="340" y="376" font-size="15" text-anchor="start" class="s">förra veckornas rapporter</text>
+<text x="340" y="404" font-size="15" text-anchor="start" class="s">veckans anteckningar</text>
+<text x="340" y="432" font-size="15" text-anchor="start" class="s">mallen, _original/ orörda</text>
+<rect class="b inre" x="568" y="278" width="232" height="214" rx="14"/>
+<text x="588" y="312" font-size="22" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="721.44" y="298.35" width="66.56" height="19.5" rx="9.75"/>
+<text x="754.72" y="312" font-size="13" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="588" y="336" width="18" height="14" rx="4"/>
+<text x="614" y="348" font-size="15" text-anchor="start" class="s">en tråd per vecka</text>
+<rect class="bubbla" x="588" y="366" width="18" height="14" rx="4"/>
+<text x="614" y="378" font-size="15" text-anchor="start" class="s">förbereda ett möte</text>
+<rect class="bubbla" x="588" y="396" width="18" height="14" rx="4"/>
+<text x="614" y="408" font-size="15" text-anchor="start" class="s">öppna punkter</text>
+<rect class="b inre" x="320" y="508" width="480" height="84" rx="14"/>
+<text x="340" y="542" font-size="22" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="712.16" y="528.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="749.08" y="542" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="340" y="570" font-size="15" text-anchor="start" class="s">veckans rapport · utkast</text>
+<text x="30" y="500" font-size="15" font-weight="600" text-anchor="start" class="s">Kolla först vad</text>
+<text x="30" y="522" font-size="15" font-weight="600" text-anchor="start" class="s">arbetsplatsen tillåter.</text>
+<text x="30" y="544" font-size="15" font-weight="600" text-anchor="start" class="s">Utan koppling klistrar du</text>
+<text x="30" y="566" font-size="15" font-weight="600" text-anchor="start" class="s">in veckans punkter.</text>
+<rect class="b auto" x="30" y="608" width="1060" height="58" rx="16"/>
+<g class="klocka"><circle cx="60" cy="638" r="13"/><path d="M60 630.85 V 638 L 65.85 641.9"/></g>
+<text x="84" y="644" font-size="18" font-weight="700" text-anchor="start" class="pt">Av sig själv</text>
+<text x="220" y="644" font-size="15" font-weight="600" text-anchor="start">Fre 07</text>
+<text x="370" y="644" font-size="15" text-anchor="start" class="s">läser veckans mejl, kalender och anteckningar  →  utkast i formatet</text>
+<rect class="vantar" x="951.6" y="627" width="122.4" height="24" rx="12"/>
+<text x="1012.8" y="644" font-size="14" font-weight="600" text-anchor="middle" class="vt">du granskar</text>
+<text x="850" y="566" font-size="15" font-weight="700" text-anchor="start" class="pt">Går också att koppla</text>
+<text x="850" y="584" font-size="14" text-anchor="start" class="s">ärenden i Jira, Asana eller</text>
+<text x="850" y="601" font-size="14" text-anchor="start" class="s">Linear</text>
+<path class="l write auto" d="M272 210 C 300 210 296 330 318 330"/>
+<text x="150" y="140" font-size="15" text-anchor="middle" class="s">hämtas fredag morgon</text>
+<g class="klocka"><circle cx="50.0" cy="135" r="9"/><path d="M50.0 130.05 V 135 L 54.05 137.7"/></g>
+<path class="l read" marker-end="url(#sy-bred-read)" d="M272 370 C 292 370 296 230 318 224"/>
+<text x="150" y="456" font-size="15" text-anchor="middle" class="s">läses</text>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M900 98 C 900 200 860 320 803 330"/>
+<path class="l write" marker-end="url(#sy-bred-write)" d="M802 550 C 830 550 830 490 848 490"/>
+<path class="l you" marker-end="url(#sy-bred-you)" d="M1040 98 V 428"/>
+<text x="1028" y="280" font-size="15" text-anchor="end" class="s">du skickar</text>
+</g>
+</g>
+</svg><svg class="sy-svg sy-smal" viewBox="0 0 1080 2240" data-kam='{"alla":[0,0,1080,2240],"personligt":[20,130,960,1290],"bolag":[20,1480,960,740],"plugget":[50,280,430,680],"kurs":[65,350,400,500],"kursb":[65,866,195,80],"exjobb":[270.0,784.125,195,243.75],"forv":[510,75,440,550],"sb":[510,298,440,550],"karriar":[510,730,440,230],"jobbsok":[521.0,608.5,420,525.0],"vardag":[50,990,430,400],"mat":[70.0,892.25,390,487.5],"ekonomi":[70,1224,390,140],"jobbet":[510,990,440,400],"veckorapport":[526.0,853.0,408,510.0],"kundanalys":[526,1168,408,92],"delat":[526,1274,408,100],"delade":[50,1620,900,190],"kunda":[70,1690,270,100],"kundb":[360,1690,270,100],"intern":[650,1690,280,100],"cb":[50,1840,900,200],"bforv":[50,2066,900,120],"jobb-bolag":[20,980,1060,1240]}' data-inre="kurs exjobb forv sb jobbsok mat veckorapport" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Två AI-system som arbetar ihop. Ditt personliga AI-system i ditt eget konto har områden med projekt: plugget med en kurs per projekt, jobbet med dina egna arbetsflöden, karriären och vardagen. Projekten delar ett second brain som en förvaltare håller ordning på. Bolagets AI-system i jobbets konto har ett company brain med kunder, mallar och regler, en förvaltare och delade projekt som flera arbetar i. Dina jobbprojekt läser company brain, du arbetar i de delade projekten och föreslår ändringar som bolagets förvaltare bestämmer om. Bolagets data stannar hos bolaget. Inzoomat: ett kursprojekt med instruktioner, kursmappen som text, trådar och artefakter, som hämtar material från lärplattformen.">
+<defs><marker id="sy-smal-read" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil read" d="M0 0 L10 5 L0 10 z"/></marker><marker id="sy-smal-write" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil write" d="M0 0 L10 5 L0 10 z"/></marker><marker id="sy-smal-you" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="pil you" d="M0 0 L10 5 L0 10 z"/></marker></defs>
+<g data-f="koppling">
+<rect class="b du" x="360" y="16" width="360" height="84" rx="18"/>
+<text x="540" y="56" font-size="34" font-weight="700" text-anchor="middle">Du</text>
+<text x="540" y="86" font-size="22" text-anchor="middle" class="s">en person, flera roller</text>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M540 100 V 126"/>
+</g>
+<g data-f="" class="mal" data-mal="personligt">
+<rect class="b region hit" x="20" y="130" width="960" height="1290" rx="40"/>
+<text x="50" y="200" font-size="52" font-weight="700" text-anchor="start">Ditt personliga AI-system</text>
+<text x="50" y="240" font-size="26" text-anchor="start" class="s">ditt eget konto · dator och mobil</text>
+</g>
+<g data-f="" class="mal" data-mal="bolag">
+<rect class="b region bolag hit" x="20" y="1480" width="960" height="740" rx="40"/>
+<text x="50" y="1550" font-size="52" font-weight="700" text-anchor="start">Bolagets AI-system</text>
+<text x="50" y="1590" font-size="26" text-anchor="start" class="s">jobbets konto · delas av alla</text>
+</g>
+<g data-f="omr" class="mal" data-mal="plugget">
+<rect class="b omrade valfri hit" x="50" y="280" width="430" height="680" rx="28"/>
+<text x="74" y="332" font-size="40" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="430">Plugget</text>
+</g>
+<g data-f="omr">
+<g class="mal" data-mal="kurs">
+<rect class="b proj start" x="65" y="350" width="400" height="500" rx="16"/>
+<text x="90" y="400" font-size="34" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="400" data-h="500" data-c="265,600">Kurs A</text>
+<text x="90" y="440" font-size="24" text-anchor="start" class="s" data-in="1.25,1.6" data-frut="0.5,0.68" data-w="400" data-h="500" data-c="265,600">ett projekt per kurs</text>
+<g transform="translate(380,370) scale(1.8)" data-frut="0.5,0.68" data-w="400" data-h="500" data-c="265,600"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<text x="90" y="820" font-size="26" font-weight="600" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="400" data-h="500" data-c="265,600">börja här</text>
+</g>
+<g data-f="" class="mal" data-mal="kursb">
+<rect class="b proj" x="65" y="866" width="195" height="80" rx="12"/>
+<text x="85.8" y="906.3" font-size="26" font-weight="700" text-anchor="start" class="pt">Kurs B</text>
+<g transform="translate(184.60000000000002,884.2) scale(1.5294117647058822)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="exjobb">
+<rect class="b proj streck" x="270" y="866" width="195" height="80" rx="12"/>
+<text x="290.8" y="906.3" font-size="26" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="195" data-h="80" data-c="367.5,906.0">Exjobb</text>
+<g transform="translate(389.6,884.2) scale(1.5294117647058822)" data-frut="0.5,0.68" data-w="195" data-h="80" data-c="367.5,906.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="195" data-h="80" data-c="367.5,906.0"><circle cx="363.6" cy="906.3" r="13.0"/><path d="M363.6 899.15 V 906.3 L 369.45000000000005 910.1999999999999"/></g>
+</g>
+</g>
+<g data-f="sb" class="mal" data-mal="forv">
+<rect class="b forv" x="510" y="280" width="440" height="140" rx="22"/>
+<text x="534" y="336" font-size="38" font-weight="700" text-anchor="start" class="ft" data-frut="0.5,0.68" data-w="440" data-h="140" data-c="730,350">Förvaltare</text>
+<text x="534" y="376" font-size="24" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="440" data-h="140" data-c="730,350">äger second brain</text>
+</g>
+<g data-f="sb">
+<path class="l own" d="M730 420 V 446"/>
+</g>
+<g data-f="sb" class="mal" data-mal="sb">
+<rect class="b sb" x="510" y="446" width="440" height="254" rx="24"/>
+<text x="534" y="504" font-size="42" font-weight="700" text-anchor="start" class="sbt" data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573">Second brain</text>
+<text x="534" y="544" font-size="24" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573">det projekten delar</text>
+<text x="534" y="596" font-size="24" text-anchor="start" data-in="1.25,1.6" data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573">profil · regler</text>
+<text x="534" y="632" font-size="24" text-anchor="start" data-in="1.25,1.6" data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573">uppgifter · läge</text>
+<text x="534" y="668" font-size="24" text-anchor="start" data-in="1.25,1.6" data-frut="0.5,0.68" data-w="440" data-h="254" data-c="730,573">anteckningar</text>
+</g>
+<g data-f="omr" class="mal" data-mal="karriar">
+<rect class="b omrade valfri hit" x="510" y="730" width="440" height="230" rx="28"/>
+<text x="534" y="780" font-size="38" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="440">Karriär</text>
+</g>
+<g data-f="omr">
+<g data-f="" class="mal" data-mal="jobbsok">
+<rect class="b proj" x="526" y="806" width="410" height="130" rx="12"/>
+<text x="546.0" y="844.75" font-size="25" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="410" data-h="130" data-c="731.0,871.0">Jobbsök</text>
+<text x="546.0" y="874.75" font-size="19.5" text-anchor="start" class="s" data-frut="0.5,0.68" data-w="410" data-h="130" data-c="731.0,871.0">CV och nätverk ingår</text>
+<g transform="translate(863.5,823.5) scale(1.4705882352941178)" data-frut="0.5,0.68" data-w="410" data-h="130" data-c="731.0,871.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="410" data-h="130" data-c="731.0,871.0"><circle cx="838.5" cy="844.75" r="12.5"/><path d="M838.5 837.875 V 844.75 L 844.125 848.5"/></g>
+</g>
+</g>
+<g data-f="omr" class="mal" data-mal="vardag">
+<rect class="b omrade valfri hit" x="50" y="990" width="430" height="400" rx="28"/>
+<text x="74" y="1042" font-size="40" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="430">Vardag</text>
+</g>
+<g data-f="omr">
+<g data-f="" class="mal" data-mal="mat">
+<rect class="b proj" x="70" y="1066" width="390" height="140" rx="12"/>
+<text x="92.4" y="1109.4" font-size="28" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="390" data-h="140" data-c="265.0,1136.0">Mat och inköp</text>
+<g transform="translate(378.8,1085.6) scale(1.6470588235294117)" data-frut="0.5,0.68" data-w="390" data-h="140" data-c="265.0,1136.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="390" data-h="140" data-c="265.0,1136.0"><circle cx="350.8" cy="1109.4" r="14.0"/><path d="M350.8 1101.7 V 1109.4 L 357.1 1113.6000000000001"/></g>
+</g>
+<g data-f="" class="mal" data-mal="ekonomi">
+<rect class="b proj" x="70" y="1224" width="390" height="140" rx="12"/>
+<text x="92.4" y="1267.4" font-size="28" font-weight="700" text-anchor="start" class="pt">Privatekonomi</text>
+<g transform="translate(378.8,1243.6) scale(1.6470588235294117)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+</g>
+<g data-f="jobb" class="mal" data-mal="jobbet">
+<rect class="b omrade valfri hit" x="510" y="990" width="440" height="400" rx="28"/>
+<text x="534" y="1042" font-size="40" font-weight="700" text-anchor="start" data-frut="0.85,1.05" data-w="440">Jobbet</text>
+</g>
+<g data-f="jobb">
+<g data-f="" class="mal" data-mal="veckorapport">
+<rect class="b proj" x="526" y="1062" width="408" height="92" rx="12"/>
+<text x="547.6" y="1103.85" font-size="27" font-weight="700" text-anchor="start" class="pt" data-frut="0.5,0.68" data-w="408" data-h="92" data-c="730.0,1108.0">Veckorapport</text>
+<g transform="translate(855.7,1080.9) scale(1.588235294117647)" data-frut="0.5,0.68" data-w="408" data-h="92" data-c="730.0,1108.0"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+<g class="klocka" data-frut="0.5,0.68" data-w="408" data-h="92" data-c="730.0,1108.0"><circle cx="828.7" cy="1103.85" r="13.5"/><path d="M828.7 1096.425 V 1103.85 L 834.7750000000001 1107.8999999999999"/></g>
+</g>
+<g data-f="" class="mal" data-mal="kundanalys">
+<rect class="b proj" x="526" y="1168" width="408" height="92" rx="12"/>
+<text x="547.6" y="1209.85" font-size="27" font-weight="700" text-anchor="start" class="pt">Kundanalys</text>
+<g transform="translate(855.7,1186.9) scale(1.588235294117647)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="delat">
+<rect class="b proj spok" x="526" y="1274" width="408" height="100" rx="12"/>
+<text x="547.6" y="1315.85" font-size="27" font-weight="700" text-anchor="start" class="pt">Kund A, delat</text>
+<g transform="translate(855.7,1292.9) scale(1.588235294117647)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+</g>
+<g data-f="sb" data-in="1.25,1.6">
+<path class="l read" marker-end="url(#sy-smal-read)" d="M480 560 H 508"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M730 730 V 702"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M480 1000 L 560 702"/>
+</g>
+<g data-f="bolag" class="mal" data-mal="delade">
+<rect class="b omrade hit" x="50" y="1620" width="900" height="190" rx="28"/>
+<text x="74" y="1668" font-size="36" font-weight="700" text-anchor="start">Delade projekt</text>
+</g>
+<g data-f="bolag">
+<g data-f="" class="mal" data-mal="kunda">
+<rect class="b proj" x="70" y="1690" width="270" height="100" rx="12"/>
+<text x="91.6" y="1731.85" font-size="27" font-weight="700" text-anchor="start" class="pt">Kund A</text>
+<g transform="translate(261.7,1708.9) scale(1.588235294117647)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="kundb">
+<rect class="b proj" x="360" y="1690" width="270" height="100" rx="12"/>
+<text x="381.6" y="1731.85" font-size="27" font-weight="700" text-anchor="start" class="pt">Kund B</text>
+<g transform="translate(551.7,1708.9) scale(1.588235294117647)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+<g data-f="" class="mal" data-mal="intern">
+<rect class="b proj" x="650" y="1690" width="280" height="100" rx="12"/>
+<text x="671.6" y="1731.85" font-size="27" font-weight="700" text-anchor="start" class="pt">Intern</text>
+<g transform="translate(851.7,1708.9) scale(1.588235294117647)"><path class="mapp" d="M0 4h12l4 4h22v20h-38z"/><rect class="mapp-rad" x="5" y="13" width="26" height="2" rx="1"/><rect class="mapp-rad" x="5" y="18" width="20" height="2" rx="1"/><rect class="mapp-rad" x="5" y="23" width="14" height="2" rx="1"/></g>
+</g>
+</g>
+<g data-f="bolag" class="mal" data-mal="cb">
+<rect class="b cb" x="50" y="1840" width="900" height="200" rx="24"/>
+<text x="74" y="1900" font-size="44" font-weight="700" text-anchor="start" class="cbt">Company brain</text>
+<text x="74" y="1942" font-size="26" text-anchor="start" class="s">bolagets gemensamma kunskap</text>
+<text x="74" y="1996" font-size="26" text-anchor="start" data-in="1.25,1.6">kunder · mallar · regler · beslut</text>
+</g>
+<g data-f="bolag">
+<path class="l own" d="M500 2040 V 2066"/>
+</g>
+<g data-f="bolag" class="mal" data-mal="bforv">
+<rect class="b forv" x="50" y="2066" width="900" height="120" rx="22"/>
+<text x="74" y="2120" font-size="38" font-weight="700" text-anchor="start" class="ft">Förvaltare</text>
+<text x="74" y="2160" font-size="24" text-anchor="start" class="s">äger company brain, fastställer förslag</text>
+</g>
+<g data-f="bolag" data-in="1.25,1.6">
+<path class="l read" marker-end="url(#sy-smal-read)" d="M205 1838 V 1792"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M495 1838 V 1792"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M790 1838 V 1792"/>
+</g>
+<g data-f="koppling">
+<path class="l you" marker-end="url(#sy-smal-you)" d="M730 1376 V 1688"/>
+<text x="746" y="1456" font-size="26" font-weight="600" text-anchor="start">arbetar i</text>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M952 1940 H 1004 V 1120 H 954"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M952 1060 H 1052 V 2126 H 954"/>
+<text class="rot" font-size="24" font-weight="600" transform="translate(1032 1560) rotate(-90)" text-anchor="middle">läser</text>
+<text class="rot" font-size="24" font-weight="600" transform="translate(1074 1860) rotate(-90)" text-anchor="middle">föreslår</text>
+</g>
+<g class="mal" data-mal="kurs">
+<g transform="translate(65,350) scale(0.6666666666666666)" data-fr="0.6,0.82" data-w="400" data-h="500.0" data-c="265.0,600.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort " x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="pt">Kursprojektet</text>
+<rect class="b ext" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start">Lärplattformen</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">kursplan, föreläsningar</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">frågar, skriver, lämnar in</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">vem du är, hur kursen examineras, vad Claude</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Kursmappen</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">föreläsningar som text</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">boken, ett kapitel per f</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">gamla tentor</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">studieplan</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">tentaplugg</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">inlämning</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">sammanfattningar · övningstentor · studieplanen</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">PDF:er blir text en gång. Sedan räcker en kort frå</text>
+<rect class="b sb" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">profil · terminen</text>
+<rect class="b ext" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start">Examination</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">tenta, inlämning, presentation</text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+<g class="mal" data-mal="exjobb">
+<g transform="translate(270.0,784.125) scale(0.325)" data-fr="0.6,0.82" data-w="195" data-h="243.8" data-c="367.5,906.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort " x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="pt">Examensarbetet</text>
+<rect class="b ext" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start">Lärplattformen</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">riktlinjer, mall</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">väljer, skriver, bestämmer</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">kraven, faserna, du är författaren</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Exjobbsmappen</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">kraven som text</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">planen och loggen</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">källor, data, skript</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">en tråd per fas</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">inför handledning</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">källor och metod</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">planen · analys och figurer · respons på din tex</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">Claude föreslår och förklarar. Du skriver och är f</text>
+<rect class="b ext" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start">Källor och data</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">artiklar som text,</text>
+<rect class="b ext" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start">Handledaren</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">respons efter varje fas, sist </text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+<g class="mal" data-mal="forv">
+<g transform="translate(510,75) scale(0.7333333333333333)" data-fr="0.6,0.82" data-w="440" data-h="550.0" data-c="730.0,350.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort forvk" x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="ft">Förvaltaren</text>
+<rect class="b proj" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start" class="pt">Förslag</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">från projekten</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">fastställer, säger ja</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">vad som får ändras, hur förslag prövas</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Loggen</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">vad som ändrats och varf</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">upphävt markeras,</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">raderas aldrig</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">städrunda</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">fastställ förslag</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">självvärdering</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">städförslag · lägesrapport</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">Bara förvaltaren skriver i second brain. Det kalla</text>
+<rect class="b proj" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start" class="pt">Lägesrapporter</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">projektens läge,</text>
+<rect class="b sb" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">det som är fastställt</text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+<g class="mal" data-mal="sb">
+<g transform="translate(510,298) scale(0.7333333333333333)" data-fr="0.6,0.82" data-w="440" data-h="550.0" data-c="730.0,573.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort sbk" x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="48" font-size="30" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="24" y="78" font-size="16" text-anchor="start" class="s">delad kontext för alla projekt</text>
+<rect class="b proj" x="24" y="100" width="262" height="70" rx="12"/>
+<text x="40" y="132" font-size="20" font-weight="700" text-anchor="start" class="pt">Projekten</text>
+<text x="40" y="156" font-size="14" text-anchor="start" class="s">läser och föreslår</text>
+<rect class="b forv" x="314" y="100" width="262" height="70" rx="12"/>
+<text x="330" y="132" font-size="20" font-weight="700" text-anchor="start" class="ft">Förvaltaren</text>
+<text x="330" y="156" font-size="14" text-anchor="start" class="s">fastställer och städar</text>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 172 V 196"/>
+<path class="l own" d="M445 172 V 196"/>
+<rect class="b sort" x="24" y="198" width="262" height="92" rx="12"/>
+<text x="38" y="228" font-size="19" font-weight="700" text-anchor="start" class="sbt">Profil</text>
+<text x="38" y="254" font-size="13.5" text-anchor="start" class="s">vem du är, mål,</text>
+<text x="38" y="274" font-size="13.5" text-anchor="start" class="s">hur du lär dig</text>
+<rect class="b sort" x="314" y="198" width="262" height="92" rx="12"/>
+<text x="328" y="228" font-size="19" font-weight="700" text-anchor="start" class="sbt">Regler</text>
+<text x="328" y="254" font-size="13.5" text-anchor="start" class="s">hur Claude arbetar,</text>
+<text x="328" y="274" font-size="13.5" text-anchor="start" class="s">i alla projekt</text>
+<rect class="b sort" x="24" y="302" width="262" height="92" rx="12"/>
+<text x="38" y="332" font-size="19" font-weight="700" text-anchor="start" class="sbt">Uppgifter</text>
+<text x="38" y="358" font-size="13.5" text-anchor="start" class="s">att göra, från</text>
+<text x="38" y="378" font-size="13.5" text-anchor="start" class="s">alla områden</text>
+<rect class="b sort" x="314" y="302" width="262" height="92" rx="12"/>
+<text x="328" y="332" font-size="19" font-weight="700" text-anchor="start" class="sbt">Läge</text>
+<text x="328" y="358" font-size="13.5" text-anchor="start" class="s">en lägesrapport</text>
+<text x="328" y="378" font-size="13.5" text-anchor="start" class="s">per område</text>
+<rect class="b sort" x="24" y="406" width="262" height="92" rx="12"/>
+<text x="38" y="436" font-size="19" font-weight="700" text-anchor="start" class="sbt">Anteckningar</text>
+<text x="38" y="462" font-size="13.5" text-anchor="start" class="s">idéer och det</text>
+<text x="38" y="482" font-size="13.5" text-anchor="start" class="s">du lärt dig</text>
+<rect class="b sort" x="314" y="406" width="262" height="92" rx="12"/>
+<text x="328" y="436" font-size="19" font-weight="700" text-anchor="start" class="sbt">Förslag</text>
+<text x="328" y="462" font-size="13.5" text-anchor="start" class="s">projekten föreslår,</text>
+<text x="328" y="482" font-size="13.5" text-anchor="start" class="s">förvaltaren beslutar</text>
+<rect class="b not" x="24" y="518" width="552" height="212" rx="14"/>
+<text x="40" y="556" font-size="16" font-weight="700" text-anchor="start" class="sbt">Kontext</text>
+<text x="40" y="578" font-size="13.5" text-anchor="start" class="s">det Claude har framför sig när den svarar. Second brain</text>
+<text x="40" y="597" font-size="13.5" text-anchor="start" class="s">är kontext som alla projekt delar.</text>
+<text x="40" y="620" font-size="16" font-weight="700" text-anchor="start" class="sbt">Minne</text>
+<text x="40" y="642" font-size="13.5" text-anchor="start" class="s">det som finns kvar mellan chattar. Här ligger det</text>
+<text x="40" y="661" font-size="13.5" text-anchor="start" class="s">öppet, så du kan läsa och rätta det.</text>
+<text x="40" y="684" font-size="16" font-weight="700" text-anchor="start" class="sbt">Var</text>
+<text x="40" y="706" font-size="13.5" text-anchor="start" class="s">ett ark eller en mapp i molnet, så att du når det från</text>
+<text x="40" y="725" font-size="13.5" text-anchor="start" class="s">datorn och mobilen.</text>
+</g>
+</g>
+<g class="mal" data-mal="jobbsok">
+<g transform="translate(521.0,608.5) scale(0.7)" data-fr="0.6,0.82" data-w="420" data-h="525.0" data-c="731.0,871.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort " x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="pt">Jobbsök</text>
+<rect class="b ext" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start">Annonser</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">Platsbanken och jobbmejl</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">väljer, skriver, skickar</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">vad du söker, din ton, inget skickas utan di</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Jobbmappen</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">grund-CV och erfarenhete</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">brev och mallar</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">skickat, per ansökan</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">en tråd per ansökan</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">intervjuträning</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">nätverk och kontakter</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">anpassat CV · brev · förberedelser</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">Allt om dig finns redan. Varje ansökan börjar inte</text>
+<rect class="b sb" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">profil · erfarenheter</text>
+<rect class="b ext" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start">Arbetsgivaren</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">ansökan, intervju och kontakte</text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+<g class="mal" data-mal="mat">
+<g transform="translate(70.0,892.25) scale(0.65)" data-fr="0.6,0.82" data-w="390" data-h="487.5" data-c="265.0,1136.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort " x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="pt">Mat och inköp</text>
+<rect class="b ext" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start">Det som tar slut</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">från vilken chatt som helst</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">väljer, ändrar, beställer</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">hushållet, vad ni inte äter, inget köps utan</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Matarket</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">lagret och loggen</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">veckomeny · inköpslista</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">recept som text</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">vad ska jag laga i dag</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">veckans meny</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">fyll korgen</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">veckomeny · recept med egen twist</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">Arket ligger i molnet, så att mobilen når det. Cla</text>
+<rect class="b sb" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start" class="sbt">Second brain</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">profil · hushållet</text>
+<rect class="b ext" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start">Matbutiken</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">Claude fyller korgen, du bestä</text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+<g class="mal" data-mal="veckorapport">
+<g transform="translate(526.0,853.0) scale(0.68)" data-fr="0.6,0.82" data-w="408" data-h="510.0" data-c="730.0,1108.0" class="niva3">
+<rect class="bakom" x="-1200" y="-1500" width="3000" height="3750"/>
+<rect class="b kort " x="0" y="0" width="600" height="750" rx="30"/>
+<text x="24" y="46" font-size="28" font-weight="700" text-anchor="start" class="pt">Veckorapporten</text>
+<rect class="b ext" x="24" y="70" width="300" height="74" rx="14"/>
+<text x="40" y="100" font-size="21" font-weight="700" text-anchor="start">Mejl och kalender</text>
+<text x="40" y="126" font-size="14" text-anchor="start" class="s">veckans möten och</text>
+<rect class="b du" x="344" y="70" width="232" height="74" rx="14"/>
+<text x="460" y="100" font-size="21" font-weight="700" text-anchor="middle">Du</text>
+<text x="460" y="126" font-size="14" text-anchor="middle" class="s">granskar och skickar</text>
+<rect class="b grans" x="24" y="170" width="552" height="440" rx="22"/>
+<rect class="b inre" x="42" y="190" width="516" height="72" rx="12"/>
+<text x="60" y="220" font-size="21" font-weight="700" text-anchor="start" class="pt">Instruktioner</text>
+<rect class="tagg" x="441.03999999999996" y="206.35" width="102.96000000000001" height="19.5" rx="9.75"/>
+<text x="492.52" y="220" font-size="13" text-anchor="middle" class="tg">systemprompt</text>
+<text x="60" y="246" font-size="14" text-anchor="start" class="s">jobbets regler för AI, formatet, vem som läs</text>
+<rect class="b inre" x="42" y="276" width="250" height="184" rx="12"/>
+<text x="60" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Arbetsmappen</text>
+<rect class="tagg" x="191.68" y="321.4" width="88.32" height="18.0" rx="9.0"/>
+<text x="235.84" y="334" font-size="12" text-anchor="middle" class="tg">kunskapsbas</text>
+<text x="60" y="364" font-size="14" text-anchor="start" class="s">förra veckornas rapporte</text>
+<text x="60" y="390" font-size="14" text-anchor="start" class="s">veckans anteckningar</text>
+<text x="60" y="416" font-size="14" text-anchor="start" class="s">mallen, _original/ orörd</text>
+<rect class="b inre" x="308" y="276" width="250" height="184" rx="12"/>
+<text x="326" y="306" font-size="21" font-weight="700" text-anchor="start" class="pt">Trådar</text>
+<rect class="tagg" x="484.56" y="293.4" width="61.440000000000005" height="18.0" rx="9.0"/>
+<text x="515.28" y="306" font-size="12" text-anchor="middle" class="tg">chattar</text>
+<rect class="bubbla" x="326" y="334" width="16" height="13" rx="4"/>
+<text x="350" y="346" font-size="14" text-anchor="start" class="s">en tråd per vecka</text>
+<rect class="bubbla" x="326" y="362" width="16" height="13" rx="4"/>
+<text x="350" y="374" font-size="14" text-anchor="start" class="s">förbereda ett möte</text>
+<rect class="bubbla" x="326" y="390" width="16" height="13" rx="4"/>
+<text x="350" y="402" font-size="14" text-anchor="start" class="s">öppna punkter</text>
+<rect class="b inre" x="42" y="474" width="516" height="72" rx="12"/>
+<text x="60" y="504" font-size="21" font-weight="700" text-anchor="start" class="pt">Artefakter</text>
+<rect class="tagg" x="470.15999999999997" y="490.35" width="73.84" height="19.5" rx="9.75"/>
+<text x="507.08" y="504" font-size="13" text-anchor="middle" class="tg">resultat</text>
+<text x="60" y="530" font-size="14" text-anchor="start" class="s">veckans rapport · utkast</text>
+<text x="42" y="586" font-size="15" font-weight="600" text-anchor="start" class="s">Kolla först vad arbetsplatsen tillåter. Utan koppl</text>
+<rect class="b cb" x="24" y="640" width="262" height="90" rx="14"/>
+<text x="40" y="674" font-size="21" font-weight="700" text-anchor="start" class="cbt">Company brain</text>
+<text x="40" y="700" font-size="14" text-anchor="start" class="s">bolagets mallar, regler</text>
+<rect class="b ext" x="314" y="640" width="262" height="90" rx="14"/>
+<text x="330" y="674" font-size="21" font-weight="700" text-anchor="start">Chefen</text>
+<text x="330" y="700" font-size="14" text-anchor="start" class="s">läser rapporten varje fredag</text>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M120 146 V 158 H 33 V 366 H 40"/>
+<path class="l you" marker-end="url(#sy-smal-you)" d="M500 146 V 158 H 567 V 366 H 560"/>
+<path class="l read" marker-end="url(#sy-smal-read)" d="M155 638 V 612"/>
+<path class="l write" marker-end="url(#sy-smal-write)" d="M445 548 V 638"/>
+</g>
+</g>
+</svg></div>
+
+<span class="sy-etikett" aria-live="polite"></span>
+<span class="sy-tips">Tryck på en del i bilden för att zooma in</span>
+<span class="sy-hand" aria-hidden="true"><i class="sy-ring"></i><svg viewBox="0 0 24 24" width="34" height="34"><path d="M9 11V4.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V10.5m0-1a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a7 7 0 0 1-7 7h-1.2a6 6 0 0 1-4.6-2.2L4.6 15.6a1.6 1.6 0 0 1 2.4-2.1L9 15.5"/></svg></span>
+</div>
+</div>
+<div class="sy-text">
+
+<section class="sy-steg" data-etikett="Målbild, inte startpunkt" data-kam="alla" data-fokus="">
+<p class="niva">Målbilden</p>
+<h2>Två AI-system</h2>
+<p>Ditt eget, som följer dig genom plugget, jobbet och resten av livet. Och bolagets, som alla på jobbet delar.</p>
+<p>Båda är byggda av samma delar: <span class="tecken proj"></span>projekt, ett gemensamt minne (<span class="tecken sb"></span>second brain hos dig, <span class="tecken cb"></span>company brain hos bolaget) och en <span class="tecken forv"></span>förvaltare som håller ordning.</p>
+<p><b>Det här är en målbild, inte en startpunkt.</b> Ingen bygger allt på en gång, och för många räcker ett projekt.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Målbild, inte startpunkt" data-kam="alla" data-fokus="koppling">
+<p class="niva">Målbilden</p>
+<h2>Så arbetar de ihop</h2>
+<ul>
+<li>Dina jobbprojekt <b>läser</b> company brain: bolagets mallar, regler och kunder.</li>
+<li>I <b>delade projekt</b> arbetar du i bolagets system, tillsammans med kollegorna.</li>
+<li>Vill du ändra något i company brain <b>föreslår</b> du det. Bolagets förvaltare bestämmer.</li>
+</ul>
+<p>Bolagets data stannar hos bolaget. Ditt second brain får bara dina egna anteckningar.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Målbild: du väljer själv vilka delar" data-kam="personligt" data-fokus="omr jobb">
+<p class="niva">Ditt personliga system</p>
+<h2>Områden med projekt</h2>
+<p>Ett område per del av livet: plugget, jobbet, karriären, vardagen. I varje område finns ett eller flera projekt, ett för varje sak du gör ofta.</p>
+<p>Alla har inte plugg eller jobb, därför är områdena streckade: du har bara de som finns i ditt liv. Börja med ett projekt i det område du använder Claude mest.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Här börjar du: ett projekt" data-kam="kurs" data-fokus="">
+<p class="niva">Plugget, ett projekt inifrån</p>
+<h2>Ett kursprojekt</h2>
+<p>Kursmaterialet som text i en mapp, instruktioner om kursen och examinationen, och en tråd per sak du gör.</p>
+<p>Instruktionerna är projektets <b>systemprompt</b>: det Claude läser först i varje chatt. Mappen är projektets <b>kunskapsbas</b>.</p>
+<p class="sy-start"><b>För många räcker det här.</b> Ett projekt för det du gör mest, till exempel en kurs. Resten kan komma senare, eller aldrig.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="jobbsok" data-fokus="">
+<p class="niva">Karriär, ett projekt inifrån</p>
+<h2>Jobbsök</h2>
+<p>Ditt CV, dina brev och annonserna som text. En tråd per ansökan.</p>
+<p>Från second brain hämtas vem du är och vad du har lärt dig, så att varje ansökan inte börjar från noll.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="mat" data-fokus="">
+<p class="niva">Vardag, ett projekt inifrån</p>
+<h2>Mat och inköp</h2>
+<p>Recept och veckomenyer i mappen. Hushållet, budgeten och det ni inte äter står i instruktionerna.</p>
+<p>Claude föreslår veckans meny och inköpslistan. Du bestämmer och beställer.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Bara om du vill använda det på jobbet" data-kam="jobb-bolag" data-fokus="jobb koppling bolag">
+<p class="niva">Jobbet, i båda systemen</p>
+<h2>Jobbet</h2>
+<p>Dina egna arbetsflöden ligger i ditt konto och läser från company brain.</p>
+<p>Uppdrag som flera arbetar med ligger hos bolaget. Där gäller bolagets regler.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="veckorapport" data-fokus="">
+<p class="niva">Jobbet, ett projekt inifrån</p>
+<h2>Ett arbetsflöde</h2>
+<p>Något du gör varje vecka, som veckorapporten. Kopplingar till mejl och kalender hämtar underlaget.</p>
+<p>Projektet läser bolagets mallar och regler från company brain men kopierar inte in dem. Kolla först vad arbetsplatsen tillåter.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Senare, när flera projekt behöver samma sak" data-kam="personligt" data-fokus="sb">
+<p class="niva">När du har flera projekt</p>
+<h2>Det projekten delar</h2>
+<p>Först när flera projekt behöver samma sak, som vem du är och vad som gäller, samlas det i ett <span class="tecken sb"></span><b>second brain</b>.</p>
+<p>En <span class="tecken forv"></span><b>förvaltare</b> håller ordning på det, så att projekten slipper.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Senare, när flera projekt behöver samma sak" data-kam="sb" data-fokus="">
+<p class="niva">Second brain inifrån</p>
+<h2>Delad kontext</h2>
+<p><b>Kontext</b> är det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar: profil, regler, uppgifter, läget och dina anteckningar.</p>
+<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet i ett ark eller en mapp, så att du kan läsa och rätta det.</p>
+</section>
+
+<section class="sy-steg" data-etikett="Senare, när second brain behöver ordning" data-kam="forv" data-fokus="">
+<p class="niva">Förvaltaren inifrån</p>
+<h2>En som skriver</h2>
+<p>Projekten föreslår ändringar. Förvaltaren, ett eget projekt, prövar och skriver in dem. Principen heter <b>en skrivare per dokument</b>.</p>
+<p>En <b>schemalagd uppgift</b> kan städa och sammanfatta läget varje natt. Det viktiga godkänner du själv.</p>
+</section>
+
+<section class="sy-steg sy-sista" data-kam="alla" data-fokus="">
+<p class="niva">Din tur</p>
+<h2 id="vad-vill-du-bygga">Vad vill du bygga?</h2>
+<p>Tryck på en del i bilden, så zoomar den dit och prompten anpassas efter det du valt.</p>
+<div class="sy-snabb">
+<p class="sy-snabb-fraga"><b>Vill du hellre välja direkt?</b> Välj det som ligger närmast, så zoomar bilden dit.</p>
+<div class="sy-snabb-val">
+<button type="button" data-valj="kurs"><b>Plugget</b><span>Kurser, tentor och inlämningar.</span></button>
+<button type="button" data-valj="veckorapport"><b>Jobbet</b><span>Uppdrag och arbetsflöden.</span></button>
+<button type="button" data-valj="bolag"><b>Eget företag</b><span>Kunder, ekonomi och leverans.</span></button>
+<button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
+<button type="button" class="sy-analys" data-valj="analys"><b>Analysera min setup</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
+</div>
+<p class="sy-skillnad">Osäker på om det är värt det? <a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
+</div>
+<nav class="sy-vag" aria-label="Var du är i bilden"></nav>
+<div class="sy-barn"></div>
+<div class="sy-ruta">
+<p class="sy-valt"></p>
+<p class="sy-rad"></p>
+<pre class="sy-prompt"><code></code></pre>
+<button type="button" class="sy-kopiera">Kopiera prompten</button>
+</div>
+</section>
+
+</div>
+</div>
+
+<script type="application/json" id="sy-data">{"forelder": {"personligt": "alla", "bolag": "alla", "plugget": "personligt", "jobbet": "personligt", "karriar": "personligt", "vardag": "personligt", "sb": "personligt", "forv": "personligt", "kurs": "plugget", "kursb": "plugget", "exjobb": "plugget", "veckorapport": "jobbet", "kundanalys": "jobbet", "delat": "jobbet", "jobbsok": "karriar", "mat": "vardag", "ekonomi": "vardag", "cb": "bolag", "bforv": "bolag", "delade": "bolag", "kunda": "delade", "kundb": "delade", "intern": "delade", "kollegor": "bolag", "analys": "alla"}, "namn": {"alla": "Hela bilden", "personligt": "Ditt system", "bolag": "Bolagets system", "plugget": "Plugget", "kurs": "Kurs A", "kursb": "Kurs B", "exjobb": "Examensarbete", "jobbet": "Jobbet", "veckorapport": "Veckorapport", "kundanalys": "Kundanalys", "delat": "Kund A, delat", "karriar": "Karriär", "jobbsok": "Jobbsök", "vardag": "Vardag", "mat": "Mat och inköp", "ekonomi": "Privatekonomi", "sb": "Second brain", "forv": "Förvaltare", "cb": "Company brain", "bforv": "Bolagets förvaltare", "delade": "Delade projekt", "kunda": "Kund A", "kundb": "Kund B", "intern": "Intern", "kollegor": "Kollegorna"}, "prompter": {"alla": {"titel": "Hela bilden", "rad": "Vet du inte var du ska börja? Claude frågar hur du arbetar och sätter upp ett första projekt. Klistra in i en ny chatt utanför alla projekt.", "prompt": "Det här är en set-up-session. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md\n\nAnvänd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter."}, "personligt": {"titel": "Ditt personliga AI-system", "rad": "Claude börjar med det du gör mest och bygger resten när det skaver. Klistra in i en ny chatt utanför alla projekt.", "prompt": "Det här är en set-up-session. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md\n\nAnvänd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter."}, "plugget": {"titel": "Plugget", "rad": "Ett projekt per kurs, klart på cirka 6 minuter. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md\n\nKursen:\nLärosäte:"}, "kurs": {"titel": "Ett kursprojekt", "rad": "Claude hittar lärplattformen och kursinfon själv. Du loggar bara in. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md\n\nKursen:\nLärosäte:"}, "kursb": {"titel": "Ett kursprojekt till", "rad": "Samma prompt för varje kurs. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md\n\nKursen:\nLärosäte:"}, "exjobb": {"titel": "Examensarbetet", "rad": "Ett projekt för hela arbetet. Claude hämtar kraven och gör planen med dig, du är författaren. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för ett examensarbete. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/examensarbete.md\n- Lärosäte och program:\n- Ensam eller i grupp:\n- Var jag är i arbetet:"}, "jobbet": {"titel": "Jobbet", "rad": "Ett projekt per uppdrag eller arbetsflöde, med det arbetsplatsen tillåter. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "veckorapport": {"titel": "Ett eget arbetsflöde", "rad": "Det du gör varje vecka, som ett projekt. Claude frågar först vad arbetsplatsen tillåter. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för något som återkommer på mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/arbetsflode.md\n- Det som återkommer: (till exempel veckorapporten till chefen)\n- Arbetsplatsens regler för AI och om jobbet har ett eget Claude-konto, om jag vet:"}, "kundanalys": {"titel": "Ett uppdrag", "rad": "Ett projekt per uppdrag eller kund, med det arbetsplatsen tillåter. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "delat": {"titel": "Ett delat projekt", "rad": "Delade projekt skapas i jobbets konto (Team eller Enterprise) av den som äger projektet, och kollegorna bjuds in. Är det du, skapa det där och klistra in i en ny chatt i projektet.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:\n- Vi som delar projektet:"}, "karriar": {"titel": "Karriär", "rad": "Ett projekt för jobbsök, CV och nätverk. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för min karriär. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/karriar.md\n- Det jag vill ha hjälp med: (jobbsök, CV, nätverk eller intervjuer)"}, "jobbsok": {"titel": "Jobbsök", "rad": "CV, LinkedIn och nätverk ingår. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobbsök. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/karriar.md\n- Det jag söker: (roll, ort, när)\n- Det som skaver mest i dag:"}, "vardag": {"titel": "Vardag", "rad": "Börja med det som tar mest tid, oftast maten. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för vardagen. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/mat.md\n- Det som tar mest tid i vardagen:"}, "mat": {"titel": "Mat och inköp", "rad": "Veckomeny, lagret och inköpslistan, nåbart från mobilen. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för maten och inköpen. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/mat.md\n- Vilka som äter hemma:\n- Det jag vill ha hjälp med: (till exempel veckomeny, inköpslista, beställa hem)"}, "ekonomi": {"titel": "Privatekonomi", "rad": "Överblick, budget och månadskoll med dina egna kontoutdrag, nedladdade eller via en egen koppling. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för min privatekonomi. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/privatekonomi.md\n- Hur jag håller koll på pengarna i dag:\n- Det jag vill ha hjälp med först:"}, "sb": {"titel": "Second brain", "rad": "För dig som har flera projekt som behöver samma sak. Klistra in i en ny chatt i det projekt du använder mest.", "prompt": "Hjälp mig sätta upp ett second brain som mina projekt delar. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md\n\nBakgrund:\n- Mina projekt:\n- Det som behövs i flera av dem:"}, "forv": {"titel": "Förvaltare", "rad": "För dig som har ett second brain och flera projekt som läser det. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för att förvalta mitt second brain. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/forvaltare.md\n- Var mitt second brain ligger:\n- Projekten som läser det:\n- Det som skaver:"}, "bolag": {"titel": "Bolagets AI-system", "rad": "För dig som driver eller leder ett företag. Börja med ett arbetsflöde, company brain växer ur projekten. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för ett arbetsflöde i mitt företag. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: bolagsprojekt\n- Bolaget, hur många vi är och vilket konto vi har:\n- Uppgifter: (till exempel löpande bokföring, fakturering, moms)\n- Arbetsflödet:"}, "cb": {"titel": "Company brain", "rad": "Company brain växer ur bolagets projekt. Börja med ett arbetsflöde. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för ett arbetsflöde i mitt företag. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: bolagsprojekt\n- Bolaget, hur många vi är och vilket konto vi har:\n- Uppgifter: (till exempel löpande bokföring, fakturering, moms)\n- Arbetsflödet:"}, "bforv": {"titel": "Bolagets förvaltare", "rad": "Kommer när bolaget har flera projekt. Börja med ett arbetsflöde. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för ett arbetsflöde i mitt företag. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: bolagsprojekt\n- Bolaget, hur många vi är och vilket konto vi har:\n- Uppgifter: (till exempel löpande bokföring, fakturering, moms)\n- Arbetsflödet:"}, "delade": {"titel": "Delade projekt", "rad": "Ett projekt per kund eller uppdrag, i jobbets konto. Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "kunda": {"titel": "Ett delat kundprojekt", "rad": "Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "kundb": {"titel": "Ett delat kundprojekt", "rad": "Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "intern": {"titel": "Ett internt projekt", "rad": "Skapa ett nytt projekt och klistra in i en ny chatt där.", "prompt": "Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md\n\nBakgrund:\n- Mall: jobbprojekt\n- Uppdraget, kunden eller rollen:\n- Arbetsplatsens regler för AI, om jag vet dem:"}, "analys": {"titel": "Analysera min setup", "rad": "Claude frågar hur ditt upplägg ser ut, jämför det med hela bilden och föreslår ett nästa steg. Klistra in i en ny chatt utanför alla projekt.", "prompt": "Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt\nGuiden beskriver en persons upplägg och är inget facit.\nUtgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.\nStäll en fråga i taget.\n\nDet här vill jag göra: Analysera min setup. Jämför den med hela bilden på guidens startsida (projekt, second brain, förvaltare) och säg vad jag redan har, vad som saknas och vad som är värt att bygga härnäst. Allt behöver inte byggas."}, "kollegor": {"titel": "Kollegornas system", "rad": "Varje kollega bygger sitt eget, precis som du. Klistra in i en ny chatt utanför alla projekt.", "prompt": "Det här är en set-up-session. Läs och följ instruktionerna här:\nhttps://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md\n\nAnvänd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter."}}}</script>
+
+<div class="prompter">
+<div class="startprompt">
+<h2 id="vet-du-inte-var-du-ska-borja">Vet du inte var du ska börja?<a class="headerlink" href="#vet-du-inte-var-du-ska-borja" title="Permanent link">&para;</a></h2>
+<p class="for">För dig som inte vet vad du vill ha, eller har flera projekt och vill få ordning på dem.</p>
+<p>Klistra in i en <strong>ny chatt utanför alla projekt</strong>. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Det här är en set-up-session. Läs och följ instruktionerna här:
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
+</code></pre></div>
+<p><a href="kom-igang/">Vad som händer, steg för steg</a></p>
+</div>
+<div class="startprompt">
+<h2 id="nar-du-vill-bygga-vidare">När du vill bygga vidare<a class="headerlink" href="#nar-du-vill-bygga-vidare" title="Permanent link">&para;</a></h2>
+<p class="for">För dig som redan har ett projekt som fungerar och vill ta nästa steg.</p>
+<p>Klistra in i en <strong>ny chatt i projektet</strong> och skriv vad du vill på sista raden, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Guiden beskriver en persons upplägg och är inget facit.
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Ställ en fråga i taget.
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>Det här vill jag göra:
+</code></pre></div>
+<p><a href="04-hur-systemet-vaxer/">Hur ett system växer</a></p>
+</div>
+</div>
+<hr />
+<p>Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: <a href="09-mitt-system/">Min set-up</a> · <a href="01-fran-chatt-till-system/">Alla kapitel</a> · <a href="ordlista/">Ordlista</a></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+  
+
+
+
+                
+  <aside class="om-mig" id="om-mig" aria-labelledby="om-mig-rubrik" hidden>
+  <button class="om-mig__stang" type="button" aria-label="Stäng">&times;</button>
+  <img class="om-mig__bild" src="assets/arvid.jpg" alt="Arvid Brenner" width="64" height="64">
+  <div class="om-mig__text">
+    <p class="om-mig__hej">Hej, det här är jag</p>
+    <h2 id="om-mig-rubrik">Arvid Brenner</h2>
+    <p>Jag läser nationalekonomi och matematik vid Lunds universitet och blir ekonomie kandidat våren 2027. Guiden är byggd på hur jag själv arbetar med AI, och jag vill jobba med hur bolag gör det.</p>
+    <p>Har du tankar eller feedback på guiden? Skriv gärna till mig, jag tar emot allt.</p>
+    <p class="om-mig__lankar">
+      <a href="https://www.linkedin.com/in/arvid-brenner-9964a2220/" target="_blank" rel="noopener">Skriv på LinkedIn</a>
+      <a href="09-mitt-system/">Min set-up</a>
+    </p>
+  </div>
+</aside>
+
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Tillbaka till toppen
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+        
+      
+      <nav class="md-footer__inner md-grid" aria-label="Sidfot" >
+        
+        
+          
+          <a href="kom-igang/" class="md-footer__link md-footer__link--next" aria-label="Nästa: Kom igång">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Nästa
+              </span>
+              <div class="md-ellipsis">
+                Kom igång
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="#__consent">Ändra cookie-inställningar</a> · <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+
+  
+
+<h4>Cookies</h4>
+<p>Jag respekterar din integritet. Utan cookies räknar jag bara att sidan har besökts och från vilken webbplats besöket kom, inget som kan kopplas till dig. Får jag också använda Google Analytics för att se mer om hur guiden används? Det sätter cookies och skickar uppgifter om ditt besök till Google. Avvisar du laddas det inte. Du kan ändra ditt val när som helst längst ner på sidan. Läs mer på sidan <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>.</p>
+<input class="md-toggle" type="checkbox" id="__settings" checked>
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+    
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" checked>
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+      
+        
+  
+  
+    
+    
+      
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="github" checked>
+      <span class="task-list-indicator"></span>
+      GitHub
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Acceptera</button>
+    
+    
+    
+  
+    
+    
+      <button type="reset" class="md-button md-button--primary">Acceptera inte</button>
+    
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopierat till urklipp", "clipboard.copy": "Kopiera till urklipp", "search.result.more.one": "1 till p\u00e5 denna sida", "search.result.more.other": "# till p\u00e5 denna sida", "search.result.none": "Inga s\u00f6kresultat", "search.result.one": "1 s\u00f6kresultat", "search.result.other": "# s\u00f6kresultat", "search.result.placeholder": "Skriv s\u00f6kord", "search.result.term.missing": "Saknas", "select.version": "V\u00e4lj version"}, "version": null}</script>
+    
+    
+  
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="javascripts/zoom.js"></script>
+      
+        <script src="javascripts/stegen.js"></script>
+      
+        <script src="javascripts/hela.js"></script>
+      
+        <script src="javascripts/om-mig.js"></script>
+      
+        <script src="javascripts/system.js"></script>
+      
+    
+  
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "082df3d8cc544b5aae1c39e3bb90c79d"}'></script>
+  
+
+  </body>
+</html>

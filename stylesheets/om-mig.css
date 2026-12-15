@@ -1,0 +1,26 @@
+/* "Det här är jag" på startsidan: en ruta i hörnet som går att stänga. */
+.om-mig{position:fixed;z-index:5;right:1.2rem;bottom:1.2rem;width:22rem;max-width:calc(100vw - 2rem);display:flex;gap:.9rem;align-items:flex-start;
+  background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-card);padding:1rem 2.2rem 1rem 1rem;
+  box-shadow:0 12px 40px rgba(20,26,38,.14);font-size:.72rem;line-height:1.55;
+  opacity:0;transform:translateY(12px);transition:opacity .35s,transform .35s}
+.om-mig.syns{opacity:1;transform:none}
+.om-mig[hidden]{display:none}
+.om-mig__bild{width:3.2rem;height:3.2rem;border-radius:50%;object-fit:cover;flex:none;background:var(--proj-bg)}
+.om-mig__text p{margin:0 0 .5em;color:var(--mute)}
+.om-mig .om-mig__hej{margin:0;font-size:.62rem;font-weight:600;color:var(--proj);letter-spacing:.02em}
+.om-mig h2{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:1.05rem;letter-spacing:-.01em;margin:.05em 0 .35em;color:var(--ink)}
+.om-mig__lankar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6em 0 0!important}
+.om-mig__lankar a{white-space:nowrap;font-weight:600;font-size:.68rem;padding:.35em .8em;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.om-mig__lankar a:first-child{background:var(--proj);border-color:var(--proj);color:#fff}
+.om-mig__lankar a:hover{text-decoration:none;border-color:var(--proj)}
+.om-mig__stang{position:absolute;top:.5rem;right:.6rem;width:1.6rem;height:1.6rem;border:0;border-radius:50%;background:transparent;color:var(--mute);font-size:1.1rem;line-height:1;cursor:pointer}
+.om-mig__stang:hover{background:var(--soft);color:var(--ink)}
+
+
+@media (max-width:44.9em){
+  .om-mig{left:.6rem;right:.6rem;bottom:.6rem;width:auto;gap:.7rem;padding:.8rem 2rem .8rem .8rem;font-size:.66rem;line-height:1.45}
+  .om-mig .om-mig__bild{width:2.6rem;height:2.6rem}
+  .om-mig h2{font-size:.9rem;margin-bottom:.25em}
+  .om-mig .om-mig__text p{margin-bottom:.35em}
+  .om-mig__lankar{flex-wrap:nowrap}
+}
