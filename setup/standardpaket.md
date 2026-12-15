@@ -35,9 +35,9 @@ Fråga först om hen redan har ett GitHub-konto och repon. Har hen det, hoppa ti
 
 1. **Claude:** projekten måste kunna arbeta i GitHub-repon, det vill säga Claude Code, på webben (claude.ai/code) eller i Claude-appen. Fråga om hen ser det. Om inte: säg vilket abonnemang som behövs enligt Anthropics aktuella prissida, och vänta.
 2. **GitHub-konto:** https://github.com/signup om hen inte har något.
-3. **Koppla GitHub till Claude:** https://claude.ai/connect-github. Installera Claude GitHub App på kontot när sidan frågar.
+3. **Koppla GitHub till Claude:** https://claude.ai/connect-github. Installera Claude GitHub App på kontot när sidan frågar, med åtkomst till alla repon.
 4. **Repot:** har hen inget, be hen skapa ett privat repo som heter `personal-ai-system` på https://github.com/new. Kommer hen åt mallen https://github.com/Solsidan21/personal-ai-system-template väljer hen den under "Repository template", annars ett tomt repo med en README. Har hen redan ett second brain-repo med ett annat namn, behåll det och använd det namnet nedan.
-5. **AI-System:** be hen skapa projektet AI-System i Claude, lägga till alla sina repon i det och klistra in prompten nedan i dess första chatt.
+5. **AI-System:** be hen skapa projektet AI-System i Claude, med second brain-repot tillagt om det finns, och klistra in prompten nedan i dess första chatt. Övriga repon hittar AI-System själv.
 
 ```text
 Det här projektet heter AI-System. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2.
@@ -47,7 +47,7 @@ Det här projektet heter AI-System. Läs och följ https://raw.githubusercontent
 
 Ta reda på användarens system själv. Fråga inte om det du kan se.
 
-1. **Repona:** se vilka repon som är tillagda i projektet och läs dem. Avgör vilket som är second brain (det som har profil, regler eller läget för flera projekt) och vilka som hör till enskilda projekt. Finns inget second brain-repo, säg det och gå till Del 1 steg 4. Tror du att repon saknas, be användaren lägga till alla sina repon i projektet.
+1. **Repona:** lista själv de repon Claude har åtkomst till på användarens konto, om du har ett verktyg för det (till exempel ett som listar och lägger till repon i sessionen). Lägg till dem du behöver läsa och läs dem. Avgör vilket som är second brain (det som har profil, regler eller läget för flera projekt) och vilka som hör till enskilda projekt. Be användaren om något bara när åtkomst saknas: då ska Claudes GitHub-app ha åtkomst till alla repon, vilket ställs in på https://claude.ai/connect-github. Finns inget second brain-repo, säg det och gå till Del 1 steg 4.
 2. **Projekten i Claude:** dem ser du inte härifrån. Fråga vilka projekt hen har och vad de används till, i en fråga.
 3. **Läs second brain-repot:** index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Använd repots namn i allt du skriver, i stället för `personal-ai-system`. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
 
