@@ -27,26 +27,29 @@ GitHub är inget val i paketet. Frågar användaren varför: flera projekt ska k
 ## Var du är
 
 - **I en vanlig chatt, utan repo:** du gör Del 1 och slutar med prompten för AI-System.
-- **I projektet AI-System, med repot tillagt:** gå till Del 2. Prompten kan redan säga vad användaren har. Lita på den och kontrollera i repot.
+- **I projektet AI-System, med repon tillagda:** gå till Del 2.
 
 ## Del 1: förutsättningar (i en vanlig chatt)
 
-Fråga först vad som redan finns: ett GitHub-konto, ett repo för second brain (och vad det heter) och vilka projekt i Claude. Hoppa över det som redan är gjort.
+Fråga först om hen redan har ett GitHub-konto och repon. Har hen det, hoppa till steg 5.
 
 1. **Claude:** projekten måste kunna arbeta i GitHub-repon, det vill säga Claude Code, på webben (claude.ai/code) eller i Claude-appen. Fråga om hen ser det. Om inte: säg vilket abonnemang som behövs enligt Anthropics aktuella prissida, och vänta.
 2. **GitHub-konto:** https://github.com/signup om hen inte har något.
 3. **Koppla GitHub till Claude:** https://claude.ai/connect-github. Installera Claude GitHub App på kontot när sidan frågar.
 4. **Repot:** har hen inget, be hen skapa ett privat repo som heter `personal-ai-system` på https://github.com/new. Kommer hen åt mallen https://github.com/Solsidan21/personal-ai-system-template väljer hen den under "Repository template", annars ett tomt repo med en README. Har hen redan ett second brain-repo med ett annat namn, behåll det och använd det namnet nedan.
-5. **AI-System:** be hen skapa projektet AI-System i Claude med repot tillagt och klistra in prompten nedan i dess första chatt, ifylld med det du vet.
+5. **AI-System:** be hen skapa projektet AI-System i Claude, lägga till alla sina repon i det och klistra in prompten nedan i dess första chatt.
 
 ```text
-Det här projektet heter AI-System. Mitt AI-system är repot <konto>/<repo>. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2.
-Det här har jag redan: <det användaren sa i Del 1>
+Det här projektet heter AI-System. Läs och följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/standardpaket.md från Del 2.
 ```
 
 ## Del 2: nulägesanalysen (i AI-System)
 
-Läs repot: index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
+Ta reda på användarens system själv. Fråga inte om det du kan se.
+
+1. **Repona:** se vilka repon som är tillagda i projektet och läs dem. Avgör vilket som är second brain (det som har profil, regler eller läget för flera projekt) och vilka som hör till enskilda projekt. Finns inget second brain-repo, säg det och gå till Del 1 steg 4. Tror du att repon saknas, be användaren lägga till alla sina repon i projektet.
+2. **Projekten i Claude:** dem ser du inte härifrån. Fråga vilka projekt hen har och vad de används till, i en fråga.
+3. **Läs second brain-repot:** index.md, CLAUDE.md, rules/, profile/, projects/, status/ och de öppna ärendena. Använd repots namn i allt du skriver, i stället för `personal-ai-system`. Jämför med paketet och säg kort, i några rader, vad som finns och vad som saknas. Är repot tomt eller nyss skapat från mallen, säg bara att du bygger det nu.
 
 Skriv sedan `projects/ai-system.md` om den saknas:
 
@@ -107,7 +110,7 @@ Finns projektet inte i Claude: be användaren skapa det med repot tillagt och kl
 
 ## Del 5: arbetsprojekten
 
-**Projekt som redan finns:** fråga om deras instruktioner ska flyttas in i `projects/`. Säger användaren ja, skriv filen med de nuvarande instruktionerna som de är, plus raden att projektet läser index.md och skriver sitt läge i `status/<projekt>.md`. Ge sedan raden som ersätter instruktionerna i Claude. Skriv inte om innehållet nu. Det tas när något skaver.
+**Projekt som redan finns:** fråga om deras instruktioner ska flyttas in i `projects/`. Säger användaren ja, skriv filen med de nuvarande instruktionerna som de är, plus raden att projektet läser index.md och skriver sitt läge i `status/<projekt>.md`. Ge sedan raden som ersätter instruktionerna i Claude. Skriv inte om innehållet nu. Det tas när något skaver. Har projektet ett eget repo med en CLAUDE.md, låt instruktionerna ligga kvar där. Filen i `projects/` säger då bara vilket repo projektet har och att det läser second brain.
 
 **Nya projekt:** fråga vilka områden användaren arbetar med, börja med det viktigaste och ge en prompt per område:
 
