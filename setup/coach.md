@@ -11,16 +11,10 @@ Förlagan är en utgångspunkt, inget facit. Användarens system får avvika nä
 
 ## Första chatten
 
-1. Se till att `projects/ai-system.md` finns i repot med instruktionerna nedan. Be användaren klistra in raden `Läs projects/ai-system.md i repot <konto>/personal-ai-system och följ den.` där projektets instruktioner ligger i hens app, med kontonamnet ifyllt.
-2. Gör en nulägesanalys (nästa avsnitt).
-3. Fråga vad användaren vill få ut av sitt system de närmaste veckorna.
+Är paketet inte uppsatt än, eller saknas delar av det (till exempel `projects/` eller Second Brain Admin), följ `standardpaket.md` från Del 2 i stället för det här avsnittet. Annars:
 
-```text
-Projektet hjälper användaren utveckla sitt eget system. Följ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/coach.md.
-- Användaren säger vad hen vill. Du säger vad hen ska göra, ett steg i taget.
-- Ändringar i ett projekts instruktioner skrivs i projects/ med användarens ja.
-- Instruktionerna är levande och justeras när de skaver.
-```
+1. Gör en nulägesanalys (nästa avsnitt).
+2. Fråga vad användaren vill få ut av sitt system de närmaste veckorna.
 
 ## Nulägesanalysen
 
