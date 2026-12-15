@@ -156,7 +156,7 @@ Mitt AI-system är repot <konto>/<repo>. Läs index.md där när du ska skapa en
 ```
 
 2. **Schemalagda uppgifter:** spara varje prompt ordagrant som en fil i `scheduled/`. En uppgifts prompt ändras genom att uppgiften ersätts med en ny, och den gamla stängs av först när den nya har fungerat. Saknades det som inte gick att se, säg vilket och var hen hittar det.
-3. **Skills och kopplingar:** skriv dem kort i `status/ai-system.md`.
+3. **Skills och kopplingar:** skriv dem kort i `status/ai-system.md`. Har repot ingen `skills/`, hämta den från mallen. Föreslå de skills där som passar, gör en zip av varje skills mapp som användaren laddar ner och säg hur den laddas upp enligt `skills/README.md`. Kontrollera först att vägen i Claude stämmer, eftersom den ändras mellan versioner.
 
 ## Avsluta
 
