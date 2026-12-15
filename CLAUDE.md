@@ -22,6 +22,7 @@ Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna 
 ## Standardpaketet
 
 - `setup/standardpaket.md` är ett eget spår vid sidan av set-up-sessionen: en färdig uppsättning för den som bara vill ha ett personligt system på plats. Ett privat GitHub-repo, `personal-ai-system`, som rymmer second brain och varje projekts instruktioner i `projects/`, projekten AI-System (coachen, `setup/coach.md`, som också är ingången och sätter upp resten) och Second Brain Admin, och sedan arbetsprojekten. Mallen är repot Solsidan21/personal-ai-system-template, och skelettet i `standardpaket.md` hålls i takt med den. GitHub är obligatoriskt i spåret.
+- Mallen är privat och delas med den som har fått tillgång, eftersom det är den som är betald. Mallens regler, skills och projektinstruktioner skrivs aldrig in i guiden, inte heller som sammanfattning: `standardpaket.md` beskriver stegen och pekar på mallen. Användaren skapar sitt repo från mallen, och utan åtkomst hänvisas till den vanliga set-up-sessionen.
 - Spåret är åsiktsstyrt: ett sätt, alternativ bara där valet spelar roll. Reglerna för set-up-sessionen (minsta som löser problemet, GitHub inte standard, Hjärnan bara på begäran) gäller inte här, och spåret ändrar inte dem.
 - Spåret har ingen sida på sajten än. Det nås med prompten i `standardpaket.md`.
 - Spåret gäller personliga system. Bolagsmallar läggs inte här.
