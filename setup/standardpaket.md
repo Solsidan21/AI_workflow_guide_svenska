@@ -112,7 +112,17 @@ Finns projektet inte i Claude: be användaren skapa det med repot tillagt och kl
 
 ## Del 5: arbetsprojekten
 
-**Projekt som redan finns:** fråga om deras instruktioner ska flyttas in i `projects/`. Säger användaren ja, skriv filen med de nuvarande instruktionerna som de är, plus raden att projektet läser index.md och skriver sitt läge i `status/<projekt>.md`. Ge sedan raden som ersätter instruktionerna i Claude. Skriv inte om innehållet nu. Det tas när något skaver. Har projektet ett eget repo med en CLAUDE.md, låt instruktionerna ligga kvar där. Filen i `projects/` säger då bara vilket repo projektet har och att det läser second brain.
+**Projekt som redan finns:** härifrån ser du inte deras instruktioner, filer, kopplingar, minne eller chattar. Låt varje projekt inventera sig självt. Ge användaren prompten nedan, ifylld med repots namn, och be hen klistra in den i en ny chatt i vart och ett av projekten:
+
+```text
+Inventera det här projektet för mitt AI-system i repot <konto>/<repo>. Läs CLAUDE.md och index.md där först.
+1. Skriv projektets nuvarande instruktioner ordagrant i projects/<projekt>.md, med front matter, via en pull request som du mergar när kontrollen är grön. Har projektet ett eget repo med en CLAUDE.md, låt instruktionerna ligga kvar där och skriv bara vilket repo det är och att projektet läser second brain.
+2. Skriv i status/<projekt>.md, direkt på main: vad projektet används till, vilka filer, kopplingar och repon det har, vad som står i minnet, vilka regler som bara gäller här och vad som skaver.
+3. Sådant i minnet eller instruktionerna som gäller fler projekt än det här: lägg det som ett ärende med etiketten inkorg, och flytta det inte.
+Ändra inget annat. Ge mig sedan raden som ska ersätta projektets instruktioner: Läs projects/<projekt>.md i repot <konto>/<repo> och följ den.
+```
+
+När projekten är klara läser du deras filer i `projects/` och `status/` och tar med det i nulägesanalysen. Skriv inte om något nu. Det tas när något skaver.
 
 **Nya projekt:** fråga vilka områden användaren arbetar med, börja med det viktigaste och ge en prompt per område:
 
