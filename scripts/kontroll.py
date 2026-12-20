@@ -10,7 +10,11 @@ Delarna:
   2. Genererade filer är aktuella: llms.txt, llms-full.txt och diagrammen.
   3. Länkar till repots råfiler (raw.githubusercontent.com, github.com/.../blob/main) pekar på filer som finns.
   4. Inga tankstreck i löpande text i docs/, setup/ och begrepp/ (CLAUDE.md, Skrivregler).
-  5. Webbläsarprov på dator och mobil (scripts/kontroll_layout.cjs): ingen sida scrollar i sidled
+  5. Inga skyddade ord i repots filer eller i grenens commit-meddelanden. Listan är privat och
+     står aldrig här: den läses från miljövariabeln SKYDDADE_ORD (hemligheten med samma namn på
+     GitHub) eller från ../second-brain/rules/protected-words.md. Kontrollen visar fil och rad,
+     aldrig ordet, eftersom loggarna är publika. Saknas listan blir det en varning.
+  6. Webbläsarprov på dator och mobil (scripts/kontroll_layout.cjs): ingen sida scrollar i sidled
      och ingen text sticker ut ur sin ruta, även i diagrammen.
 """
 import os
@@ -136,8 +140,63 @@ def tankstreck():
         print("  ok")
 
 
+def ordlista():
+    """Skyddade ord från SKYDDADE_ORD eller från listan i second-brain. Tom lista om ingen finns."""
+    text = os.environ.get("SKYDDADE_ORD", "")
+    if text.strip():
+        rader = re.split(r"[\n,]", text)
+    else:
+        fil = os.environ.get("SKYDDADE_ORD_FIL") or os.path.join(
+            os.path.dirname(ROOT), "second-brain", "rules", "protected-words.md")
+        if not os.path.isfile(fil):
+            return []
+        innehall = open(fil, encoding="utf-8").read()
+        innehall = re.sub(r"\A---\n.*?\n---\n", "", innehall, flags=re.S)
+        rader = [r[2:] for r in innehall.splitlines() if r.startswith("- ")]
+    return [r.strip().strip("`").strip() for r in rader if r.strip().strip("`").strip()]
+
+
+def skyddade_ord():
+    rubrik("5. Skyddade ord")
+    ord = ordlista()
+    if not ord:
+        text = "listan över skyddade ord saknas (SKYDDADE_ORD eller ../second-brain/rules/protected-words.md), inget kontrollerat"
+        print(("::warning::" if os.environ.get("CI") else "  varning: ") + text)
+        return
+    # Ordet matchas från början av ett ord, så att böjningar också räknas.
+    monster = re.compile("|".join(r"(?<!\w)" + re.escape(o) for o in ord), re.I)
+    traffar = 0
+    filer = kor(["git", "ls-files", "-co", "--exclude-standard", "-z"]).stdout.split("\0")
+    for f in sorted(x for x in filer if x):
+        p = os.path.join(ROOT, f)
+        if not os.path.isfile(p):
+            continue
+        try:
+            rader = open(p, encoding="utf-8").read().splitlines()
+        except (UnicodeDecodeError, OSError):
+            continue
+        if monster.search(f):
+            traffar += 1
+            print(f"  filnamnet {f}: skyddat ord")
+        for nr, rad in enumerate(rader, 1):
+            if monster.search(rad):
+                traffar += 1
+                print(f"  {f}:{nr}: skyddat ord")
+    if kor(["git", "rev-parse", "--verify", "-q", "origin/main"]).returncode == 0:
+        logg = kor(["git", "log", "--format=%h%x00%B%x01", "origin/main..HEAD"]).stdout
+        for post in logg.split("\x01"):
+            sha, _, meddelande = post.strip().partition("\0")
+            if sha and monster.search(meddelande):
+                traffar += 1
+                print(f"  commit {sha}: skyddat ord i meddelandet")
+    if traffar:
+        fel.append(f"{traffar} träff(ar) på skyddade ord: ta bort dem innan du pushar (ordet visas inte här)")
+    else:
+        print(f"  ok ({len(ord)} ord)")
+
+
 def layout(site):
-    rubrik("5. Webbläsarprov på dator och mobil")
+    rubrik("6. Webbläsarprov på dator och mobil")
     r = subprocess.run(["node", os.path.join(ROOT, "scripts", "kontroll_layout.cjs"), site], cwd=ROOT, text=True)
     if r.returncode != 0:
         fel.append("webbläsarprovet hittade text utanför rutor eller sidor som scrollar i sidled")
@@ -150,6 +209,7 @@ def main():
         genererat()
         raalankar()
         tankstreck()
+        skyddade_ord()
         if not snabb and os.path.exists(os.path.join(site, "index.html")):
             layout(site)
     print()
