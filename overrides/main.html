@@ -41,7 +41,14 @@
 {% endblock %}
 
 {#- Exempelsidorna döljer sidomenyn, så de får en rad överst för att byta mellan exemplen.
-    Raden byggs från avsnittet "Exempel" i nav i mkdocs.yml. -#}
+    Raden byggs från avsnittet "Exempel" i nav i mkdocs.yml.
+    Datumet kommer från `granskad` i sidans front matter: överst på sidorna, sist på startsidan. -#}
+{% macro granskad() %}
+  {% if page.meta.granskad %}
+    {% set man = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"] %}
+    <p class="granskad">Granskad <time datetime="{{ page.meta.granskad }}">{{ page.meta.granskad.day }} {{ man[page.meta.granskad.month - 1] }} {{ page.meta.granskad.year }}</time></p>
+  {% endif %}
+{% endmacro %}
 {% block content %}
   {% for sektion in nav.items if sektion.title == "Exempel" and sektion.children %}
     {% if sektion.active %}
@@ -53,6 +60,7 @@
       </nav>
     {% endif %}
   {% endfor %}
+  {% if not page.is_homepage %}{{ granskad() }}{% endif %}
   {{ super() }}
-  {% if page.is_homepage %}{% include "partials/om-mig.html" %}{% endif %}
+  {% if page.is_homepage %}{{ granskad() }}{% include "partials/om-mig.html" %}{% endif %}
 {% endblock %}

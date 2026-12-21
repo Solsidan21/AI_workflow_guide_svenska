@@ -1,4 +1,8 @@
-# Kapitel 03 — Tio sorters information
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 03: Tio sorters information
 
 *Var ska saker ligga? Fråga först vad för sorts information det är.*
 
@@ -39,7 +43,7 @@ Minnet passar inte i någon låda. Hos mig får det bara innehålla det som sakn
 ## Tre frågor som avgör var något ligger
 
 - **Vem skriver?** En skrivare: sorten kan ligga där skrivaren arbetar. Flera: det behövs regler för vem som skriver vad.
-- **Hur ändras den?** Regler ändras sällan och ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och passar i ett ark, en rad i taget.
+- **Hur ändras den?** Regler ändras sällan och ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och passar där varje post kan ändras för sig, som en rad i ett ark eller ett ärende i ett repo.
 - **Vem läser?** Den viktigaste. Bara Claude: där det är billigast för Claude. Människor: där det går att öppna och dela. Flera projekt: på ett gemensamt ställe. Det är den frågan som leder till ett second brain i [kapitel 04](04-hur-systemet-vaxer.md).
 
 ## Dela resultat, inte innehåll

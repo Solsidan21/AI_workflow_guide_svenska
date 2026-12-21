@@ -1,3 +1,7 @@
+---
+granskad: 2026-12-21
+---
+
 # Skillnaden: lösa chattar eller ett system
 
 *Du använder redan AI. Så här skiljer sig lösa chattar från ett AI-system, berättat från min egen kurs och mitt jobbsök.*
@@ -129,14 +133,14 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 
 | | Förr | Nu |
 |---|---|---|
-| **Hitta annonser** | Scrolla jobbsajter och spara länkar. | Claude söker efter roller som passar och sparar dem i ett ark. |
+| **Hitta annonser** | Scrolla jobbsajter och spara länkar. | Claude söker efter roller som passar och sparar dem i en lista. |
 | **Sökningen** | Samma sökord varje gång. | Justeras efter vilka annonser jag har valt och valt bort. |
 | **CV** | Ett CV till alla. | Anpassat till rollen, ur mitt grund-CV. |
 | **Personligt brev** | Börja från ett tomt dokument. | Ett utkast för just den rollen och det bolaget, i min ton. |
 | **Min del** | Allt. | Läsa, ändra det som inte låter som jag, ladda upp och skicka. |
 
 ??? note "Så fungerar det"
-    En schemalagd uppgift går igenom nya annonser två gånger i veckan och skriver de som passar i fliken Annonser, med en mening om varför. När jag har valt en roll gör Claude CV:t ur mitt grund-CV, utan att lägga till något som inte står där, och ett brevutkast. Allt som skickas sparas exakt som det skickades. Mallen för projektet finns i [Privatlivet](privatliv.md).
+    En schemalagd uppgift går igenom nya annonser två gånger i veckan och skriver de som passar i listan över annonser, med en mening om varför. När jag har valt en roll gör Claude CV:t ur mitt grund-CV, utan att lägga till något som inte står där, och ett brevutkast. Allt som skickas sparas exakt som det skickades. Mallen för projektet finns i [Privatlivet](privatliv.md).
 
 ---
 

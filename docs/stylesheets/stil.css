@@ -1,6 +1,8 @@
 /* Designsystem v0.1 för guiden: vitt och luftigt, färg betyder byggsten, rörelse visar vad som händer.
    Byggstenar: projekt blått, second brain grönt, förvaltare orange. Mintgrönt bara för "väntar på dig". */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap");
+/* Typsnitten ligger i repot (SIL Open Font License), så att sajten inte hämtar något från Google. */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:100 900;font-display:swap;src:url("../assets/fonts/inter-tight-latin-wght-normal.woff2") format("woff2")}
 
 :root,[data-md-color-scheme=default]{
   --ink:#141a26;--mute:#535c6e;--line:#dde2ea;--soft:#f4f6f9;--lane:#f4f6f9;--card:#fff;--bg:#fff;
@@ -49,6 +51,9 @@
 .md-typeset hr{border-bottom:1px solid var(--line);margin:2em 0}
 .md-typeset a{text-underline-offset:.18em}
 .md-typeset a:hover{text-decoration:underline}
+
+/* När sidan senast granskades, från `granskad` i front matter */
+.md-typeset .granskad{margin:0 0 .7em;font-size:.68rem;color:var(--mute)}
 
 /* Knappar */
 .md-typeset .md-button{border-radius:12px;font-weight:600;padding:.55em 1.1em;border:1px solid var(--line);color:var(--ink);transition:transform .15s,background .15s}

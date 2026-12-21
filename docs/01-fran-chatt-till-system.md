@@ -1,4 +1,8 @@
-# Kapitel 01 — Från chatt till system
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 01: Från chatt till system
 
 *Varför samma modell ger så olika resultat, och vad som skiljer en chatt från ett system.*
 

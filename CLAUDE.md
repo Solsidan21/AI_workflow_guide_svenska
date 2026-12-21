@@ -1,11 +1,11 @@
-# CLAUDE.md — Projektstilregler
+# CLAUDE.md: Projektstilregler
 
 ## Git och PR:er
 
 Från och med 2026-12-09 går alla ändringar via PR. Ingen pushar direkt till main, och main är skyddad så att det inte går.
 
 - Arbeta på en egen gren. Öppna en PR mot main och slå på auto-merge direkt: `gh api repos/Solsidan21/AI_workflow_guide_svenska/pulls/<nr>/ccr/auto_merge -X PUT -f merge_method=squash`. PR:en mergas av sig själv när kontrollen `check` är grön. Arvid granskar inte PR:er.
-- Kör `python3 scripts/kontroll.py` innan du pushar (kräver `pip install mkdocs-material` och Playwright för Node, `--snabb` hoppar över webbläsarprovet). Det är samma kontroll som körs på PR:en: `mkdocs build --strict` med döda länkar och ankare som fel, att genererade filer (llms.txt, llms-full.txt, diagrammen) är aktuella, att länkar till repots råfiler pekar på filer som finns, inga tankstreck i löpande text, ett webbläsarprov på dator och mobil som fångar sidor som scrollar i sidled och text som sticker ut ur rutor, även i diagrammen, och att inga skyddade ord står i filerna eller i grenens commit-meddelanden. Listan över skyddade ord är privat: den läses från `../second-brain/rules/protected-words.md` lokalt och från hemligheten `SKYDDADE_ORD` på GitHub, och kontrollen visar fil och rad men aldrig ordet. En pushad gren är publik direkt, så kör kontrollen innan du pushar.
+- Kör `python3 scripts/kontroll.py` innan du pushar (kräver `pip install mkdocs-material` och Playwright för Node, `--snabb` hoppar över webbläsarprovet). Det är samma kontroll som körs på PR:en: `mkdocs build --strict` med döda länkar och ankare som fel, att genererade filer (llms.txt, llms-full.txt, diagrammen) är aktuella, att länkar till repots råfiler pekar på filer som finns, inga tankstreck, att varje sida har ett granskningsdatum, ett webbläsarprov på dator och mobil som fångar sidor som scrollar i sidled och text som sticker ut ur rutor, även i diagrammen, och att inga skyddade ord står i filerna eller i grenens commit-meddelanden. Listan över skyddade ord är privat: den läses från `../second-brain/rules/protected-words.md` lokalt och från hemligheten `SKYDDADE_ORD` på GitHub, och kontrollen visar fil och rad men aldrig ordet. En pushad gren är publik direkt, så kör kontrollen innan du pushar.
 - Röd kontroll: tråden som äger PR:en lagar och pushar igen. Går det inte, förklarar den för Arvid. Kontrollen stängs aldrig av och inget hoppas över för att bli grön.
 - Många trådar arbetar mot main samtidigt. Har main gått vidare: hämta main och merga in den i grenen. Konflikter i genererade filer (llms*.txt, diagram/) löses genom att köra generatorerna igen, inte genom att välja en sida.
 - Grenen raderas när PR:en mergats. Fortsätter arbetet, börja en ny gren från main.
@@ -31,7 +31,12 @@ Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna 
 
 ### Tankstreck (em dash)
 - Tankstreck (—) ska INTE användas mitt i meningar i löpande text. Skriv om till punkt, komma, kolon eller omformulering istället.
-- Undantag: kapitelrubriker och titlar där det är vedertaget format (t.ex. `# Kapitel 01 — Titel`).
+- Det gäller också rubriker: `# Kapitel 01: Titel`.
+
+### Granskningsdatum
+- Varje sida i docs/ har `granskad: ÅÅÅÅ-MM-DD` i front matter. Datumet visas på sidan och följer med i llms-full.txt.
+- Ändra datumet bara när hela sidan är genomläst och det som kan bli inaktuellt (rutorna "Läget", priser, modellnamn, länkar till källor) är kontrollerat mot källan. En liten rättning ändrar inte datumet.
+- Kontrollen varnar när en sida inte har granskats på 90 dagar.
 
 ## Två läsare
 

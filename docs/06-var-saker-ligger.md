@@ -1,4 +1,8 @@
-# Kapitel 06 — Var saker ligger
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 06: Var saker ligger
 
 *En fråga avgör det mesta: vill du nå systemet från mobilen?*
 
@@ -67,7 +71,9 @@ Jag kom långt med bara projekt och Drive. Datorn blev intressant först när Cl
 
 ## Varför ett ark och inte ett dokument
 
-Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen. GitHub passar för material som versionshanteras, inte för listor du vill överblicka i mobilen.
+Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen.
+
+Ett ark är enklast att börja med. Själv har jag gått vidare till ett privat repo på GitHub, där varje uppgift är ett ärende och resten är Markdown-filer. Då har varje ändring en historik, och jag når allt från mobilen. Det passar dig som redan är van vid GitHub.
 
 ## Om du börjar från noll
 
