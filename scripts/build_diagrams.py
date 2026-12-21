@@ -124,7 +124,7 @@ OVERSIKT = {
         ut_utan=[("Svar", "gäller bara där")],
         vinster=[("En kort fråga räcker", ["i stället för att förklara", "kursen i varje chatt"], ["Kursen förklaras", "i varje chatt"], 1),
                  ("Svar som följer din kurs", ["rätt kapitel och begrepp", "i stället för allmänna svar"], ["Allmänna svar som inte", "följer kursboken"], 3),
-                 ("Anpassat efter examinationen", ["tenta, inlämning eller", "presentation"], ["Samma upplägg oavsett", "hur kursen examineras"], 0),
+                 ("Anpassat efter examinationen", ["tenta, inlämning eller", "presentation"], ["Samma projekt oavsett", "hur kursen examineras"], 0),
                  ("Mindre användning per fråga", ["materialet är redan text,", "PDF:erna läses inte om"], ["PDF:erna läses om", "i varje chatt"], 3)])),
     "smaforetagare": ("smaforetagare-oversikt", dict(
         aria="Översikt: du och ett projekt för bolagets ekonomi. Kvitton och fakturor går in, och senare bolagets company brain. Bokföringsunderlag och svar kommer ut. Vinsterna: 1 du slipper klistra in samma sak, 2 svar som går att följa tillbaka, 3 du har kvar kontrollen, 4 ett company brain som du äger.",

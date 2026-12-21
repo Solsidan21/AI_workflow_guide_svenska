@@ -103,7 +103,7 @@ IMY:s vägledning om generativ AI är skriven för offentlig förvaltning men fu
 
     ```text
     Läs den här sidan ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Gå igenom det här projektets instruktioner, material och minne och säg om något borde strykas enligt tabellen "Vad lägger jag aldrig in?". Skriv inte ut det känsliga i svaret, säg bara var det står.
     Lista sedan vilka kopplingar och schemalagda uppgifter du kan se, vad de får göra utan mitt ja och vad jag kan stänga av.
     Ge mig till sist en kort lista över det jag måste kontrollera själv, som tvåstegsverifiering. Ändra inget förrän jag har sagt ja.

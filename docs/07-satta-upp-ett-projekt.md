@@ -94,7 +94,7 @@ Gör det i ett svep, samma dag. Det gamla projektet skriver en överlämning. De
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Fråga vad projektet ska användas till och hur mitt material ser ut i dag.
     Hjälp mig sedan att strukturera materialet till Markdown i en egen mapp innan vi skriver några instruktioner. Originalfilerna ska inte ändras.
     Ställ en fråga i taget innan du föreslår något.

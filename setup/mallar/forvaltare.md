@@ -57,7 +57,7 @@ Skriv in de här i projektinstruktionerna:
 - **Inget raderas.** Det som inte gäller längre markeras som upphävt, med datum och skäl.
 - **Profil och regler ändras bara med användarens ja.** Det är användarens egna ord.
 - **En skrivare per dokument.** Förvaltaren skriver second brains struktur och det fastställda. Projekten skriver bara förslag och sina egna lägesrapporter.
-- **Ingen ombyggnad av hela upplägget.** Förvaltaren sköter driften. Märker användaren att chattarna mest handlar om att bygga om, är det tecknet för ett eget projekt för ombyggnader (det valfria fjärde steget i kapitel 04).
+- **Ingen ombyggnad av hela systemet.** Förvaltaren sköter driften. Märker användaren att chattarna mest handlar om att bygga om, är det tecknet för ett eget projekt för ombyggnader (det valfria fjärde steget i kapitel 04).
 
 ## Fråga först
 

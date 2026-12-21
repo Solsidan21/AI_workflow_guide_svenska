@@ -820,8 +820,8 @@ def smal():
 GUIDE_RAW = "https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main"
 SETUP = (f"Det här är en set-up-session. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/setup-session.md\n\n"
          "Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.")
-BYGGA = (f"Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:\n{GUIDE_RAW}/llms-full.txt\n"
-         "Guiden beskriver en persons upplägg och är inget facit.\n"
+BYGGA = (f"Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:\n{GUIDE_RAW}/llms-full.txt\n"
+         "Guiden beskriver en persons AI-system och är inget facit.\n"
          "Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.\nStäll en fråga i taget.\n\n"
          "Det här vill jag göra: ")
 KURS = (f"Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:\n{GUIDE_RAW}/setup/kursprojekt.md\n\n"
@@ -844,8 +844,8 @@ def mall(vad, fil, rader):
             f"Bakgrund:\n- Mall: {GUIDE_RAW}/setup/mallar/{fil}\n" + "\n".join("- " + r for r in rader))
 
 
-# Analysera min setup: för den som redan har ett AI-system. Börjar ordagrant med bygga-vidare-prompten.
-ANALYS = (BYGGA + "Analysera min setup. Jämför den med hela bilden på guidens startsida (projekt, second brain, förvaltare) "
+# Analysera mitt system: för den som redan har ett AI-system. Börjar ordagrant med bygga-vidare-prompten.
+ANALYS = (BYGGA + "Analysera mitt system. Jämför det med hela bilden på guidens startsida (projekt, second brain, förvaltare) "
           "och säg vad jag redan har, vad som saknas och vad som är värt att bygga härnäst. Allt behöver inte byggas.")
 
 # Second brain är inget projekt, så prompten pekar direkt på second-brain.md i stället för på mall().
@@ -893,7 +893,7 @@ PROMPTER = {
     "kunda": ("Ett delat kundprojekt", NYTT_PROJ, JOBB),
     "kundb": ("Ett delat kundprojekt", NYTT_PROJ, JOBB),
     "intern": ("Ett internt projekt", NYTT_PROJ, JOBB),
-    "analys": ("Analysera min setup", "Claude frågar hur ditt upplägg ser ut, jämför det med hela bilden och föreslår ett nästa steg. " + NY_UTANFOR, ANALYS),
+    "analys": ("Analysera mitt system", "Claude frågar hur ditt system ser ut, jämför det med hela bilden och föreslår ett nästa steg. " + NY_UTANFOR, ANALYS),
     "kollegor": ("Kollegornas system", "Varje kollega bygger sitt eget, precis som du. " + NY_UTANFOR, SETUP),
 }
 

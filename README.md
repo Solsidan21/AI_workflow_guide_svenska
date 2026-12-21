@@ -2,7 +2,7 @@
 
 **Läs guiden på [solsidan21.github.io/AI_workflow_guide_svenska](https://solsidan21.github.io/AI_workflow_guide_svenska/).**
 
-Samma AI-modeller finns tillgängliga för alla. Det som avgör nyttan är vad modellen får att arbeta med: källor, regler, verktyg och rutiner. Här beskriver jag hur jag har byggt mitt eget upplägg med en vanlig prenumeration, och varför jag gjorde som jag gjorde. Det är en mall att jämföra med, inget facit. Claude är huvudspåret, och ChatGPT och Codex tas upp där det finns motsvarigheter.
+Samma AI-modeller finns tillgängliga för alla. Det som avgör nyttan är vad modellen får att arbeta med: källor, regler, verktyg och rutiner. Här beskriver jag hur jag har byggt mitt eget personliga AI-system med en vanlig prenumeration, och varför jag gjorde som jag gjorde. Det är en mall att jämföra med, inget facit. Claude är huvudspåret, och ChatGPT och Codex tas upp där det finns motsvarigheter.
 
 Guiden går att använda på två sätt. Du kan klistra in startprompten nedan i din Claude och ha ett samtal om hur du arbetar i dag och vad du kan förbättra. Eller så slår du upp en viss del på sajten för att förstå hur den fungerar.
 
@@ -25,7 +25,7 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 **Exempel**
 
-[Plugget](docs/kursprojekt.md), [Jobbet](docs/jobbprojekt.md), [Eget företag](docs/eget-bolag.md) och [Privatlivet](docs/privatliv.md) visar var sitt system i diagram som zoomar in nivå för nivå, och [Min set-up](docs/09-mitt-system.md) visar mitt eget.
+[Plugget](docs/kursprojekt.md), [Jobbet](docs/jobbprojekt.md), [Eget företag](docs/eget-bolag.md) och [Privatlivet](docs/privatliv.md) visar var sitt system i diagram som zoomar in nivå för nivå, och [Mitt system](docs/09-mitt-system.md) visar mitt eget.
 
 **Del 1: Varför**
 

@@ -1,6 +1,6 @@
 # Kursprojekt på några minuter: instruktioner till dig som är användarens AI
 
-Användaren har skapat ett nytt projekt för en kurs och klistrat in en kort prompt som pekar hit. Prompten kommer från sidan "Plugget" i AI-workflowguide på svenska. Användaren har troligen inget upplägg sedan tidigare, och hen vill inte bygga ett system. Hen vill ha ett projekt där Claude kan kursen. Läs hela filen innan du skriver något.
+Användaren har skapat ett nytt projekt för en kurs och klistrat in en kort prompt som pekar hit. Prompten kommer från sidan "Plugget" i AI-workflowguide på svenska. Användaren har troligen inget eget AI-system sedan tidigare, och hen vill inte bygga ett system. Hen vill ha ett projekt där Claude kan kursen. Läs hela filen innan du skriver något.
 
 ## Målet
 
@@ -61,7 +61,7 @@ Läs ut de **examinerande momenten** och deras datum själv ur kursplanen och up
 
 ## Steg 4: Skriv om till Markdown (medan användaren gör annat)
 
-Säg att det här tar en stund, ofta under en halvtimme, och att hen inte behöver vara med. Gör sedan som i avsnittet "Kursprojekt som i guiden" i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md, punkt 3 till 7 och 9 (i punkt 3 gäller: fråga bara om du inte hittar rätt kurs, annars säg vilken du valde): bara den här kursens material, ett fast skelett av mappar, tentaindex om det finns gamla tentor, märk det du själv lägger till, en `CLAUDE.md` i kursmappen, och ett upplägg som följer de examinerande momenten. Kan du starta subagenter, dela upp arbetet på dem så att det går parallellt, till exempel en för tentorna och tentaindexet, en för boken och formelsamlingen och en för föreläsningar och övningar. Ge dem den billigaste modell som klarar uppgiften utan att resultatet blir sämre: en enkel modell räcker för att skriva av text, en starkare behövs för formler, inskannade lösningar och tentaindexet. Läs igenom deras resultat innan du går vidare.
+Säg att det här tar en stund, ofta under en halvtimme, och att hen inte behöver vara med. Gör sedan som i avsnittet "Kursprojekt som i guiden" i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md, punkt 3 till 7 och 9 (i punkt 3 gäller: fråga bara om du inte hittar rätt kurs, annars säg vilken du valde): bara den här kursens material, ett fast skelett av mappar, tentaindex om det finns gamla tentor, märk det du själv lägger till, en `CLAUDE.md` i kursmappen, och en struktur som följer de examinerande momenten. Kan du starta subagenter, dela upp arbetet på dem så att det går parallellt, till exempel en för tentorna och tentaindexet, en för boken och formelsamlingen och en för föreläsningar och övningar. Ge dem den billigaste modell som klarar uppgiften utan att resultatet blir sämre: en enkel modell räcker för att skriva av text, en starkare behövs för formler, inskannade lösningar och tentaindexet. Läs igenom deras resultat innan du går vidare.
 
 ## Steg 5: Instruktionerna och nästa chatt (en minut)
 
@@ -75,7 +75,7 @@ Avsluta med:
 4. en mening om att Claude kan göra en veckoplan för kursen varje söndag, av sig själv, när hen vill. Hen säger bara "gör en veckoplan" i en chatt i projektet. Det är ett erbjudande: fråga inte, vänta inte på svar och sätt inte upp något nu.
 5. bara om användaren redan har andra kurser, till exempel för att du ser andra kursmappar bredvid den här eller för att hen har nämnt andra kursprojekt: en mening om att kurserna kan dela ett second brain med hens profil och terminens datum, så att hen slipper säga samma sak i varje kurs och Claude ser hela terminen, och att den lätta versionen tar några minuter med prompten under "Har du flera kurser?" på https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#har-du-flera-kurser. Det är ett erbjudande. Fråga inte och vänta inte på svar. Är det här användarens första kurs, nämn det inte.
 
-Mer behövs inte. Vill användaren veta mer om hur upplägget kan växa senare, hänvisa till https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/.
+Mer behövs inte. Vill användaren veta mer om hur det kan växa senare, hänvisa till https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/.
 
 ## Veckoplan (valfri, bara när användaren ber om den)
 

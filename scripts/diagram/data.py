@@ -12,7 +12,7 @@ PERSONAS = [
   "id": "student", "name": "Student", "lead": "Kurser med tentor och inlämningar, studieplanering och ett sommarjobb att söka.",
   "l1": {
     "aria": "Översikt för en student: second brain i mitten, kursprojekt och schemalagda uppgifter, kopplingar till mejl, kalender, kursplattform och filer.",
-    "du": "pluggar, beslutar, godkänner", "boundary": "Systemgränsen: din Claude-setup",
+    "du": "pluggar, beslutar, godkänner", "boundary": "Systemgränsen: ditt AI-system",
     "admin": ("Förvaltare", "projektet som äger det"),
     "hub": ("Second brain", "textfiler i ett privat repo"),
     "hubboxes": STD_SB_BOXES["student"],
@@ -44,7 +44,7 @@ PERSONAS = [
   "id": "anstalld", "name": "Anställd", "lead": "Ett uppdrag i taget på jobbet, möten och uppföljning, och din egen utveckling. Bolagets material stannar i bolagets verktyg.",
   "l1": {
     "aria": "Översikt för en anställd: ditt second brain i mitten, uppdrag och schemalagda uppgifter, kopplingar till Microsoft 365 och bolagets system.",
-    "du": "arbetar, beslutar, godkänner", "boundary": "Systemgränsen: din Claude-setup på jobbet",
+    "du": "arbetar, beslutar, godkänner", "boundary": "Systemgränsen: ditt AI-system på jobbet",
     "admin": ("Förvaltare", "projektet som äger det"),
     "hub": ("Second brain", "textfiler i OneDrive, bara dina"),
     "hubboxes": [("Kontext", ["Att göra", "Läge per uppdrag", "Väntar på andra", "Veckans prioritet"]),
@@ -80,7 +80,7 @@ PERSONAS = [
   "id": "smaforetagare", "name": "Småföretagare", "lead": "Kunder, ekonomi, marknadsföring och leverans i ett litet bolag, med ett company brain i mitten.",
   "l1": {
     "aria": "Översikt för en småföretagare: company brain i mitten, projekt per del av bolaget, kopplingar till mejl, bokföring, betalningar och webb.",
-    "du": "driver bolaget, beslutar", "boundary": "Systemgränsen: bolagets Claude-setup",
+    "du": "driver bolaget, beslutar", "boundary": "Systemgränsen: bolagets AI-system",
     "admin": ("Förvaltare", "projektet som äger det"),
     "hub": ("Company brain", "det bolaget delar"),
     "hubboxes": [("Kontext", ["Att göra", "Kunder och priser", "Budget", "Månadens siffror"]),
@@ -117,7 +117,7 @@ PERSONAS = [
   "id": "privatliv", "name": "Privatliv", "lead": "Karriären, vardagen med mat och inköp, och privatekonomin. Det mesta nås från mobilen, men stegen i webbläsaren kräver datorn.",
   "l1": {
     "aria": "Översikt för privatlivet: second brain i mitten, projekten Karriär, Vardag och Privatekonomi, kopplingar till mejl, kalender, matbutik och bank.",
-    "du": "lever, beslutar, godkänner", "boundary": "Systemgränsen: din Claude-setup",
+    "du": "lever, beslutar, godkänner", "boundary": "Systemgränsen: ditt AI-system",
     "admin": ("Förvaltare", "projektet som äger det"),
     "hub": ("Second brain", "textfiler i ett privat repo"),
     "hubboxes": [("Kontext", ["Att göra", "Projektläge", "Jobbannonser", "Veckomeny, inköp", "Budget", "Prioritering"]),

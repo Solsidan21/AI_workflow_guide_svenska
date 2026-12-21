@@ -6,7 +6,28 @@ granskad: 2026-12-21
 
 *Här samlas begreppen i guiden, ordnade efter vad de hör ihop med. Du behöver inte läsa sidan från början till slut. Kom tillbaka när du stöter på ett ord du inte känner igen.*
 
+## Guidens egna ord och facktermerna
+
+Några ord är mina, eller används på ett särskilt sätt här. Söker du mer om dem, sök på facktermen.
+
+| I guiden | Fackterm |
+|---|---|
+| **Personligt AI-system**: allt som finns kvar mellan chattarna och arbetar ihop | Närmast context engineering |
+| **Project brain**: det ett projekt arbetar utifrån | Kunskapsbas (knowledge base) |
+| **Second brain**: det dina projekt delar | Personal knowledge management (PKM) |
+| **Company brain**: det ett bolag delar, som bolaget äger | Knowledge management |
+| **Förvaltare**: den som håller ordning på det delade | Data steward |
+| **Ett original per sort**: en version gäller, resten pekar dit | Single source of truth |
+| **En skrivare per dokument**: bara en ändrar, många läser | Dataägarskap (data ownership) |
+| **Lägesrapport**: kort och daterat om läget i ett område | Statusrapport |
+| **Varv**: uppsättning, användning, utvärdering, städning | Iteration |
+| **Koppling**: vägen till en annan tjänst | Connector, integration |
+
 ## Arbetsytor och regler
+
+### Personligt AI-system { #ai-system }
+
+--8<-- "ai-system.md"
 
 ### Projekt { #projekt }
 
@@ -35,6 +56,10 @@ granskad: 2026-12-21
 ### Second brain { #second-brain }
 
 --8<-- "second-brain.md"
+
+### Förvaltare { #forvaltare }
+
+--8<-- "forvaltare.md"
 
 ## Modellen och det den får att arbeta med
 

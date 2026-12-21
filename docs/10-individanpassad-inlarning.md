@@ -57,14 +57,14 @@ Gamla tentor visar vad som brukar komma och om en bild håller. Loggen säger in
 
 ## Vad Claude gör, och vad jag gör
 
-Claude förklarar, ger bilder och rättar. Jag räknar och tänker. Använder du upplägget för att skriva av färdiga lösningar fungerar det sämre än inget upplägg alls. Kursrepot innehåller bara kursmaterial. Det personliga ligger privat.
+Claude förklarar, ger bilder och rättar. Jag räknar och tänker. Skriver du bara av färdiga lösningar lär du dig mindre än utan Claude. Kursrepot innehåller bara kursmaterial. Det personliga ligger privat.
 
-## Hur du kan forma ditt eget upplägg
+## Hur du kan forma ditt eget arbetssätt
 
 Börja med att låta Claude intervjua dig i kursens projekt:
 
 ```text
-Jag ska läsa [kurs] och vill att du hjälper mig bygga ett upplägg som
+Jag ska läsa [kurs] och vill att du hjälper mig bygga ett arbetssätt som
 passar hur jag lär mig. Intervjua mig först, en fråga i taget. Fråga
 bland annat:
 1. Behöver jag förstå varför en regel gäller innan jag kan använda den,
@@ -104,10 +104,10 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Fråga hur jag lär mig bäst, vad jag har svårt för och vilken kurs eller vilket ämne jag vill börja med.
-    Hjälp mig sedan att skriva ett första utkast till en personlig beskrivning och några regler för mitt eget upplägg.
+    Hjälp mig sedan att skriva ett första utkast till en personlig beskrivning och några regler för mitt eget arbetssätt.
     Ställ en fråga i taget innan du föreslår något.
     ```
 

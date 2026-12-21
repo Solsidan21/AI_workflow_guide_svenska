@@ -2,4 +2,4 @@
 
 **Liknelse:** En kollega som inte bara svarar, utan slår upp det som behövs och återkommer med ett resultat.
 
-**Varför det spelar roll här:** Ordet agent säger inte hur bra ett upplägg är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.
+**Varför det spelar roll här:** Ordet agent säger inte hur bra ett system är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.

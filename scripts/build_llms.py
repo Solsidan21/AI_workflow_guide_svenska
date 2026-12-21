@@ -61,11 +61,11 @@ def main():
     index_lines = [
         "# AI-workflowguide på svenska",
         "",
-        "> En persons upplägg för att arbeta med Claude (och ChatGPT) med en vanlig prenumeration. Inget facit.",
+        "> En persons AI-system med Claude (och ChatGPT) med en vanlig prenumeration. Inget facit.",
         "",
         f"Hela guiden i en fil: {RAW}llms-full.txt",
         "",
-        f"Instruktion för en setup-session, där en AI hjälper läsaren att sätta upp sitt upplägg: {RAW}setup/setup-session.md",
+        f"Instruktion för en set-up-session, där en AI hjälper läsaren att sätta upp sitt AI-system: {RAW}setup/setup-session.md",
         f"Instruktion för set-upen av ett fokusprojekt: {RAW}setup/fokusprojekt.md",
         f"Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): {RAW}setup/mallar/README.md",
         "",
@@ -73,7 +73,7 @@ def main():
     full = [
         "# AI-workflowguide på svenska (hela texten)",
         "",
-        "Guiden beskriver en persons upplägg och är inget facit. Använd det som passar läsaren och ställ frågor om resten.",
+        "Guiden beskriver en persons AI-system och är inget facit. Använd det som passar läsaren och ställ frågor om resten.",
         "",
     ]
     for title, path in pages(cfg["nav"]):

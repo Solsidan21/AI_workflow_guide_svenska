@@ -39,7 +39,7 @@
       return [r[0] + r[2] / 2 - w / 2, r[1] + r[3] / 2 - h / 2, w, h];
     }
     function ramFor(namn) {
-      // Val utan egen del i bilden (som "Analysera min setup") visar hela bilden.
+      // Val utan egen del i bilden (som "Analysera mitt system") visar hela bilden.
       if (!kam[namn]) namn = "alla";
       var r = kam[namn];
       return pass(r, namn === "alla" ? 1.02 : (inre.indexOf(namn) > -1 ? 1.08 : 1.3));

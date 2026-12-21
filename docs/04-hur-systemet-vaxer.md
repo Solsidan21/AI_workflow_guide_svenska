@@ -23,7 +23,7 @@ Mellan stegen går du varv. Varje varv har fyra delar: du sätter upp något, an
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
-Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md). Där syns hela systemet som diagram som du kan zooma i.
 
 
 ## Steg 1: ett projekt
@@ -49,6 +49,11 @@ Projekten läser därifrån och skriver bara sina egna delar. Jag rekommenderar 
 ## Steg 3: en förvaltare
 
 Utan en ägare lägger varje projekt till det det behöver, och snart står samma sak på tre ställen. Förvaltaren är ett vanligt projekt som äger strukturen och städar. De andra projekten lägger förslag, och förvaltaren fastställer eller avvisar, ungefär som en pull request. Inom datahantering heter rollen data steward.
+
+??? begrepp "Begrepp: Förvaltare"
+    --8<-- "forvaltare.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#forvaltare)
 
 ## Ett valfritt fjärde steg: ett projekt för ombyggnader
 
@@ -100,14 +105,14 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 5. **Från ark till repo** senare samma månad: samma innehåll som Markdown-filer i ett privat repo på GitHub, med uppgifterna som ärenden.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Mitt system](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
     Säg vilket steg jag är på, och om något av tecknen under "Hur du vet att det är dags" stämmer på mig.
     Föreslå ett nästa steg bara om det löser ett problem jag redan har. Annars säg att jag kan stanna här.

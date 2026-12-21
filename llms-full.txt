@@ -1,6 +1,6 @@
 # AI-workflowguide på svenska (hela texten)
 
-Guiden beskriver en persons upplägg och är inget facit. Använd det som passar läsaren och ställ frågor om resten.
+Guiden beskriver en persons AI-system och är inget facit. Använd det som passar läsaren och ställ frågor om resten.
 
 
 ---
@@ -30,7 +30,7 @@ Granskad: 2026-12-21
 <div class="sy-dorrar" markdown="0">
 <p class="sy-dorrar-lbl">Gå direkt till valen</p>
 <a class="sy-dorr" href="#vad-vill-du-bygga" data-valj="alla"><b>Börja med ett projekt</b><span>Plugget, jobbet, eget företag eller privatlivet.</span></a>
-<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera min setup</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
+<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
 </div>
 <div class="sy-inled" markdown="0">
 <p class="sy-inled-rubrik">Du behöver inte bygga allt det här.</p>
@@ -68,7 +68,7 @@ Granskad: 2026-12-21
 </section>
 
 <section class="sy-steg" data-etikett="Målbild: du väljer själv vilka delar" data-kam="personligt" data-fokus="omr jobb">
-<p class="niva">Ditt personliga system</p>
+<p class="niva">Ditt personliga AI-system</p>
 <h2>Områden med projekt</h2>
 <p>Ett område per del av livet: plugget, jobbet, karriären, vardagen. I varje område finns ett eller flera projekt, ett för varje sak du gör ofta.</p>
 <p>Alla har inte plugg eller jobb, därför är områdena streckade: du har bara de som finns i ditt liv. Börja med ett projekt i det område du använder Claude mest.</p>
@@ -142,7 +142,7 @@ Granskad: 2026-12-21
 <button type="button" data-valj="veckorapport"><b>Jobbet</b><span>Uppdrag och arbetsflöden.</span></button>
 <button type="button" data-valj="bolag"><b>Eget företag</b><span>Kunder, ekonomi och leverans.</span></button>
 <button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
-<button type="button" class="sy-analys" data-valj="analys"><b>Analysera min setup</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
+<button type="button" class="sy-analys" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
 </div>
 <p class="sy-skillnad">Osäker på om det är värt det? <a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
@@ -191,9 +191,9 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 Klistra in i en **ny chatt i projektet** och skriv vad du vill på sista raden, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
+Guiden beskriver en persons AI-system och är inget facit.
 Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
 Ställ en fråga i taget.
 
@@ -208,7 +208,7 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min set-up](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget system är under arbete och finns sist i guiden: [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
 
 
 ---
@@ -221,7 +221,7 @@ Granskad: 2026-12-21
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Plugget](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jobbet](jobbprojekt.md), [Eget företag](eget-bolag.md) eller [Privatlivet](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Plugget](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jobbet](jobbprojekt.md), [Eget företag](eget-bolag.md) eller [Privatlivet](privatliv.md). Varje exempel visar ett diagram över systemet som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 
@@ -247,9 +247,9 @@ Räkna med några minuter för ett kursprojekt och en kvart för sessionen plus 
 
 ## Varför en egen chatt för set-up-sessionen?
 
-Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det upplägget ska ersätta. Det riktiga arbetet görs i projektet.
+Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det som systemet ska ersätta. Det riktiga arbetet görs i projektet.
 
-## Om du redan har ett upplägg
+## Om du redan har ett AI-system
 
 Sessionen utgår från dina projekt, eller dina mappar med CLAUDE.md, och ger dig en prompt till det viktigaste så att utvärderingen görs inne i projektet. Inget byggs om som redan fungerar.
 
@@ -266,9 +266,9 @@ Du väljer själv om dina chattar får användas för att förbättra modellerna
 När något skaver, klistra in det här i en ny chatt i projektet det gäller:
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
+Guiden beskriver en persons AI-system och är inget facit.
 Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
 Ställ en fråga i taget.
 
@@ -1290,7 +1290,7 @@ Jag lär mig nerifrån och upp och vill förstå varför en regel gäller innan 
 Förr frågade jag om tills förklaringen passade. Nu passar den oftast första gången, och när den inte gör det justerar jag regeln en gång.
 
 ??? note "Hur Claude lär sig hur jag lär mig"
-    Profilen och reglerna har vuxit fram av att jag har sagt till när något inte fungerade. Hela upplägget, steg för steg, står i [kapitel 08](10-individanpassad-inlarning.md).
+    Profilen och reglerna har vuxit fram av att jag har sagt till när något inte fungerade. Hela arbetssättet, steg för steg, står i [kapitel 08](10-individanpassad-inlarning.md).
 
 ## "Hur gör jag nu?" räcker
 
@@ -1449,7 +1449,16 @@ Alla som betalar för samma plan pratar med samma modell. Ändå får vissa ut m
 
 Tänk på en konsult. Med bara orden "analysera bolaget" blir svaret generiskt. Med årsredovisningen, en branschrapport och en mall blir det ett helt annat. Konsulten blev inte smartare, förutsättningarna blev bättre.
 
-Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt upplägg från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett AI-system.
+Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt system från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett **personligt AI-system**. Fackordet för arbetet bakom är [context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents): att välja och ordna det modellen har framför sig, inte bara att formulera frågan.
+
+??? begrepp "Begrepp: Personligt AI-system"
+    **Vad det är:** Allt som finns kvar mellan dina chattar och som arbetar ihop: projekt med regler och material, det projekten delar, minne, kopplingar och uppgifter som körs av sig själva. Det ligger i ditt eget konto och i filer som du äger. Ett enda projekt är den minsta versionen.
+
+    **Liknelse:** Ett välordnat kontor i stället för en ny konsult varje morgon.
+
+    **Varför det spelar roll här:** Det är det hela guiden handlar om. Modellen är densamma för alla, men systemet är ditt. Fackordet för arbetet bakom, att välja och ordna det modellen har framför sig, är context engineering.
+
+    [Se alla begrepp i ordlistan](ordlista.md#ai-system)
 
 ## Kontextfönstret är ett skrivbord
 
@@ -1522,7 +1531,7 @@ Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen.
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Fråga vad jag upprepar i mina prompter i dag och vad som skaver mest.
     Hjälp mig sedan att flytta det till projektinstruktioner eller material, så att mina frågor kan bli kortare.
@@ -1574,7 +1583,7 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
 
     **Liknelse:** En väckarklocka som inte bara ringer utan också gör jobbet.
 
-    **Varför det spelar roll här:** Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
+    **Varför det spelar roll här:** Schemalagda uppgifter gör att systemet arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
 
     [Se alla begrepp i ordlistan](ordlista.md#schemalagd-uppgift)
 
@@ -1675,7 +1684,7 @@ En uppgift som återkommer, som att gå igenom en gammal tenta, skriver du som e
 ## Verktygen är olika ingångar
 
 - **Claude-appen** (webb, dator, mobil). Där de flesta jobbar och där jag pluggar. På datorn kan du koppla en mapp så att Claude läser och skriver filer där.
-- **Claude Code.** Claude arbetar direkt i en mapp eller ett repo. Jag bygger mitt upplägg och den här guiden där. Du behöver inte kunna programmera.
+- **Claude Code.** Claude arbetar direkt i en mapp eller ett repo. Jag bygger mitt system och den här guiden där. Du behöver inte kunna programmera.
 - **ChatGPT och Codex.** Motsvarigheter till nästan allt, med regelfilen AGENTS.md.
 
 Projekt i appen ger utöver en mapp ett eget minne per område, chattarna samlade och åtkomst från mobilen.
@@ -1781,7 +1790,7 @@ En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. 
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Gå igenom vilka regler, vilket material och vilket minne det här projektet har, och om någon regel ligger på fel nivå.
     Föreslå det minsta steget som skulle göra mest skillnad.
@@ -1868,7 +1877,7 @@ Varje dokument, eller del av ett dokument, har exakt en skrivare. Då skriver in
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/03-tio-sorters-information.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
     Gå igenom vad jag har i projektet och sortera det efter de tio sorterna. Visa var samma sak står på flera ställen, eller där ett dokument rymmer flera sorter.
     Föreslå sedan det minsta steget som löser det som skaver mest.
@@ -1907,7 +1916,7 @@ Mellan stegen går du varv. Varje varv har fyra delar: du sätter upp något, an
 
 Ett stort system som byggs på en gång blir nästan alltid fel, eftersom reglerna skrivs innan du vet hur du arbetar. Inom systemteori heter det Galls lag: ett komplext system som fungerar har vuxit fram ur ett enkelt som fungerade.
 
-Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md). Där syns hela upplägget som diagram som du kan zooma i.
+Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md). Där syns hela systemet som diagram som du kan zooma i.
 
 
 ## Steg 1: ett projekt
@@ -1937,6 +1946,15 @@ Projekten läser därifrån och skriver bara sina egna delar. Jag rekommenderar 
 ## Steg 3: en förvaltare
 
 Utan en ägare lägger varje projekt till det det behöver, och snart står samma sak på tre ställen. Förvaltaren är ett vanligt projekt som äger strukturen och städar. De andra projekten lägger förslag, och förvaltaren fastställer eller avvisar, ungefär som en pull request. Inom datahantering heter rollen data steward.
+
+??? begrepp "Begrepp: Förvaltare"
+    **Vad det är:** Ett eget projekt som håller ordning på second brain. De andra projekten lämnar förslag, och förvaltaren prövar dem, skriver in det som gäller och städar bort det gamla. Du godkänner det viktiga. Inom datahantering heter rollen data steward.
+
+    **Liknelse:** Bibliotekarien. Alla får låna och föreslå inköp, men en person bestämmer var böckerna står.
+
+    **Varför det spelar roll här:** Skriver alla projekt i samma filer står samma sak snart på tre ställen. Förvaltaren behövs först när flera projekt läser samma second brain.
+
+    [Se alla begrepp i ordlistan](ordlista.md#forvaltare)
 
 ## Ett valfritt fjärde steg: ett projekt för ombyggnader
 
@@ -1988,14 +2006,14 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
 5. **Från ark till repo** senare samma månad: samma innehåll som Markdown-filer i ett privat repo på GitHub, med uppgifterna som ärenden.
 
-Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
+Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Mitt system](09-mitt-system.md).
 
 !!! tip "Gör det med din Claude"
     Klistra in det här i en ny chatt i ditt viktigaste projekt, eller i förvaltaren om du har en.
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
     Säg vilket steg jag är på, och om något av tecknen under "Hur du vet att det är dags" stämmer på mig.
     Föreslå ett nästa steg bara om det löser ett problem jag redan har. Annars säg att jag kan stanna här.
@@ -2070,7 +2088,7 @@ I början kartlägger instruktionerna mest: vad projektet gäller och var materi
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Hur det ser ut nu visar [Min set-up](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Hur det ser ut nu visar [Mitt system](09-mitt-system.md).
 
 ---
 
@@ -2079,7 +2097,7 @@ De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt stö
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-varven.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Gör en utvärdering av det här projektet: läs instruktionerna, minnet, materialet och de senaste chattarna du når.
     Säg vad som fungerar, vad som skaver, vad som står på flera ställen och vad jag verkar rätta ofta.
     Föreslå sedan konkreta ändringar i instruktionerna, en i taget, och ändra inget förrän jag sagt ja.
@@ -2213,8 +2231,8 @@ Lägg materialet i en mapp på datorn och kom igång med ett projekt. När ett a
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-var-saker-ligger.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
-    Fråga först om jag vill nå mitt upplägg från mobilen eller bara arbetar vid datorn.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
+    Fråga först om jag vill nå mitt system från mobilen eller bara arbetar vid datorn.
     Gå sedan igenom var mina regler, mitt material och mina listor ligger i dag, och visa var samma sak har flera original.
     Föreslå det minsta steget som ger varje sort ett original. Ställ en fråga i taget.
     ```
@@ -2331,7 +2349,7 @@ Gör det i ett svep, samma dag. Det gamla projektet skriver en överlämning. De
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Fråga vad projektet ska användas till och hur mitt material ser ut i dag.
     Hjälp mig sedan att strukturera materialet till Markdown i en egen mapp innan vi skriver några instruktioner. Originalfilerna ska inte ändras.
     Ställ en fråga i taget innan du föreslår något.
@@ -2403,14 +2421,14 @@ Gamla tentor visar vad som brukar komma och om en bild håller. Loggen säger in
 
 ## Vad Claude gör, och vad jag gör
 
-Claude förklarar, ger bilder och rättar. Jag räknar och tänker. Använder du upplägget för att skriva av färdiga lösningar fungerar det sämre än inget upplägg alls. Kursrepot innehåller bara kursmaterial. Det personliga ligger privat.
+Claude förklarar, ger bilder och rättar. Jag räknar och tänker. Skriver du bara av färdiga lösningar lär du dig mindre än utan Claude. Kursrepot innehåller bara kursmaterial. Det personliga ligger privat.
 
-## Hur du kan forma ditt eget upplägg
+## Hur du kan forma ditt eget arbetssätt
 
 Börja med att låta Claude intervjua dig i kursens projekt:
 
 ```text
-Jag ska läsa [kurs] och vill att du hjälper mig bygga ett upplägg som
+Jag ska läsa [kurs] och vill att du hjälper mig bygga ett arbetssätt som
 passar hur jag lär mig. Intervjua mig först, en fråga i taget. Fråga
 bland annat:
 1. Behöver jag förstå varför en regel gäller innan jag kan använda den,
@@ -2450,10 +2468,10 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Fråga hur jag lär mig bäst, vad jag har svårt för och vilken kurs eller vilket ämne jag vill börja med.
-    Hjälp mig sedan att skriva ett första utkast till en personlig beskrivning och några regler för mitt eget upplägg.
+    Hjälp mig sedan att skriva ett första utkast till en personlig beskrivning och några regler för mitt eget arbetssätt.
     Ställ en fråga i taget innan du föreslår något.
     ```
 
@@ -2669,7 +2687,7 @@ IMY:s vägledning om generativ AI är skriven för offentlig förvaltning men fu
 
     ```text
     Läs den här sidan ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Gå igenom det här projektets instruktioner, material och minne och säg om något borde strykas enligt tabellen "Vad lägger jag aldrig in?". Skriv inte ut det känsliga i svaret, säg bara var det står.
     Lista sedan vilka kopplingar och schemalagda uppgifter du kan se, vad de får göra utan mitt ja och vad jag kan stänga av.
     Ge mig till sist en kort lista över det jag måste kontrollera själv, som tvåstegsverifiering. Ändra inget förrän jag har sagt ja.
@@ -2799,7 +2817,7 @@ För dig betyder det att du inte behöver kunna programmera. Ge modellen materia
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md
-    Guiden beskriver en persons upplägg och är inget facit. Kapitlet skiljer fakta med källor från författarens egen tes, så behandla tesen som en bedömning.
+    Guiden beskriver en persons AI-system och är inget facit. Kapitlet skiljer fakta med källor från författarens egen tes, så behandla tesen som en bedömning.
     Fråga vilka modeller och planer jag använder och till vad.
     Hjälp mig sedan att välja rätt modell för mina vanligaste uppgifter, och föreslå ett första steg som sänker tröskeln för mig.
     Ställ en fråga i taget.
@@ -2819,7 +2837,7 @@ Granskad: 2026-12-21
 !!! abstract "Kort version"
     - Vid varje meddelande läses hela chatten om. En lång chatt blir dyrare för varje fråga.
     - Ny chatt per uppgift, Markdown i stället för PDF och rätt modell ger mest effekt.
-    - En vanlig prenumeration har räckt långt för hela mitt upplägg.
+    - En vanlig prenumeration har räckt långt för hela mitt system.
     - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har. Betala för det du inte kan eller vill bygga själv.
 
 ---
@@ -2891,14 +2909,14 @@ Vid stora uppgifter kan huvudchatten dela ut delar till subagenter. Varje subage
 
 Claude har hela sammanhanget framför sig och skriver därför ofta bättre prompter till en subagent än du gör för hand. Beskriv målet och låt Claude formulera resten.
 
-## Vad mitt eget upplägg täcker
+## Vad mitt eget system täcker
 
 | Behov | Så löser jag det |
 |---|---|
 | Svar som utgår från mitt material | Kursmaterial, anteckningar och gamla tentor i ett projekt eller en lokal mapp. Det är samma byggstenar, och du behöver inte alla (kapitel 02 och 07) |
 | Svar på mitt sätt | En regelfil med mina egna regler, alltså projektinstruktioner eller en `CLAUDE.md` (kapitel 02 och 05) |
 | Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 08) |
-| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min set-up](09-mitt-system.md)) |
+| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Mitt system](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
 ## Bygga själv eller betala
@@ -2912,7 +2930,7 @@ Många AI-tjänster för studier och yrken bygger på samma modeller som du reda
 
 Många tjänster når du dessutom som kopplingar direkt i Claude. Då använder du tjänsten där du redan arbetar.
 
-Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
+Skillnaden är vem som håller i det. I ett eget system bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
 
 ---
 
@@ -2921,37 +2939,37 @@ Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv a
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Fråga vilken plan jag har, hur jag använder den och om jag brukar slå i taket.
     Hjälp mig sedan att se vilka vanor som drar mest och om min plan räcker.
     Ställ en fråga i taget.
     ```
 
-Det var sista kapitlet. Se hur jag själv har gjort i [Min set-up](09-mitt-system.md), eller slå upp ett ord i [ordlistan](ordlista.md).
+Det var sista kapitlet. Se hur jag själv har gjort i [Mitt system](09-mitt-system.md), eller slå upp ett ord i [ordlistan](ordlista.md).
 
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
 Granskad: 2026-12-21
 
-# Min set-up
+# Mitt system
 
-*En överblick över min egen set-up i december 2026, medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
+*En överblick över mitt eget AI-system i december 2026, medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
 
 !!! abstract "Kort version"
     - I mitten ligger ett **second brain**, ett privat repo på GitHub som ett eget projekt, **förvaltaren**, håller ordning på.
     - Runt det arbetar några projekt och schemalagda uppgifter. De läser second brain, skriver sitt eget läge och lämnar förslag på resten.
     - Utanför ligger tjänsterna, som mejl, kalender och Drive. Varje tjänst nås genom en **koppling**.
     - Schemalagda uppgifter hittar aldrig på.
-    - Den är under arbete. Ett projekt är planerat och står streckat.
+    - Det är under arbete. Ett projekt är planerat och står streckat.
 
 ## Så ser det ut
 
-Second brain får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett upplägg där allt som kommer in landar på samma ställe.
+Second brain får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett system där allt som kommer in landar på samma ställe.
 
 (Diagram: Min set-up i överblick: en förvaltare håller ordning på second brain, ett privat repo på GitHub. Några projekt och schemalagda uppgifter arbetar mot det, och kopplingar går till Gmail, Kalender, GitHub, Drive, webben och trafikverktygen utanför.)
 
-- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, vardagen, ombyggnader av själva upplägget och förvaltaren som äger strukturen i second brain.
+- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, vardagen, ombyggnader av själva systemet och förvaltaren som äger strukturen i second brain.
 - **Second brain** är Markdown-filer, en fil per ämne, och en fil överst säger var allt finns. Uppgifterna är ärenden (issues) i samma repo, så att varje uppgift kan ändras och bockas av för sig. Varje ändring av filerna går genom en automatisk kontroll och syns i historiken.
 - **De schemalagda uppgifterna**, som morgonbrevet, hör till vardagen men läser läget i alla områden.
 
@@ -2970,7 +2988,7 @@ Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en ra
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
+    Guiden beskriver en persons AI-system och är inget facit. Mitt system ska inte se ut som det i guiden.
     Hjälp mig att rita upp vilka projekt, listor och schemalagda uppgifter jag har och vem som skriver var.
     Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
     Ställ en fråga i taget.
@@ -2991,7 +3009,32 @@ Granskad: 2026-12-21
 
 *Här samlas begreppen i guiden, ordnade efter vad de hör ihop med. Du behöver inte läsa sidan från början till slut. Kom tillbaka när du stöter på ett ord du inte känner igen.*
 
+## Guidens egna ord och facktermerna
+
+Några ord är mina, eller används på ett särskilt sätt här. Söker du mer om dem, sök på facktermen.
+
+| I guiden | Fackterm |
+|---|---|
+| **Personligt AI-system**: allt som finns kvar mellan chattarna och arbetar ihop | Närmast context engineering |
+| **Project brain**: det ett projekt arbetar utifrån | Kunskapsbas (knowledge base) |
+| **Second brain**: det dina projekt delar | Personal knowledge management (PKM) |
+| **Company brain**: det ett bolag delar, som bolaget äger | Knowledge management |
+| **Förvaltare**: den som håller ordning på det delade | Data steward |
+| **Ett original per sort**: en version gäller, resten pekar dit | Single source of truth |
+| **En skrivare per dokument**: bara en ändrar, många läser | Dataägarskap (data ownership) |
+| **Lägesrapport**: kort och daterat om läget i ett område | Statusrapport |
+| **Varv**: uppsättning, användning, utvärdering, städning | Iteration |
+| **Koppling**: vägen till en annan tjänst | Connector, integration |
+
 ## Arbetsytor och regler
+
+### Personligt AI-system { #ai-system }
+
+**Vad det är:** Allt som finns kvar mellan dina chattar och som arbetar ihop: projekt med regler och material, det projekten delar, minne, kopplingar och uppgifter som körs av sig själva. Det ligger i ditt eget konto och i filer som du äger. Ett enda projekt är den minsta versionen.
+
+**Liknelse:** Ett välordnat kontor i stället för en ny konsult varje morgon.
+
+**Varför det spelar roll här:** Det är det hela guiden handlar om. Modellen är densamma för alla, men systemet är ditt. Fackordet för arbetet bakom, att välja och ordna det modellen har framför sig, är context engineering.
 
 ### Projekt { #projekt }
 
@@ -3027,11 +3070,11 @@ Granskad: 2026-12-21
 
 ### Kontextdiagram { #kontextdiagram }
 
-**Vad det är:** En ritning som visar ett upplägg i nivåer: först hela bilden med personen i mitten och det hen omges av, sedan zoomar man in en låda i taget. Idén kommer från systemkontext i C4-modellen av Simon Brown. Varje exempelsida i guiden har ett som zoomar när man scrollar.
+**Vad det är:** En ritning som visar ett system i nivåer: först hela bilden med personen i mitten och det hen omges av, sedan zoomar man in en låda i taget. Idén kommer från systemkontext i C4-modellen av Simon Brown. Varje exempelsida i guiden har ett som zoomar när man scrollar.
 
 **Liknelse:** En karta där man först ser landet, sedan staden och sist kvarteret, och aldrig behöver läsa av allt på en gång.
 
-**Varför det spelar roll här:** Ett upplägg med flera projekt, regler och kopplingar blir svårt att ta in i text. Diagrammet visar var allt ligger och vad som läser vad, så att du kan känna igen dig innan du bestämmer vad du ska bygga.
+**Varför det spelar roll här:** Ett system med flera projekt, regler och kopplingar blir svårt att ta in i text. Diagrammet visar var allt ligger och vad som läser vad, så att du kan känna igen dig innan du bestämmer vad du ska bygga.
 
 ### Project brain { #project-brain }
 
@@ -3044,6 +3087,14 @@ Granskad: 2026-12-21
 ### Second brain { #second-brain }
 
 (Setup-instruktionen finns på https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md)
+
+### Förvaltare { #forvaltare }
+
+**Vad det är:** Ett eget projekt som håller ordning på second brain. De andra projekten lämnar förslag, och förvaltaren prövar dem, skriver in det som gäller och städar bort det gamla. Du godkänner det viktiga. Inom datahantering heter rollen data steward.
+
+**Liknelse:** Bibliotekarien. Alla får låna och föreslå inköp, men en person bestämmer var böckerna står.
+
+**Varför det spelar roll här:** Skriver alla projekt i samma filer står samma sak snart på tre ställen. Förvaltaren behövs först när flera projekt läser samma second brain.
 
 ## Modellen och det den får att arbeta med
 
@@ -3075,7 +3126,7 @@ Granskad: 2026-12-21
 
 **Vad det är:** Den instruktion eller fråga du ger en modell. Den kan vara en enda mening eller en lång beskrivning med exempel och krav.
 
-**Varför det spelar roll här:** I en chatt är prompten nästan allt du har. I ett upplägg med regelfiler och mappar är den bara en del av kontexten, och därför behöver den inte upprepa det som redan står i reglerna.
+**Varför det spelar roll här:** I en chatt är prompten nästan allt du har. I ett system med regelfiler och mappar är den bara en del av kontexten, och därför behöver den inte upprepa det som redan står i reglerna.
 
 ### Modell { #modell }
 
@@ -3123,7 +3174,7 @@ Granskad: 2026-12-21
 
 **Liknelse:** Spara version i Word, fast för en hel mapp och med en dagbok över varje ändring.
 
-**Varför det spelar roll här:** Git är säkerhetsnätet när en modell får ändra filer åt dig. Går något snett backar du, och du kan prova nya upplägg utan att riskera det som fungerar.
+**Varför det spelar roll här:** Git är säkerhetsnätet när en modell får ändra filer åt dig. Går något snett backar du, och du kan prova nya sätt att arbeta utan att riskera det som fungerar.
 
 ### Repo (repository) { #repo }
 
@@ -3131,7 +3182,7 @@ Granskad: 2026-12-21
 
 **Liknelse:** En projektmapp med inbyggd dagbok som skriver ned varje ändring.
 
-**Varför det spelar roll här:** I mitt upplägg ligger alla kurser i ett repo, med en mapp per kurs och samma skelett i varje mapp. Då vet både jag och Claude var tentor, fulltext och studieplan ligger, oavsett kurs.
+**Varför det spelar roll här:** I mitt system ligger alla kurser i ett repo, med en mapp per kurs och samma skelett i varje mapp. Då vet både jag och Claude var tentor, fulltext och studieplan ligger, oavsett kurs.
 
 ### GitHub { #github }
 
@@ -3221,7 +3272,7 @@ Granskad: 2026-12-21
 
 **Liknelse:** En väckarklocka som inte bara ringer utan också gör jobbet.
 
-**Varför det spelar roll här:** Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
+**Varför det spelar roll här:** Schemalagda uppgifter gör att systemet arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
 
 ### Agent { #agent }
 
@@ -3229,7 +3280,7 @@ Granskad: 2026-12-21
 
 **Liknelse:** En kollega som inte bara svarar, utan slår upp det som behövs och återkommer med ett resultat.
 
-**Varför det spelar roll här:** Ordet agent säger inte hur bra ett upplägg är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.
+**Varför det spelar roll här:** Ordet agent säger inte hur bra ett system är. Agenten är densamma för alla med samma abonnemang. Skillnaden ligger i systemet runt den: reglerna, materialet och minnet den får.
 
 ### Subagent { #subagent }
 

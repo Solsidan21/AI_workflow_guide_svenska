@@ -70,7 +70,12 @@ Alla som betalar för samma plan pratar med samma modell. Ändå får vissa ut m
 
 Tänk på en konsult. Med bara orden "analysera bolaget" blir svaret generiskt. Med årsredovisningen, en branschrapport och en mall blir det ett helt annat. Konsulten blev inte smartare, förutsättningarna blev bättre.
 
-Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt upplägg från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett AI-system.
+Samma sak gäller ordet agent. En vanlig chatt som läser en PDF eller söker på webben arbetar redan som en agent: den använder verktyg för att nå ett mål. Alla med ett abonnemang har alltså en agent. Det som skiljer ett enkelt system från ett avancerat är inte hur många agenter som arbetar, utan det som finns kvar mellan chattarna: regler, minne, ordnat material och uppgifter som körs av sig själva. Det kallar jag ett **personligt AI-system**. Fackordet för arbetet bakom är [context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents): att välja och ordna det modellen har framför sig, inte bara att formulera frågan.
+
+??? begrepp "Begrepp: Personligt AI-system"
+    --8<-- "ai-system.md"
+
+    [Se alla begrepp i ordlistan](ordlista.md#ai-system)
 
 ## Kontextfönstret är ett skrivbord
 
@@ -131,7 +136,7 @@ Det mesta som för två år sedan krävde en terminal går i dag i Claude-appen.
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Fråga vad jag upprepar i mina prompter i dag och vad som skaver mest.
     Hjälp mig sedan att flytta det till projektinstruktioner eller material, så att mina frågor kan bli kortare.

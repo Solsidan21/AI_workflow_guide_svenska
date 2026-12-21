@@ -71,7 +71,7 @@ Varje dokument, eller del av ett dokument, har exakt en skrivare. Då skriver in
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/03-tio-sorters-information.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du vet om mig och mina projekt, och fråga bara om det som saknas.
     Gå igenom vad jag har i projektet och sortera det efter de tio sorterna. Visa var samma sak står på flera ställen, eller där ett dokument rymmer flera sorter.
     Föreslå sedan det minsta steget som löser det som skaver mest.

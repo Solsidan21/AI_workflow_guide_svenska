@@ -2,4 +2,4 @@
 
 **Liknelse:** En väckarklocka som inte bara ringer utan också gör jobbet.
 
-**Varför det spelar roll här:** Schemalagda uppgifter gör att upplägget arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
+**Varför det spelar roll här:** Schemalagda uppgifter gör att systemet arbetar när du inte gör det. Jag låter ett brev sammanställas varje morgon ur mina egna dokument.
