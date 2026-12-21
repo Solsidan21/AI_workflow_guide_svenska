@@ -360,10 +360,8 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Vilken modell som passar vad | https://solsidan21.github.io/AI_workflow_guide_svenska/11-modellerna-och-troskeln/ |
 | Varför långa chattar blir dyra, användningsgränsen | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Vad en prenumeration räcker till | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#vad-du-redan-betalar-for |
-| Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 | Privatlivet: jobbsök, mat och pengar, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
 | Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
-| Flera personers upplägg, Notion och Claude Team | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/#nar-hjarnorna-ska-prata-med-varandra |
 | Ordlista | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/ |
 
 ## Kom ihåg

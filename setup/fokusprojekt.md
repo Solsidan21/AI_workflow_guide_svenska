@@ -243,7 +243,6 @@ Avsluta kort:
 | Ett större arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
-| Samma upplägg på ett jobb | https://solsidan21.github.io/AI_workflow_guide_svenska/bilaga-arbetsliv/ |
 | Privatlivet: jobbsök, mat och pengar, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
 | Min set-up: författarens eget system under arbete, som översiktsbild (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |

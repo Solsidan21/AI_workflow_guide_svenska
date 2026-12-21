@@ -86,7 +86,7 @@ Många AI-tjänster för studier och yrken bygger på samma modeller som du reda
 | | Bygg själv | Betala för |
 |---|---|---|
 | **Privatperson** | Det mesta: projekt, material, regler, minne | En funktion som chatten saknar, eller tid du inte vill lägga |
-| **Bolag** | På plattformen ni redan har, i stället för ett lager ovanpå | Avtal, säkerhet och regelefterlevnad, kopplingar ni inte kan underhålla själva |
+| **Bolag** | På plattformen ni redan har, i stället för ett lager ovanpå | Avtal, säkerhet och regelefterlevnad, kopplingar ni inte kan underhålla själva, hjälp att bygga det när ni saknar tid eller kunskap |
 
 Många tjänster når du dessutom som kopplingar direkt i Claude. Då använder du tjänsten där du redan arbetar.
 
@@ -105,4 +105,4 @@ Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv a
     Ställ en fråga i taget.
     ```
 
-Nästa: [Bilaga: Samma upplägg i arbetslivet](bilaga-arbetsliv.md)
+Det var sista kapitlet. Se hur jag själv har gjort i [Min set-up](09-mitt-system.md), eller slå upp ett ord i [ordlistan](ordlista.md).
