@@ -1,4 +1,8 @@
-# Kapitel 02 — Byggstenarna
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 02: Byggstenarna
 
 *Fyra delar som finns i alla verktyg, och hur reglerna lägger sig i lager.*
 
@@ -44,7 +48,7 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
     | Privatekonomi | Kontoutdragen kommer in, fakturor får förfallodagar | en egen koppling till banken (PSD2), fakturor i mejlen |
     | Jobbet | Ett utkast till veckorapporten varje fredag | mejl och kalender, ärenden i Jira, Asana eller Linear |
     | Kundanalys | Grunddata om ett bolag | SCB:s öppna API för företagsinformation |
-    | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser arket |
+    | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser second brain |
 
     Varje del i [systemet på startsidan](index.md) visar sin rad "Av sig själv" när du zoomar in.
 

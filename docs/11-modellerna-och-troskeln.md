@@ -1,4 +1,8 @@
-# Kapitel 09 — Modellerna och tröskeln
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 09: Modellerna och tröskeln
 
 *Vilken modell ska du välja, och varför känns det som att AI plötsligt kan mer?*
 
@@ -30,18 +34,18 @@ Claude-appen, ChatGPT och Claude Code är produkter. Under dem ligger modeller. 
 
 Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är beräkningen som äter av gränsen. Jag börjar lågt och går upp när resultatet inte räcker. Anthropic rekommenderar Opus som standard, så har du utrymme är det inget fel att ligga högre.
 
-!!! info "Läget november 2026"
-    - **Modeller:** Claude Haiku 5.5, Sonnet 5.5 och Opus 5.5. Mythos-nivån finns publikt som Claude Fable 5.2, medan Mythos 5.2 bara finns för en begränsad krets. Anthropic rekommenderar Opus som standardval.
-    - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.5 2 / 10, Opus 5.5 4 / 20 och Fable 5.2 8 / 40 dollar.
+!!! info "Läget december 2026"
+    - **Modeller:** Claude Haiku 5.5, Sonnet 5.6 och Opus 5.6, de två sista från den 21 december. Mythos-nivån finns publikt som Claude Fable 5.2. Anthropic rekommenderar att börja med Opus för det mesta.
+    - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.6 2 / 10, Opus 5.6 4 / 20 och Fable 5.2 8 / 40 dollar.
     - **Fable per plan:** finns inte på Free. På Pro körs den mot usage credits, alltså extra betalning. På Max och Ultra ingår den, och du kan lägga upp till hälften av veckogränsen på Fable utan extra kostnad. Den delen är ingen extra kvot utan en del av samma veckogräns.
 
-    Källor: [claude.com/pricing](https://claude.com/pricing) och [Anthropics supportsida om Fable](https://support.claude.com/en/articles/15424964). Kontrollera själv, det ändras.
+    Källor: [Anthropic om Opus 5.6 och Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [modellöversikten](https://platform.claude.com/docs/en/about-claude/models/overview), [claude.com/pricing](https://claude.com/pricing) och [Anthropics supportsida om Fable](https://support.claude.com/en/articles/15424964). Kontrollera själv, det ändras.
 
 ## Motsvarigheter hos OpenAI och Google
 
 I ChatGPT följer modellen mest av planen. Google har Gemini Pro och Flash. Trappan med en billig, en mellan och en dyr nivå är det som består.
 
-!!! info "Läget november 2026: ChatGPT"
+!!! info "Läget december 2026: ChatGPT"
     Enligt OpenAIs hjälpsida drivs de betalda planerna av GPT-6 Sol, medan Free och Go får GPT-5.6 Luna. Pro har dessutom GPT-6 Pro. Källa: [help.openai.com](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). Namnen byts ofta, så räkna med att det här är inaktuellt snart.
 
 ## Vad benchmarks säger och inte säger

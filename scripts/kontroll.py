@@ -9,7 +9,9 @@ Delarna:
   1. mkdocs build --strict: döda interna länkar och ankare är fel (se validation i mkdocs.yml).
   2. Genererade filer är aktuella: llms.txt, llms-full.txt och diagrammen.
   3. Länkar till repots råfiler (raw.githubusercontent.com, github.com/.../blob/main) pekar på filer som finns.
-  4. Inga tankstreck i löpande text i docs/, setup/ och begrepp/ (CLAUDE.md, Skrivregler).
+  4. Inga tankstreck i docs/, setup/ och begrepp/, inte heller i rubriker (CLAUDE.md, Skrivregler),
+     och varje sida i docs/ har ett granskningsdatum i front matter: `granskad: ÅÅÅÅ-MM-DD`.
+     Är det äldre än 90 dagar blir det en varning.
   5. Inga skyddade ord i repots filer eller i grenens commit-meddelanden. Listan är privat och
      står aldrig här: den läses från miljövariabeln SKYDDADE_ORD (hemligheten med samma namn på
      GitHub) eller från ../second-brain/rules/protected-words.md. Kontrollen visar fil och rad,
@@ -17,6 +19,7 @@ Delarna:
   6. Webbläsarprov på dator och mobil (scripts/kontroll_layout.cjs): ingen sida scrollar i sidled
      och ingen text sticker ut ur sin ruta, även i diagrammen.
 """
+import datetime
 import os
 import re
 import subprocess
@@ -119,7 +122,7 @@ def raalankar():
 
 
 def tankstreck():
-    rubrik("4. Tankstreck i löpande text")
+    rubrik("4. Tankstreck och granskningsdatum")
     traffar = 0
     for f in textfiler():
         i_kod = False
@@ -127,17 +130,39 @@ def tankstreck():
             if rad.lstrip().startswith(("```", "~~~")):
                 i_kod = not i_kod
                 continue
-            if i_kod or rad.lstrip().startswith("#") or "—" not in rad:
-                continue
-            # Rubriker i HTML (<h1>–<h6>) och title-attribut räknas som rubriker.
-            utan = re.sub(r"<h[1-6][^>]*>.*?</h[1-6]>|title=\"[^\"]*\"", "", rad)
-            if "—" in utan:
+            if not i_kod and "—" in rad:
                 traffar += 1
                 print(f"  {os.path.relpath(f, ROOT)}:{nr}: {rad.strip()[:100]}")
     if traffar:
-        fel.append(f"{traffar} rad(er) med tankstreck i löpande text: skriv om med punkt, komma eller kolon")
+        fel.append(f"{traffar} rad(er) med tankstreck: skriv om med punkt, komma eller kolon")
     else:
-        print("  ok")
+        print("  ok, inga tankstreck")
+
+
+def granskningsdatum():
+    idag = datetime.date.today()
+    saknas = 0
+    for f in sorted(os.listdir(os.path.join(ROOT, "docs"))):
+        if not f.endswith(".md"):
+            continue
+        text = open(os.path.join(ROOT, "docs", f), encoding="utf-8").read()
+        huvud = re.match(r"---\n(.*?)\n---\n", text, flags=re.S)
+        m = huvud and re.search(r"^granskad: (\d{4}-\d\d-\d\d)$", huvud.group(1), flags=re.M)
+        try:
+            datum = datetime.date.fromisoformat(m.group(1)) if m else None
+        except ValueError:
+            datum = None
+        # En dags marginal, eftersom GitHub räknar i UTC.
+        if not datum or datum > idag + datetime.timedelta(days=1):
+            saknas += 1
+            print(f"  docs/{f}: saknar ett giltigt datum (granskad: ÅÅÅÅ-MM-DD)")
+        elif (idag - datum).days > 90:
+            text = f"docs/{f} granskades senast {datum}, läs igenom den och kontrollera källorna"
+            print(("::warning::" if os.environ.get("CI") else "  varning: ") + text)
+    if saknas:
+        fel.append(f"{saknas} sida/sidor i docs/ utan giltigt granskningsdatum")
+    else:
+        print("  ok, alla sidor har granskningsdatum")
 
 
 def ordlista():
@@ -209,6 +234,7 @@ def main():
         genererat()
         raalankar()
         tankstreck()
+        granskningsdatum()
         skyddade_ord()
         if not snabb and os.path.exists(os.path.join(site, "index.html")):
             layout(site)

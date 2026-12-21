@@ -1,4 +1,8 @@
-# Kapitel 05 — Varven
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 05: Varven
 
 *Ett system blir aldrig färdigt. Det växer i varv om fyra steg.*
 

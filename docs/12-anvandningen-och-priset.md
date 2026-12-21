@@ -1,4 +1,8 @@
-# Kapitel 10 — Användningen och priset
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 10: Användningen och priset
 
 *Varför du slår i taket, hur du slipper och vad en vanlig prenumeration räcker till.*
 
@@ -12,11 +16,11 @@
 
 ## Vad du redan betalar för
 
-!!! info "Läget november 2026"
+!!! info "Läget december 2026"
     - **Free:** 0 dollar, upp till fem projekt, Sonnet och Haiku.
     - **Pro:** 20 dollar i månaden (17 vid årsbetalning). Opus och Claude Code.
     - **Max:** 100 dollar, fem gånger Pros användning. Upp till hälften av veckogränsen får gå till Fable.
-    - **Ultra:** 200 dollar, tio gånger Pro per vecka.
+    - **Ultra:** 200 dollar, tio gånger Pro per vecka, och ingen femtimmarsgräns för verifierade konton.
     - **Gränserna:** en sessionsgräns över fem timmar och en veckogräns, gemensamma för appen och Claude Code.
     - **ChatGPT** har motsvarande nivåer på [chatgpt.com/pricing](https://chatgpt.com/pricing).
 

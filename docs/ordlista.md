@@ -1,3 +1,7 @@
+---
+granskad: 2026-12-21
+---
+
 # Ordlista
 
 *Här samlas begreppen i guiden, ordnade efter vad de hör ihop med. Du behöver inte läsa sidan från början till slut. Kom tillbaka när du stöter på ett ord du inte känner igen.*

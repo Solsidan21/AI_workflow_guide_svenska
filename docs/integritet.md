@@ -1,3 +1,7 @@
+---
+granskad: 2026-12-21
+---
+
 # Integritet och cookies
 
 Den här sajten är ett privat projekt. Här står vad som samlas in när du läser den.
@@ -15,6 +19,10 @@ Om du väljer **Acceptera** i cookierutan laddas Google Analytics 4. Den sätter
 Väljer du **Avvisa** laddas Google Analytics inte alls och inga analyscookies sätts.
 
 Google kan behandla uppgifterna utanför EU, bland annat i USA, enligt EU:s ramverk för dataskydd mellan EU och USA. Analysdata sparas i högst 14 månader.
+
+## Uppgifter från GitHub och typsnitt
+
+Godkänner du **GitHub** i cookierutan hämtar sidhuvudet uppgifter om guidens repo, som antal stjärnor, från GitHub. Annars görs inget sådant anrop. Typsnitten ligger på sajten själv och hämtas inte från någon annan.
 
 ## Ändra ditt val
 

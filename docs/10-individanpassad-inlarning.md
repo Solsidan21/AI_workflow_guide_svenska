@@ -1,4 +1,8 @@
-# Kapitel 08 — Individanpassad inlärning
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 08: Individanpassad inlärning
 
 *En kurs är byggd för en genomsnittlig student. Med AI kan vägen formas efter hur just du lär dig, medan målen ligger kvar.*
 

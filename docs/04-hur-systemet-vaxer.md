@@ -1,4 +1,8 @@
-# Kapitel 04 — Hur systemet växer
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 04: Hur systemet växer
 
 *Ingen bygger allt på en gång. Varje steg tas först när det förra skaver.*
 
@@ -94,6 +98,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 2. **Ett projekt för helheten**, med att göra-lista och morgonbrev. Det gjorde snart för mycket.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
+5. **Från ark till repo** senare samma månad: samma innehåll som Markdown-filer i ett privat repo på GitHub, med uppgifterna som ärenden.
 
 Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
 

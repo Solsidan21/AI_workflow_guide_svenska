@@ -5,12 +5,7 @@ Guiden beskriver en persons upplägg och är inget facit. Använd det som passar
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/index.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # AI-workflowguide på svenska
 
@@ -218,6 +213,7 @@ Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utg�
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kom-igang.md
+Granskad: 2026-12-21
 
 # Kom igång
 
@@ -287,12 +283,7 @@ Samma prompt finns på startsidan.
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kursprojekt.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # Plugget: ett projekt per kurs
 
@@ -539,12 +530,7 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/jobbprojekt.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # Jobbet: ett projekt per uppdrag
 
@@ -764,12 +750,7 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/eget-bolag.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # Eget företag: driva eller leda ett företag
 
@@ -988,12 +969,7 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/privatliv.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # Privatlivet: jobbsök, mat och pengar
 
@@ -1223,6 +1199,7 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/skillnaden.md
+Granskad: 2026-12-21
 
 # Skillnaden: lösa chattar eller ett system
 
@@ -1359,14 +1336,14 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 
 | | Förr | Nu |
 |---|---|---|
-| **Hitta annonser** | Scrolla jobbsajter och spara länkar. | Claude söker efter roller som passar och sparar dem i ett ark. |
+| **Hitta annonser** | Scrolla jobbsajter och spara länkar. | Claude söker efter roller som passar och sparar dem i en lista. |
 | **Sökningen** | Samma sökord varje gång. | Justeras efter vilka annonser jag har valt och valt bort. |
 | **CV** | Ett CV till alla. | Anpassat till rollen, ur mitt grund-CV. |
 | **Personligt brev** | Börja från ett tomt dokument. | Ett utkast för just den rollen och det bolaget, i min ton. |
 | **Min del** | Allt. | Läsa, ändra det som inte låter som jag, ladda upp och skicka. |
 
 ??? note "Så fungerar det"
-    En schemalagd uppgift går igenom nya annonser två gånger i veckan och skriver de som passar i fliken Annonser, med en mening om varför. När jag har valt en roll gör Claude CV:t ur mitt grund-CV, utan att lägga till något som inte står där, och ett brevutkast. Allt som skickas sparas exakt som det skickades. Mallen för projektet finns i [Privatlivet](privatliv.md).
+    En schemalagd uppgift går igenom nya annonser två gånger i veckan och skriver de som passar i listan över annonser, med en mening om varför. När jag har valt en roll gör Claude CV:t ur mitt grund-CV, utan att lägga till något som inte står där, och ett brevutkast. Allt som skickas sparas exakt som det skickades. Mallen för projektet finns i [Privatlivet](privatliv.md).
 
 ---
 
@@ -1380,8 +1357,9 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
+Granskad: 2026-12-21
 
-# Kapitel 01 — Från chatt till system
+# Kapitel 01: Från chatt till system
 
 *Varför samma modell ger så olika resultat, och vad som skiljer en chatt från ett system.*
 
@@ -1538,8 +1516,9 @@ Nästa: [Kapitel 02: Byggstenarna](02-byggstenarna.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md
+Granskad: 2026-12-21
 
-# Kapitel 02 — Byggstenarna
+# Kapitel 02: Byggstenarna
 
 *Fyra delar som finns i alla verktyg, och hur reglerna lägger sig i lager.*
 
@@ -1593,7 +1572,7 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
     | Privatekonomi | Kontoutdragen kommer in, fakturor får förfallodagar | en egen koppling till banken (PSD2), fakturor i mejlen |
     | Jobbet | Ett utkast till veckorapporten varje fredag | mejl och kalender, ärenden i Jira, Asana eller Linear |
     | Kundanalys | Grunddata om ett bolag | SCB:s öppna API för företagsinformation |
-    | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser arket |
+    | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser second brain |
 
     Varje del i [systemet på startsidan](index.md) visar sin rad "Av sig själv" när du zoomar in.
 
@@ -1794,8 +1773,9 @@ Nästa: [Kapitel 03: Tio sorters information](03-tio-sorters-information.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/03-tio-sorters-information.md
+Granskad: 2026-12-21
 
-# Kapitel 03 — Tio sorters information
+# Kapitel 03: Tio sorters information
 
 *Var ska saker ligga? Fråga först vad för sorts information det är.*
 
@@ -1836,7 +1816,7 @@ Minnet passar inte i någon låda. Hos mig får det bara innehålla det som sakn
 ## Tre frågor som avgör var något ligger
 
 - **Vem skriver?** En skrivare: sorten kan ligga där skrivaren arbetar. Flera: det behövs regler för vem som skriver vad.
-- **Hur ändras den?** Regler ändras sällan och ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och passar i ett ark, en rad i taget.
+- **Hur ändras den?** Regler ändras sällan och ska ligga där du ser exakt vad som står. Uppgifter och läge ändras hela tiden och passar där varje post kan ändras för sig, som en rad i ett ark eller ett ärende i ett repo.
 - **Vem läser?** Den viktigaste. Bara Claude: där det är billigast för Claude. Människor: där det går att öppna och dela. Flera projekt: på ett gemensamt ställe. Det är den frågan som leder till ett second brain i [kapitel 04](04-hur-systemet-vaxer.md).
 
 ## Dela resultat, inte innehåll
@@ -1848,7 +1828,7 @@ Privatekonomin är ett område jag arbetar *på*, med hela underlaget. Resplaner
 
     **Liknelse:** Man ber inte resebyrån gå igenom hushållets utgiftsvanor. Man säger vad resan får kosta.
 
-    **Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver kursprojekten var sin rad i ett gemensamt Google-ark som morgonbrevet läser. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
+    **Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver varje kursprojekt en kort fil om läget i mitt second brain, och morgonbrevet läser filerna. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
 
     [Se alla begrepp i ordlistan](ordlista.md#lagesrapport)
 
@@ -1884,8 +1864,9 @@ Nästa: [Kapitel 04: Hur systemet växer](04-hur-systemet-vaxer.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
+Granskad: 2026-12-21
 
-# Kapitel 04 — Hur systemet växer
+# Kapitel 04: Hur systemet växer
 
 *Ingen bygger allt på en gång. Varje steg tas först när det förra skaver.*
 
@@ -1985,6 +1966,7 @@ Ett steg som tas för tidigt blir en struktur som ingen använder.
 2. **Ett projekt för helheten**, med att göra-lista och morgonbrev. Det gjorde snart för mycket.
 3. **Jobbet och ombyggnaderna bröts ut** till egna projekt.
 4. **Ett riktigt second brain** i december 2026: ett ark med en flik per sort och en förvaltare som bara förvaltar.
+5. **Från ark till repo** senare samma månad: samma innehåll som Markdown-filer i ett privat repo på GitHub, med uppgifterna som ärenden.
 
 Varje steg blev rätt först när jag hade märkt problemet själv. Mer i [Min set-up](09-mitt-system.md).
 
@@ -2010,8 +1992,9 @@ Nästa: [Kapitel 05: Varven](05-varven.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-varven.md
+Granskad: 2026-12-21
 
-# Kapitel 05 — Varven
+# Kapitel 05: Varven
 
 *Ett system blir aldrig färdigt. Det växer i varv om fyra steg.*
 
@@ -2093,8 +2076,9 @@ Nästa: [Kapitel 06: Var saker ligger](06-var-saker-ligger.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-var-saker-ligger.md
+Granskad: 2026-12-21
 
-# Kapitel 06 — Var saker ligger
+# Kapitel 06: Var saker ligger
 
 *En fråga avgör det mesta: vill du nå systemet från mobilen?*
 
@@ -2163,7 +2147,9 @@ Jag kom långt med bara projekt och Drive. Datorn blev intressant först när Cl
 
 ## Varför ett ark och inte ett dokument
 
-Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen. GitHub passar för material som versionshanteras, inte för listor du vill överblicka i mobilen.
+Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen.
+
+Ett ark är enklast att börja med. Själv har jag gått vidare till ett privat repo på GitHub, där varje uppgift är ett ärende och resten är Markdown-filer. Då har varje ändring en historik, och jag når allt från mobilen. Det passar dig som redan är van vid GitHub.
 
 ## Om du börjar från noll
 
@@ -2191,8 +2177,9 @@ Nästa: [Kapitel 07: Sätta upp ett projekt](07-satta-upp-ett-projekt.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md
+Granskad: 2026-12-21
 
-# Kapitel 07 — Sätta upp ett projekt
+# Kapitel 07: Sätta upp ett projekt
 
 *Materialet först, sedan arbetet, sist instruktionerna.*
 
@@ -2303,8 +2290,9 @@ Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md
+Granskad: 2026-12-21
 
-# Kapitel 08 — Individanpassad inlärning
+# Kapitel 08: Individanpassad inlärning
 
 *En kurs är byggd för en genomsnittlig student. Med AI kan vägen formas efter hur just du lär dig, medan målen ligger kvar.*
 
@@ -2422,8 +2410,9 @@ Nästa: [Kapitel 09: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md
+Granskad: 2026-12-21
 
-# Kapitel 09 — Modellerna och tröskeln
+# Kapitel 09: Modellerna och tröskeln
 
 *Vilken modell ska du välja, och varför känns det som att AI plötsligt kan mer?*
 
@@ -2459,18 +2448,18 @@ Claude-appen, ChatGPT och Claude Code är produkter. Under dem ligger modeller. 
 
 Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är beräkningen som äter av gränsen. Jag börjar lågt och går upp när resultatet inte räcker. Anthropic rekommenderar Opus som standard, så har du utrymme är det inget fel att ligga högre.
 
-!!! info "Läget november 2026"
-    - **Modeller:** Claude Haiku 5.5, Sonnet 5.5 och Opus 5.5. Mythos-nivån finns publikt som Claude Fable 5.2, medan Mythos 5.2 bara finns för en begränsad krets. Anthropic rekommenderar Opus som standardval.
-    - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.5 2 / 10, Opus 5.5 4 / 20 och Fable 5.2 8 / 40 dollar.
+!!! info "Läget december 2026"
+    - **Modeller:** Claude Haiku 5.5, Sonnet 5.6 och Opus 5.6, de två sista från den 21 december. Mythos-nivån finns publikt som Claude Fable 5.2. Anthropic rekommenderar att börja med Opus för det mesta.
+    - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.6 2 / 10, Opus 5.6 4 / 20 och Fable 5.2 8 / 40 dollar.
     - **Fable per plan:** finns inte på Free. På Pro körs den mot usage credits, alltså extra betalning. På Max och Ultra ingår den, och du kan lägga upp till hälften av veckogränsen på Fable utan extra kostnad. Den delen är ingen extra kvot utan en del av samma veckogräns.
 
-    Källor: [claude.com/pricing](https://claude.com/pricing) och [Anthropics supportsida om Fable](https://support.claude.com/en/articles/15424964). Kontrollera själv, det ändras.
+    Källor: [Anthropic om Opus 5.6 och Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [modellöversikten](https://platform.claude.com/docs/en/about-claude/models/overview), [claude.com/pricing](https://claude.com/pricing) och [Anthropics supportsida om Fable](https://support.claude.com/en/articles/15424964). Kontrollera själv, det ändras.
 
 ## Motsvarigheter hos OpenAI och Google
 
 I ChatGPT följer modellen mest av planen. Google har Gemini Pro och Flash. Trappan med en billig, en mellan och en dyr nivå är det som består.
 
-!!! info "Läget november 2026: ChatGPT"
+!!! info "Läget december 2026: ChatGPT"
     Enligt OpenAIs hjälpsida drivs de betalda planerna av GPT-6 Sol, medan Free och Go får GPT-5.6 Luna. Pro har dessutom GPT-6 Pro. Källa: [help.openai.com](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). Namnen byts ofta, så räkna med att det här är inaktuellt snart.
 
 ## Vad benchmarks säger och inte säger
@@ -2553,8 +2542,9 @@ Nästa: [Kapitel 10: Användningen och priset](12-anvandningen-och-priset.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md
+Granskad: 2026-12-21
 
-# Kapitel 10 — Användningen och priset
+# Kapitel 10: Användningen och priset
 
 *Varför du slår i taket, hur du slipper och vad en vanlig prenumeration räcker till.*
 
@@ -2568,11 +2558,11 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 ## Vad du redan betalar för
 
-!!! info "Läget november 2026"
+!!! info "Läget december 2026"
     - **Free:** 0 dollar, upp till fem projekt, Sonnet och Haiku.
     - **Pro:** 20 dollar i månaden (17 vid årsbetalning). Opus och Claude Code.
     - **Max:** 100 dollar, fem gånger Pros användning. Upp till hälften av veckogränsen får gå till Fable.
-    - **Ultra:** 200 dollar, tio gånger Pro per vecka.
+    - **Ultra:** 200 dollar, tio gånger Pro per vecka, och ingen femtimmarsgräns för verifierade konton.
     - **Gränserna:** en sessionsgräns över fem timmar och en veckogräns, gemensamma för appen och Claude Code.
     - **ChatGPT** har motsvarande nivåer på [chatgpt.com/pricing](https://chatgpt.com/pricing).
 
@@ -2674,33 +2664,30 @@ Det var sista kapitlet. Se hur jag själv har gjort i [Min set-up](09-mitt-syste
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-
----
-hide:
-  - navigation
-  - toc
----
+Granskad: 2026-12-21
 
 # Min set-up
 
 *En överblick över min egen set-up i december 2026, medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
 
 !!! abstract "Kort version"
-    - I mitten ligger ett **second brain**, ett Google-ark som ett eget projekt, **förvaltaren**, håller ordning på.
-    - Runt det arbetar några projekt och schemalagda uppgifter. De läser arket, skriver sina egna rader och lämnar förslag.
+    - I mitten ligger ett **second brain**, ett privat repo på GitHub som ett eget projekt, **förvaltaren**, håller ordning på.
+    - Runt det arbetar några projekt och schemalagda uppgifter. De läser second brain, skriver sitt eget läge och lämnar förslag på resten.
     - Utanför ligger tjänsterna, som mejl, kalender och Drive. Varje tjänst nås genom en **koppling**.
     - Schemalagda uppgifter hittar aldrig på.
-    - Den är under arbete. Två projekt är planerade och står streckade.
+    - Den är under arbete. Ett projekt är planerat och står streckat.
 
 ## Så ser det ut
 
-Arket får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett upplägg där allt som kommer in landar på samma ställe.
+Second brain får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett upplägg där allt som kommer in landar på samma ställe.
 
-(Diagram: Min set-up i överblick: en förvaltare äger arket Second Brain, några projekt och schemalagda uppgifter arbetar mot det, och kopplingar går till Gmail, Kalender, GitHub, Drive, webben och trafikverktygen utanför.)
+(Diagram: Min set-up i överblick: en förvaltare håller ordning på second brain, ett privat repo på GitHub. Några projekt och schemalagda uppgifter arbetar mot det, och kopplingar går till Gmail, Kalender, GitHub, Drive, webben och trafikverktygen utanför.)
 
-- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, ombyggnader av själva upplägget och förvaltaren som äger arket.
-- **Second brain** har en flik per sort av information. En flik överst säger vem som skriver var.
-- **De schemalagda uppgifterna**, som morgonbrevet, ligger utanför projekten eftersom de visar alla områden.
+- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, vardagen, ombyggnader av själva upplägget och förvaltaren som äger strukturen i second brain.
+- **Second brain** är Markdown-filer, en fil per ämne, och en fil överst säger var allt finns. Uppgifterna är ärenden (issues) i samma repo, så att varje uppgift kan ändras och bockas av för sig. Varje ändring av filerna går genom en automatisk kontroll och syns i historiken.
+- **De schemalagda uppgifterna**, som morgonbrevet, hör till vardagen men läser läget i alla områden.
+
+Fram till december 2026 var second brain ett Google-ark med en flik per sort. Det fungerade och är lättare att börja med. Hur du väljer står i [kapitel 06](06-var-saker-ligger.md#varfor-ett-ark-och-inte-ett-dokument).
 
 Hur ett sådant system växer steg för steg står i [kapitel 04](04-hur-systemet-vaxer.md#sa-vaxte-mitt-fram). Hur ett projekt ser ut inifrån visar exemplen, till exempel [Plugget](kursprojekt.md).
 
@@ -2716,7 +2703,7 @@ Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en ra
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
     Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
-    Hjälp mig att rita upp vilka projekt, ark och schemalagda uppgifter jag har och vem som skriver var.
+    Hjälp mig att rita upp vilka projekt, listor och schemalagda uppgifter jag har och vem som skriver var.
     Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
     Ställ en fråga i taget.
     ```
@@ -2730,6 +2717,7 @@ Nästa: [Kapitel 08: Individanpassad inlärning](10-individanpassad-inlarning.md
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/ordlista.md
+Granskad: 2026-12-21
 
 # Ordlista
 
@@ -2767,7 +2755,7 @@ Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/m
 
 **Liknelse:** Man ber inte resebyrån gå igenom hushållets utgiftsvanor. Man säger vad resan får kosta.
 
-**Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver kursprojekten var sin rad i ett gemensamt Google-ark som morgonbrevet läser. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
+**Varför det spelar roll här:** Samma information kan ha olika roll på olika ställen. Hos mig skriver varje kursprojekt en kort fil om läget i mitt second brain, och morgonbrevet läser filerna. Varje rapport har en enda skrivare och ett datum, så att det syns hur gammal den är.
 
 ### Kontextdiagram { #kontextdiagram }
 

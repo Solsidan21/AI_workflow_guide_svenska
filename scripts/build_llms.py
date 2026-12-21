@@ -30,6 +30,14 @@ def pages(nav):
                 yield title, value
 
 
+def dela(text):
+    """Skiljer front matter från texten och ger granskningsdatumet."""
+    m = re.match(r"---\n(.*?)\n---\n", text, flags=re.S)
+    if not m:
+        return "", text
+    return (yaml.safe_load(m.group(1)) or {}).get("granskad", ""), text[m.end():]
+
+
 def expand(text):
     def repl(m):
         indent, name = m.group(1), m.group(2)
@@ -71,8 +79,11 @@ def main():
     for title, path in pages(cfg["nav"]):
         url = RAW + "docs/" + path
         index_lines.append(f"- [{title}]({url})")
-        text = expand((ROOT / "docs" / path).read_text(encoding="utf-8"))
-        full += ["", "---", f"Källa: {url}", "", text.strip(), ""]
+        datum, text = dela((ROOT / "docs" / path).read_text(encoding="utf-8"))
+        full += ["", "---", f"Källa: {url}"]
+        if datum:
+            full.append(f"Granskad: {datum}")
+        full += ["", expand(text).strip(), ""]
     (ROOT / "llms.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8")
     (ROOT / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8")
 

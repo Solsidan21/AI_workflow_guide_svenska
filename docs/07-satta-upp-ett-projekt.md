@@ -1,4 +1,8 @@
-# Kapitel 07 — Sätta upp ett projekt
+---
+granskad: 2026-12-21
+---
+
+# Kapitel 07: Sätta upp ett projekt
 
 *Materialet först, sedan arbetet, sist instruktionerna.*
 

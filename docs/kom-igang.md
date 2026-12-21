@@ -1,3 +1,7 @@
+---
+granskad: 2026-12-21
+---
+
 # Kom igång
 
 *Du behöver inget system för att börja och inte läsa guiden först. Vet du vad du vill ha, till exempel ett projekt för en kurs, går du direkt till ditt exempel. Annars klistrar du in en prompt, så hjälper din Claude dig.*
