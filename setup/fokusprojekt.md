@@ -243,6 +243,7 @@ Avsluta kort:
 | Levande instruktioner och utvärdering | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
 | GitHub för den som aldrig har använt det: konto, privat repo, koppling till Claude | https://solsidan21.github.io/AI_workflow_guide_svenska/github/ |
+| Nytt i verktygen och guiden, och en månatlig rutin för att hålla systemet aktuellt | https://solsidan21.github.io/AI_workflow_guide_svenska/nytt/ |
 | Guidens egna ord och facktermerna bakom dem | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/#guidens-egna-ord-och-facktermerna |
 | Du äger ditt system: vad som följer med till en annan AI | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#du-ager-ditt-system |
 | Ett större arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |

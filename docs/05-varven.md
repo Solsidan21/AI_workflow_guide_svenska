@@ -40,6 +40,8 @@ Ju mer du använder ett projekt, desto mer vet Claude, och desto mer använder d
 
 Har du en förvaltare städar den det gemensamma, och varje projekt städar sig självt.
 
+Verktygen ändras också. En gång i månaden räcker: [Nytt](nytt.md#hall-ditt-system-aktuellt) har det som påverkar dig, och en prompt som jämför det med ditt projekt.
+
 ## Rättelser som blir regler
 
 Säg till när ett svar är fel: "kortare", "visa alla steg". Kommer samma rättelse en tredje gång saknas en regel. Att rätta felet är enkel loop. Att ändra regeln så att felet inte händer igen är dubbel loop.

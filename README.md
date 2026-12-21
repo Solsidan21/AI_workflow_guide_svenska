@@ -53,6 +53,8 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 9. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer
 10. [Användningen och priset](docs/12-anvandningen-och-priset.md): användningsgränsen och vad en prenumeration räcker till
 
+[Nytt](docs/nytt.md): det som har ändrats i verktygen och i guiden, och en rutin för att hålla ditt system aktuellt
+
 [Ordlista](docs/ordlista.md)
 
 ## Teknik
