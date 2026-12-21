@@ -44,6 +44,10 @@ Sessionen utgår från dina projekt, eller dina mappar med CLAUDE.md, och ger di
 
 Projekten har fått en ny vy som rullas ut gradvis. Sessionen frågar därför vad du ser innan den säger var du ska klicka.
 
+## Vad händer med det jag skriver?
+
+Du väljer själv om dina chattar får användas för att förbättra modellerna, och det finns några saker du aldrig ska lägga in. Det tar fem minuter att läsa: [Dina uppgifter och säkerhet](sakerhet.md).
+
 ## När du redan har ett projekt
 
 När något skaver, klistra in det här i en ny chatt i projektet det gäller:

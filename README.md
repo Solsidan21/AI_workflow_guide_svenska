@@ -44,6 +44,8 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 7. [Sätta upp ett projekt](docs/07-satta-upp-ett-projekt.md): materialet först, instruktionerna sist
 8. [Individanpassad inlärning](docs/10-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
 
+[Dina uppgifter och säkerhet](docs/sakerhet.md): vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in
+
 **Del 4: Bakgrund**
 
 9. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer

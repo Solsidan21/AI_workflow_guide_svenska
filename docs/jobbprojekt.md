@@ -21,7 +21,7 @@ Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar 
 
 <p class="liten">För dig som klistrar in samma bakgrund om kunden i början av varje chatt, eller laddar upp riktlinjerna och förra rapporten om och om igen.</p>
 
-<p class="varning-kort"><b>Först:</b> kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto.</p>
+<p class="varning-kort"><b>Först:</b> kolla om din arbetsgivare har regler för AI, och fråga din chef om du inte vet. Finns ett jobbkonto, till exempel Claude Team eller Enterprise, använd det för jobbet och lägg inte kunders eller kollegors uppgifter i ditt privata konto. Mer om det i <a href="../sakerhet/">Dina uppgifter och säkerhet</a>.</p>
 
 <p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
 
@@ -151,6 +151,30 @@ Tre saker kan kallas hjärnor. Bara den första behövs.
 | **Second brain**, valfritt | Du | Hur du jobbar och vill ha hjälp | Dina egna projekt |
 
 Inget kopieras från jobbet till ditt eget. Alla arbetsgivare har inte ett company brain, och då räcker uppdragsmappen. Hur ett bolag med ett sådant hänger ihop visar [Eget företag](eget-bolag.md#hur-ett-bolag-med-company-brain-hanger-ihop). Orden förklaras i [ordlistan](ordlista.md#project-brain).
+
+</details>
+
+<details class="note" id="microsoft-365" markdown>
+<summary>Om ni använder Microsoft 365</summary>
+
+Arbetar ni i Outlook, Teams och SharePoint kan Claude läsa din mejl, din kalender och dina filer genom en koppling, i stället för att du kopierar in dem. Den ser bara det du själv kommer åt. Vad du kan göra på egen hand beror på vilket Microsoft-konto det är:
+
+| | Privat konto | Jobbets konto |
+|---|---|---|
+| **Vem slår på det** | Du själv | It-avdelningen godkänner kopplingen en gång för hela bolaget. Det gäller även om du har Claude privat. |
+| **Mejl och kalender** | Läsa och söka i Outlook | Läsa och söka i Outlook, och se när ett möte passar |
+| **Filer** | Din egen OneDrive | OneDrive och SharePoint: Word, Excel, PowerPoint, PDF och textfiler |
+| **Teams** | Nej | Chattar och kanaler. Utskrifter av möten om it har slagit på dem. |
+| **Skicka och ändra** | Ja, Claude frågar först | Bara om it har godkänt det också. Claude frågar först. |
+
+**Så frågar du it-avdelningen:** "Jag vill använda Claudes koppling till Microsoft 365. Är den godkänd hos oss, och får jag använda den med jobbets mejl och filer?" Är svaret nej fungerar projektet ändå. Då laddar du ned det du får kopiera till uppdragsmappen, som i diagrammet ovan.
+
+!!! info "Läget december 2026"
+    Kopplingen finns i alla abonnemang. Den som godkänner den för ett jobbkonto är en global administratör i Microsoft Entra. Ett privat Microsoft-konto går att koppla till Free, Pro, Max och Ultra. På Team och Enterprise slår dessutom en ägare av Claude-kontot på den i organisationens inställningar. OneNote går inte att läsa, och Claude kan inte bifoga filer i mejl den vägen.
+
+    Källor, lästa 21 december 2026: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [säkerhetsguiden för kopplingen](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide). Det ändras, kontrollera själv.
+
+Använder ni Google på jobbet finns motsvarande kopplingar till Gmail, Kalender och Drive.
 
 </details>
 

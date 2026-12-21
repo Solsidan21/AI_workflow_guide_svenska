@@ -109,7 +109,7 @@ Bakgrund:
 </div>
 
 !!! warning "Du säger ja, Claude förbereder"
-    Utskick, beställningar och allt som kostar pengar kräver ditt ja. Ge aldrig Claude inloggningar till banken: ladda ner kontoutdraget själv och lägg upp filen. Privata uppgifter stannar i ditt eget konto. Mer i [Integritet](integritet.md).
+    Utskick, beställningar och allt som kostar pengar kräver ditt ja. Ge aldrig Claude inloggningar till banken: ladda ner kontoutdraget själv och lägg upp filen. Privata uppgifter stannar i ditt eget konto. Mer i [Dina uppgifter och säkerhet](sakerhet.md).
 
 </div>
 
