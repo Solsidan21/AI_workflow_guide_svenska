@@ -229,6 +229,7 @@ Avsluta kort:
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | Exempel: en ny kurs från material till projektinstruktioner, och om GitHub behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
 | Plugget, ett projekt per kurs: kontextdiagram, examinationsformer, prompten och varför PDF:er ska bli Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
+| Förr och nu på jobbet: veckorapporten, mötesanteckningar och kundmejl | https://solsidan21.github.io/AI_workflow_guide_svenska/skillnaden/#en-vanlig-arbetsvecka |
 | Jobbet, ett projekt per uppdrag: kontextdiagram, vad som är tillåtet, och ditt eget kontra jobbets | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
 | Eget företag: kontextdiagram, ett arbetsflöde först, sedan company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
 | Vad Claude sparar, vad en koppling får göra och vad som aldrig läggs in | https://solsidan21.github.io/AI_workflow_guide_svenska/sakerhet/ |

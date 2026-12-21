@@ -360,6 +360,7 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#fran-pdf-till-markdown |
 | Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |
 | Plugget, ett projekt per kurs: kontextdiagram, examinationsformer och prompten, för den som pluggar | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
+| Förr och nu, från en kurs, en vanlig arbetsvecka och ett jobbsök | https://solsidan21.github.io/AI_workflow_guide_svenska/skillnaden/ |
 | Jobbet, ett projekt per uppdrag: kontextdiagram och prompten, för den som jobbar på ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
 | Eget företag: kontextdiagram och prompten, för den som har ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
 | Vad Claude sparar, vad en koppling får göra och vad som aldrig läggs in | https://solsidan21.github.io/AI_workflow_guide_svenska/sakerhet/ |

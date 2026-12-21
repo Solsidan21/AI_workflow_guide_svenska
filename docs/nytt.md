@@ -50,6 +50,7 @@ Allt som ändras, även det som inte står här, finns i [Claudes ändringslogg]
 - **21 dec: [GitHub från noll](github.md).** Konto, ett privat repo och kopplingen till Claude, för dig som aldrig har använt det.
 - **21 dec: [Du äger ditt system](06-var-saker-ligger.md#du-ager-ditt-system).** Vad som följer med om du byter AI. Guiden rekommenderar nu ett privat repo för second brain.
 - **21 dec: [Dina uppgifter och säkerhet](sakerhet.md).** Vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in.
+- **21 dec: [En vanlig arbetsvecka](skillnaden.md#en-vanlig-arbetsvecka).** Veckorapporten, mötesanteckningar och kundmejl, förr och nu, och hur du mäter tiden själv.
 - **21 dec: [Microsoft 365 på jobbet](jobbprojekt.md#microsoft-365).** Vad du kan göra själv och vad som kräver administratören.
 - **21 dec: [Guidens egna ord och facktermerna](ordlista.md#guidens-egna-ord-och-facktermerna).** Helheten heter nu personligt AI-system överallt.
 - **14 dec: [Projekt med koordinator och trådar](02-byggstenarna.md#projekt-med-koordinator-och-tradar).** Vad de är och hur ett gammalt projekt flyttas dit.

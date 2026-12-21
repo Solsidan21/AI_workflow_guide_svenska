@@ -660,7 +660,7 @@ Bakgrund:
 
 <div class="vinst-rad" markdown="0">
 <h2 id="varfor-det-lonar-sig">Varför det lönar sig</h2>
-<p class="vr-ingress">Diagrammet visar vad du vinner. Så här går det till i praktiken.</p>
+<p class="vr-ingress">Diagrammet visar vad du vinner. Så här går det till i praktiken. Se också <a href="../skillnaden/#en-vanlig-arbetsvecka">en vanlig arbetsvecka, förr och nu</a>.</p>
 <div class="vr-kort">
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Högar av PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="104" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">riktlinjer.md</text><rect x="150" y="40" width="104" height="18" rx="5" class="ill-bla"/><text x="158" y="53" class="ill-txt-v">rapportmall.md</text><rect x="150" y="64" width="104" height="18" rx="5" class="ill-vit"/><text x="158" y="77" class="ill-txt">forra-rapporten.md</text><rect x="150" y="88" width="104" height="18" rx="5" class="ill-vit"/><text x="158" y="101" class="ill-txt">kunden.md</text></g></svg></div><h3>Underlaget en gång, inte varje chatt</h3><p>Riktlinjer, mallen och förra rapporten görs om till text en gång. Sedan hittar Claude rätt avsnitt själv, och du slutar ladda upp samma PDF:er.</p></div>
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt läses allt vid varje fråga, med projekt bara några filer"><text x="14" y="30" class="ill-txt-m">Alla uppladdade filer, varje chatt</text><rect x="14" y="38" width="232" height="16" rx="8" class="ill-gra"/><text x="14" y="80" class="ill-txt-b">Bara avsnitten uppgiften gäller</text><rect x="14" y="88" width="232" height="16" rx="8" class="ill-spar"/><rect x="14" y="88" width="46" height="16" rx="8" class="ill-bla"/></svg></div><h3>Bara det uppgiften gäller</h3><p>Utan projekt läses varje uppladdad fil från början, i varje chatt. Med uppdragsmappen läser Claude bara det uppgiften behöver, så användningen räcker längre.</p></div>
@@ -1221,12 +1221,13 @@ Granskad: 2026-12-21
 
 # Skillnaden: lösa chattar eller ett system
 
-*Du använder redan AI. Så här skiljer sig lösa chattar från ett AI-system, berättat från min egen kurs och mitt jobbsök.*
+*Du använder redan AI. Så här skiljer sig lösa chattar från ett AI-system, berättat från min egen kurs, en vanlig arbetsvecka och mitt jobbsök.*
 
 !!! abstract "Kort version"
     - Förr började varje chatt från noll. Jag laddade upp PDF:er och förklarade kursen igen.
     - Nu tar en ny kurs några minuter av min tid. Sedan vet Claude kursen, tentorna och hur jag lär mig.
     - Jag skriver "hur gör jag nu?" och får svar på rätt uppgift, förklarat så att jag förstår första gången.
+    - På jobbet blir veckorapporten ett utkast att rätta i stället för ett tomt dokument. [En vanlig arbetsvecka](#en-vanlig-arbetsvecka).
     - I jobbsöket hittar Claude annonserna och gör CV och brev. Jag läser, justerar och skickar.
     - Jag byggde det för att slippa det som är tråkigt och tar energi.
     - Det är samma modell. Skillnaden är vad den har att arbeta med.
@@ -1247,6 +1248,8 @@ Granskad: 2026-12-21
 </figure>
 </div>
 <p class="diagram-kalla">Samma fråga, samma modell. Till höger vet Claude redan kursen, planen och hur jag tänker.</p>
+
+Jobbar du i stället för att plugga? Hoppa till [en vanlig arbetsvecka](#en-vanlig-arbetsvecka).
 
 ## Varför jag byggde det
 
@@ -1329,7 +1332,7 @@ Det är ingen bättre modell. Det är fyra saker som finns kvar mellan chatterna
 | **Läget** | Var jag är i planen och vad som gick fel förra passet. |
 | **Profilen** | Hur jag lär mig och vad jag har läst, delad mellan alla kurser. |
 
-Tillsammans är det ett litet AI-system. Samma delar finns i jobbsöket nedan, och de kan växa till fler områden. Det börjar med ett projekt.
+Tillsammans är det ett litet AI-system. Samma delar finns i arbetsveckan och jobbsöket nedan, och de kan växa till fler områden. Det börjar med ett projekt.
 
 ??? begrepp "Begrepp: Projekt"
     **Vad det är:** Ett arbetsrum i Claude-appen för ett område, med egna instruktioner, eget material och eget minne. Chattarna i projektet samlas på ett ställe och går att söka i, och projektet nås från webben, datorn och mobilen.
@@ -1347,6 +1350,43 @@ Tillsammans är det ett litet AI-system. Samma delar finns i jobbsöket nedan, o
 
 ??? note "Ärligt talat"
     Det är inte magiskt. Ibland gissar Claude fel uppgift och jag får säga vilken. Ibland är en förklaring fel, och då rättar jag den mot boken. Set-upen tar några minuter av min tid, men den första chatten läser hela kursen och tar mycket av [användningen för stunden](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Och profilen var inte bra från början. Den blev bra av att jag justerade den när något skavde.
+
+## En vanlig arbetsvecka
+
+Samma skillnad syns på jobbet. Exemplet är påhittat, men arbetsflödet är det som prompten på [Jobbet](jobbprojekt.md) sätter upp.
+
+<div class="sk-chattar" markdown="0">
+<figure class="sk-chatt sk-fore">
+<figcaption>Förr: en lös chatt, fredag 15.10</figcaption>
+<p class="sk-du">Skriv en veckorapport till min chef. Högst en halv sida, med rubrikerna Klart, Pågår och Behöver beslut. Hon vill ha siffrorna först. Här är förra veckans <span class="sk-fil">rapport.docx</span> och mina anteckningar. Offerten gick iväg i onsdags, tror jag.</p>
+<p class="sk-ai">Här är ett utkast till en veckorapport på en och en halv sida ...</p>
+<p class="sk-du">För långt. Och mötet med kunden saknas, det står i kalendern.</p>
+</figure>
+<figure class="sk-chatt sk-nu">
+<figcaption>Nu: i projektet Veckorapporten</figcaption>
+<p class="sk-du">veckorapporten</p>
+<p class="sk-ai">Utkastet är klart, en halv sida i ert format. Två saker att kontrollera: offerten skickades i onsdags men jag hittar inget svar, och leveransen har flyttats till den 14:e i kalendern. Ska den stå under Behöver beslut?</p>
+</figure>
+</div>
+<p class="diagram-kalla">Projektet har redan formatet, förra rapporten och en koppling till mejl och kalender som jobbet har godkänt.</p>
+
+| | Förr, lösa chattar | Nu, i ett projekt |
+|---|---|---|
+| **Rapporten** | Leta i mejl, kalender och anteckningar. Förklara formatet igen. | Ett utkast i ert format, med det som är oklart listat. |
+| **Mötena** | Anteckningar i ett dokument som ingen öppnar igen. | Beslut, vem som gör vad och datum i en lista som följer med till nästa möte. |
+| **Kundmejl** | Leta upp vad ni kom överens om och börja från ett tomt svar. | Ett utkast som bygger på det ni har bestämt och på hur du brukar skriva. |
+| **Din del** | Allt. | Läsa, rätta och skicka. Claude skickar inget själv. |
+
+Kolla först vad arbetsplatsen tillåter. Får Claude inte läsa mejl och kalender klistrar du in veckans punkter själv, och resten fungerar likadant.
+
+### Hur mycket tid är det?
+
+Det beror på dig, så lita inte på någon annans siffra. Forskningen ger ändå en storleksordning:
+
+- I [ett experiment med 453 yrkesverksamma](https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714) tog korta skrivuppgifter 40 procent kortare tid med ChatGPT, och texterna fick 18 procent högre betyg. Forskarna räknar med mindre på riktigt, eftersom fakta måste kontrolleras.
+- I [ett försök i brittiska staten](https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html) uppskattade anställda att Microsofts Copilot sparade 26 minuter om dagen. [Ett av departementen](https://www.civilserviceworld.com/news/article/dbt-trial-finds-copilot-saves-staff-time-but-doesnt-improve-productivity) såg också sparad tid, men inget bevis för att mer blev gjort.
+
+**Mät själv.** Skriv upp hur lång tid rapporten tar två fredagar innan du sätter upp projektet och två fredagar efter, med läsning och rättning inräknat. Ett räkneexempel: går den från 60 till 20 minuter är det 40 minuter i veckan, drygt 30 timmar på 46 arbetsveckor. Blir skillnaden liten, börja med en annan uppgift.
 
 ## Samma sak i jobbsöket
 
@@ -1368,8 +1408,9 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 ## Vill du ha samma sak?
 
 - **Pluggar du?** Prompten finns på [Plugget](kursprojekt.md#sa-kommer-du-igang). Det tar några minuter.
+- **Jobbar du?** Prompten finns på [Jobbet](jobbprojekt.md#sa-kommer-du-igang). Börja med en sak som återkommer varje vecka.
 - **Söker du jobb?** Jobbsöket finns under [Privatlivet](privatliv.md).
-- **Något annat?** Samma idé fungerar för [jobbet](jobbprojekt.md) och [ett eget företag](eget-bolag.md).
+- **Något annat?** Samma idé fungerar för [ett eget företag](eget-bolag.md).
 - **Vill du förstå hur?** Fortsätt med [Kapitel 01: Från chatt till system](01-fran-chatt-till-system.md).
 
 
@@ -3002,6 +3043,7 @@ Allt som ändras, även det som inte står här, finns i [Claudes ändringslogg]
 - **21 dec: [GitHub från noll](github.md).** Konto, ett privat repo och kopplingen till Claude, för dig som aldrig har använt det.
 - **21 dec: [Du äger ditt system](06-var-saker-ligger.md#du-ager-ditt-system).** Vad som följer med om du byter AI. Guiden rekommenderar nu ett privat repo för second brain.
 - **21 dec: [Dina uppgifter och säkerhet](sakerhet.md).** Vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in.
+- **21 dec: [En vanlig arbetsvecka](skillnaden.md#en-vanlig-arbetsvecka).** Veckorapporten, mötesanteckningar och kundmejl, förr och nu, och hur du mäter tiden själv.
 - **21 dec: [Microsoft 365 på jobbet](jobbprojekt.md#microsoft-365).** Vad du kan göra själv och vad som kräver administratören.
 - **21 dec: [Guidens egna ord och facktermerna](ordlista.md#guidens-egna-ord-och-facktermerna).** Helheten heter nu personligt AI-system överallt.
 - **14 dec: [Projekt med koordinator och trådar](02-byggstenarna.md#projekt-med-koordinator-och-tradar).** Vad de är och hur ett gammalt projekt flyttas dit.
