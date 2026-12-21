@@ -52,7 +52,7 @@ Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det kan vara ett ark eller två filer i en mapp på datorn.
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det är två textfiler, helst i ett privat repo på [GitHub](github.md).
 
 <p class="liten">Så uppstår siffrorna från översikten: minnet och instruktionerna gör att en kort fråga räcker (1), kursmappen ger svar som följer kursen (2), instruktionerna läser hur kursen examineras (3) och materialet som text gör varje fråga billigare (4).</p>
 
@@ -168,7 +168,7 @@ Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-u
 Då kan kurserna dela ett **second brain**: en profil med hur du lär dig och en fil med terminens alla datum, som varje kursprojekt läser. Du slipper säga samma sak i varje kurs, och Claude ser hela terminen. Pluggar du bara en kurs behöver du det inte.
 
 <details class="note" markdown>
-<summary>Prompten för den lätta versionen, några minuter</summary>
+<summary>Prompten för den lätta versionen</summary>
 
 Klistra in den i en ny chatt i det kursprojekt du använder mest.
 
@@ -183,7 +183,7 @@ Mina kurser: (valfritt, Claude hittar kursmapparna annars)
 
 </div>
 
-Du får `profil.md` och `terminen.md` i en gemensam mapp, och en rad att lägga i varje kursprojekts instruktioner. Mer än så behövs inte förrän det skaver: [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
+Du får `profil.md` och `terminen.md` i ett privat repo på GitHub, eller i en gemensam mapp på datorn om du hellre vill det, och en rad att lägga i varje kursprojekts instruktioner. Har du aldrig använt GitHub står det steg för steg i [GitHub från noll](github.md). Mer än så behövs inte förrän det skaver: [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
 
 </details>
 
@@ -233,7 +233,7 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Jobbet](jobbp
 
 <div markdown>
 
-**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela en mapp med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
+**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 

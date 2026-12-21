@@ -52,7 +52,7 @@ Varje område i livet får ett eget projekt, här Karriär, och alla är byggda 
 
 ### Fyra delar, samma i alla områden
 
-**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det kan vara ett ark eller några filer i en mapp på datorn.
+**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det är några textfiler, helst i ett privat repo på [GitHub](github.md).
 
 <p class="liten">Så uppstår siffrorna från översikten: dokumenten och minnet gör att nästa ansökan börjar från förra (1), instruktionerna säger att inget skickas utan ditt ja (2), samma fyra delar fungerar för Vardag och Privatekonomi (3) och allt ligger i ditt eget konto (4).</p>
 

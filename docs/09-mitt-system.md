@@ -26,7 +26,7 @@ Second brain får bara det som projekten och uppgifterna skriver dit. Inga linje
 - **Second brain** är Markdown-filer, en fil per ämne, och en fil överst säger var allt finns. Uppgifterna är ärenden (issues) i samma repo, så att varje uppgift kan ändras och bockas av för sig. Varje ändring av filerna går genom en automatisk kontroll och syns i historiken.
 - **De schemalagda uppgifterna**, som morgonbrevet, hör till vardagen men läser läget i alla områden.
 
-Fram till december 2026 var second brain ett Google-ark med en flik per sort. Det fungerade och är lättare att börja med. Hur du väljer står i [kapitel 06](06-var-saker-ligger.md#varfor-ett-ark-och-inte-ett-dokument).
+Fram till december 2026 var second brain ett Google-ark med en flik per sort. Varför jag bytte, och varför jag rekommenderar ett repo från början, står i [kapitel 06](06-var-saker-ligger.md#varfor-ett-repo-for-second-brain).
 
 Hur ett sådant system växer steg för steg står i [kapitel 04](04-hur-systemet-vaxer.md#sa-vaxte-mitt-fram). Hur ett projekt ser ut inifrån visar exemplen, till exempel [Plugget](kursprojekt.md).
 

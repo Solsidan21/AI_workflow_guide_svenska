@@ -2,4 +2,4 @@
 
 **Liknelse:** Ett gemensamt arkiv i molnet där alla ser samma senaste version av mappen.
 
-**Varför det spelar roll här:** GitHub gör att samma material når både Claude Code på datorn och Claude i ett projekt. Du bearbetar underlaget en gång och återanvänder det överallt.
+**Varför det spelar roll här:** GitHub gör att samma material når både Claude Code på datorn och Claude i ett projekt. Därför är ett privat repo guidens förstahandsval för ett second brain. Hur du börjar står på sidan GitHub från noll.

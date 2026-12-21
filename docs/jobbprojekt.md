@@ -215,7 +215,7 @@ Tre uppgifter i exemplet, var och en ett spår från underlag till leverans. Cla
 <details class="note" markdown>
 <summary>Så kan det se ut när det har vuxit</summary>
 
-Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som veckorapporten. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
+Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som veckorapporten. Second brain ligger i ett verktyg som jobbet tillåter, här OneDrive. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
 
 --8<-- "anstalld/n1.html"
 

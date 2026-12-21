@@ -119,7 +119,7 @@ hide:
 <p class="niva">Second brain inifrån</p>
 <h2>Delad kontext</h2>
 <p><b>Kontext</b> är det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar: profil, regler, uppgifter, läget och dina anteckningar.</p>
-<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet i ett ark eller en mapp, så att du kan läsa och rätta det.</p>
+<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet som textfiler, gärna i ett privat repo på <a href="github/">GitHub</a>, så att du kan läsa och rätta det.</p>
 </section>
 
 <section class="sy-steg" data-etikett="Senare, när second brain behöver ordning" data-kam="forv" data-fokus="">

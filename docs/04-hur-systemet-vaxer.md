@@ -39,7 +39,7 @@ Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler,
 
 Med två projekt märker du att samma sak behövs i båda: hur du vill ha förklaringar, vad du håller på med, vad som ska göras. Skriver du det två gånger glider versionerna isär. Flytta det i stället till ett gemensamt ställe, ett second brain (efter Tiago Forte), med profil, gemensamma regler, uppgifter, läge och anteckningar.
 
-Projekten läser därifrån och skriver bara sina egna rader. Var det ligger väljer du i [kapitel 06](06-var-saker-ligger.md).
+Projekten läser därifrån och skriver bara sina egna delar. Jag rekommenderar några Markdown-filer i ett privat repo på GitHub, se [varför](06-var-saker-ligger.md#varfor-ett-repo-for-second-brain) och [GitHub från noll](github.md) om det är nytt för dig. En mapp på datorn fungerar också.
 
 ??? begrepp "Begrepp: Second brain"
     --8<-- "second-brain.md"

@@ -25,7 +25,7 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 **Exempel**
 
-[Student](docs/kursprojekt.md), [Anställd](docs/jobbprojekt.md), [Företagare](docs/eget-bolag.md) och [Privatperson](docs/privatliv.md) visar var sitt upplägg i diagram som zoomar in nivå för nivå, och [Min set-up](docs/09-mitt-system.md) visar mitt eget.
+[Plugget](docs/kursprojekt.md), [Jobbet](docs/jobbprojekt.md), [Eget företag](docs/eget-bolag.md) och [Privatlivet](docs/privatliv.md) visar var sitt system i diagram som zoomar in nivå för nivå, och [Min set-up](docs/09-mitt-system.md) visar mitt eget.
 
 **Del 1: Varför**
 
@@ -37,12 +37,14 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 3. [Tio sorters information](docs/03-tio-sorters-information.md): vem skriver, hur det ändras och vem läser
 4. [Hur systemet växer](docs/04-hur-systemet-vaxer.md): ett projekt, second brain och förvaltare
 5. [Varven](docs/05-varven.md): uppsättning, användning, utvärdering och städning
-6. [Var saker ligger](docs/06-var-saker-ligger.md): bara datorn eller även mobilen
+6. [Var saker ligger](docs/06-var-saker-ligger.md): bara datorn eller även mobilen, och att du äger ditt system
 
 **Del 3: I praktiken**
 
 7. [Sätta upp ett projekt](docs/07-satta-upp-ett-projekt.md): materialet först, instruktionerna sist
 8. [Individanpassad inlärning](docs/10-individanpassad-inlarning.md): en kurs formad efter hur jag lär mig
+
+[GitHub från noll](docs/github.md): konto, ett privat repo och kopplingen till Claude
 
 [Dina uppgifter och säkerhet](docs/sakerhet.md): vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in
 

@@ -242,6 +242,8 @@ Avsluta kort:
 | Hur systemet växer, när det finns fler projekt | https://solsidan21.github.io/AI_workflow_guide_svenska/04-hur-systemet-vaxer/ |
 | Levande instruktioner och utvärdering | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
+| GitHub för den som aldrig har använt det: konto, privat repo, koppling till Claude | https://solsidan21.github.io/AI_workflow_guide_svenska/github/ |
+| Du äger ditt system: vad som följer med till en annan AI | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#du-ager-ditt-system |
 | Ett större arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
 | Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
