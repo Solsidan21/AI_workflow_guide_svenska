@@ -50,6 +50,7 @@ Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna 
 - Etablerade facktermer före egna ord. Guidens egna ord (project brain, second brain, förvaltare, lägesrapport, varv) förklaras i ordlistans tabell "Guidens egna ord och facktermerna". Ett nytt eget ord läggs till där i samma PR.
 - "Lager" betyder lager av regler (konto, projekt eller överordnad mapp, undermapp). Ett områdes delade resultat heter lägesrapport: området man arbetar på skriver den, områden som arbetar utifrån den läser. Principen heter en skrivare per dokument.
 - Claude-appen (webb, dator, mobil), Claude-appen på datorn när det lokala spelar roll. Cowork nämns bara historiskt.
+- Sidan Nytt (`docs/nytt.md`) har det i verktygen som påverkar hur läsaren bygger eller använder sitt system, med datum, källa och vad det betyder för läsaren, och nya sidor och avsnitt i guiden. Högst cirka sju rader per månad. Månadsgenomgången fyller på den. Det som är äldre än ett halvår tas bort.
 - Priser, gränser och modellnamn ligger i en daterad ruta "Läget <månad år>" med källa.
 
 ## Set-up-sessionen

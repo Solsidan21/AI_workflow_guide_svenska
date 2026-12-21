@@ -206,4 +206,4 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget system är under arbete och finns sist i guiden: [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget system är under arbete och finns sist i guiden: [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Nytt](nytt.md) · [Ordlista](ordlista.md)

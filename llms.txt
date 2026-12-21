@@ -27,5 +27,6 @@ Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): http
 - [Dina uppgifter och säkerhet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md)
 - [09 Modellerna och tröskeln](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md)
 - [10 Användningen och priset](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md)
+- [Nytt](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/nytt.md)
 - [Så ser mitt system ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
 - [Ordlista](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/ordlista.md)
