@@ -58,7 +58,7 @@ I början kartlägger instruktionerna mest: vad projektet gäller och var materi
 
 ## Så ser varven ut hos mig
 
-De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Hur det ser ut nu visar [Min set-up](09-mitt-system.md).
+De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt största kom när samma regel stod på tre ställen och ett projekt gjorde fem saker. Jag ritade upp allt, gjorde en gapanalys och städade på en dag. Hur det ser ut nu visar [Mitt system](09-mitt-system.md).
 
 ---
 
@@ -67,7 +67,7 @@ De flesta varv är små: en regel som skrivs om, ett minne som rensas. Mitt stö
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-varven.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Gör en utvärdering av det här projektet: läs instruktionerna, minnet, materialet och de senaste chattarna du når.
     Säg vad som fungerar, vad som skaver, vad som står på flera ställen och vad jag verkar rätta ofta.
     Föreslå sedan konkreta ändringar i instruktionerna, en i taget, och ändra inget förrän jag sagt ja.

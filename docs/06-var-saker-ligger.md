@@ -117,8 +117,8 @@ Lägg materialet i en mapp på datorn och kom igång med ett projekt. När ett a
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-var-saker-ligger.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
-    Fråga först om jag vill nå mitt upplägg från mobilen eller bara arbetar vid datorn.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
+    Fråga först om jag vill nå mitt system från mobilen eller bara arbetar vid datorn.
     Gå sedan igenom var mina regler, mitt material och mina listor ligger i dag, och visa var samma sak har flera original.
     Föreslå det minsta steget som ger varje sort ett original. Ställ en fråga i taget.
     ```

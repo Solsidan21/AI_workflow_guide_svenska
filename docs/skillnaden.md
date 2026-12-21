@@ -73,7 +73,7 @@ Jag lär mig nerifrån och upp och vill förstå varför en regel gäller innan 
 Förr frågade jag om tills förklaringen passade. Nu passar den oftast första gången, och när den inte gör det justerar jag regeln en gång.
 
 ??? note "Hur Claude lär sig hur jag lär mig"
-    Profilen och reglerna har vuxit fram av att jag har sagt till när något inte fungerade. Hela upplägget, steg för steg, står i [kapitel 08](10-individanpassad-inlarning.md).
+    Profilen och reglerna har vuxit fram av att jag har sagt till när något inte fungerade. Hela arbetssättet, steg för steg, står i [kapitel 08](10-individanpassad-inlarning.md).
 
 ## "Hur gör jag nu?" räcker
 

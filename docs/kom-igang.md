@@ -8,7 +8,7 @@ granskad: 2026-12-21
 
 ## Vet du vad du vill ha?
 
-Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Plugget](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jobbet](jobbprojekt.md), [Eget företag](eget-bolag.md) eller [Privatlivet](privatliv.md). Varje exempel visar ett diagram över upplägget som du kan titta på först.
+Då behöver du inte set-up-sessionen. Välj ditt exempel, skapa ett projekt och klistra in startprompten där: [Plugget](kursprojekt.md) (några minuter, Claude hittar kursen själv och du loggar bara in på lärplattformen), [Jobbet](jobbprojekt.md), [Eget företag](eget-bolag.md) eller [Privatlivet](privatliv.md). Varje exempel visar ett diagram över systemet som du kan titta på först.
 
 ## Vet du inte var du ska börja?
 
@@ -34,9 +34,9 @@ Räkna med några minuter för ett kursprojekt och en kvart för sessionen plus 
 
 ## Varför en egen chatt för set-up-sessionen?
 
-Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det upplägget ska ersätta. Det riktiga arbetet görs i projektet.
+Börjar du jobba i samma chatt hamnar allt i en lång chatt utan regler, alltså det som systemet ska ersätta. Det riktiga arbetet görs i projektet.
 
-## Om du redan har ett upplägg
+## Om du redan har ett AI-system
 
 Sessionen utgår från dina projekt, eller dina mappar med CLAUDE.md, och ger dig en prompt till det viktigaste så att utvärderingen görs inne i projektet. Inget byggs om som redan fungerar.
 
@@ -53,9 +53,9 @@ Du väljer själv om dina chattar får användas för att förbättra modellerna
 När något skaver, klistra in det här i en ny chatt i projektet det gäller:
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
+Guiden beskriver en persons AI-system och är inget facit.
 Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
 Ställ en fråga i taget.
 

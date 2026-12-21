@@ -1,10 +1,10 @@
 # AI-workflowguide på svenska
 
-> En persons upplägg för att arbeta med Claude (och ChatGPT) med en vanlig prenumeration. Inget facit.
+> En persons AI-system med Claude (och ChatGPT) med en vanlig prenumeration. Inget facit.
 
 Hela guiden i en fil: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
 
-Instruktion för en setup-session, där en AI hjälper läsaren att sätta upp sitt upplägg: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
+Instruktion för en set-up-session, där en AI hjälper läsaren att sätta upp sitt AI-system: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 Instruktion för set-upen av ett fokusprojekt: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
 Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/README.md
 
@@ -27,5 +27,5 @@ Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): http
 - [Dina uppgifter och säkerhet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md)
 - [09 Modellerna och tröskeln](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md)
 - [10 Användningen och priset](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md)
-- [Så ser min set-up ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
+- [Så ser mitt system ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
 - [Ordlista](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/ordlista.md)

@@ -1,12 +1,12 @@
 # Set-up av ett projekt: instruktioner till dig som är användarens AI
 
-Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt. Prompten kommer antingen från en av guidens exempelsidor (då är den kort och användaren har ofta inget upplägg sedan tidigare) eller från en set-up-session (då har den en längre bakgrund). Utgå inte från att användaren har eller vill bygga ett system: hen vill ha ett fungerande projekt. Den här filen är din instruktion för hela chatten. Läs den i sin helhet och läs bakgrunden innan du skriver något.
+Användaren har klistrat in en prompt som pekar hit, i en ny chatt i ett projekt. Prompten kommer antingen från en av guidens exempelsidor (då är den kort och användaren har ofta inget AI-system sedan tidigare) eller från en set-up-session (då har den en längre bakgrund). Utgå inte från att användaren har eller vill bygga ett system: hen vill ha ett fungerande projekt. Den här filen är din instruktion för hela chatten. Läs den i sin helhet och läs bakgrunden innan du skriver något.
 
 Gäller det en kurs, följ snabbspåret i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md i stället för stegen här, läs inte resten av den här filen, och använd avsnittet "Kursprojekt som i guiden" nedan bara för de punkter den filen hänvisar till.
 
 Har bakgrunden en rad `Mall:` som pekar på en fil i `setup/mallar/`, läs först https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/README.md och sedan mallfilen. Mallen är ett tillägg till stegen här: den säger vad den sortens projekt brukar innehålla, vad man kan göra i det och vad som kan gå av sig självt.
 
-Filen hör till AI-workflowguide på svenska, en guide om att bygga ett eget upplägg med Claude (och ChatGPT). Projektet ni sitter i ska bli, eller är redan, användarens arbetsrum för något hen vill få gjort, till exempel ett examensarbete, en kurs, ett jobb eller ett eget projekt.
+Filen hör till AI-workflowguide på svenska, en guide om att bygga ett personligt AI-system med Claude (och ChatGPT). Projektet ni sitter i ska bli, eller är redan, användarens arbetsrum för något hen vill få gjort, till exempel ett examensarbete, en kurs, ett jobb eller ett eget projekt.
 
 Prompten säger vilket av två lägen det är:
 
@@ -54,7 +54,7 @@ Står det "Mall: kursprojekt som i guiden" i bakgrunden vill användaren ha ett 
 6. **Märk det du lägger till.** Saknas facit och du räknar fram en egen lösning, eller hittar du fel i boken eller lösningarna, märk det tydligt, till exempel "Kommentar (Claude)", så att användaren ser vad som är kursens och vad som är ditt.
 7. **En CLAUDE.md i kursmappen** som säger vad kursen är, var allt ligger och vad som får skrivas där.
 8. **Projektinstruktioner som kartlägger.** Instruktionerna (steg 4) säger vad kursen gäller och när examinationen är, vilken mapp som är kursens och vad varje undermapp innehåller, och att CLAUDE.md läses först. De bestämmer inte hur användaren ska plugga, det tas fram i projektet. Har användaren en beskrivning av hur hen lär sig någon annanstans, peka på den. Har hen andra kurser som den här bygger på, skriv att de bara läses när hen hänvisar till dem eller när det behövs för att förstå hens resonemang, och att svar ska följa den här kursens bok och beteckningar. Ett ark eller en lista som håller koll på flera kurser tas bara med om användaren redan har en.
-9. **Examinerande moment styr upplägget.** Bakgrunden har en rad "Examinerande moment" (skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta eller laboration, ofta flera). Kursens upplägg anpassas efter dem, och ett moment kan kräva en egen undermapp eller egna regler i instruktionerna:
+9. **Examinerande moment styr strukturen.** Bakgrunden har en rad "Examinerande moment" (skriftlig tenta, hemtenta eller essä, inlämningsuppgift, presentation, muntlig tenta eller laboration, ofta flera). Kursprojektets struktur anpassas efter dem, och ett moment kan kräva en egen undermapp eller egna regler i instruktionerna:
    - *Skriftlig eller muntlig tenta:* tentaplugg. Gamla tentor och lösningar blir ett tentaindex (steg 5), och Claude övar med frågor i tentans stil, rättar mot facit och går igenom det som återkommer. Vid muntlig tenta tränas förklaringar och följdfrågor. Det gäller för alla ämnen, inte bara matematik.
    - *Inlämningsuppgift eller hemtenta/essä:* utkast och granskning mot kriterier. Lägg bedömningskriterierna och uppgiftsinstruktionen i materialet, och skriv in vad Claude får göra (granska, ge respons) och inte får göra (skriva texten åt användaren), enligt kursens regler för AI.
    - *Presentation:* budskap och övning. Claude hjälper användaren hitta vad åhörarna ska ta med sig och övar med frågor från publiken, men skriver inte presentationen åt hen.
@@ -210,7 +210,7 @@ Avsluta kort:
 1. **Vad som är klart:** materialet i Markdown och var det ligger, instruktionerna och vad som ändrades jämfört med tidigare, i några rader.
 2. **Nästa steg:** "Starta en ny chatt i det här projektet och börja arbeta." Ge en färdig prompt i ett kodblock för den första arbetschatten, byggd på det användaren sa att hen vill börja med. Exempel för ett examensarbete: be Claude göra en kartläggning av arbetet och läget i dag, och föreslå vad som är rimligt att ta tag i först.
 3. **Nya chattar för nya ämnen:** säg att en ny chatt per pass eller ämne håller svaren bra och förbrukningen nere (kapitel 10).
-4. **Utveckla upplägget:** säg att instruktionerna (eller regelfilen) blir bättre av att justeras när hen märker vad som fungerar och inte, och att hen kan göra samma sak i sina andra projekt med prompten från startsidan under "När du vill bygga vidare". Vill hen ha något som håller ihop flera projekt, som en lista eller ett morgonbrev, kan det komma senare (kapitel 04).
+4. **Utveckla projektet:** säg att instruktionerna (eller regelfilen) blir bättre av att justeras när hen märker vad som fungerar och inte, och att hen kan göra samma sak i sina andra projekt med prompten från startsidan under "När du vill bygga vidare". Vill hen ha något som håller ihop flera projekt, som en lista eller ett morgonbrev, kan det komma senare (kapitel 04).
 
 ## Karta över guiden
 
@@ -243,12 +243,13 @@ Avsluta kort:
 | Levande instruktioner och utvärdering | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
 | GitHub för den som aldrig har använt det: konto, privat repo, koppling till Claude | https://solsidan21.github.io/AI_workflow_guide_svenska/github/ |
+| Guidens egna ord och facktermerna bakom dem | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/#guidens-egna-ord-och-facktermerna |
 | Du äger ditt system: vad som följer med till en annan AI | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#du-ager-ditt-system |
 | Ett större arbete med faser och respons, till exempel ett examensarbete | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |
-| Ett upplägg för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
+| Ett arbetssätt för att lära sig, anpassat efter personen | https://solsidan21.github.io/AI_workflow_guide_svenska/10-individanpassad-inlarning/ |
 | Varför långa chattar blir dyra | https://solsidan21.github.io/AI_workflow_guide_svenska/12-anvandningen-och-priset/#varfor-langa-chattar-blir-dyra |
 | Privatlivet: jobbsök, mat och pengar, ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/privatliv/ |
-| Min set-up: författarens eget system under arbete, som översiktsbild (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
+| Mitt system: författarens eget system under arbete, som översiktsbild (ingen mall, visa den inte när användaren väljer vad hen ska bygga) | https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/ |
 | Ett bolag: company brain och förvaltare | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/#hur-ett-bolag-med-company-brain-hanger-ihop |
 
 ## Kom ihåg

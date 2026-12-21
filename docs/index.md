@@ -28,7 +28,7 @@ hide:
 <div class="sy-dorrar" markdown="0">
 <p class="sy-dorrar-lbl">Gå direkt till valen</p>
 <a class="sy-dorr" href="#vad-vill-du-bygga" data-valj="alla"><b>Börja med ett projekt</b><span>Plugget, jobbet, eget företag eller privatlivet.</span></a>
-<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera min setup</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
+<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
 </div>
 <div class="sy-inled" markdown="0">
 <p class="sy-inled-rubrik">Du behöver inte bygga allt det här.</p>
@@ -66,7 +66,7 @@ hide:
 </section>
 
 <section class="sy-steg" data-etikett="Målbild: du väljer själv vilka delar" data-kam="personligt" data-fokus="omr jobb">
-<p class="niva">Ditt personliga system</p>
+<p class="niva">Ditt personliga AI-system</p>
 <h2>Områden med projekt</h2>
 <p>Ett område per del av livet: plugget, jobbet, karriären, vardagen. I varje område finns ett eller flera projekt, ett för varje sak du gör ofta.</p>
 <p>Alla har inte plugg eller jobb, därför är områdena streckade: du har bara de som finns i ditt liv. Börja med ett projekt i det område du använder Claude mest.</p>
@@ -140,7 +140,7 @@ hide:
 <button type="button" data-valj="veckorapport"><b>Jobbet</b><span>Uppdrag och arbetsflöden.</span></button>
 <button type="button" data-valj="bolag"><b>Eget företag</b><span>Kunder, ekonomi och leverans.</span></button>
 <button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
-<button type="button" class="sy-analys" data-valj="analys"><b>Analysera min setup</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
+<button type="button" class="sy-analys" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
 </div>
 <p class="sy-skillnad">Osäker på om det är värt det? <a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
 </div>
@@ -189,9 +189,9 @@ Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till at
 Klistra in i en **ny chatt i projektet** och skriv vad du vill på sista raden, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".
 
 ```text
-Jag vill bygga vidare på mitt upplägg. Läs AI-workflowguide på svenska:
+Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
-Guiden beskriver en persons upplägg och är inget facit.
+Guiden beskriver en persons AI-system och är inget facit.
 Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
 Ställ en fråga i taget.
 
@@ -206,4 +206,4 @@ Det här vill jag göra:
 
 ---
 
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget upplägg är under arbete och finns sist i guiden: [Min set-up](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)
+Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget system är under arbete och finns sist i guiden: [Mitt system](09-mitt-system.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Ordlista](ordlista.md)

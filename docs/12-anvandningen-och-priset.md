@@ -9,7 +9,7 @@ granskad: 2026-12-21
 !!! abstract "Kort version"
     - Vid varje meddelande läses hela chatten om. En lång chatt blir dyrare för varje fråga.
     - Ny chatt per uppgift, Markdown i stället för PDF och rätt modell ger mest effekt.
-    - En vanlig prenumeration har räckt långt för hela mitt upplägg.
+    - En vanlig prenumeration har räckt långt för hela mitt system.
     - Färdiga AI-tjänster bygger oftast på samma modeller som du redan har. Betala för det du inte kan eller vill bygga själv.
 
 ---
@@ -73,14 +73,14 @@ Vid stora uppgifter kan huvudchatten dela ut delar till subagenter. Varje subage
 
 Claude har hela sammanhanget framför sig och skriver därför ofta bättre prompter till en subagent än du gör för hand. Beskriv målet och låt Claude formulera resten.
 
-## Vad mitt eget upplägg täcker
+## Vad mitt eget system täcker
 
 | Behov | Så löser jag det |
 |---|---|
 | Svar som utgår från mitt material | Kursmaterial, anteckningar och gamla tentor i ett projekt eller en lokal mapp. Det är samma byggstenar, och du behöver inte alla (kapitel 02 och 07) |
 | Svar på mitt sätt | En regelfil med mina egna regler, alltså projektinstruktioner eller en `CLAUDE.md` (kapitel 02 och 05) |
 | Övning och test | Gamla tentor, uppgifter med ankare och en logg över misstag (kapitel 08) |
-| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Min set-up](09-mitt-system.md)) |
+| Planering och påminnelser | Ett projekt per område och schemalagda uppgifter, och hos mig även ett second brain med en förvaltare (kapitel 04 och [Mitt system](09-mitt-system.md)) |
 | Återkommande arbetsflöden | Skills och skript, till exempel ett uppgiftsindex som genereras automatiskt (kapitel 02 och 08) |
 
 ## Bygga själv eller betala
@@ -94,7 +94,7 @@ Många AI-tjänster för studier och yrken bygger på samma modeller som du reda
 
 Många tjänster når du dessutom som kopplingar direkt i Claude. Då använder du tjänsten där du redan arbetar.
 
-Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
+Skillnaden är vem som håller i det. I ett eget system bestämmer du själv att Claude ska visa stegen och att misstagen loggas. Det är mer frihet och mer ansvar.
 
 ---
 
@@ -103,10 +103,10 @@ Skillnaden är vem som håller i det. I ett eget upplägg bestämmer du själv a
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Fråga vilken plan jag har, hur jag använder den och om jag brukar slå i taket.
     Hjälp mig sedan att se vilka vanor som drar mest och om min plan räcker.
     Ställ en fråga i taget.
     ```
 
-Det var sista kapitlet. Se hur jag själv har gjort i [Min set-up](09-mitt-system.md), eller slå upp ett ord i [ordlistan](ordlista.md).
+Det var sista kapitlet. Se hur jag själv har gjort i [Mitt system](09-mitt-system.md), eller slå upp ett ord i [ordlistan](ordlista.md).

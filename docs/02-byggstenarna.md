@@ -123,7 +123,7 @@ En uppgift som återkommer, som att gå igenom en gammal tenta, skriver du som e
 ## Verktygen är olika ingångar
 
 - **Claude-appen** (webb, dator, mobil). Där de flesta jobbar och där jag pluggar. På datorn kan du koppla en mapp så att Claude läser och skriver filer där.
-- **Claude Code.** Claude arbetar direkt i en mapp eller ett repo. Jag bygger mitt upplägg och den här guiden där. Du behöver inte kunna programmera.
+- **Claude Code.** Claude arbetar direkt i en mapp eller ett repo. Jag bygger mitt system och den här guiden där. Du behöver inte kunna programmera.
 - **ChatGPT och Codex.** Motsvarigheter till nästan allt, med regelfilen AGENTS.md.
 
 Projekt i appen ger utöver en mapp ett eget minne per område, chattarna samlade och åtkomst från mobilen.
@@ -221,7 +221,7 @@ En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. 
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md
-    Guiden beskriver en persons upplägg och är inget facit. Ta det som passar mig.
+    Guiden beskriver en persons AI-system och är inget facit. Ta det som passar mig.
     Utgå från det du redan vet om mig i det här projektet och fråga bara om det som saknas.
     Gå igenom vilka regler, vilket material och vilket minne det här projektet har, och om någon regel ligger på fel nivå.
     Föreslå det minsta steget som skulle göra mest skillnad.

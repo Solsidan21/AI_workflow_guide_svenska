@@ -2,4 +2,4 @@
 
 **Liknelse:** Spara version i Word, fast för en hel mapp och med en dagbok över varje ändring.
 
-**Varför det spelar roll här:** Git är säkerhetsnätet när en modell får ändra filer åt dig. Går något snett backar du, och du kan prova nya upplägg utan att riskera det som fungerar.
+**Varför det spelar roll här:** Git är säkerhetsnätet när en modell får ändra filer åt dig. Går något snett backar du, och du kan prova nya sätt att arbeta utan att riskera det som fungerar.

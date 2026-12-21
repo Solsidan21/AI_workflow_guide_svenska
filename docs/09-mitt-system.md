@@ -5,24 +5,24 @@ hide:
   - toc
 ---
 
-# Min set-up
+# Mitt system
 
-*En överblick över min egen set-up i december 2026, medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
+*En överblick över mitt eget AI-system i december 2026, medan jag bygger den. Ingen mall: vill du välja vad du ska bygga, utgå från [exemplen](index.md#vad-vill-du-bygga).*
 
 !!! abstract "Kort version"
     - I mitten ligger ett **second brain**, ett privat repo på GitHub som ett eget projekt, **förvaltaren**, håller ordning på.
     - Runt det arbetar några projekt och schemalagda uppgifter. De läser second brain, skriver sitt eget läge och lämnar förslag på resten.
     - Utanför ligger tjänsterna, som mejl, kalender och Drive. Varje tjänst nås genom en **koppling**.
     - Schemalagda uppgifter hittar aldrig på.
-    - Den är under arbete. Ett projekt är planerat och står streckat.
+    - Det är under arbete. Ett projekt är planerat och står streckat.
 
 ## Så ser det ut
 
-Second brain får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett upplägg där allt som kommer in landar på samma ställe.
+Second brain får bara det som projekten och uppgifterna skriver dit. Inga linjer går från tjänsterna rakt in i mitten. Det är skillnaden mot ett system där allt som kommer in landar på samma ställe.
 
 --8<-- "min-setup/n1.html"
 
-- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, vardagen, ombyggnader av själva upplägget och förvaltaren som äger strukturen i second brain.
+- **Projekten** äger varsitt område: plugget med ett projekt per kurs, karriären, vardagen, ombyggnader av själva systemet och förvaltaren som äger strukturen i second brain.
 - **Second brain** är Markdown-filer, en fil per ämne, och en fil överst säger var allt finns. Uppgifterna är ärenden (issues) i samma repo, så att varje uppgift kan ändras och bockas av för sig. Varje ändring av filerna går genom en automatisk kontroll och syns i historiken.
 - **De schemalagda uppgifterna**, som morgonbrevet, hör till vardagen men läser läget i alla områden.
 
@@ -41,7 +41,7 @@ Alla schemalagda uppgifter får bara påstå det som syns i källorna. Har en ra
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md
-    Guiden beskriver en persons upplägg och är inget facit. Mitt system ska inte se ut som det i guiden.
+    Guiden beskriver en persons AI-system och är inget facit. Mitt system ska inte se ut som det i guiden.
     Hjälp mig att rita upp vilka projekt, listor och schemalagda uppgifter jag har och vem som skriver var.
     Jämför sedan med kapitel 03 till 06 och visa de två eller tre största skillnaderna. Ändra inget förrän jag sagt ja.
     Ställ en fråga i taget.

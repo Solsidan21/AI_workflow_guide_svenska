@@ -1,6 +1,6 @@
 site_name: "AI-workflowguide på svenska: från chatt till eget system"
 site_url: https://solsidan21.github.io/AI_workflow_guide_svenska/
-site_description: Så bygger du ditt eget AI-system med en vanlig prenumeration, med plugget som exempel
+site_description: Så bygger du ett personligt AI-system med en vanlig prenumeration, för plugget, jobbet, företaget och privatlivet
 repo_url: https://github.com/Solsidan21/AI_workflow_guide_svenska
 repo_name: Solsidan21/AI_workflow_guide_svenska
 copyright: >-
@@ -132,7 +132,7 @@ nav:
   - "Del 4: Bakgrund":
       - "09 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
       - "10 Användningen och priset": 12-anvandningen-och-priset.md
-  - "Så ser min set-up ut": 09-mitt-system.md
+  - "Så ser mitt system ut": 09-mitt-system.md
   - Ordlista: ordlista.md
 
 # Döda länkar och ankare blir varningar, och `mkdocs build --strict`

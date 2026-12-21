@@ -113,7 +113,7 @@ För dig betyder det att du inte behöver kunna programmera. Ge modellen materia
 
     ```text
     Läs det här kapitlet ur en guide om AI-arbetsflöden: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md
-    Guiden beskriver en persons upplägg och är inget facit. Kapitlet skiljer fakta med källor från författarens egen tes, så behandla tesen som en bedömning.
+    Guiden beskriver en persons AI-system och är inget facit. Kapitlet skiljer fakta med källor från författarens egen tes, så behandla tesen som en bedömning.
     Fråga vilka modeller och planer jag använder och till vad.
     Hjälp mig sedan att välja rätt modell för mina vanligaste uppgifter, och föreslå ett första steg som sänker tröskeln för mig.
     Ställ en fråga i taget.
