@@ -180,16 +180,6 @@ När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar d
 Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [set-up-prompten](kom-igang.md).
 
 <details class="note" markdown>
-<summary>Reglerna som håller det i ordning</summary>
-
-- **Originalen sparas orörda.** Claude arbetar i texten som tagits ur dem.
-- **Samma struktur överallt,** så att alla hittar rätt.
-- **En skrivare per dokument.** Ekonomin skriver månadens siffror, du skriver regler och priser, och en förvaltare tar emot förslag.
-- **Var det ligger beror på vem som läser:** [platstabellen](06-var-saker-ligger.md).
-
-</details>
-
-<details class="note" markdown>
 <summary>Så kan det se ut när det har vuxit</summary>
 
 Ett projekt per del av bolaget, och i mitten ett company brain med en förvaltare. Du börjar inte här. Det växer ett steg i taget: [kapitel 04](04-hur-systemet-vaxer.md).
