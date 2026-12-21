@@ -352,6 +352,8 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Plugget, ett projekt per kurs: kontextdiagram, examinationsformer och prompten, för den som pluggar | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
 | Jobbet, ett projekt per uppdrag: kontextdiagram och prompten, för den som jobbar på ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
 | Eget företag: kontextdiagram och prompten, för den som har ett bolag | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
+| Vad Claude sparar, vad en koppling får göra och vad som aldrig läggs in | https://solsidan21.github.io/AI_workflow_guide_svenska/sakerhet/ |
+| Microsoft 365 på jobbet: vad användaren kan göra själv och vad som kräver administratören | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/#microsoft-365 |
 | Ett projekt per område | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ett-projekt-per-omrade |
 | När ett projekt blir för stort | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#nar-ett-projekt-blir-for-stort |
 | Ett större arbete, till exempel ett examensarbete, från start till slut | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/#ett-storre-arbete |

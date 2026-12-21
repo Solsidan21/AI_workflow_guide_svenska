@@ -44,10 +44,10 @@ Går det inte, fungerar samma flöde för hand: användaren klistrar in veckans 
 
 ### Läget december 2026: kopplingar till jobbets mejl och kalender
 
-- **Microsoft 365** (Outlook, kalender, SharePoint, OneDrive, Teams) finns i alla abonnemang. På Team och Enterprise slår en ägare på den i organisationens inställningar, och en global administratör i Microsoft Entra godkänner den en gång. Den läser bara det användaren själv kommer åt och är skrivskyddad om inte skrivverktygen slås på.
+- **Microsoft 365** (Outlook, kalender, SharePoint, OneDrive, Teams) finns i alla abonnemang. På Team och Enterprise slår en ägare på den i organisationens inställningar, och en global administratör i Microsoft Entra godkänner den en gång. Den läser bara det användaren själv kommer åt. Ett jobbkonto kan läsa, och skriva först när administratören har godkänt det också. Ett privat Microsoft-konto kopplar användaren själv (Outlook, kalender och egen OneDrive, inte Teams eller SharePoint).
 - **Google Workspace** (Gmail, Kalender, Drive) finns för alla. På Team och Enterprise måste en ägare slå på kopplingarna innan användarna kan logga in. Gmail kan skicka mejl och Kalender kan skapa händelser, och utanför auto-läge frågar Claude före varje sådan åtgärd.
 
-Källor: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), lästa 8 december 2026.
+Källor: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), lästa 21 december 2026.
 
 ### Det som också går att koppla
 

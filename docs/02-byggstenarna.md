@@ -50,6 +50,8 @@ Material utan tydliga regler ger inte mycket, och reglerna blir bra först när 
     | Kundanalys | Grunddata om ett bolag | SCB:s öppna API för företagsinformation |
     | Second brain | Natten städar och föreslår, morgonbrevet sammanfattar | schemalagda uppgifter som läser second brain |
 
+    Vad en koppling får läsa och göra, och hur du sätter gränser för den, står i [Dina uppgifter och säkerhet](sakerhet.md#vad-far-en-koppling-lasa-och-gora).
+
     Varje del i [systemet på startsidan](index.md) visar sin rad "Av sig själv" när du zoomar in.
 
 Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [Eget företag](eget-bolag.md) · [Privatlivet](privatliv.md).

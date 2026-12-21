@@ -231,6 +231,8 @@ Avsluta kort:
 | Plugget, ett projekt per kurs: kontextdiagram, examinationsformer, prompten och varför PDF:er ska bli Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/kursprojekt/ |
 | Jobbet, ett projekt per uppdrag: kontextdiagram, vad som är tillåtet, och ditt eget kontra jobbets | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/ |
 | Eget företag: kontextdiagram, ett arbetsflöde först, sedan company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/eget-bolag/ |
+| Vad Claude sparar, vad en koppling får göra och vad som aldrig läggs in | https://solsidan21.github.io/AI_workflow_guide_svenska/sakerhet/ |
+| Microsoft 365 på jobbet: vad användaren kan göra själv och vad som kräver administratören | https://solsidan21.github.io/AI_workflow_guide_svenska/jobbprojekt/#microsoft-365 |
 | Project brain, second brain och company brain | https://solsidan21.github.io/AI_workflow_guide_svenska/ordlista/#project-brain |
 | Lager av regler: konto, projekt eller mapp, undermapp | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#lager-av-regler |
 | Hur projekten hänger ihop | https://solsidan21.github.io/AI_workflow_guide_svenska/02-byggstenarna/#hur-projekten-hanger-ihop |
