@@ -25,6 +25,5 @@ Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): http
 - [08 Individanpassad inlärning](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md)
 - [09 Modellerna och tröskeln](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md)
 - [10 Användningen och priset](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md)
-- [Bilaga: Arbetslivet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/bilaga-arbetsliv.md)
 - [Så ser min set-up ut](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/09-mitt-system.md)
 - [Ordlista](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/ordlista.md)

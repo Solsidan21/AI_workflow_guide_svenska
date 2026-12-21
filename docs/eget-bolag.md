@@ -172,7 +172,9 @@ Det är arbetsflödets [project brain](ordlista.md#project-brain). Sedan kan du 
 <details class="note" id="hur-ett-bolag-med-company-brain-hanger-ihop" markdown>
 <summary>Hur ett bolag med company brain hänger ihop</summary>
 
-När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de till en gemensam plats: bolagets **company brain**. Till skillnad från en anställd äger du den själv.
+På ett bolag räcker inte allas egna system. Det alla behöver, som kunder, beslut och priser, hör hemma på en gemensam nivå: ett **company brain** som bolaget äger, skilt från var och ens eget system. Den här guiden handlar om ditt eget, och visar bolagets bara som målbild.
+
+När nästa arbetsflöde behöver samma regler, till exempel priserna, flyttar de dit. Till skillnad från en anställd äger du den platsen själv.
 
 Varje person har kvar sitt eget second brain. Bolaget äger bara det gemensamma, och privata saker hamnar aldrig i company brain. Din kalender och dina privata projekt hör till ditt eget system: [set-up-prompten](kom-igang.md).
 

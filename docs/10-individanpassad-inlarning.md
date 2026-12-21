@@ -91,7 +91,7 @@ Börja med det som stör dig mest. En enda regel räcker som start.
 
 ## Samma tänk när du lär dig ett jobb
 
-Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumenten, veckomålen blir vad du ska kunna efter första månaden och tentorna blir tidigare projekt. Se [bilagan om arbetslivet](bilaga-arbetsliv.md).
+Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumenten, veckomålen blir vad du ska kunna efter första månaden och tentorna blir tidigare projekt. Se [Jobbet](jobbprojekt.md).
 
 ---
 

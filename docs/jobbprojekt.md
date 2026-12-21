@@ -196,7 +196,7 @@ Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som
 
 </details>
 
-Fler mallar för arbetslivet finns i [bilagan](bilaga-arbetsliv.md). Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
+Hur Claude lär sig hur du lär dig: [Individanpassad inlärning](10-individanpassad-inlarning.md).
 
 </details>
 

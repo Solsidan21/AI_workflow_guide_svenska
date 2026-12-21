@@ -49,11 +49,7 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 9. [Modellerna och tröskeln](docs/11-modellerna-och-troskeln.md): modelltrappan och varför det ser ut som att AI plötsligt kan mer
 10. [Användningen och priset](docs/12-anvandningen-och-priset.md): användningsgränsen och vad en prenumeration räcker till
 
-[Bilaga: Arbetslivet](docs/bilaga-arbetsliv.md) och [Ordlista](docs/ordlista.md).
-
-## Mallar
-
-I [`templates/`](templates/) finns färdiga mallar med CLAUDE.md och skills för private equity, konsultarbete och marknadsföring.
+[Ordlista](docs/ordlista.md)
 
 ## Teknik
 
