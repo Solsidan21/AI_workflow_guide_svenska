@@ -55,6 +55,8 @@ Din Claude frågar hur du arbetar i dag, vilka projekt du har och vad du främst
 
 [Nytt](docs/nytt.md): det som har ändrats i verktygen och i guiden, och en rutin för att hålla ditt system aktuellt
 
+[Vem står bakom](docs/vem-star-bakom.md)
+
 [Ordlista](docs/ordlista.md)
 
 ## Teknik

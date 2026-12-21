@@ -133,7 +133,8 @@ nav:
       - "09 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
       - "10 Användningen och priset": 12-anvandningen-och-priset.md
   - Nytt: nytt.md
-  - "Så ser mitt system ut": 09-mitt-system.md
+  - Mitt system: 09-mitt-system.md
+  - Vem står bakom: vem-star-bakom.md
   - Ordlista: ordlista.md
 
 # Döda länkar och ankare blir varningar, och `mkdocs build --strict`
