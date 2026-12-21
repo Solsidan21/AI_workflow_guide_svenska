@@ -16,10 +16,12 @@ Delarna:
      står aldrig här: den läses från miljövariabeln SKYDDADE_ORD (hemligheten med samma namn på
      GitHub) eller från ../second-brain/rules/protected-words.md. Kontrollen visar fil och rad,
      aldrig ordet, eftersom loggarna är publika. Saknas listan blir det en varning.
-  6. Webbläsarprov på dator och mobil (scripts/kontroll_layout.cjs): ingen sida scrollar i sidled
+  6. Startsidans prompter är ordagrant samma som på exempelsidorna, i Kom igång och i setup-session.md.
+  7. Webbläsarprov på dator och mobil (scripts/kontroll_layout.cjs): ingen sida scrollar i sidled
      och ingen text sticker ut ur sin ruta, även i diagrammen.
 """
 import datetime
+import html
 import os
 import re
 import subprocess
@@ -220,8 +222,40 @@ def skyddade_ord():
         print(f"  ok ({len(ord)} ord)")
 
 
+# Prompterna på startsidan (id i docs/index.md) och filerna där samma prompt också står.
+PROMPTER = {
+    "p-plugget": ["docs/kursprojekt.md"],
+    "p-jobbet": ["docs/jobbprojekt.md"],
+    "p-foretag": ["docs/eget-bolag.md"],
+    "p-privat": ["docs/privatliv.md"],
+    "p-vet": ["docs/kom-igang.md"],
+    "p-vidare": ["docs/kom-igang.md", "setup/setup-session.md"],
+}
+
+
+def prompter():
+    rubrik("6. Samma prompt på startsidan som på de andra sidorna")
+    start = open(os.path.join(ROOT, "docs", "index.md"), encoding="utf-8").read()
+    olika = 0
+    for namn, filer in PROMPTER.items():
+        m = re.search(rf'<code id="{namn}">(.*?)</code>', start, flags=re.S)
+        if not m:
+            olika += 1
+            print(f"  docs/index.md: prompten {namn} saknas")
+            continue
+        block = f"```text\n{html.unescape(m.group(1))}\n```"
+        for f in filer:
+            if block not in open(os.path.join(ROOT, f), encoding="utf-8").read():
+                olika += 1
+                print(f"  {f}: prompten är inte densamma som {namn} i docs/index.md")
+    if olika:
+        fel.append(f"{olika} prompt(er) skiljer sig mellan startsidan och en annan sida: gör dem likadana")
+    else:
+        print(f"  ok ({len(PROMPTER)} prompter)")
+
+
 def layout(site):
-    rubrik("6. Webbläsarprov på dator och mobil")
+    rubrik("7. Webbläsarprov på dator och mobil")
     r = subprocess.run(["node", os.path.join(ROOT, "scripts", "kontroll_layout.cjs"), site], cwd=ROOT, text=True)
     if r.returncode != 0:
         fel.append("webbläsarprovet hittade text utanför rutor eller sidor som scrollar i sidled")
@@ -236,6 +270,7 @@ def main():
         tankstreck()
         granskningsdatum()
         skyddade_ord()
+        prompter()
         if not snabb and os.path.exists(os.path.join(site, "index.html")):
             layout(site)
     print()

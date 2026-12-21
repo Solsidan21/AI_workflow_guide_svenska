@@ -5,7 +5,7 @@
 Från och med 2026-12-09 går alla ändringar via PR. Ingen pushar direkt till main, och main är skyddad så att det inte går.
 
 - Arbeta på en egen gren. Öppna en PR mot main och slå på auto-merge direkt: `gh api repos/Solsidan21/AI_workflow_guide_svenska/pulls/<nr>/ccr/auto_merge -X PUT -f merge_method=squash`. PR:en mergas av sig själv när kontrollen `check` är grön. Arvid granskar inte PR:er.
-- Kör `python3 scripts/kontroll.py` innan du pushar (kräver `pip install mkdocs-material` och Playwright för Node, `--snabb` hoppar över webbläsarprovet). Det är samma kontroll som körs på PR:en: `mkdocs build --strict` med döda länkar och ankare som fel, att genererade filer (llms.txt, llms-full.txt, diagrammen) är aktuella, att länkar till repots råfiler pekar på filer som finns, inga tankstreck, att varje sida har ett granskningsdatum, ett webbläsarprov på dator och mobil som fångar sidor som scrollar i sidled och text som sticker ut ur rutor, även i diagrammen, och att inga skyddade ord står i filerna eller i grenens commit-meddelanden. Listan över skyddade ord är privat: den läses från `../second-brain/rules/protected-words.md` lokalt och från hemligheten `SKYDDADE_ORD` på GitHub, och kontrollen visar fil och rad men aldrig ordet. En pushad gren är publik direkt, så kör kontrollen innan du pushar.
+- Kör `python3 scripts/kontroll.py` innan du pushar (kräver `pip install mkdocs-material` och Playwright för Node, `--snabb` hoppar över webbläsarprovet). Det är samma kontroll som körs på PR:en: `mkdocs build --strict` med döda länkar och ankare som fel, att genererade filer (llms.txt, llms-full.txt, diagrammen) är aktuella, att länkar till repots råfiler pekar på filer som finns, inga tankstreck, att varje sida har ett granskningsdatum, att startsidans prompter är samma som på de andra sidorna, ett webbläsarprov på dator och mobil som fångar sidor som scrollar i sidled och text som sticker ut ur rutor, även i diagrammen, och att inga skyddade ord står i filerna eller i grenens commit-meddelanden. Listan över skyddade ord är privat: den läses från `../second-brain/rules/protected-words.md` lokalt och från hemligheten `SKYDDADE_ORD` på GitHub, och kontrollen visar fil och rad men aldrig ordet. En pushad gren är publik direkt, så kör kontrollen innan du pushar.
 - Röd kontroll: tråden som äger PR:en lagar och pushar igen. Går det inte, förklarar den för Arvid. Kontrollen stängs aldrig av och inget hoppas över för att bli grön.
 - Många trådar arbetar mot main samtidigt. Har main gått vidare: hämta main och merga in den i grenen. Konflikter i genererade filer (llms*.txt, diagram/) löses genom att köra generatorerna igen, inte genom att välja en sida.
 - Grenen raderas när PR:en mergats. Fortsätter arbetet, börja en ny gren från main.
@@ -52,6 +52,16 @@ Guiden visar vad som går att bygga och varför. Den visar inte hur Arvids egna 
 - Claude-appen (webb, dator, mobil), Claude-appen på datorn när det lokala spelar roll. Cowork nämns bara historiskt.
 - Sidan Nytt (`docs/nytt.md`) har det i verktygen som påverkar hur läsaren bygger eller använder sitt system, med datum, källa och vad det betyder för läsaren, och nya sidor och avsnitt i guiden. Högst cirka sju rader per månad. Månadsgenomgången fyller på den. Det som är äldre än ett halvår tas bort.
 - Priser, gränser och modellnamn ligger i en daterad ruta "Läget <månad år>" med källa.
+
+## Startsidan
+
+- En fråga styr sidan: "Vad använder du AI mest till?" Svaret (Plugget, Jobbet, Eget företag eller Privatlivet) byter exemplet, projektets tre delar, stegen och prompten på hela sidan. Läsaren ska förstå skillnaden mot en lös chatt på första skärmen och ha rätt prompt efter två tryck.
+- Valet står i adressen, så att det går att länka till: `?for=plugget`, `?for=jobbet`, `?for=foretag`, `?for=privat`.
+- Ordningen är: skillnaden, vad ett projekt är, så gör du, och först sedan kartan över hela systemet. Kartan börjar i ett enda projekt och slutar i målbilden. Nya steg i kartan eller nya avsnitt läggs in bara om de hjälper läsaren att komma igång.
+- `docs/index.md` är HTML med stilen i `start.css` och valet i `start.js`. En text som gäller ett område ligger i ett element med `data-for`, och varje område ska ha samma delar.
+- Prompterna på startsidan är kopior av dem på exempelsidorna, i Kom igång och i `setup/setup-session.md`. Ändras en, ändra på alla ställena. Kontrollen fäller dem om de skiljer sig.
+- Id:n som länkas utifrån behålls: `sa-gor-du`, `vet-inte`, `nar-du-vill-bygga-vidare`, `ett-system-vaxer-i-steg` och `vad-vill-du-bygga`.
+- Exempel som är påhittade märks så på sidan.
 
 ## Set-up-sessionen
 

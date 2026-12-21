@@ -5,37 +5,209 @@ hide:
   - toc
 ---
 
-# AI-workflowguide på svenska
-
-*Samma AI för alla. Skillnaden är vad den får att arbeta med.*
-
-<div class="sy-topp" markdown="0">
-<div class="sy-problem">
-<h2 id="kanner-du-igen-dig">Känner du igen dig?</h2>
-<ul>
-<li>Du laddar upp <b>PDF:er</b>, i chatten eller i ett projekt.</li>
-<li>Du förklarar vem du är och vad som gäller, <b>varje gång</b>.</li>
-<li>Du stannar i <b>samma chatt i veckor</b>, och svaren blir sämre.</li>
+<div class="st" data-omrade="plugget" markdown="0">
+<section class="st-topp">
+<div>
+<h1>Sluta börja från noll i varje chatt</h1>
+<p class="st-ing">Ge Claude ett eget projekt för det du gör mest. Där ligger ditt material och dina regler kvar, så att en kort fråga räcker.</p>
+<p class="st-fraga" id="st-fraga">Vad använder du AI mest till?</p>
+<div class="st-val" role="group" aria-labelledby="st-fraga">
+<button type="button" data-omr="plugget" aria-pressed="true">Plugget</button>
+<button type="button" data-omr="jobbet" aria-pressed="false">Jobbet</button>
+<button type="button" data-omr="foretag" aria-pressed="false">Eget företag</button>
+<button type="button" data-omr="privat" aria-pressed="false">Privatlivet</button>
+</div>
+<p class="st-cta" data-for="plugget"><a class="st-knapp" href="#sa-gor-du">Sätt upp ett kursprojekt</a> <span class="st-tid">Några minuter av din tid.</span></p>
+<p class="st-cta" data-for="jobbet"><a class="st-knapp" href="#sa-gor-du">Sätt upp ett jobbprojekt</a> <span class="st-tid">Räkna med 10 till 20 minuter.</span></p>
+<p class="st-cta" data-for="foretag"><a class="st-knapp" href="#sa-gor-du">Sätt upp ett företagsprojekt</a> <span class="st-tid">Räkna med 10 till 20 minuter.</span></p>
+<p class="st-cta" data-for="privat"><a class="st-knapp" href="#sa-gor-du">Sätt upp ett privat projekt</a> <span class="st-tid">Räkna med 10 till 20 minuter.</span></p>
+<p class="st-andra">Något annat? <a href="#vet-inte">Låt Claude fråga dig</a>. Har du redan ett AI-system? <a href="#nar-du-vill-bygga-vidare">Bygg vidare på det</a>.</p>
+<p class="st-av"><img src="assets/arvid.jpg" alt="" width="38" height="38"> <span>En guide av <a href="#vem">Arvid Brenner</a>, student i Lund.</span></p>
+</div>
+<div><div class="st-chattar" data-for="plugget">
+<figure class="st-chatt fore"><figcaption>Förr: en lös chatt</figcaption><p class="du">Jag läser flervariabelanalys i Lund. Jag är ekonomistudent, så förklara på den nivån och använd bokens notation. Här är F7.pdf och en skärmbild av uppgiften.</p>
+<p class="ai">Här är en lösning med Lagranges metod ...</p>
+<p class="du">Vi har inte gått igenom den än. Kan du förklara på ett annat sätt?</p></figure>
+<figure class="st-chatt nu"><figcaption>Nu: i kursprojektet</figcaption><p class="du">hur gör jag nu?</p>
+<p class="ai">Du är på 13.5 uppgift 11, den sista i dagens pass. Den bygger på kedjeregeln från i tisdags. Börja med att rita nivåkurvorna, som du brukar ...</p></figure>
+</div>
+<p class="st-not" data-for="plugget">Så ser det ut i min egen kurs. Det är samma modell på båda sidor.</p>
+<div class="st-chattar" data-for="jobbet">
+<figure class="st-chatt fore"><figcaption>Förr: en lös chatt</figcaption><p class="du">Skriv en veckorapport till min chef. Högst en halv sida, med rubrikerna Klart, Pågår och Behöver beslut. Här är förra veckans rapport.docx och mina anteckningar.</p>
+<p class="ai">Här är ett utkast till en veckorapport på en och en halv sida ...</p>
+<p class="du">För långt. Och mötet med kunden saknas, det står i kalendern.</p></figure>
+<figure class="st-chatt nu"><figcaption>Nu: i projektet Veckorapporten</figcaption><p class="du">veckorapporten</p>
+<p class="ai">Utkastet är klart, en halv sida i ert format. En sak att kontrollera: leveransen har flyttats till den 14:e i kalendern. Ska den stå under Behöver beslut?</p></figure>
+</div>
+<p class="st-not" data-for="jobbet">Exemplet är påhittat, men projektet är det som prompten sätter upp. Det är samma modell på båda sidor.</p>
+<div class="st-chattar" data-for="foretag">
+<figure class="st-chatt fore"><figcaption>Förr: en lös chatt</figcaption><p class="du">Skriv en offert till Anna Berg, tre rum ska målas om. Vi tar 620 kr i timmen plus moms och har 30 dagars betalning. Här är en gammal offert.docx.</p>
+<p class="ai">Här är ett förslag med rubrikerna Vision, Lösning och Nästa steg ...</p>
+<p class="du">Nej, som den gamla. Och momsen ska stå för sig.</p></figure>
+<figure class="st-chatt nu"><figcaption>Nu: i projektet Offerter</figcaption><p class="du">offert till Anna Berg, tre rum</p>
+<p class="ai">Utkastet är klart, i din mall och med din prislista. En sak att kontrollera: förra gången ingick taken. Ska de vara med nu också?</p></figure>
+</div>
+<p class="st-not" data-for="foretag">Exemplet är påhittat. Det är samma modell på båda sidor.</p>
+<div class="st-chattar" data-for="privat">
+<figure class="st-chatt fore"><figcaption>Förr: en lös chatt</figcaption><p class="du">Gör en veckomeny för fyra. Ett av barnen äter inte fisk, och det får ta högst 30 minuter på vardagar. Vi har ris och linser hemma.</p>
+<p class="ai">Måndag: ugnsbakad lax med ...</p>
+<p class="du">Ingen fisk, skrev jag.</p></figure>
+<figure class="st-chatt nu"><figcaption>Nu: i projektet Maten</figcaption><p class="du">veckans mat</p>
+<p class="ai">Fem middagar, alla under 30 minuter och utan fisk. Linsgrytan på måndag tar det ni har hemma. Inköpslistan har 14 varor. Vill du byta något?</p></figure>
+</div>
+<p class="st-not" data-for="privat">Exemplet är påhittat. Det är samma modell på båda sidor, och det fungerar likadant för jobbsök och privatekonomi.</p></div>
+</section>
+<section class="st-del">
+<h2>Modellen är densamma. Projektet gör skillnaden.</h2>
+<p class="st-led">Ett projekt är en plats i Claude för en sak du gör ofta. Det består av tre delar, och de finns kvar mellan chattarna.</p>
+<div class="st-projekt">
+<p class="st-namn" data-for="plugget">Flervariabelanalys<small>ett kursprojekt</small></p>
+<p class="st-namn" data-for="jobbet">Veckorapporten<small>ett jobbprojekt</small></p>
+<p class="st-namn" data-for="foretag">Offerter<small>ett arbetsflöde i företaget</small></p>
+<p class="st-namn" data-for="privat">Maten<small>ett projekt för vardagen</small></p>
+<div class="st-tre">
+<div><h3>Dina regler</h3>
+<p>Instruktionerna som Claude läser först i varje chatt.</p>
+<div class="st-ex">
+<p data-for="plugget">Kursen har salstenta. Följ bokens notation och visa stegen.</p>
+<p data-for="jobbet">Högst en halv sida, siffrorna först. Inget skickas utan mitt ja.</p>
+<p data-for="foretag">Prislistan gäller, momsen för sig. Inget skickas utan mitt ja.</p>
+<p data-for="privat">Fyra personer, ingen fisk, högst 30 minuter på vardagar.</p></div>
+</div>
+<div><h3>Ditt material</h3>
+<p>En mapp med text, så att Claude hittar rätt stycke direkt.</p>
+<div class="st-ex">
+<ul class="fil" data-for="plugget"><li>kursplan.md</li>
+<li>kap-13.md</li>
+<li>tenta-juni.md</li>
+</ul>
+<ul class="fil" data-for="jobbet"><li>rapportmall.md</li>
+<li>rapport-v50.md</li>
+<li>beslut.md</li>
+</ul>
+<ul class="fil" data-for="foretag"><li>prislista.md</li>
+<li>offertmall.md</li>
+<li>kunder.md</li>
+</ul>
+<ul class="fil" data-for="privat"><li>recept.md</li>
+<li>hemma.md</li>
+<li>veckomenyer.md</li>
 </ul>
 </div>
-<div class="sy-pil" aria-hidden="true"></div>
-<div class="sy-losning">
-<p class="sy-losning-rubrik">Stämmer något av det?</p>
-<p>Då räcker det ofta med ett projekt, till exempel för en kurs, där materialet ligger i ordning.</p>
-<p class="sy-tid"><b>Ett kursprojekt tar cirka 6 minuter att sätta upp.</b> Sedan pluggar du vidare med en Claude som kan din kurs.</p>
+</div>
+<div><h3>Dina chattar</h3>
+<p>En per sak. Alla utgår från samma regler och material.</p>
+<div class="st-ex">
+<ul class="trad" data-for="plugget"><li>Dagens pass</li>
+<li>Inlämning 2</li>
+<li>Inför tentan</li>
+</ul>
+<ul class="trad" data-for="jobbet"><li>Vecka 51</li>
+<li>Mötet i torsdags</li>
+<li>Frågan från chefen</li>
+</ul>
+<ul class="trad" data-for="foretag"><li>Anna Berg, tre rum</li>
+<li>Påminnelser</li>
+<li>Ny prislista</li>
+</ul>
+<ul class="trad" data-for="privat"><li>Vecka 51</li>
+<li>Kalaset på lördag</li>
+<li>Billigare luncher</li>
+</ul>
 </div>
 </div>
-<div class="sy-dorrar" markdown="0">
-<p class="sy-dorrar-lbl">Gå direkt till valen</p>
-<a class="sy-dorr" href="#vad-vill-du-bygga" data-valj="alla"><b>Börja med ett projekt</b><span>Plugget, jobbet, eget företag eller privatlivet.</span></a>
-<a class="sy-dorr sy-dorr-har" href="#vad-vill-du-bygga" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan ett AI-system? Jämför det med hela bilden.</span></a>
 </div>
-<div class="sy-inled" markdown="0">
-<p class="sy-inled-rubrik">Du behöver inte bygga allt det här.</p>
-<p>Bilden nedan är en målbild, inte en startpunkt. Scrolla, så ser du hur det kan se ut, från helheten ned till ett enda projekt.</p>
 </div>
+</section>
+<section class="st-gor" id="sa-gor-du">
+<h2>Så gör du</h2>
+<div class="st-flikar" role="group" aria-label="Välj område">
+<button type="button" data-omr="plugget" aria-pressed="true">Plugget</button>
+<button type="button" data-omr="jobbet" aria-pressed="false">Jobbet</button>
+<button type="button" data-omr="foretag" aria-pressed="false">Eget företag</button>
+<button type="button" data-omr="privat" aria-pressed="false">Privatlivet</button>
+</div>
+<div data-for="plugget">
+<div class="st-gor-rutnat">
+<div><ol class="st-steg"><li><b>Skapa ett projekt</b> i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter kursen. Lägg inte in något mer.</li>
+<li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i kursen och lärosätet.</li>
+<li><b>Logga in på lärplattformen</b> när Claude ber om det och klicka på länkarna du får. Skriv "klar", så sorterar Claude filerna medan du gör annat.</li>
+</ol>
+<p class="st-klart">När det är klart ligger hela kursen som text i en mapp och Claude vet hur den examineras. <a href="kursprojekt/">Se hur ett kursprojekt ser ut inifrån</a></p></div>
+<div class="st-prompt">
+<pre><code id="p-plugget">Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
 
-<div class="sy" markdown="0">
+Kursen:
+Lärosäte:</code></pre>
+<button type="button" class="st-knapp st-kop" data-kopiera="p-plugget">Kopiera prompten</button>
+<p class="st-efter" aria-live="polite"></p></div>
+</div>
+</div>
+<div data-for="jobbet">
+<div class="st-gor-rutnat">
+<div><p class="st-varn">Kolla först vad arbetsplatsen tillåter, och använd jobbets konto om det finns ett.</p>
+<ol class="st-steg"><li><b>Skapa ett projekt</b> i Claude-appen och döp det efter uppdraget, kunden eller rollen. Lägg inte in något mer.</li>
+<li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i uppdraget och det du vet om reglerna.</li>
+<li><b>Svara på frågorna.</b> Claude frågar vad du får kopiera och säger vad du ska samla.</li>
+</ol>
+<p class="st-klart">När det är klart har projektet ert underlag som text och egna instruktioner, och du får en prompt att börja arbeta med. <a href="jobbprojekt/">Se hur ett jobbprojekt ser ut inifrån</a></p></div>
+<div class="st-prompt">
+<pre><code id="p-jobbet">Hjälp mig sätta upp det här projektet för mitt jobb. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: jobbprojekt
+- Uppdraget, kunden eller rollen:
+- Arbetsplatsens regler för AI, om jag vet dem:</code></pre>
+<button type="button" class="st-knapp st-kop" data-kopiera="p-jobbet">Kopiera prompten</button>
+<p class="st-efter" aria-live="polite"></p></div>
+</div>
+</div>
+<div data-for="foretag">
+<div class="st-gor-rutnat">
+<div><ol class="st-steg"><li><b>Välj ett arbetsflöde</b>, det som tar mest tid. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter flödet.</li>
+<li><b>Klistra in prompten</b> i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.</li>
+<li><b>Svara på frågorna.</b> Claude frågar hur ni gör i dag och säger vad du ska samla.</li>
+</ol>
+<p class="st-klart">När det är klart kan projektet dina priser, mallar och regler, och du får en prompt att börja arbeta med. <a href="eget-bolag/">Se hur ett företagsprojekt ser ut inifrån</a></p></div>
+<div class="st-prompt">
+<pre><code id="p-foretag">Hjälp mig sätta upp det här projektet för ett arbetsflöde i mitt företag. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: bolagsprojekt
+- Bolaget, hur många vi är och vilket konto vi har:
+- Uppgifter: (till exempel löpande bokföring, fakturering, moms)
+- Arbetsflödet:</code></pre>
+<button type="button" class="st-knapp st-kop" data-kopiera="p-foretag">Kopiera prompten</button>
+<p class="st-efter" aria-live="polite"></p></div>
+</div>
+</div>
+<div data-for="privat">
+<div class="st-gor-rutnat">
+<div><ol class="st-steg"><li><b>Välj ett område</b>: jobbsök, mat eller pengar. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter området.</li>
+<li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.</li>
+<li><b>Svara på frågorna.</b> Claude frågar hur du gör i dag och säger vad du ska samla.</li>
+</ol>
+<p class="st-klart">När det är klart har projektet ditt material som text och egna instruktioner, och du får en prompt att börja arbeta med. <a href="privatliv/">Se hur ett privat projekt ser ut inifrån</a></p></div>
+<div class="st-prompt">
+<pre><code id="p-privat">Hjälp mig sätta upp det här projektet för något privat. Läs och följ instruktionerna här:
+https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/fokusprojekt.md
+
+Bakgrund:
+- Mall: privat projekt som i guiden
+- Området: (Karriär, Vardag eller Privatekonomi)
+- Det jag vill ha hjälp med:</code></pre>
+<button type="button" class="st-knapp st-kop" data-kopiera="p-privat">Kopiera prompten</button>
+<p class="st-efter" aria-live="polite"></p></div>
+</div>
+</div>
+</section>
+<section class="st-del st-kartdel">
+<h2 id="ett-system-vaxer-i-steg">Sedan växer det, om du vill</h2>
+<p class="st-led">Du behöver inte bygga allt det här. Scrolla, så ser du hur ett projekt kan bli ett helt system.</p>
+<div class="sy">
 <div class="sy-scen" aria-hidden="false">
 <div class="sy-ram">
 --8<-- "system/ritning.html"
@@ -45,104 +217,35 @@ hide:
 </div>
 </div>
 <div class="sy-text">
-
-<section class="sy-steg" data-etikett="Målbild, inte startpunkt" data-kam="alla" data-fokus="">
-<p class="niva">Målbilden</p>
-<h2>Två AI-system</h2>
-<p>Ditt eget, som följer dig genom plugget, jobbet och resten av livet. Och bolagets, som alla på jobbet delar.</p>
-<p>Båda är byggda av samma delar: <span class="tecken proj"></span>projekt, ett gemensamt minne (<span class="tecken sb"></span>second brain hos dig, <span class="tecken cb"></span>company brain hos bolaget) och en <span class="tecken forv"></span>förvaltare som håller ordning.</p>
-<p><b>Det här är en målbild, inte en startpunkt.</b> Ingen bygger allt på en gång, och för många räcker ett projekt.</p>
+<section class="sy-steg" data-etikett="Här börjar du: ett projekt" data-kam="kurs" data-fokus="">
+<h2>Ett projekt</h2>
+<p>Så här ser det ut inifrån, här för en kurs: instruktionerna, mappen med materialet och en tråd per sak du gör.</p>
+<p class="sy-start"><b>För många räcker det här.</b> Resten kan komma senare, eller aldrig.</p>
 </section>
-
-<section class="sy-steg" data-etikett="Målbild, inte startpunkt" data-kam="alla" data-fokus="koppling">
-<p class="niva">Målbilden</p>
-<h2>Så arbetar de ihop</h2>
-<ul>
-<li>Dina jobbprojekt <b>läser</b> company brain: bolagets mallar, regler och kunder.</li>
-<li>I <b>delade projekt</b> arbetar du i bolagets system, tillsammans med kollegorna.</li>
-<li>Vill du ändra något i company brain <b>föreslår</b> du det. Bolagets förvaltare bestämmer.</li>
-</ul>
+<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="personligt" data-fokus="omr jobb">
+<h2>Flera projekt</h2>
+<p>Ett för varje sak du gör ofta, samlade i områden: plugget, jobbet, karriären, vardagen.</p>
+<p>Områdena är streckade, för du har bara de som finns i ditt liv.</p>
+</section>
+<section class="sy-steg" data-etikett="Senare, när flera projekt behöver samma sak" data-kam="personligt" data-fokus="sb">
+<h2>Det projekten delar</h2>
+<p>När flera projekt behöver samma sak, som vem du är och vad som gäller, samlas det i ett <span class="tecken sb"></span><b>second brain</b>. En <span class="tecken forv"></span><b>förvaltare</b> håller ordning på det.</p>
+<p>Nu är det ett personligt AI-system, och det är ditt.</p>
+</section>
+<section class="sy-steg" data-etikett="Målbild, inte startpunkt" data-kam="alla" data-fokus="">
+<h2>Målbilden: två AI-system</h2>
+<p>Ditt eget, som följer dig genom plugget, jobbet och resten av livet. Och bolagets, som alla på jobbet delar i ett <span class="tecken cb"></span><b>company brain</b>.</p>
+<p>Dina jobbprojekt läser company brain. Vill du ändra något i det <b>föreslår</b> du det. Bolagets förvaltare bestämmer.</p>
 <p>Bolagets data stannar hos bolaget. Ditt second brain får bara dina egna anteckningar.</p>
 </section>
-
-<section class="sy-steg" data-etikett="Målbild: du väljer själv vilka delar" data-kam="personligt" data-fokus="omr jobb">
-<p class="niva">Ditt personliga AI-system</p>
-<h2>Områden med projekt</h2>
-<p>Ett område per del av livet: plugget, jobbet, karriären, vardagen. I varje område finns ett eller flera projekt, ett för varje sak du gör ofta.</p>
-<p>Alla har inte plugg eller jobb, därför är områdena streckade: du har bara de som finns i ditt liv. Börja med ett projekt i det område du använder Claude mest.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Här börjar du: ett projekt" data-kam="kurs" data-fokus="">
-<p class="niva">Plugget, ett projekt inifrån</p>
-<h2>Ett kursprojekt</h2>
-<p>Kursmaterialet som text i en mapp, instruktioner om kursen och examinationen, och en tråd per sak du gör.</p>
-<p>Instruktionerna är projektets <b>systemprompt</b>: det Claude läser först i varje chatt. Mappen är projektets <b>kunskapsbas</b>.</p>
-<p class="sy-start"><b>För många räcker det här.</b> Ett projekt för det du gör mest, till exempel en kurs. Resten kan komma senare, eller aldrig.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="jobbsok" data-fokus="">
-<p class="niva">Karriär, ett projekt inifrån</p>
-<h2>Jobbsök</h2>
-<p>Ditt CV, dina brev och annonserna som text. En tråd per ansökan.</p>
-<p>Från second brain hämtas vem du är och vad du har lärt dig, så att varje ansökan inte börjar från noll.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="mat" data-fokus="">
-<p class="niva">Vardag, ett projekt inifrån</p>
-<h2>Mat och inköp</h2>
-<p>Recept och veckomenyer i mappen. Hushållet, budgeten och det ni inte äter står i instruktionerna.</p>
-<p>Claude föreslår veckans meny och inköpslistan. Du bestämmer och beställer.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Bara om du vill använda det på jobbet" data-kam="jobb-bolag" data-fokus="jobb koppling bolag">
-<p class="niva">Jobbet, i båda systemen</p>
-<h2>Jobbet</h2>
-<p>Dina egna arbetsflöden ligger i ditt konto och läser från company brain.</p>
-<p>Uppdrag som flera arbetar med ligger hos bolaget. Där gäller bolagets regler.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Ett projekt till, när du behöver det" data-kam="veckorapport" data-fokus="">
-<p class="niva">Jobbet, ett projekt inifrån</p>
-<h2>Ett arbetsflöde</h2>
-<p>Något du gör varje vecka, som veckorapporten. Kopplingar till mejl och kalender hämtar underlaget.</p>
-<p>Projektet läser bolagets mallar och regler från company brain men kopierar inte in dem. Kolla först vad arbetsplatsen tillåter.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Senare, när flera projekt behöver samma sak" data-kam="personligt" data-fokus="sb">
-<p class="niva">När du har flera projekt</p>
-<h2>Det projekten delar</h2>
-<p>Först när flera projekt behöver samma sak, som vem du är och vad som gäller, samlas det i ett <span class="tecken sb"></span><b>second brain</b>.</p>
-<p>En <span class="tecken forv"></span><b>förvaltare</b> håller ordning på det, så att projekten slipper.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Senare, när flera projekt behöver samma sak" data-kam="sb" data-fokus="">
-<p class="niva">Second brain inifrån</p>
-<h2>Delad kontext</h2>
-<p><b>Kontext</b> är det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar: profil, regler, uppgifter, läget och dina anteckningar.</p>
-<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet som textfiler, gärna i ett privat repo på <a href="github/">GitHub</a>, så att du kan läsa och rätta det.</p>
-</section>
-
-<section class="sy-steg" data-etikett="Senare, när second brain behöver ordning" data-kam="forv" data-fokus="">
-<p class="niva">Förvaltaren inifrån</p>
-<h2>En som skriver</h2>
-<p>Projekten föreslår ändringar. Förvaltaren, ett eget projekt, prövar och skriver in dem. Principen heter <b>en skrivare per dokument</b>.</p>
-<p>En <b>schemalagd uppgift</b> kan städa och sammanfatta läget varje natt. Det viktiga godkänner du själv.</p>
-</section>
-
 <section class="sy-steg sy-sista" data-kam="alla" data-fokus="">
-<p class="niva">Din tur</p>
-<h2 id="vad-vill-du-bygga">Vad vill du bygga?</h2>
-<p>Tryck på en del i bilden, så zoomar den dit och prompten anpassas efter det du valt.</p>
-<div class="sy-snabb">
-<p class="sy-snabb-fraga"><b>Vill du hellre välja direkt?</b> Välj det som ligger närmast, så zoomar bilden dit.</p>
-<div class="sy-snabb-val">
-<button type="button" data-valj="kurs"><b>Plugget</b><span>Kurser, tentor och inlämningar.</span></button>
-<button type="button" data-valj="veckorapport"><b>Jobbet</b><span>Uppdrag och arbetsflöden.</span></button>
-<button type="button" data-valj="bolag"><b>Eget företag</b><span>Kunder, ekonomi och leverans.</span></button>
-<button type="button" data-valj="vardag"><b>Privatlivet</b><span>Jobbsök, vardag och ekonomi.</span></button>
-<button type="button" class="sy-analys" data-valj="analys"><b>Analysera mitt system</b><span>Har du redan projekt eller ett AI-system? Jämför det med hela bilden.</span></button>
-</div>
-<p class="sy-skillnad">Osäker på om det är värt det? <a href="skillnaden/">Vad är skillnaden mot lösa chattar? Så ser det ut för mig</a></p>
+<h2 id="vad-vill-du-bygga">Vill du bygga något annat?</h2>
+<p>Tryck på en del i bilden, till exempel jobbsöket, examensarbetet eller privatekonomin. Bilden zoomar dit och du får prompten för just det projektet.</p>
+<div class="st-snabb">
+<button type="button" data-valj="jobbsok">Jobbsök</button>
+<button type="button" data-valj="exjobb">Examensarbete</button>
+<button type="button" data-valj="ekonomi">Privatekonomi</button>
+<button type="button" data-valj="sb">Second brain</button>
 </div>
 <nav class="sy-vag" aria-label="Var du är i bilden"></nav>
 <div class="sy-barn"></div>
@@ -153,57 +256,41 @@ hide:
 <button type="button" class="sy-kopiera">Kopiera prompten</button>
 </div>
 </section>
-
 </div>
 </div>
-
 --8<-- "system/data.html"
-
-<div class="prompter" markdown>
-
-<div class="startprompt" markdown>
-
-## Vet du inte var du ska börja?
-
-<p class="for">För dig som inte vet vad du vill ha, eller har flera projekt och vill få ordning på dem.</p>
-
-Klistra in i en **ny chatt utanför alla projekt**. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.
-
-```text
-Det här är en set-up-session. Läs och följ instruktionerna här:
+</section>
+<section class="st-del">
+<h2>Passar inget av det?</h2>
+<div class="st-tva">
+<div class="st-vag" id="vet-inte">
+<h3>Vet du inte var du ska börja?</h3>
+<p>Klistra in i en ny chatt utanför alla projekt. Claude frågar hur du arbetar i dag och sätter upp grunden. Den jobbar inte med dina uppgifter.</p>
+<details><summary>Visa prompten</summary><pre><code id="p-vet">Det här är en set-up-session. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/setup-session.md
 
-Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.
-```
-
-[Vad som händer, steg för steg](kom-igang.md)
-
-</div>
-
-<div class="startprompt" markdown>
-
-## När du vill bygga vidare
-
-<p class="for">För dig som redan har ett projekt som fungerar och vill ta nästa steg.</p>
-
-Klistra in i en **ny chatt i projektet** och skriv vad du vill på sista raden, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".
-
-```text
-Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
+Använd den här chatten bara till att sätta upp mitt arbetssätt, inte till att jobba med mina uppgifter.</code></pre></details>
+<p class="st-cta"><button type="button" class="st-knapp" data-kopiera="p-vet">Kopiera prompten</button> <a href="kom-igang/">Vad som händer, steg för steg</a></p></div>
+<div class="st-vag" id="nar-du-vill-bygga-vidare">
+<h3>När du vill bygga vidare</h3>
+<p>För dig som redan har projekt eller ett AI-system. Klistra in i en ny chatt i projektet och skriv på sista raden vad du vill, till exempel "ett gemensamt ställe för mina kurser" eller "ett morgonbrev".</p>
+<details><summary>Visa prompten</summary><pre><code id="p-vidare">Jag vill bygga vidare på mitt AI-system. Läs AI-workflowguide på svenska:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/llms-full.txt
 Guiden beskriver en persons AI-system och är inget facit.
 Utgå från hur jag arbetar i dag, fråga var det skaver och föreslå ett nästa steg.
 Ställ en fråga i taget.
 
-Det här vill jag göra:
-```
-
-[Hur ett system växer](04-hur-systemet-vaxer.md)
-
+Det här vill jag göra:</code></pre></details>
+<p class="st-cta"><button type="button" class="st-knapp" data-kopiera="p-vidare">Kopiera prompten</button> <a href="#vad-vill-du-bygga" data-valj="analys">Eller analysera hela ditt system</a></p></div>
 </div>
-
+</section>
+<section class="st-del" id="vem"><div class="st-vem">
+<img src="assets/arvid.jpg" alt="Arvid Brenner" width="160" height="160">
+<div><h2>Hej, jag heter Arvid</h2>
+<p>Jag läser nationalekonomi och matematik vid Lunds universitet och blir ekonomie kandidat våren 2027. Guiden är byggd på hur jag själv arbetar med AI, och jag vill jobba med hur bolag gör det.</p>
+<p>Har du tankar eller feedback på guiden? Skriv gärna till mig, jag tar emot allt.</p>
+<p class="st-lankar"><a href="https://www.linkedin.com/in/arvid-brenner-9964a2220/">Skriv på LinkedIn</a><a href="09-mitt-system/">Mitt system</a><a href="vem-star-bakom/">Vem står bakom</a></p></div>
 </div>
-
----
-
-Jag heter Arvid och pluggar nationalekonomi i Lund. Exemplen är mallar att utgå från. Mitt eget system är under arbete och finns sist i guiden: [Mitt system](09-mitt-system.md) · [Vem står bakom](vem-star-bakom.md) · [Alla kapitel](01-fran-chatt-till-system.md) · [Nytt](nytt.md) · [Ordlista](ordlista.md)
+</section>
+<p class="st-lankar st-slut"><a href="skillnaden/">Skillnaden, med fler exempel</a><a href="04-hur-systemet-vaxer/">Hur ett system växer</a><a href="01-fran-chatt-till-system/">Alla kapitel</a><a href="nytt/">Nytt</a><a href="ordlista/">Ordlista</a><a href="sakerhet/">Dina uppgifter och säkerhet</a></p>
+</div>

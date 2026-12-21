@@ -14,15 +14,15 @@ Cloudflare tar emot anropet och därmed din IP-adress, men använder den inte f�
 
 ## Google Analytics, bara om du säger ja
 
-Om du väljer **Acceptera** i cookierutan laddas Google Analytics 4. Den sätter cookies (`_ga` och `_ga_*`) och skickar uppgifter till Google om vilka sidor du läser, varifrån du kom (till exempel en sökmotor eller en länk), ungefärlig ort och land samt vilken typ av enhet och webbläsare du använder. Syftet är att se hur sajten används och hur läsare hittar hit. Uppgifterna används inte för reklam.
+Om du väljer **Acceptera** i raden om cookies laddas Google Analytics 4. Den sätter cookies (`_ga` och `_ga_*`) och skickar uppgifter till Google om vilka sidor du läser, varifrån du kom (till exempel en sökmotor eller en länk), ungefärlig ort och land samt vilken typ av enhet och webbläsare du använder. Syftet är att se hur sajten används och hur läsare hittar hit. Uppgifterna används inte för reklam.
 
-Väljer du **Avvisa** laddas Google Analytics inte alls och inga analyscookies sätts.
+Väljer du **Acceptera inte** laddas Google Analytics inte alls och inga analyscookies sätts.
 
 Google kan behandla uppgifterna utanför EU, bland annat i USA, enligt EU:s ramverk för dataskydd mellan EU och USA. Analysdata sparas i högst 14 månader.
 
 ## Uppgifter från GitHub och typsnitt
 
-Godkänner du **GitHub** i cookierutan hämtar sidhuvudet uppgifter om guidens repo, som antal stjärnor, från GitHub. Annars görs inget sådant anrop. Typsnitten ligger på sajten själv och hämtas inte från någon annan.
+**Acceptera** gäller också **GitHub**: då hämtar sidhuvudet uppgifter om guidens repo, som antal stjärnor, från GitHub. Annars görs inget sådant anrop. Vill du bara godkänna det ena väljer du det under **Hantera inställningar**. Typsnitten ligger på sajten själv och hämtas inte från någon annan.
 
 ## Ändra ditt val
 

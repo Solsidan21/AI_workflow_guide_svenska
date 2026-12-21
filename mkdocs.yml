@@ -42,16 +42,16 @@ extra_css:
   - stylesheets/zoom.css
   - stylesheets/navigering.css
   - stylesheets/hela.css
-  - stylesheets/om-mig.css
   - stylesheets/system.css
   - stylesheets/skillnaden.css
+  - stylesheets/start.css
 
 extra_javascript:
   - javascripts/zoom.js
   - javascripts/stegen.js
   - javascripts/hela.js
-  - javascripts/om-mig.js
   - javascripts/system.js
+  - javascripts/start.js
 
 not_in_nav: |
   /integritet.md
@@ -84,16 +84,15 @@ extra:
   consent:
     title: Cookies
     description: >-
-      Jag respekterar din integritet. Utan cookies räknar jag bara att
-      sidan har besökts och från vilken webbplats besöket kom, inget som
-      kan kopplas till dig. Får jag också använda Google Analytics för att
-      se mer om hur guiden används? Det sätter cookies och skickar
-      uppgifter om ditt besök till Google. Avvisar du laddas det inte.
-      Du kan ändra ditt val när som helst längst ner på sidan. Läs mer på
-      sidan <a href="/AI_workflow_guide_svenska/integritet/">Integritet</a>.
+      Får jag använda Google Analytics för att se hur guiden används, och
+      hämta antalet stjärnor från GitHub? Google Analytics sätter cookies och
+      skickar uppgifter om ditt besök till Google. Säger du nej laddas inget
+      av det. Du kan ändra dig längst ned på sidan.
+      <a href="/AI_workflow_guide_svenska/integritet/">Läs mer</a>
     actions:
-      - accept
       - reject
+      - accept
+      - manage
     cookies:
       analytics:
         name: Google Analytics
@@ -115,23 +114,24 @@ nav:
       - "Jobbet": jobbprojekt.md
       - "Eget företag": eget-bolag.md
       - "Privatlivet": privatliv.md
-  - "Del 1: Varför":
-      - "Skillnaden": skillnaden.md
-      - "01 Från chatt till system": 01-fran-chatt-till-system.md
-  - "Del 2: Modellen":
-      - "02 Byggstenarna": 02-byggstenarna.md
-      - "03 Tio sorters information": 03-tio-sorters-information.md
-      - "04 Hur systemet växer": 04-hur-systemet-vaxer.md
-      - "05 Varven": 05-varven.md
-      - "06 Var saker ligger": 06-var-saker-ligger.md
-  - "Del 3: I praktiken":
-      - "07 Sätta upp ett projekt": 07-satta-upp-ett-projekt.md
-      - "08 Individanpassad inlärning": 10-individanpassad-inlarning.md
-      - "GitHub från noll": github.md
-      - "Dina uppgifter och säkerhet": sakerhet.md
-  - "Del 4: Bakgrund":
-      - "09 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
-      - "10 Användningen och priset": 12-anvandningen-och-priset.md
+  - "Kapitel":
+      - "Del 1: Varför":
+          - "Skillnaden": skillnaden.md
+          - "01 Från chatt till system": 01-fran-chatt-till-system.md
+      - "Del 2: Modellen":
+          - "02 Byggstenarna": 02-byggstenarna.md
+          - "03 Tio sorters information": 03-tio-sorters-information.md
+          - "04 Hur systemet växer": 04-hur-systemet-vaxer.md
+          - "05 Varven": 05-varven.md
+          - "06 Var saker ligger": 06-var-saker-ligger.md
+      - "Del 3: I praktiken":
+          - "07 Sätta upp ett projekt": 07-satta-upp-ett-projekt.md
+          - "08 Individanpassad inlärning": 10-individanpassad-inlarning.md
+          - "GitHub från noll": github.md
+          - "Dina uppgifter och säkerhet": sakerhet.md
+      - "Del 4: Bakgrund":
+          - "09 Modellerna och tröskeln": 11-modellerna-och-troskeln.md
+          - "10 Användningen och priset": 12-anvandningen-och-priset.md
   - Nytt: nytt.md
   - Mitt system: 09-mitt-system.md
   - Vem står bakom: vem-star-bakom.md
