@@ -11,6 +11,10 @@
 .flik-meny__lista a{display:block;padding:.45rem .7rem;border-radius:var(--r-chip);color:var(--ink);font-size:.7rem;font-weight:500;white-space:nowrap}
 .flik-meny__lista a:hover,.flik-meny__lista a:focus{background:var(--soft);color:var(--proj)}
 .flik-meny__lista a.aktiv{color:var(--proj);font-weight:600}
+/* Kapitel: menyn är grupperad i guidens delar */
+.flik-meny:hover .flik-meny__delar,.flik-meny:focus-within .flik-meny__delar{display:grid;grid-template-columns:repeat(2,max-content);gap:.3rem .8rem;padding:.6rem .5rem}
+.flik-meny__delar ul{margin:0;padding:0;list-style:none}
+.flik-meny__rubrik{margin:.3rem .7rem .1rem;font-size:.62rem;font-weight:600;color:var(--mute)}
 
 /* Raden för att byta exempel, överst på de fyra exempelsidorna */
 .md-typeset nav.exempel-val{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin:0 0 1rem;font-size:.7rem}

@@ -181,6 +181,7 @@
     }
     function visaVal() {
       var p = PR[val] || PR.alla;
+      rot.dataset.val = val;  // start.css döljer promptrutan tills läsaren har valt en del
       titel.textContent = p.titel; rad.textContent = p.rad; kod.textContent = p.prompt;
       bc.innerHTML = "";
       vag(val).forEach(function (n, i, v) {
@@ -197,15 +198,15 @@
       svg.querySelectorAll(".mal").forEach(function (g) { g.classList.toggle("vald", g.dataset.mal === val); });
       rot.querySelectorAll("[data-valj]").forEach(function (b) { b.setAttribute("aria-pressed", vag(val).indexOf(b.dataset.valj) > -1 ? "true" : "false"); });
     }
-    function valj(n) {
+    function valj(n, hoppa) {
       provat = true; gomHand();
       if (!kam[n] && !PR[n]) n = "alla";
       val = n; visaVal(); aka(ramFor(n), 750);
-      if (!interaktiv) sista.scrollIntoView({ behavior: lugn ? "auto" : "smooth", block: "start" });
+      if (hoppa || !interaktiv) sista.scrollIntoView({ behavior: lugn ? "auto" : "smooth", block: "start" });
     }
-    // Snabbvalen i sista steget och dörrarna överst på sidan (utanför .sy).
+    // Snabbvalen i sista steget och länkar utanför bilden, till exempel Analysera mitt system.
     document.querySelectorAll("[data-valj]").forEach(function (b) {
-      b.addEventListener("click", function (e) { if (b.tagName === "A") e.preventDefault(); valj(b.dataset.valj); });
+      b.addEventListener("click", function (e) { if (b.tagName === "A") e.preventDefault(); valj(b.dataset.valj, !rot.contains(b)); });
     });
     ram.addEventListener("click", function (e) {
       if (!interaktiv) return;

@@ -1,7 +1,8 @@
 {#-
   Egen version av Materials tabs-item.html. Skillnad: en flik med flera sidor
   (t.ex. Exempel) får en meny med alla sidor, så att man kan välja direkt i
-  flikraden. Själva fliklänken går fortfarande till första sidan.
+  flikraden. Har fliken delar (Kapitel) grupperas menyn efter dem. Själva
+  fliklänken går fortfarande till första sidan.
 -#}
 {% macro render_content(nav_item, ref) %}
   {% set ref = ref or nav_item %}
@@ -16,7 +17,23 @@
   {% if nav_item.children %}
     {% set first = nav_item.children | first %}
     {% if first.children %}
-      {{ render(first, ref) }}
+      <li class="{{ class }} flik-meny">
+        <a href="{{ (first.children | first).url | url }}" class="md-tabs__link" aria-haspopup="true">
+          {{ render_content(first, ref) }}<span class="flik-pil" aria-hidden="true"></span>
+        </a>
+        <div class="flik-meny__lista flik-meny__delar">
+          {% for del in nav_item.children %}
+            <div>
+              <p class="flik-meny__rubrik">{{ del.title }}</p>
+              <ul aria-label="{{ del.title }}">
+                {% for child in del.children %}
+                  <li><a href="{{ child.url | url }}"{% if child.active %} aria-current="page" class="aktiv"{% endif %}>{{ child.title }}</a></li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        </div>
+      </li>
     {% elif nav_item.children | length > 1 %}
       <li class="{{ class }} flik-meny">
         <a href="{{ first.url | url }}" class="md-tabs__link" aria-haspopup="true">

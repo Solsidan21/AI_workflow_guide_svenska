@@ -1,4 +1,4 @@
-// Webbläsarprovet i kontrollen (scripts/kontroll.py, del 5).
+// Webbläsarprovet i kontrollen (scripts/kontroll.py, del 7).
 // Öppnar varje sida i den byggda sajten på dator (1280 px) och mobil (390 px) och letar efter
 //   - sidor som scrollar i sidled,
 //   - HTML-text som sticker ut ur sin ruta,

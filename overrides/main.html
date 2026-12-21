@@ -62,5 +62,5 @@
   {% endfor %}
   {% if not page.is_homepage %}{{ granskad() }}{% endif %}
   {{ super() }}
-  {% if page.is_homepage %}{{ granskad() }}{% include "partials/om-mig.html" %}{% endif %}
+  {% if page.is_homepage %}{{ granskad() }}{% endif %}
 {% endblock %}
