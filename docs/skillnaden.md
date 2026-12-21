@@ -4,12 +4,13 @@ granskad: 2026-12-21
 
 # Skillnaden: lösa chattar eller ett system
 
-*Du använder redan AI. Så här skiljer sig lösa chattar från ett AI-system, berättat från min egen kurs och mitt jobbsök.*
+*Du använder redan AI. Så här skiljer sig lösa chattar från ett AI-system, berättat från min egen kurs, en vanlig arbetsvecka och mitt jobbsök.*
 
 !!! abstract "Kort version"
     - Förr började varje chatt från noll. Jag laddade upp PDF:er och förklarade kursen igen.
     - Nu tar en ny kurs några minuter av min tid. Sedan vet Claude kursen, tentorna och hur jag lär mig.
     - Jag skriver "hur gör jag nu?" och får svar på rätt uppgift, förklarat så att jag förstår första gången.
+    - På jobbet blir veckorapporten ett utkast att rätta i stället för ett tomt dokument. [En vanlig arbetsvecka](#en-vanlig-arbetsvecka).
     - I jobbsöket hittar Claude annonserna och gör CV och brev. Jag läser, justerar och skickar.
     - Jag byggde det för att slippa det som är tråkigt och tar energi.
     - Det är samma modell. Skillnaden är vad den har att arbeta med.
@@ -30,6 +31,8 @@ granskad: 2026-12-21
 </figure>
 </div>
 <p class="diagram-kalla">Samma fråga, samma modell. Till höger vet Claude redan kursen, planen och hur jag tänker.</p>
+
+Jobbar du i stället för att plugga? Hoppa till [en vanlig arbetsvecka](#en-vanlig-arbetsvecka).
 
 ## Varför jag byggde det
 
@@ -112,7 +115,7 @@ Det är ingen bättre modell. Det är fyra saker som finns kvar mellan chatterna
 | **Läget** | Var jag är i planen och vad som gick fel förra passet. |
 | **Profilen** | Hur jag lär mig och vad jag har läst, delad mellan alla kurser. |
 
-Tillsammans är det ett litet AI-system. Samma delar finns i jobbsöket nedan, och de kan växa till fler områden. Det börjar med ett projekt.
+Tillsammans är det ett litet AI-system. Samma delar finns i arbetsveckan och jobbsöket nedan, och de kan växa till fler områden. Det börjar med ett projekt.
 
 ??? begrepp "Begrepp: Projekt"
     --8<-- "projekt.md"
@@ -126,6 +129,43 @@ Tillsammans är det ett litet AI-system. Samma delar finns i jobbsöket nedan, o
 
 ??? note "Ärligt talat"
     Det är inte magiskt. Ibland gissar Claude fel uppgift och jag får säga vilken. Ibland är en förklaring fel, och då rättar jag den mot boken. Set-upen tar några minuter av min tid, men den första chatten läser hela kursen och tar mycket av [användningen för stunden](12-anvandningen-och-priset.md#vad-du-redan-betalar-for). Och profilen var inte bra från början. Den blev bra av att jag justerade den när något skavde.
+
+## En vanlig arbetsvecka
+
+Samma skillnad syns på jobbet. Exemplet är påhittat, men arbetsflödet är det som prompten på [Jobbet](jobbprojekt.md) sätter upp.
+
+<div class="sk-chattar" markdown="0">
+<figure class="sk-chatt sk-fore">
+<figcaption>Förr: en lös chatt, fredag 15.10</figcaption>
+<p class="sk-du">Skriv en veckorapport till min chef. Högst en halv sida, med rubrikerna Klart, Pågår och Behöver beslut. Hon vill ha siffrorna först. Här är förra veckans <span class="sk-fil">rapport.docx</span> och mina anteckningar. Offerten gick iväg i onsdags, tror jag.</p>
+<p class="sk-ai">Här är ett utkast till en veckorapport på en och en halv sida ...</p>
+<p class="sk-du">För långt. Och mötet med kunden saknas, det står i kalendern.</p>
+</figure>
+<figure class="sk-chatt sk-nu">
+<figcaption>Nu: i projektet Veckorapporten</figcaption>
+<p class="sk-du">veckorapporten</p>
+<p class="sk-ai">Utkastet är klart, en halv sida i ert format. Två saker att kontrollera: offerten skickades i onsdags men jag hittar inget svar, och leveransen har flyttats till den 14:e i kalendern. Ska den stå under Behöver beslut?</p>
+</figure>
+</div>
+<p class="diagram-kalla">Projektet har redan formatet, förra rapporten och en koppling till mejl och kalender som jobbet har godkänt.</p>
+
+| | Förr, lösa chattar | Nu, i ett projekt |
+|---|---|---|
+| **Rapporten** | Leta i mejl, kalender och anteckningar. Förklara formatet igen. | Ett utkast i ert format, med det som är oklart listat. |
+| **Mötena** | Anteckningar i ett dokument som ingen öppnar igen. | Beslut, vem som gör vad och datum i en lista som följer med till nästa möte. |
+| **Kundmejl** | Leta upp vad ni kom överens om och börja från ett tomt svar. | Ett utkast som bygger på det ni har bestämt och på hur du brukar skriva. |
+| **Din del** | Allt. | Läsa, rätta och skicka. Claude skickar inget själv. |
+
+Kolla först vad arbetsplatsen tillåter. Får Claude inte läsa mejl och kalender klistrar du in veckans punkter själv, och resten fungerar likadant.
+
+### Hur mycket tid är det?
+
+Det beror på dig, så lita inte på någon annans siffra. Forskningen ger ändå en storleksordning:
+
+- I [ett experiment med 453 yrkesverksamma](https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714) tog korta skrivuppgifter 40 procent kortare tid med ChatGPT, och texterna fick 18 procent högre betyg. Forskarna räknar med mindre på riktigt, eftersom fakta måste kontrolleras.
+- I [ett försök i brittiska staten](https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html) uppskattade anställda att Microsofts Copilot sparade 26 minuter om dagen. [Ett av departementen](https://www.civilserviceworld.com/news/article/dbt-trial-finds-copilot-saves-staff-time-but-doesnt-improve-productivity) såg också sparad tid, men inget bevis för att mer blev gjort.
+
+**Mät själv.** Skriv upp hur lång tid rapporten tar två fredagar innan du sätter upp projektet och två fredagar efter, med läsning och rättning inräknat. Ett räkneexempel: går den från 60 till 20 minuter är det 40 minuter i veckan, drygt 30 timmar på 46 arbetsveckor. Blir skillnaden liten, börja med en annan uppgift.
 
 ## Samma sak i jobbsöket
 
@@ -147,6 +187,7 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 ## Vill du ha samma sak?
 
 - **Pluggar du?** Prompten finns på [Plugget](kursprojekt.md#sa-kommer-du-igang). Det tar några minuter.
+- **Jobbar du?** Prompten finns på [Jobbet](jobbprojekt.md#sa-kommer-du-igang). Börja med en sak som återkommer varje vecka.
 - **Söker du jobb?** Jobbsöket finns under [Privatlivet](privatliv.md).
-- **Något annat?** Samma idé fungerar för [jobbet](jobbprojekt.md) och [ett eget företag](eget-bolag.md).
+- **Något annat?** Samma idé fungerar för [ett eget företag](eget-bolag.md).
 - **Vill du förstå hur?** Fortsätt med [Kapitel 01: Från chatt till system](01-fran-chatt-till-system.md).
