@@ -23,6 +23,7 @@ Mallar för olika sorters projekt (jobbsök, mat, privatekonomi med flera): http
 - [06 Var saker ligger](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-var-saker-ligger.md)
 - [07 Sätta upp ett projekt](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/07-satta-upp-ett-projekt.md)
 - [08 Individanpassad inlärning](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/10-individanpassad-inlarning.md)
+- [GitHub från noll](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/github.md)
 - [Dina uppgifter och säkerhet](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md)
 - [09 Modellerna och tröskeln](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md)
 - [10 Användningen och priset](https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md)

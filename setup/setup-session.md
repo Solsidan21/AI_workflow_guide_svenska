@@ -250,7 +250,7 @@ Ibland vill användaren redan nu ha något av det guiden beskriver utöver proje
 
 1. **Ta reda på vad hen vill åstadkomma.** Vilket problem ska det lösa? Vad ska det innehålla, till exempel uppgifter från flera områden, kalendern, nyheter eller något roligt? Vem ska läsa det och när?
 2. **Ta reda på vad som behövs för att det ska fungera.** Var ska listan ligga så att schemalagda uppgifter når den? Vilka connectors behövs? Vilka projekt ska skriva till den och vilka ska bara läsa?
-3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med ett kalkylark och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till sidan Min set-up (https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/) för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
+3. **Föreslå det minsta som löser problemet.** Det kan bli ett nytt projekt, men det kan också räcka med en lista och en schemalagd uppgift, eller med en rad i ett befintligt projekts instruktioner. Hänvisa till sidan Min set-up (https://solsidan21.github.io/AI_workflow_guide_svenska/09-mitt-system/) för hur det ser ut hos mig, och säg att det är ett exempel och inget facit.
 
 Ett projekt som håller koll på helheten är förvaltaren, och den förutsätter ett second brain. Har användaren inget, börja med second brain (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md). Förvaltarens mall (https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/mallar/forvaltare.md) beskriver en nattlig städning som kan gå av sig självt, och den sätts upp först när förvaltaren har använts en tid. Ett morgonbrev ligger utanför projekten: en egen schemalagd uppgift som läser second brain och kalendern.
 
@@ -267,9 +267,14 @@ Använd den här fördelningen när du resonerar, i den här sessionen och när 
 - *Minne:* det Claude själv väljer att spara om användaren mellan chattar. Bra för bestående fakta, men inte exakt styrbart. Varje projekt har sitt eget minne.
 - *Chatthistorik och artifacts:* samtal och färdiga dokument eller sidor som användaren vill komma tillbaka till.
 
+**Ett privat repo på GitHub:**
+
+- Second brain, när flera projekt behöver samma sak: profil, gemensamma regler, läget per område och uppgifter. Det är guidens förstahandsval, eftersom alla projekt läser samma filer, även från mobilen och i schemalagda uppgifter, och varje ändring finns kvar i historiken. En mapp på datorn är alternativet för den som inte vill ha GitHub. Har användaren aldrig använt GitHub: hänvisa till https://solsidan21.github.io/AI_workflow_guide_svenska/github/.
+- Ett enda projekt, till exempel en kurs, behöver inget repo.
+
 **Google Drive, OneDrive eller motsvarande (via en connector):**
 
-- Det som Claude skriver men användaren också vill kunna läsa: att göra-listan, en statusrad per område, en logg. Ett kalkylark är bättre än ett textdokument för det, eftersom Claude kan läsa och skriva rad för rad.
+- Listor där användaren vill sortera och räkna, till exempel en budget eller sökta jobb. Ett kalkylark är bättre än ett textdokument för det, eftersom Claude kan läsa och skriva rad för rad.
 - Dokument som delas med andra människor, till exempel ett examensarbete som skrivs i grupp.
 - Det som schemalagda uppgifter i molnet ska läsa, eftersom de inte når filer på datorn. Schemalagda uppgifter i Claude-appen på datorn når lokala mappar, men bara när datorn är igång.
 
@@ -279,7 +284,7 @@ Använd den här fördelningen när du resonerar, i den här sessionen och när 
 - Mappar med en regelfil (CLAUDE.md) och skript, och sådant som ska versionshanteras med git.
 - Det som är privat och inte behöver nås från mobilen eller av schemalagda uppgifter.
 
-Tumregeln att ge användaren är att fråga vem som läser, inte hur ofta något ändras. Det som bara Claude läser ska ligga där det är billigast och tydligast för Claude. Det som användaren och andra läser hör hemma i Drive eller motsvarande. Det som talar om för Claude hur den ska arbeta hör hemma i projektinstruktionerna, och stabilt material i projektets kontext. Stora mängder rådata och det som ska byggas med verktyg hör hemma lokalt. Varje dokument ska ha en enda skrivare, så att två projekt aldrig skriver över varandra. Kapitel 04 förklarar det under "Tumregeln: vem läser?".
+Tumregeln att ge användaren är att fråga vem som läser, inte hur ofta något ändras. Det som bara Claude läser ska ligga där det är billigast och tydligast för Claude. Det som användaren och andra läser hör hemma i Drive eller motsvarande. Det som talar om för Claude hur den ska arbeta hör hemma i projektinstruktionerna, och stabilt material i projektets kontext. Stora mängder rådata och det som ska byggas med verktyg hör hemma lokalt. Varje dokument ska ha en enda skrivare, så att två projekt aldrig skriver över varandra. Kapitel 03 förklarar det under "Tre frågor som avgör var något ligger".
 
 Rekommendera tjänster efter vad användaren redan har. De flesta har ett Google- eller Microsoft-konto genom sin mejl, och då är Drive eller OneDrive det naturliga valet. Använder hen redan Notion går det lika bra. Föreslå inte GitHub för listor.
 
@@ -344,8 +349,11 @@ Sajten finns på https://solsidan21.github.io/AI_workflow_guide_svenska/. Om du 
 | Levande projektinstruktioner | https://solsidan21.github.io/AI_workflow_guide_svenska/05-varven/#instruktionerna-ar-levande |
 | Var saker ligger: bara datorn eller även mobilen | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platstabellen |
 | Vad som ligger lokalt, i Drive och i Claude-kontot | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#platserna-och-vad-de-ar-bra-pa |
-| Varför en lista ligger bäst i ett kalkylark | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#varfor-ett-ark-och-inte-ett-dokument |
-| Vilken tjänst som kan passa om du börjar från noll | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#om-du-borjar-fran-noll |
+| Varför second brain ligger bäst i ett privat repo | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#varfor-ett-repo-for-second-brain |
+| GitHub för den som aldrig har använt det: konto, privat repo, koppling till Claude | https://solsidan21.github.io/AI_workflow_guide_svenska/github/ |
+| Du äger ditt system: vad som följer med till en annan AI | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#du-ager-ditt-system |
+| När ett kalkylark är bättre än ett dokument | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#varfor-ett-ark-och-inte-ett-dokument |
+| Var du börjar om du inte har något än | https://solsidan21.github.io/AI_workflow_guide_svenska/06-var-saker-ligger/#om-du-borjar-fran-noll |
 | Ordningen när ett projekt sätts upp | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#ordningen |
 | Från PDF till Markdown | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#fran-pdf-till-markdown |
 | Exempel: ett kursprojekt från nedladdat material till projektinstruktioner, och varför GitHub inte behövs | https://solsidan21.github.io/AI_workflow_guide_svenska/07-satta-upp-ett-projekt/#en-ny-kurs-pa-en-eftermiddag |

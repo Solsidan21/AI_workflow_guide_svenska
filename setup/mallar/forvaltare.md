@@ -8,23 +8,23 @@ Förvaltaren är ett vanligt projekt. Användaren väljer namnet. Föreslå någ
 
 ## Vad projektet brukar innehålla
 
-Förvaltaren har nästan inget eget material. Den arbetar i second brain och i några få filer eller flikar som den äger.
+Förvaltaren har nästan inget eget material. Den arbetar i second brain och i några få filer där som den äger. Guidens förstahandsval för second brain är Markdown-filer i ett privat repo på GitHub. En mapp på datorn eller ett ark som användaren redan har fungerar också, och då är en flik eller fil samma sak som en fil i repot.
 
 | Del | Vad det är | Vem skriver |
 |---|---|---|
-| Second brain | Profil, regler, uppgifter, läge, anteckningar och idéer. Ett ark med en flik per sort, eller en mapp med en fil per sort. | Förvaltaren ändrar strukturen och fastställer. Användaren skriver profil och regler, eller säger ja till ändringar i dem. |
-| Förslag | En flik eller fil där projekten lägger förslag: vad, varför, från vilket projekt, datum och status (öppen, fastställd, avvisad). | Projekten lägger till rader. Bara förvaltaren ändrar status. |
-| Loggen | Vad som ändrats, när och varför. Det som inte gäller längre markeras som upphävt med datum och skäl. Inget raderas. | Förvaltaren. |
+| Second brain | Profil, regler, uppgifter, läge, anteckningar och idéer. En fil per sort. Uppgifterna är ärenden (Issues) i repot, eller en egen fil. | Förvaltaren ändrar strukturen och fastställer. Användaren skriver profil och regler, eller säger ja till ändringar i dem. |
+| Förslag | Det projekten vill ändra: vad, varför och från vilket projekt. I ett repo är ett förslag ett ärende med etiketten `förslag`, eller en pull request om projektet kan skriva texten själv. Annars en fil `forslag.md` med datum och status (öppen, fastställd, avvisad). | Projekten lägger till. Bara förvaltaren fastställer eller avvisar. |
+| Loggen | Vad som ändrats, när och varför. I ett repo är det historiken, om varje ändring har en rad om varför. Annars en fil `logg.md`. Det som inte gäller längre markeras som upphävt med datum och skäl. | Förvaltaren. |
 | Lägesrapporter | En per område, med läget i det området. | Området skriver sin egen. Förvaltaren läser. |
-| Läs först | En kort flik eller fil överst i second brain: vad som finns var, vem som skriver vad, hur man lägger ett förslag. | Förvaltaren. |
+| Läs först | En kort fil överst i second brain, `CLAUDE.md`: vad som finns var, vem som skriver vad, hur man lägger ett förslag. | Förvaltaren. |
 
-Har second brain i dag ingen flik för förslag eller logg, föreslå att lägga till dem. Det är det enda förvaltaren behöver från början.
+Har second brain i dag ingen plats för förslag, föreslå en. Det är det enda förvaltaren behöver från början.
 
 ## Det man kan göra
 
 - **Städrunda:** hitta dubbletter, gamla rader och sådant som säger emot något annat, och föreslå vad som ska upphävas.
 - **Fastställa förslag:** gå igenom öppna förslag från projekten, fastställ eller avvisa med ett skäl, och skriv in det fastställda.
-- **Hålla strukturen:** ge något som saknar hem en plats, byt en rubrik, slå ihop två flikar.
+- **Hålla strukturen:** ge något som saknar hem en plats, byt en rubrik, slå ihop två filer.
 - **Ge projekten rätt rad:** när strukturen ändras, skriv den rad varje projekt ska ha i sina instruktioner, som en prompt att klistra in där.
 - **Självvärdering:** ett projekt i taget bedömer vad som skaver, och förvaltaren samlar det som förslag.
 - **Gallra minnet:** sådant som projektens minne har sparat men som borde stå öppet i second brain blir förslag.
@@ -33,13 +33,13 @@ Har second brain i dag ingen flik för förslag eller logg, föreslå att lägga
 
 | När | Läser | Skriver | Väntar på |
 |---|---|---|---|
-| Varje natt | öppna förslag, lägesrapporterna och uppgifterna i second brain | städförslag och en kort sammanfattning av läget i loggen | användaren fastställer i nästa städrunda |
+| Varje natt | öppna förslag, lägesrapporterna och uppgifterna i second brain | städförslag och en kort sammanfattning av läget, som ett ärende eller i en egen fil | användaren fastställer i nästa städrunda |
 
 - **Natten förbereder, användaren fastställer.** Nattkörningen markerar inget som upphävt och ändrar inget som en människa har skrivit. Den skriver förslag som användaren tar ställning till.
 - **Sammanfattningen påstår bara det som står i källorna.** Hittar den inget att städa, skriver den det.
 - **Morgonbrevet hör inte hit.** Ett morgonbrev är en egen schemalagd uppgift utanför projekten, som läser second brain och kalendern. Förvaltaren ser bara till att det som brevet läser är i ordning. Vill användaren ha ett, säg det och ta det efter förvaltaren.
-- **Second brain måste nås utan datorn.** En schemalagd uppgift i molnet når inte filer på datorn. Ligger second brain i en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen. Föreslå då ett ark i Google Drive eller OneDrive om användaren vill ha nattkörningen.
-- **Kopplingar som behövs:** Google Drive eller OneDrive för second brain.
+- **Second brain måste nås utan datorn.** En schemalagd uppgift i molnet når inte filer på datorn. Ligger second brain i en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen. Föreslå då att filerna läggs i ett privat repo på GitHub om användaren vill ha nattkörningen. Hur det görs står i steg 1 i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md.
+- **Kopplingar som behövs:** GitHub, med åtkomst till repot. Ligger second brain i ett ark behövs Google Drive eller OneDrive i stället.
 
 Se "Läget december 2026" i README.md för hur schemalagda uppgifter fungerar.
 
@@ -63,8 +63,8 @@ Skriv in de här i projektinstruktionerna:
 
 Ta reda på själv, innan du frågar:
 
-- var second brain ligger och vad det innehåller (läs det, flik för flik eller fil för fil),
-- om det redan finns en flik för förslag, en logg eller lägesrapporter,
+- var second brain ligger och vad det innehåller (läs det, fil för fil),
+- om det redan finns en plats för förslag, en logg eller lägesrapporter,
 - vilka projekt som läser det, om det står i second brain eller i bakgrunden.
 
 Fråga sedan, en i taget och bara det du inte vet:
@@ -76,5 +76,5 @@ Fråga sedan, en i taget och bara det du inte vet:
 Avsluta med två saker: raden som varje projekt ska ha i sina instruktioner, i ett kodblock, och en prompt för förvaltarens första städrunda i en ny chatt. Raden kan se ut så här, med rätt namn och plats ifyllda:
 
 ```text
-Läs second brain (Läs först) i början av varje chatt. Skriv aldrig direkt i det. Vill du att något ändras, lägg en rad i Förslag med vad, varför och det här projektets namn.
+Läs mitt second brain (repot <konto>/second-brain, CLAUDE.md först) i början av varje chatt. Skriv aldrig direkt i det. Vill du att något ändras, lägg ett ärende i repot med etiketten förslag: vad, varför och det här projektets namn.
 ```

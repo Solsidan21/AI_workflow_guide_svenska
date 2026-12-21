@@ -66,7 +66,7 @@ START.update(aria="Ett kursprojekt: instruktioner, minne, arbetsytan och kursmap
              du="pluggar", sub="ett projekt i Claude-appen",
              boxes=[("Instruktioner", "hur Claude ska", "hjälpa dig"), ("Minne", "kursfakta som", "datum och kursbok"),
                     ("Arbetsytan", "där du pluggar,", "en chatt per pass"), ("Kursmappen", "hela kursen som text,", "på din dator")],
-             sb=[], sb_valfritt=["när du har flera kurser:", "din profil och terminens", "datum, som ett ark eller", "två filer i en mapp"], ext=[("Lärplattformen", "till exempel Canvas", None, "läser")])
+             sb=[], sb_valfritt=["när du har flera kurser:", "din profil och terminens", "datum, som textfiler i", "ett privat repo"], ext=[("Lärplattformen", "till exempel Canvas", None, "läser")])
 open(os.path.join(OUT, "student", "student-projekt-n2-start.html"), "w").write(fig(lib.level2(START), legend=False))
 # Nybörjarvarianter för de andra exempelsidorna, samma form som studentens.
 def start(persona, idx, namn, **kw):
@@ -85,11 +85,11 @@ start("smaforetagare", 0, "smaforetagare-projekt",
       du="driver bolaget", sub="ett projekt för ett arbetsflöde",
       boxes=[("Instruktioner", "hur bolaget", "gör det här"), ("Minne", "kunder, priser,", "vem gör vad"), ("Arbetsytan", "där arbetet görs,", "en chatt per uppgift"), ("Underlaget", "flödets", "project brain")],
       sb_titel="Company brain", sb_etikett="senare, du äger det",
-      sb_valfritt=["när fler delar behöver", "samma regler, priser", "och mallar. Ett ark", "eller filer i en mapp."])
+      sb_valfritt=["när fler delar behöver", "samma regler, priser", "och mallar."])
 start("privatliv", 0, "privat-karriar",
       aria="Ett område i privatlivet, här Karriär: instruktioner, minne, arbetsytan och mappen. Streckat till vänster ett valfritt second brain för när flera områden behöver samma sak.",
       sub="ett projekt för ett område",
-      sb_valfritt=["när flera områden", "behöver samma sak:", "din profil och dina", "regler, ett ark eller", "filer i en mapp."])
+      sb_valfritt=["när flera områden", "behöver samma sak:", "din profil och dina", "regler, som textfiler", "i ett privat repo."])
 print("klart:", sorted(os.listdir(OUT)))
 for p in sorted(os.listdir(OUT)):
     print(p, sorted(os.listdir(os.path.join(OUT, p))))

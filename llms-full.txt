@@ -121,7 +121,7 @@ Granskad: 2026-12-21
 <p class="niva">Second brain inifrån</p>
 <h2>Delad kontext</h2>
 <p><b>Kontext</b> är det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar: profil, regler, uppgifter, läget och dina anteckningar.</p>
-<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet i ett ark eller en mapp, så att du kan läsa och rätta det.</p>
+<p>Det är också ett <b>minne</b> som finns kvar mellan chattar. Det ligger öppet som textfiler, gärna i ett privat repo på <a href="github/">GitHub</a>, så att du kan läsa och rätta det.</p>
 </section>
 
 <section class="sy-steg" data-etikett="Senare, när second brain behöver ordning" data-kam="forv" data-fokus="">
@@ -336,7 +336,7 @@ Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det kan vara ett ark eller två filer i en mapp på datorn.
+**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det är två textfiler, helst i ett privat repo på [GitHub](github.md).
 
 <p class="liten">Så uppstår siffrorna från översikten: minnet och instruktionerna gör att en kort fråga räcker (1), kursmappen ger svar som följer kursen (2), instruktionerna läser hur kursen examineras (3) och materialet som text gör varje fråga billigare (4).</p>
 
@@ -452,7 +452,7 @@ Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-u
 Då kan kurserna dela ett **second brain**: en profil med hur du lär dig och en fil med terminens alla datum, som varje kursprojekt läser. Du slipper säga samma sak i varje kurs, och Claude ser hela terminen. Pluggar du bara en kurs behöver du det inte.
 
 <details class="note" markdown>
-<summary>Prompten för den lätta versionen, några minuter</summary>
+<summary>Prompten för den lätta versionen</summary>
 
 Klistra in den i en ny chatt i det kursprojekt du använder mest.
 
@@ -467,7 +467,7 @@ Mina kurser: (valfritt, Claude hittar kursmapparna annars)
 
 </div>
 
-Du får `profil.md` och `terminen.md` i en gemensam mapp, och en rad att lägga i varje kursprojekts instruktioner. Mer än så behövs inte förrän det skaver: [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
+Du får `profil.md` och `terminen.md` i ett privat repo på GitHub, eller i en gemensam mapp på datorn om du hellre vill det, och en rad att lägga i varje kursprojekts instruktioner. Har du aldrig använt GitHub står det steg för steg i [GitHub från noll](github.md). Mer än så behövs inte förrän det skaver: [kapitel 04](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
 
 </details>
 
@@ -517,7 +517,7 @@ Samma form passar rapporter på jobbet och stora beslut hemma: se [Jobbet](jobbp
 
 <div markdown>
 
-**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela en mapp med din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
+**Du börjar med steg 1.** Du sätter upp kursprojektet, pluggar i det, ser vad som skaver och justerar. Det är ett varv. Har du flera kurser kan de dela din profil och terminens datum: [Har du flera kurser?](#har-du-flera-kurser)
 
 Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-systemet-vaxer.md)
 
@@ -746,7 +746,7 @@ Tre uppgifter i exemplet, var och en ett spår från underlag till leverans. Cla
 <details class="note" markdown>
 <summary>Så kan det se ut när det har vuxit</summary>
 
-Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som veckorapporten. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
+Flera projekt, ett second brain som bara du läser och schemalagda uppgifter som veckorapporten. Second brain ligger i ett verktyg som jobbet tillåter, här OneDrive. Bolagets material stannar i bolagets verktyg. Det växer ett steg i taget, när du behöver det: [kapitel 04](04-hur-systemet-vaxer.md).
 
 (Diagram: Översikt för en anställd: ditt second brain i mitten, uppdrag och schemalagda uppgifter, kopplingar till Microsoft 365 och bolagets system.)
 
@@ -1036,7 +1036,7 @@ Varje område i livet får ett eget projekt, här Karriär, och alla är byggda 
 
 ### Fyra delar, samma i alla områden
 
-**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det kan vara ett ark eller några filer i en mapp på datorn.
+**Instruktionerna** säger att inget skickas utan ditt ja. **Minnet** håller bolag, kontakter och vad du har skickat. **Arbetsytan** är där du söker jobb. **Dokumenten** har CV, brev och mallar. Det streckade till vänster är valfritt: ett second brain, för när flera områden behöver samma sak. Det är några textfiler, helst i ett privat repo på [GitHub](github.md).
 
 <p class="liten">Så uppstår siffrorna från översikten: dokumenten och minnet gör att nästa ansökan börjar från förra (1), instruktionerna säger att inget skickas utan ditt ja (2), samma fyra delar fungerar för Vardag och Privatekonomi (3) och allt ligger i ditt eget konto (4).</p>
 
@@ -1927,7 +1927,7 @@ Ett projekt i Claude-appen, eller en mapp med CLAUDE.md, har allt inuti: regler,
 
 Med två projekt märker du att samma sak behövs i båda: hur du vill ha förklaringar, vad du håller på med, vad som ska göras. Skriver du det två gånger glider versionerna isär. Flytta det i stället till ett gemensamt ställe, ett second brain (efter Tiago Forte), med profil, gemensamma regler, uppgifter, läge och anteckningar.
 
-Projekten läser därifrån och skriver bara sina egna rader. Var det ligger väljer du i [kapitel 06](06-var-saker-ligger.md).
+Projekten läser därifrån och skriver bara sina egna delar. Jag rekommenderar några Markdown-filer i ett privat repo på GitHub, se [varför](06-var-saker-ligger.md#varfor-ett-repo-for-second-brain) och [GitHub från noll](github.md) om det är nytt för dig. En mapp på datorn fungerar också.
 
 ??? begrepp "Begrepp: Second brain"
     (Setup-instruktionen finns på https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md)
@@ -2105,8 +2105,9 @@ Granskad: 2026-12-21
 !!! abstract "Kort version"
     - Varje sort har ett original på ett ställe. Allt annat pekar dit.
     - Ett projekt behöver det: i projektet. Flera behöver det: i second brain. Stort och ska bearbetas: på datorn.
-    - Vill du nå det från mobilen måste second brain och reglerna ligga i molnet.
-    - Ta det du redan har, till exempel Drive eller OneDrive.
+    - Second brain läggs i ett **privat repo på GitHub**. Då når varje projekt det, även från mobilen.
+    - Listor där du sorterar och räknar får ligga i ett ark. Det du delar med andra ligger i Drive eller OneDrive.
+    - Allt som bär systemet är textfiler som **du äger** och kan ta med dig.
 
 ---
 
@@ -2121,14 +2122,14 @@ Granskad: 2026-12-21
 <text class="tb" x="160" y="136" text-anchor="middle">Bara datorn</text>
 <text class="s" x="36" y="166">Original och Markdown i projektets mapp</text>
 <text class="s" x="36" y="190">CLAUDE.md är originalet för reglerna</text>
-<text class="s" x="36" y="214">Second brain som filer, gärna ett repo</text>
+<text class="s" x="36" y="214">Second brain i ett repo eller en mapp</text>
 <text class="s" x="36" y="238">Schemalagda uppgifter körs på datorn</text>
 <text class="s" x="36" y="262">Billigast för Claude, historik på köpet</text>
 <rect class="box" x="340" y="108" width="280" height="176" rx="12"/>
 <text class="tb" x="480" y="136" text-anchor="middle">Även mobilen</text>
 <text class="s" x="356" y="166">Original på datorn, Markdown även i molnet</text>
 <text class="s" x="356" y="190">Projektinstruktionerna är originalet</text>
-<text class="s" x="356" y="214">Second brain i molnet, du väljer tjänst</text>
+<text class="s" x="356" y="214">Second brain i ett privat repo på GitHub</text>
 <text class="s" x="356" y="238">Schemalagda uppgifter körs i molnet</text>
 <text class="s" x="356" y="262">Når allt även när datorn är avstängd</text>
 </svg>
@@ -2151,8 +2152,8 @@ Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [
 | Bearbetat material | Datorn, Markdown i samma mapp | Datorn, plus en kopia i molnet (GitHub eller Drive) som projektet kopplas till |
 | Regler för ett projekt | CLAUDE.md i mappen är originalet. Projektinstruktionerna pekar dit | Projektinstruktionerna är originalet. Finns en mapp med CLAUDE.md måste den också ligga i molnet |
 | Gemensamma regler, profil, uppgifter, läge, logg | Second brain | Second brain |
-| Anteckningar och idéer | Second brain, med en statuskolumn | Second brain, samma |
-| Second brain självt | Filer på datorn, gärna Markdown i ett repo. Schemalagda uppgifter måste köras på datorn | I molnet: ett Google-ark, OneDrive, ett repo på GitHub eller liknande. Det ska nås från mobilen och av schemalagda uppgifter, och gå att läsa för dig |
+| Anteckningar och idéer | Second brain, med en status | Second brain, samma |
+| Second brain självt | Markdown-filer i ett privat repo eller i en mapp. Schemalagda uppgifter måste köras på datorn om filerna bara ligger där | Markdown-filer i ett privat repo på GitHub. Det nås från mobilen och av schemalagda uppgifter, och du kan läsa och ändra filerna själv |
 | Resultat | Artifacts medan det arbetas, sedan en fil på datorn | Artifacts eller dokument i Claude, sedan Drive om det ska delas |
 | Vy | Morgonbrev och liknande ligger utanför projekten. Dashboards tas fram i projekt | Samma |
 | Minne | Claude, som restlåda med pekare. Gallras i städsteget | Samma |
@@ -2160,20 +2161,50 @@ Se det i ett exempel: [Plugget](kursprojekt.md) · [Jobbet](jobbprojekt.md) · [
 ## Platserna och vad de är bra på
 
 - **Claude-kontot**: projektinstruktioner (läses varje gång), projektets kontext (referensmaterial, kopplade källor följer med när de ändras), minne och artifacts.
-- **Drive, OneDrive eller liknande**: det människor ska läsa och dela, och listor som Claude skriver och du vill kunna öppna. Når även schemalagda uppgifter i molnet.
+- **Ett privat repo på GitHub**: second brain och andra textfiler som flera projekt läser. Varje ändring har en historik, och schemalagda uppgifter i molnet når det.
+- **Drive, OneDrive eller liknande**: det människor ska läsa och dela, och listor i ett ark. Når även schemalagda uppgifter i molnet.
 - **Datorn**: det som är stort, ska bearbetas med verktyg eller versionshanteras, som mitt kursrepo.
 
 Jag kom långt med bara projekt och Drive. Datorn blev intressant först när Claude skulle arbeta med många filer på en gång.
 
-## Varför ett ark och inte ett dokument
+## Varför ett repo för second brain
 
-Min att göra-lista var 5 kB text som Google-dokument, men blev 186 000 tecken när Claude läste den, eftersom all formatering följer med. I ett ark läser Claude bara de kolumner den behöver och skriver en rad i taget. Formatet spelar lika stor roll som platsen.
+Mitt första second brain var ett ark. Nu är det Markdown-filer i ett privat repo, och det är det jag rekommenderar från början. En lång regel är svår att läsa i en cell, och ett repo ger mer:
 
-Ett ark är enklast att börja med. Själv har jag gått vidare till ett privat repo på GitHub, där varje uppgift är ett ärende och resten är Markdown-filer. Då har varje ändring en historik, och jag når allt från mobilen. Det passar dig som redan är van vid GitHub.
+- **Alla når samma version.** Projekten, mobilen och schemalagda uppgifter läser samma filer.
+- **Historik.** Varje ändring syns med datum, och en gammal version går att ta tillbaka.
+- **Förslag före ändring.** Claude kan lämna en ändring som en pull request, som du läser innan den gäller.
+- **Lite att läsa.** Claude öppnar bara den fil uppgiften behöver.
+
+Är GitHub nytt för dig, räkna med en kvart för att komma igång: [GitHub från noll](github.md). Har du bara ett projekt behöver du varken second brain eller GitHub.
+
+## När ett ark är bättre än ett dokument { #varfor-ett-ark-och-inte-ett-dokument }
+
+Listor med många rader, som en budget eller sökta jobb, hör hemma i ett ark. Där kan du sortera och räkna, och Claude läser bara de kolumner den behöver.
+
+Undvik att lägga listor i ett Google-dokument. Min att göra-lista var 5 kB text men blev 186 000 tecken när Claude läste den, eftersom all formatering följde med. Formatet spelar lika stor roll som platsen.
+
+## Du äger ditt system
+
+Det viktigaste i ditt system är text: reglerna, profilen, det bearbetade materialet och anteckningarna. Ligger de som Markdown i ett repo eller en mapp är de dina, och du kan läsa dem utan Claude. Vill du byta till en annan AI går grunden att flytta, men bytet är inte gratis:
+
+| Del | Följer den med? |
+|---|---|
+| Material som Markdown | Ja, som det är |
+| Second brain i ett repo eller en mapp | Ja, som det är |
+| Regler och projektinstruktioner | Texten följer med, men behöver skrivas om. En annan AI läser dem på ett annat sätt och har andra verktyg |
+| Skills | De är textfiler. Innehållet går att använda, men provas igen |
+| Minnet | Går att [exportera som textfiler](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude) |
+| Schemalagda uppgifter och kopplingar | Nej, de sätts upp på nytt |
+| Chattar | Räkna inte med det. Skriv ned det viktiga i en fil medan du arbetar |
+
+Filerna har olika namn men samma roll. Claude Code läser `CLAUDE.md`, och OpenAI:s Codex läser [`AGENTS.md`](https://developers.openai.com/codex/guides/agents-md). Projekt med egna instruktioner och filer finns i både Claude och ChatGPT.
+
+Två vanor håller systemet flyttbart: det som ska gälla länge står i en fil och inte bara i minnet, och originalen ligger kvar hos dig.
 
 ## Om du börjar från noll
 
-Ta det du redan har: Google Drive eller OneDrive genom din mejl, eller Notion om du använder det. Det viktiga är att Claude, de schemalagda uppgifterna och du själv når det. Det som har en fast tid ligger i kalendern, resten i arket.
+Lägg materialet i en mapp på datorn och kom igång med ett projekt. När ett andra projekt behöver samma sak skapar du ett privat repo för second brain. Det som har en fast tid ligger i kalendern.
 
 ---
 
@@ -2190,7 +2221,8 @@ Ta det du redan har: Google Drive eller OneDrive genom din mejl, eller Notion om
 
 ??? info "Källor"
     - Principen om en källa till sanning (single source of truth) och gallring enligt ISO 15489 om informationsförvaltning.
-    - [Claudes hjälpsida om minne](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context).
+    - [Claudes hjälpsida om minne](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) och om att [exportera minnet](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude).
+    - [OpenAI om AGENTS.md i Codex](https://developers.openai.com/codex/guides/agents-md).
 
 Nästa: [Kapitel 07: Sätta upp ett projekt](07-satta-upp-ett-projekt.md)
 
@@ -2426,6 +2458,106 @@ Kartläggningen blir en genomgång av rollen, fulltexten blir de interna dokumen
     ```
 
 Nästa: [Kapitel 09: Modellerna och tröskeln](11-modellerna-och-troskeln.md)
+
+
+---
+Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/github.md
+Granskad: 2026-12-21
+
+# GitHub från noll
+
+*För dig som aldrig har använt GitHub och vill ha ett second brain som du når överallt. Du behöver inte kunna programmera.*
+
+!!! abstract "Kort version"
+    - Ett **repo** är en mapp på nätet som minns varje ändring. GitHub är tjänsten där den ligger.
+    - Ditt second brain blir några textfiler i ett privat repo. Claude skriver dem, du bestämmer.
+    - Du gör fyra saker en gång: skaffar ett konto, skapar ett privat repo, kopplar GitHub till Claude och låter Claude skriva första versionen.
+    - Räkna med en kvart. Konto och privata repon är gratis.
+
+---
+
+## Behöver jag GitHub?
+
+**Har du ett projekt: nej.** En mapp på datorn eller filerna i projektet räcker, till exempel för en kurs.
+
+**Delar flera projekt samma sak: ja, det är det jag rekommenderar.** Då behöver du ett [second brain](04-hur-systemet-vaxer.md#steg-2-ett-second-brain), och ett privat repo gör tre saker som en mapp på datorn inte gör:
+
+- **Varje projekt läser samma fil**, även från mobilen och i schemalagda uppgifter när datorn är avstängd.
+- **Varje ändring finns kvar.** Du ser vad som ändrades och när, och kan gå tillbaka om Claude skrev fel.
+- **Det är vanliga textfiler som du äger.** Du kan ladda ned dem, eller låta en annan AI läsa dem.
+
+Vill du inte ha ett konto till fungerar [en mapp på datorn](#om-du-inte-vill-ha-github) med samma filer.
+
+**På jobbet** håller du dig till de verktyg arbetsplatsen tillåter. Ditt eget repo är för det som handlar om dig, inte för bolagets uppgifter.
+
+## Orden du stöter på
+
+| Ordet | Vad det betyder |
+|---|---|
+| **Repo** (repository) | En mapp med historik. Den kan vara privat eller publik. |
+| **Commit** | En sparad ändring, med en rad om vad som ändrades. |
+| **Gren** (branch) | En kopia att arbeta i, så att huvudversionen är orörd tills ändringen är klar. Huvudversionen heter `main`. |
+| **Pull request** | Ett förslag: "här är ändringen, ska den in i huvudversionen?" Du läser och trycker på Merge, eller säger åt Claude att göra det. |
+| **Ärende** (issue) | En uppgift i repots egen lista. Kan bli din att göra-lista senare. |
+
+Du behöver inte kunna dem utantill. Det räcker att veta att en pull request är ett förslag och att gamla versioner finns kvar.
+
+## Så gör du, en gång
+
+### 1. Skaffa ett konto
+
+Gå till [github.com/signup](https://github.com/signup). Slå på [tvåstegsverifiering](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication) direkt, eftersom ditt second brain ska ligga där.
+
+### 2. Skapa ett privat repo
+
+Gå till [github.com/new](https://github.com/new). Döp det till `second-brain`, välj **Private** och slå på **Add README**. Skapa det. Kontrollera att det står Private bredvid namnet.
+
+### 3. Koppla GitHub till Claude
+
+Gå till [claude.ai/connect-github](https://claude.ai/connect-github) och logga in på GitHub. När du får frågan om Claudes GitHub-app: installera den, och välj bara repot `second-brain`. Du kan lägga till fler repon senare.
+
+### 4. Låt Claude skriva första versionen
+
+Klistra in prompten längst ned på sidan i det projekt du använder mest. Claude frågar vad projekten delar, skriver filerna och ger dig raden som varje projekt ska ha i sina instruktioner.
+
+## Vem kan läsa och vem kan skriva?
+
+| Var du arbetar | Läser repot | Skriver i repot |
+|---|---|---|
+| **Ett klassiskt projekt** | Ja, när du har lagt till repot i projektets kontext. Tryck på Sync när filerna har ändrats. | Nej. Claude föreslår texten, och du lägger in den. |
+| **Ett projekt med koordinator** | Ja, när repot är tillagt i projektet. Varje ny tråd hämtar det senaste. | Ja, som en gren och en pull request |
+| **Claude Code**, på webben eller datorn | Ja | Ja, som en gren och en pull request |
+
+Du kan också ändra en fil själv: öppna den på github.com, tryck på pennan, skriv och välj **Commit changes**.
+
+## Om något blir fel
+
+Ändringar försvinner inte. Varje fil har en historik, och Claude kan ta tillbaka en gammal version: "Ta tillbaka profil.md som den var i förrgår." Det du ska se upp med är vad du lägger in. Lösenord och nycklar hör inte hemma i ett repo, inte ens ett privat: [Dina uppgifter och säkerhet](sakerhet.md#vad-lagger-jag-aldrig-in).
+
+## Om du inte vill ha GitHub
+
+Gör samma filer i en mapp på datorn, till exempel `Projects/second-brain/`, och koppla mappen i Claude-appen på datorn. Det fungerar så länge du sitter vid den datorn. Filerna är desamma, så vill du nå dem från mobilen senare laddar du upp dem i ett privat repo som de är.
+
+---
+
+!!! info "Läget december 2026"
+    - GitHubs gratiskonto har obegränsat antal privata repon.
+    - Claude Code på webben och projekt med koordinator kräver Pro, Max, Ultra eller Team, eller Enterprise med en plats som har Claude Code. På Team och Enterprise slår en ägare på GitHub-kopplingen.
+
+    Källor, lästa 21 december 2026: [GitHubs planer](https://docs.github.com/en/get-started/learning-about-github/githubs-plans), [skapa ett repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories), [GitHub i Claude](https://support.claude.com/en/articles/10167454-use-the-github-integration), [Claude Code i molnet](https://code.claude.com/docs/en/web-quickstart) och [projekt i Claude](https://code.claude.com/docs/en/claude-projects). Det ändras, kontrollera själv.
+
+!!! tip "Gör det med din Claude"
+    Klistra in det här i en ny chatt i det projekt du använder mest.
+
+    ```text
+    Hjälp mig sätta upp ett second brain som mina projekt delar. Läs och följ instruktionerna här:
+    https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md
+
+    Bakgrund:
+    - Mina projekt:
+    - Det som behövs i flera av dem:
+    - Mitt repo på GitHub, om jag har skapat det:
+    ```
 
 
 ---
@@ -2823,7 +2955,7 @@ Second brain får bara det som projekten och uppgifterna skriver dit. Inga linje
 - **Second brain** är Markdown-filer, en fil per ämne, och en fil överst säger var allt finns. Uppgifterna är ärenden (issues) i samma repo, så att varje uppgift kan ändras och bockas av för sig. Varje ändring av filerna går genom en automatisk kontroll och syns i historiken.
 - **De schemalagda uppgifterna**, som morgonbrevet, hör till vardagen men läser läget i alla områden.
 
-Fram till december 2026 var second brain ett Google-ark med en flik per sort. Det fungerade och är lättare att börja med. Hur du väljer står i [kapitel 06](06-var-saker-ligger.md#varfor-ett-ark-och-inte-ett-dokument).
+Fram till december 2026 var second brain ett Google-ark med en flik per sort. Varför jag bytte, och varför jag rekommenderar ett repo från början, står i [kapitel 06](06-var-saker-ligger.md#varfor-ett-repo-for-second-brain).
 
 Hur ett sådant system växer steg för steg står i [kapitel 04](04-hur-systemet-vaxer.md#sa-vaxte-mitt-fram). Hur ett projekt ser ut inifrån visar exemplen, till exempel [Plugget](kursprojekt.md).
 
@@ -3007,7 +3139,15 @@ Granskad: 2026-12-21
 
 **Liknelse:** Ett gemensamt arkiv i molnet där alla ser samma senaste version av mappen.
 
-**Varför det spelar roll här:** GitHub gör att samma material når både Claude Code på datorn och Claude i ett projekt. Du bearbetar underlaget en gång och återanvänder det överallt.
+**Varför det spelar roll här:** GitHub gör att samma material når både Claude Code på datorn och Claude i ett projekt. Därför är ett privat repo guidens förstahandsval för ett second brain. Hur du börjar står på sidan GitHub från noll.
+
+### Pull request { #pull-request }
+
+**Vad det är:** Ett förslag på en ändring i ett repo. Ändringen ligger på en egen gren, och någon läser den och säger ja (merge) innan den kommer in i huvudversionen.
+
+**Liknelse:** Ett utkast med spårade ändringar som du får läsa innan det klistras in i originalet.
+
+**Varför det spelar roll här:** Claude kan föreslå ändringar i dina gemensamma filer utan att skriva över något. Du ser exakt vad som ändras innan det gäller.
 
 ## Fler regelfiler och återanvändbara arbetsflöden
 

@@ -88,6 +88,10 @@ granskad: 2026-12-21
 
 --8<-- "github.md"
 
+### Pull request { #pull-request }
+
+--8<-- "pull-request.md"
+
 ## Fler regelfiler och återanvändbara arbetsflöden
 
 ### AGENTS.md { #agents-md }

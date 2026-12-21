@@ -1,4 +1,4 @@
-**Vad det är:** Ett gemensamt ställe för det som flera projekt behöver: profilen, gemensamma regler, uppgifter, läge och anteckningar. Begreppet kommer från Tiago Forte. Hos mig är det Markdown-filer i ett privat repo på GitHub, men det kan lika gärna vara ett ark med en flik per sort.
+**Vad det är:** Ett gemensamt ställe för det som flera projekt behöver: profilen, gemensamma regler, uppgifter, läge och anteckningar. Begreppet kommer från Tiago Forte. Guiden rekommenderar Markdown-filer i ett privat repo på GitHub, som jag har det själv. En mapp på datorn med samma filer fungerar också.
 
 **Liknelse:** Anslagstavlan i ett kollektiv. Alla läser den, var och en sätter upp sina egna lappar, och någon ser till att gamla lappar tas ned.
 

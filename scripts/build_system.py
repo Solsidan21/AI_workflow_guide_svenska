@@ -388,7 +388,7 @@ SB_SORTER = [("Profil", "vem du är, mål,", "hur du lär dig"), ("Regler", "hur
              ("Anteckningar", "idéer och det", "du lärt dig"), ("Förslag", "projekten föreslår,", "förvaltaren beslutar")]
 BEGREPP = [("Kontext", "det Claude har framför sig när den svarar. Second brain är kontext som alla projekt delar."),
            ("Minne", "det som finns kvar mellan chattar. Här ligger det öppet, så du kan läsa och rätta det."),
-           ("Var", "ett ark eller en mapp i molnet, så att du når det från datorn och mobilen.")]
+           ("Var", "textfiler i ett privat repo på GitHub, så att du når det från datorn och mobilen.")]
 
 
 def sb_bred(s, X, Y, W):
@@ -556,7 +556,7 @@ def bred():
     s.t(430, 560, "det projekten delar", 17, "s", lod=SU)
     for i, t in enumerate(["profil · regler", "uppgifter · läge", "anteckningar och idéer"]):
         s.t(430, 600 + i * 28, t, 17, lod=L2 + " " + SU)
-    s.t(430, 726, "ett ark eller en mapp i molnet", 15, "s", lod=L2 + " " + SU)
+    s.t(430, 726, "ett privat repo på GitHub", 15, "s", lod=L2 + " " + SU)
     s.later.append(("sb", sb_bred, (410, 480, 300)))
     s.end()
     s.kam["sb"] = [410, 480, 300, 270]
