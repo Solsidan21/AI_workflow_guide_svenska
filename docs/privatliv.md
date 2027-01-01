@@ -85,7 +85,7 @@ I trådarna pratar du med Claude om bolaget, brevet eller intervjun. Bolag och k
 ## Så kommer du igång
 
 1. **Välj ett område**: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
-2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter området. Inga filer eller instruktioner.
+2. **Skapa ett projekt** i Claude, helst vid en dator, och döp det efter området. Inga filer eller instruktioner.
 3. **Klistra in prompten** i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.
 
 Har du redan ett projekt för området? Använd samma prompt där. Claude frågar innan den ändrar något.

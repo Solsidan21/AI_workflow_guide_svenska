@@ -163,7 +163,7 @@
 .md-typeset ol.vinst-lista{font-size:.74rem;margin:.4em 0 .8em;padding-left:1.4em}
 .md-typeset ol.vinst-lista li{margin:.15em 0}
 .zoom--pa ol.vinst-lista{display:none}
-.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>p.lofte{order:-3}
+.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>p.lofte,.md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>p.hoppa{order:-3}
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>figure.kd{order:-2;margin:.4em 0}
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>ol.vinst-lista{order:-1}
 .md-typeset .zoom:not(.zoom--pa) .zoom-steg.forsta>figure.kd>svg{min-width:640px}

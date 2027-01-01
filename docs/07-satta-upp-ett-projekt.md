@@ -52,7 +52,7 @@ Samma skelett i varje kurs gör att Claude hittar rätt direkt. Se [repot för F
 
 1. **Samla** originalen i en mapp och behåll dem.
 2. **Extrahera.** Be Claude skriva om dem till Markdown, en fil per avsnitt. Dela efter avsnitt, inte sida, så att inget tappas.
-3. **Koppla** mappen till projektet, via datorn eller ett repo om du vill nå den från mobilen.
+3. **Ge projektet filerna.** Koppla mappen på datorn (betald plan), ladda upp filerna i projektet eller lägg dem i ett repo. De två sista når du från mobilen, och i ett projekt med koordinator behövs en av dem för att trådarna i molnet ska nå filerna.
 
 En hel kursbok som PDF kostar tusentals tokens varje gång. Som Markdown läser Claude bara avsnittet frågan gäller. Behöver du Word eller PDF i slutet konverterar Claude då.
 

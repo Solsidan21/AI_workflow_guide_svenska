@@ -52,6 +52,7 @@ extra_javascript:
   - javascripts/hela.js
   - javascripts/system.js
   - javascripts/start.js
+  - javascripts/kopiera.js
 
 not_in_nav: |
   /integritet.md

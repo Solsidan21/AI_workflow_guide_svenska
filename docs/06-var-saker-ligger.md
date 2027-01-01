@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 06: Var saker ligger
@@ -27,7 +27,7 @@ granskad: 2026-12-21
 <text class="s" x="36" y="166">Original och Markdown i projektets mapp</text>
 <text class="s" x="36" y="190">CLAUDE.md är originalet för reglerna</text>
 <text class="s" x="36" y="214">Second brain i ett repo eller en mapp</text>
-<text class="s" x="36" y="238">Schemalagda uppgifter körs på datorn</text>
+<text class="s" x="36" y="238">Schemalagt i mappen kräver datorn på</text>
 <text class="s" x="36" y="262">Billigast för Claude, historik på köpet</text>
 <rect class="box" x="340" y="108" width="280" height="176" rx="12"/>
 <text class="tb" x="480" y="136" text-anchor="middle">Även mobilen</text>
@@ -102,7 +102,7 @@ Det viktigaste i ditt system är text: reglerna, profilen, det bearbetade materi
 | Schemalagda uppgifter och kopplingar | Nej, de sätts upp på nytt |
 | Chattar | Räkna inte med det. Skriv ned det viktiga i en fil medan du arbetar |
 
-Filerna har olika namn men samma roll. Claude Code läser `CLAUDE.md`, och OpenAI:s Codex läser [`AGENTS.md`](https://developers.openai.com/codex/guides/agents-md). Projekt med egna instruktioner och filer finns i både Claude och ChatGPT.
+Filerna har olika namn men samma roll. Claude Code läser `CLAUDE.md`, eller [`AGENTS.md`](https://code.claude.com/docs/en/memory#agents-md) om det inte finns någon `CLAUDE.md`. OpenAI:s Codex läser [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Projekt med egna instruktioner och filer finns i både Claude och ChatGPT.
 
 Två vanor håller systemet flyttbart: det som ska gälla länge står i en fil och inte bara i minnet, och originalen ligger kvar hos dig.
 
@@ -126,6 +126,6 @@ Lägg materialet i en mapp på datorn och kom igång med ett projekt. När ett a
 ??? info "Källor"
     - Principen om en källa till sanning (single source of truth) och gallring enligt ISO 15489 om informationsförvaltning.
     - [Claudes hjälpsida om minne](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) och om att [exportera minnet](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude).
-    - [OpenAI om AGENTS.md i Codex](https://developers.openai.com/codex/guides/agents-md).
+    - [OpenAI om AGENTS.md i Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 
 Nästa: [Kapitel 07: Sätta upp ett projekt](07-satta-upp-ett-projekt.md)

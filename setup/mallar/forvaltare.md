@@ -39,9 +39,9 @@ Har second brain i dag ingen plats för förslag, föreslå en. Det är det enda
 - **Sammanfattningen påstår bara det som står i källorna.** Hittar den inget att städa, skriver den det.
 - **Morgonbrevet hör inte hit.** Ett morgonbrev är en egen schemalagd uppgift utanför projekten, som läser second brain och kalendern. Förvaltaren ser bara till att det som brevet läser är i ordning. Vill användaren ha ett, säg det och ta det efter förvaltaren.
 - **Second brain måste nås utan datorn.** En schemalagd uppgift i molnet når inte filer på datorn. Ligger second brain i en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen. Föreslå då att filerna läggs i ett privat repo på GitHub om användaren vill ha nattkörningen. Hur det görs står i steg 1 i https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/second-brain.md.
-- **Kopplingar som behövs:** GitHub, med åtkomst till repot. Ligger second brain i ett ark behövs Google Drive eller OneDrive i stället.
+- **Kopplingar som behövs:** GitHub, med åtkomst till repot. Välj repot i uppgiften när den skapas. Att lägga till filer från GitHub i ett klassiskt projekts kontext räcker inte, eftersom det bara läser filerna. Kör uppgiften en gång för hand och se att förslaget hamnade där det skulle. Ligger second brain i ett ark behövs Google Drive eller OneDrive i stället.
 
-Se "Läget december 2026" i README.md för hur schemalagda uppgifter fungerar.
+Se "Läget januari 2027" i README.md för hur schemalagda uppgifter fungerar.
 
 ### Det som också går att koppla
 

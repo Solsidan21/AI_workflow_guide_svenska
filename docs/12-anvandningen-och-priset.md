@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 10: Användningen och priset
@@ -16,7 +16,7 @@ granskad: 2026-12-21
 
 ## Vad du redan betalar för
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - **Free:** 0 dollar, upp till fem projekt, Sonnet och Haiku.
     - **Pro:** 20 dollar i månaden (17 vid årsbetalning). Opus och Claude Code.
     - **Max:** 100 dollar, fem gånger Pros användning. Upp till hälften av veckogränsen får gå till Fable.
@@ -30,7 +30,7 @@ Pro räcker långt för det guiden beskriver. Börja gärna gratis och uppgrader
 
 ## Varför långa chattar blir dyra
 
-Modellen minns inget själv. Vid meddelande femtioett läses alla femtio tidigare om, plus filerna. Tjugo frågor i en lång chatt kostar mycket mer än tjugo frågor i varsin ny. En kort cache mildrar det, men den går ut efter några minuters paus.
+Modellen minns inget själv. Vid meddelande femtioett läses alla femtio tidigare om, plus filerna. Tjugo frågor i en lång chatt kostar mycket mer än tjugo frågor i varsin ny. En cache mildrar det, men den går ut efter en stunds paus.
 
 En PDF kostar några tusen tokens per sida. En kursbok på trehundra sidor kan bli en miljon tokens, som läses om vid varje meddelande.
 
@@ -44,7 +44,7 @@ En PDF kostar några tusen tokens per sida. En kursbok på trehundra sidor kan b
 - **Ny chatt per uppgift.** I ett projekt finns instruktioner och material kvar.
 - **Be om en sammanfattning** av läget innan du byter, och klistra in den i den nya chatten.
 - **Markdown i stället för PDF** ([kapitel 07](07-satta-upp-ett-projekt.md#fran-pdf-till-markdown)).
-- **Material i projektet**, inte uppladdat i chatten. Det cachas, och vid stora mängder hämtar Claude bara det relevanta.
+- **Material i projektet**, inte uppladdat i chatten. Det cachas, och på betalplanerna hämtar Claude bara det relevanta när materialet är stort.
 - **Rätt modell.** Spara toppmodellen till det som kräver den.
 - **Samla frågor** i ett meddelande.
 

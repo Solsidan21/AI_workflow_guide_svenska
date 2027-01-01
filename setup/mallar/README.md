@@ -35,13 +35,14 @@ En schemalagd uppgift körs utan att användaren tittar. Därför:
 - **En skrivare per dokument.** Uppgiften skriver bara i det ark eller den mapp som projektet äger.
 - **Hämta bara det som får hämtas.** Använd öppna källor och kopplingar som användaren har gett, till exempel Gmail, Kalender eller Drive. Skrapa aldrig sajter som förbjuder det (till exempel LinkedIn). Logga aldrig in i banker eller andra tjänster åt användaren.
 
-### Läget december 2026: schemalagda uppgifter
+### Läget januari 2027: schemalagda uppgifter
 
 - Schemalagda uppgifter finns i alla betalda Claude-abonnemang och syns under Scheduled i sidomenyn i Claude-appen.
 - De körs i molnet och fortsätter när datorn sover eller appen är stängd. Väljer man en mapp på datorn körs uppgiften bara när datorn är vaken och Claude-appen på datorn är öppen.
+- De färdiga valen är varje timme, dag, vardag och vecka. Ska den gå på ett annat schema, till exempel den 25:e varje månad eller två dagar i veckan, be Claude om det när uppgiften skapas. I Claude Code går det också att välja Custom och skriva ett cron-uttryck. Kontrollera datumet för nästa körning.
 - De har samma verktyg som en vanlig uppgift: kopplingar, skills och plugins. Är en koppling inställd på att alltid fråga kan körningen stanna och vänta eller bli klar utan verktyget.
 
-Källa: [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork), läst 8 december 2026. Funktionen ändras ofta. Kontrollera hjälpsidan om något inte stämmer med vad användaren ser.
+Källor: [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) och [dokumentationen om schemalagda uppgifter](https://code.claude.com/docs/en/routines), lästa 1 januari 2027. Funktionen ändras ofta. Kontrollera hjälpsidan om något inte stämmer med vad användaren ser.
 
 ## Mallarna
 

@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 hide:
   - navigation
   - toc
@@ -165,14 +165,16 @@ Arbetar ni i Outlook, Teams och SharePoint kan Claude läsa din mejl, din kalend
 | **Mejl och kalender** | Läsa och söka i Outlook | Läsa och söka i Outlook, och se när ett möte passar |
 | **Filer** | Din egen OneDrive | OneDrive och SharePoint: Word, Excel, PowerPoint, PDF och textfiler |
 | **Teams** | Nej | Chattar och kanaler. Utskrifter av möten om it har slagit på dem. |
-| **Skicka och ändra** | Ja, Claude frågar först | Bara om it har godkänt det också. Claude frågar först. |
+| **Skicka och ändra** | Ja | Om it har skrivverktygen på. Lägger bolaget till kopplingen nu är de på från början. |
+
+Claude frågar innan den skickar eller ändrar, utom i läget Auto eller när du har valt Always allow. Vill du godkänna varje mejl själv, välj Manual om du har det valet i rutan där du skriver. Mer om det: [Dina uppgifter och säkerhet](sakerhet.md#vad-far-en-koppling-lasa-och-gora).
 
 **Så frågar du it-avdelningen:** "Jag vill använda Claudes koppling till Microsoft 365. Är den godkänd hos oss, och får jag använda den med jobbets mejl och filer?" Är svaret nej fungerar projektet ändå. Då laddar du ned det du får kopiera till uppdragsmappen, som i diagrammet ovan.
 
-!!! info "Läget december 2026"
-    Kopplingen finns i alla abonnemang. Den som godkänner den för ett jobbkonto är en global administratör i Microsoft Entra. Ett privat Microsoft-konto går att koppla till Free, Pro, Max och Ultra. På Team och Enterprise slår dessutom en ägare av Claude-kontot på den i organisationens inställningar. OneNote går inte att läsa, och Claude kan inte bifoga filer i mejl den vägen.
+!!! info "Läget januari 2027"
+    Kopplingen finns i alla abonnemang. Den som godkänner den för ett jobbkonto är en global administratör i Microsoft Entra. Ett privat Microsoft-konto går att koppla till Free, Pro, Max och Ultra. På Team och Enterprise slår dessutom en ägare av Claude-kontot på den i organisationens inställningar. Skrivverktygen är på från början hos organisationer som lade till kopplingen efter den 9 november 2026, och it kan stänga av dem ett och ett. OneNote går inte att läsa, och Claude kan inte bifoga filer i mejl den vägen.
 
-    Källor, lästa 21 december 2026: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [säkerhetsguiden för kopplingen](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide). Det ändras, kontrollera själv.
+    Källor, lästa 1 januari 2027: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [säkerhetsguiden för kopplingen](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide). Det ändras, kontrollera själv.
 
 Använder ni Google på jobbet finns motsvarande kopplingar till Gmail, Kalender och Drive.
 

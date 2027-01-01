@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 05: Varven
@@ -48,7 +48,7 @@ Säg till när ett svar är fel: "kortare", "visa alla steg". Kommer samma rätt
 
 ## Instruktionerna är levande
 
-I appen är det du som klistrar in ändringar i instruktionerna, så de glöms lätt bort. Be Claude säga till, med en rad i instruktionerna:
+I ett klassiskt projekt klistrar du själv in ändringar i instruktionerna, så de glöms lätt bort. I ett projekt med koordinator kan du be Claude ändra dem. Be Claude säga till, med en rad i instruktionerna:
 
 ```text
 När vi har ändrat hur du ska bete dig, och det borde gälla framöver: säg till

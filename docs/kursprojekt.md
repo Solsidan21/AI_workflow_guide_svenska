@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 hide:
   - navigation
   - toc
@@ -15,13 +15,13 @@ hide:
 
 <div class="zoom-steg forsta" id="student-oversikt" markdown>
 
-<p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
+<p class="lofte">Kursen ligger som text i ett projekt. Du slipper ladda upp föreläsningarna igen, och en kort fråga räcker.</p>
 
 Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+<p class="hoppa"><a href="#sa-kommer-du-igang"><b>Hoppa direkt till prompten</b></a>. Det tar några minuter av din tid, helst vid en dator.</p>
 
 --8<-- "student/student-oversikt-utan.html"
 
@@ -52,7 +52,7 @@ Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det är två textfiler, helst i ett privat repo på [GitHub](github.md).
+**Instruktionerna** är dina regler: hur Claude ska hjälpa dig. **Kursmappen** är ditt material. **Arbetsytan** är chattarna där du pluggar. **Minnet** fyller Claude på själv, med kursfakta som datum och kursbok. Det streckade till vänster behöver du inte nu. Det är till för den som vill att [flera kurser](#har-du-flera-kurser) delar något.
 
 <p class="liten">Så uppstår siffrorna från översikten: minnet och instruktionerna gör att en kort fråga räcker (1), kursmappen ger svar som följer kursen (2), instruktionerna läser hur kursen examineras (3) och materialet som text gör varje fråga billigare (4).</p>
 
@@ -97,11 +97,13 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 ## Så kommer du igång
 
-1. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter kursen. Inga filer eller instruktioner.
-2. **Klistra in prompten** i en ny chatt i projektet. Fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Skriv "klar" när filerna är nedladdade, så sorterar Claude dem medan du gör annat.
+**Det går med ett gratiskonto**, med andra lärplattformar än Canvas och innan kursen har börjat. Har du Pro, skapa projektet i [Claude-appen på en dator](https://claude.ai/download). Där kan Claude läsa en mapp på datorn, och Claude visar hur du kopplar den.
 
-Har du redan ett projekt för kursen? Använd samma prompt där. Claude frågar innan den ändrar något.
+1. **Skapa ett projekt** på [claude.ai/projects](https://claude.ai/projects) eller i appen, helst vid en dator, och döp det efter kursen. Inga filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet. Fyll i kursen och lärosätet.
+3. **Hämta filerna.** Claude säger vilka. Du loggar in själv på lärplattformen och laddar ned dem. På gratiskontot bifogar du dem sedan i chatten, de 20 viktigaste först. Skriv "klar", så skriver Claude om dem till text.
+
+**Välj en stund när du inte behöver Claude till annat.** Första gången läses allt material. Det tar ofta under en halvtimme och kan göra slut på det du får använda Claude just då. Gränsen nollställs efter fem timmar, även på [gratiskontot](https://support.claude.com/en/articles/8114491-get-started-with-claude).
 
 </div>
 
@@ -119,7 +121,18 @@ Lärosäte:
 
 </div>
 
-<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet.</p>
+<p class="liten" id="vad-gor-prompten">Länken i prompten är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/kursprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur kursen sätts upp. Claude läser det du laddar upp, mappar du godkänner och kursens sidor när du har loggat in. Den ändrar inte dina original och frågar aldrig efter lösenordet.</p>
+
+<details class="note" id="passar-det-dig" markdown>
+<summary>Redan ett projekt eller bara mobilen?</summary>
+
+- **Redan ett projekt för kursen:** använd samma prompt där. Claude frågar innan den ändrar något.
+- **Projektet är ett enda långt samtal i stället för en lista med chattar:** skriv prompten i samtalet.
+- **Annan lärplattform än Canvas:** det fungerar så länge du kan ladda ned filerna.
+- **Kursen har inte börjat:** gör det ändå. Claude tar det som är öppet, till exempel kursplanen, och fyller på när resten läggs upp.
+- **Bara mobilen:** det går, men det är många filer att ladda ned och upp. Spara sidan till nästa gång du sitter vid en dator. Säg till Claude att du vill plugga på mobilen, så läggs texterna där mobilen når dem.
+
+</details>
 
 </div>
 
@@ -131,7 +144,7 @@ Lärosäte:
 <div class="vr-kort">
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Högar av PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">kap-03.md</text><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><text x="158" y="53" class="ill-txt-v">kap-04.md</text><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="77" class="ill-txt">tenta-juni.md</text><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="101" class="ill-txt">tentaindex.md</text></g></svg></div><h3>PDF:er räcker inte</h3><p>Ligger föreläsningarna som PDF i projektet läser Claude dem bara delvis. Som text, en fil per kapitel, hittar Claude rätt sida och följer bokens beteckningar.</p></div>
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt läses allt vid varje fråga, med projekt bara några filer"><text x="14" y="30" class="ill-txt-m">Hela PDF:en, varje fråga</text><rect x="14" y="38" width="232" height="16" rx="8" class="ill-gra"/><text x="14" y="80" class="ill-txt-b">Bara filerna frågan gäller</text><rect x="14" y="88" width="232" height="16" rx="8" class="ill-spar"/><rect x="14" y="88" width="46" height="16" rx="8" class="ill-bla"/></svg></div><h3>Några små filer per fråga</h3><p>Utan projekt läses hela PDF:en vid varje fråga. Med kursmappen läser Claude bara filerna frågan gäller, så gränsen räcker längre i tentaveckan.</p></div>
-<div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt kostar varje fråga mycket. Med projekt kostar set-upen en gång, sedan lite per fråga"><text x="14" y="22" class="ill-txt-m">Utan projekt</text><text x="146" y="22" class="ill-txt-b">Med projekt</text><rect x="18" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="35" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="52" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="69" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="86" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="103" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="146" y="30" width="15" height="72" rx="3" class="ill-bla"/><rect x="168" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="185" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="202" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="219" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="236" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><path d="M14 104H118M142 104H250" stroke="#d5dae4" stroke-width="1.5"/><text x="153" y="116" text-anchor="middle" class="ill-txt-b">set-up</text><text x="210" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text><text x="66" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text></svg></div><h3>Set-upen kostar en gång</h3><p>Första chatten läser hela kursen och kan ta mycket av din användning för stunden. Gör den när du inte behöver Claude de närmaste timmarna, <a href="../12-anvandningen-och-priset/#vad-du-redan-betalar-for">gränsen nollställs efter fem timmar</a>. Sedan görs det aldrig om.</p></div>
+<div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt kostar varje fråga mycket. Med projekt kostar set-upen en gång, sedan lite per fråga"><text x="14" y="22" class="ill-txt-m">Utan projekt</text><text x="146" y="22" class="ill-txt-b">Med projekt</text><rect x="18" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="35" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="52" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="69" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="86" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="103" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="146" y="30" width="15" height="72" rx="3" class="ill-bla"/><rect x="168" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="185" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="202" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="219" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="236" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><path d="M14 104H118M142 104H250" stroke="#d5dae4" stroke-width="1.5"/><text x="153" y="116" text-anchor="middle" class="ill-txt-b">set-up</text><text x="210" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text><text x="66" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text></svg></div><h3>Set-upen kostar en gång</h3><p>Första chatten läser hela kursen och kan ta mycket av din användning för stunden. Gör den när du inte behöver Claude de närmaste timmarna, <a href="../12-anvandningen-och-priset/#vad-du-redan-betalar-for">på Pro nollställs gränsen efter fem timmar</a>. Sedan fyller du bara på med det som är nytt.</p></div>
 </div>
 </div>
 
@@ -140,7 +153,7 @@ Lärosäte:
 <details class="note" id="det-har-far-du" markdown>
 <summary>Det här får du</summary>
 
-En mapp på datorn med hela kursen som text som Claude läser snabbt, och instruktioner som säger var allt ligger.
+En mapp med kursen som text som Claude läser snabbt, och instruktioner som säger var allt ligger. Mappen ligger på din dator eller bland projektets filer. På gratisplanen blir det i stället några samlade textfiler i projektet, med det viktigaste först.
 
 ```text
 Kurskod/
@@ -157,6 +170,7 @@ Sedan kan du fråga kort:
 - "Vilka ämnen kommer oftast på tentan?"
 - "Förklara kapitel 4 med ett exempel från föreläsningen."
 - "Rätta min lösning på uppgift 3 mot facit."
+- "Förhör mig på kapitel 2, en fråga i taget, tills jag kan alla namn."
 
 Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 

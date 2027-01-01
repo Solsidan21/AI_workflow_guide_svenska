@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 01: Från chatt till system

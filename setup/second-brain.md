@@ -94,7 +94,7 @@ Listor som användaren själv öppnar och fyller i, till exempel en budget eller
 
 ## Steg 3: Projekten läser det
 
-1. **Ge varje projekt tillgång.** Repot: i ett klassiskt projekt läggs det till i projektets kontext via GitHub, och användaren trycker på Sync när filerna har ändrats. I ett projekt med koordinator läggs repot till i projektets inställningar, och varje ny tråd läser det senaste. Mappen: kopplas i Claude-appen på datorn.
+1. **Ge varje projekt tillgång.** Repot: i ett klassiskt projekt läggs det till i projektets kontext via GitHub, och användaren trycker på Sync när filerna har ändrats. I ett projekt med koordinator läggs repot till i projektets inställningar, och varje ny tråd läser det senaste. Mappen: kopplas i Claude-appen på datorn, på en betald plan. Ett projekt med koordinator arbetar i molnet och når inte mappen, så där behövs repot.
 2. **Ge raden till instruktionerna** i ett kodblock, ifylld med rätt plats, till exempel:
 
    ```text

@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Nytt
@@ -17,14 +17,18 @@ granskad: 2026-12-21
 
 ### December 2026
 
+- **22 dec: Projekt skriver till varandra** (beta) på Pro, Max och Ultra. Be Claude i ett projekt skicka ett beslut eller en fråga till ett annat. [Källa](https://claude.com/changelog/projects-can-message-each-other)  
+  *För dig:* Du slipper kopiera mellan projekt. Det gäller projekt med koordinator, och Claude frågar första gången. Det som flera projekt ska läsa varje gång hör fortfarande hemma i ett [second brain](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
 - **21 dec: Opus 5.6 och Sonnet 5.6.** Båda finns på betalplanerna, Sonnet 5.6 även på gratisplanen. [Källa](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)  
   *För dig:* Ditt system behöver inte ändras. Prova med en uppgift där du vet hur svaret ska se ut.
 - **18 dec: Filer genom kopplingar.** Claude kan skicka en fil till en kopplad tjänst och spara filer därifrån, om tjänsten stöder det. [Källa](https://claude.com/changelog/files-now-work-with-connectors)  
   *För dig:* Färre filer att flytta för hand. Claude frågar innan den första filen till varje tjänst. På jobbet slår en ägare på det.
 - **17 dec: Claude Sheets.** Ett kalkylark som du och Claude ändrar i tillsammans. Det rullas ut på alla planer. [Källa](https://claude.com/changelog/claude-sheets-is-generally-available)  
   *För dig:* Ett alternativ till Google Kalkylark och Excel för budget och listor.
+- **16 dec: Flera Google-konton** (beta) på Free, Pro och Max. [Källa](https://claude.com/changelog/connect-multiple-google-accounts)  
+  *För dig:* Skolans och ditt eget konto kan vara kopplade samtidigt. Jobbets konto kopplar du bara om arbetsplatsen tillåter det.
 - **14 dec: Flytta chattar till ett projekt** (beta). Bara egna chattar, till privata projekt i den nya vyn, på Pro, Max och Ultra. [Källa](https://claude.com/changelog/move-chats-into-projects)  
-  *För dig:* Samla det som ligger löst. Det går inte att ångra, så börja med en chatt.
+  *För dig:* Samla det som ligger löst. Det går inte att ångra, och originalet raderas av sig självt tidigast efter 14 dagar. Börja med en chatt.
 - **14 dec: Widget på hemskärmen** (beta) på Pro, Max och Ultra. Be Claude om en. [Källa](https://claude.com/changelog/home-screen-widgets-from-claude)  
   *För dig:* Ett sätt att se läget utan att öppna appen. När den frågar Claude räknas det av din användning.
 
@@ -44,6 +48,11 @@ granskad: 2026-12-21
 Allt som ändras, även det som inte står här, finns i [Claudes ändringslogg](https://claude.com/changelog).
 
 ## I guiden
+
+### Januari 2027
+
+- **1 jan: [Kursprompten fungerar på alla planer](kursprojekt.md#sa-kommer-du-igang).** Med ett gratiskonto, med en mapp på datorn eller i ett projekt med koordinator. Sidan säger nu före prompten vad du behöver och vad länken ber Claude göra.
+- **1 jan: [Manual eller Auto](sakerhet.md#vad-far-en-koppling-lasa-och-gora).** Vilket läge som avgör om Claude frågar innan den skickar något.
 
 ### December 2026
 

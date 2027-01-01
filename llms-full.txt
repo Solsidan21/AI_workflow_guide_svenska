@@ -5,7 +5,7 @@ Guiden beskriver en persons AI-system och är inget facit. Använd det som passa
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/index.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 <div class="st" data-omrade="plugget" markdown="0">
 <section class="st-topp">
@@ -129,13 +129,14 @@ Granskad: 2026-12-21
 <button type="button" data-omr="foretag" aria-pressed="false">Eget företag</button>
 <button type="button" data-omr="privat" aria-pressed="false">Privatlivet</button>
 </div>
+<p class="st-krav">Det går med ett gratiskonto. Då laddar du upp filerna själv. Har du Pro, skapa projektet i <a href="https://claude.ai/download">Claude-appen på en dator</a>. Där kan Claude läsa en mapp på datorn, och Claude visar hur du kopplar den.</p>
 <div data-for="plugget">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Skapa ett projekt</b> i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter kursen. Lägg inte in något mer.</li>
+<div><ol class="st-steg"><li><b>Skapa ett projekt</b> i Claude, helst vid en dator, och döp det efter kursen. Lägg inte in något mer.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i kursen och lärosätet.</li>
-<li><b>Logga in på lärplattformen</b> när Claude ber om det och klicka på länkarna du får. Skriv "klar", så sorterar Claude filerna medan du gör annat.</li>
+<li><b>Hämta filerna.</b> Claude säger vilka. Du loggar in själv på lärplattformen och laddar ned dem. Skriv "klar", så skriver Claude om dem till text.</li>
 </ol>
-<p class="st-klart">När det är klart ligger hela kursen som text i en mapp och Claude vet hur den examineras. <a href="kursprojekt/">Se hur ett kursprojekt ser ut inifrån</a></p></div>
+<p class="st-klart">Första gången läses allt material, så välj en stund när du inte behöver Claude till annat. Sedan ligger den som text i projektet och Claude vet hur den examineras. <a href="kursprojekt/">Se hur ett kursprojekt ser ut inifrån</a></p></div>
 <div class="st-prompt">
 <pre><code id="p-plugget">Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
@@ -143,6 +144,7 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Kursen:
 Lärosäte:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-plugget">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/kursprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur kursen sätts upp. Claude läser det du laddar upp, mappar du godkänner och kursens sidor när du har loggat in. Den frågar aldrig efter lösenordet.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
@@ -163,12 +165,13 @@ Bakgrund:
 - Uppdraget, kunden eller rollen:
 - Arbetsplatsens regler för AI, om jag vet dem:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-jobbet">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
 <div data-for="foretag">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Välj ett arbetsflöde</b>, det som tar mest tid. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter flödet.</li>
+<div><ol class="st-steg"><li><b>Välj ett arbetsflöde</b>, det som tar mest tid. Skapa ett projekt i Claude och döp det efter flödet.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.</li>
 <li><b>Svara på frågorna.</b> Claude frågar hur ni gör i dag och säger vad du ska samla.</li>
 </ol>
@@ -183,12 +186,13 @@ Bakgrund:
 - Uppgifter: (till exempel löpande bokföring, fakturering, moms)
 - Arbetsflödet:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-foretag">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
 <div data-for="privat">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Välj ett område</b>: jobbsök, mat eller pengar. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter området.</li>
+<div><ol class="st-steg"><li><b>Välj ett område</b>: jobbsök, mat eller pengar. Skapa ett projekt i Claude och döp det efter området.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.</li>
 <li><b>Svara på frågorna.</b> Claude frågar hur du gör i dag och säger vad du ska samla.</li>
 </ol>
@@ -202,6 +206,7 @@ Bakgrund:
 - Området: (Karriär, Vardag eller Privatekonomi)
 - Det jag vill ha hjälp med:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-privat">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
@@ -374,7 +379,7 @@ Samma prompt finns på startsidan.
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/kursprojekt.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Plugget: ett projekt per kurs
 
@@ -386,13 +391,13 @@ Granskad: 2026-12-21
 
 <div class="zoom-steg forsta" id="student-oversikt" markdown>
 
-<p class="lofte">Claude som kan din kurs. Det tar några minuter av din tid, och sedan räcker en kort fråga hela terminen.</p>
+<p class="lofte">Kursen ligger som text i ett projekt. Du slipper ladda upp föreläsningarna igen, och en kort fråga räcker.</p>
 
 Så ser det ut utan projekt: varje chatt börjar från noll. Scrolla, så visar vi skillnaden.
 
 <p class="liten">För dig som laddar upp föreläsningsbilderna inför varje pass, eller förklarar kursen i början av varje chatt.</p>
 
-<p class="liten hoppa"><a href="#sa-kommer-du-igang">Hoppa direkt till prompten</a></p>
+<p class="hoppa"><a href="#sa-kommer-du-igang"><b>Hoppa direkt till prompten</b></a>. Det tar några minuter av din tid, helst vid en dator.</p>
 
 (Diagram: Översikt: du och ditt kursprojekt i Claude-appen. Material från lärplattformen och kursens webbsida går in. En studieplan och svar som följer kursen kommer ut. Vinsterna: 1 en kort fråga räcker, 2 svar som följer din kurs, 3 anpassat efter examinationen, 4 mindre användning per fråga.)
 
@@ -423,7 +428,7 @@ Varje kurs får ett eget projekt, och alla är byggda likadant. Siffrorna sitter
 
 ### Fyra delar, samma i alla kurser
 
-**Instruktionerna** säger hur Claude ska hjälpa dig. **Minnet** håller kursfakta som datum och kursbok. **Kursmappen** har allt material. **Arbetsytan** är där du pluggar. Det streckade till vänster är valfritt: ett second brain, som kurserna kan dela när du har flera. Det är två textfiler, helst i ett privat repo på [GitHub](github.md).
+**Instruktionerna** är dina regler: hur Claude ska hjälpa dig. **Kursmappen** är ditt material. **Arbetsytan** är chattarna där du pluggar. **Minnet** fyller Claude på själv, med kursfakta som datum och kursbok. Det streckade till vänster behöver du inte nu. Det är till för den som vill att [flera kurser](#har-du-flera-kurser) delar något.
 
 <p class="liten">Så uppstår siffrorna från översikten: minnet och instruktionerna gör att en kort fråga räcker (1), kursmappen ger svar som följer kursen (2), instruktionerna läser hur kursen examineras (3) och materialet som text gör varje fråga billigare (4).</p>
 
@@ -468,11 +473,13 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 
 ## Så kommer du igång
 
-1. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter kursen. Inga filer eller instruktioner.
-2. **Klistra in prompten** i en ny chatt i projektet. Fyll i kursen och lärosätet.
-3. **Logga in** på lärplattformen när Claude ber om det och klicka på länkarna Claude ger dig. Skriv "klar" när filerna är nedladdade, så sorterar Claude dem medan du gör annat.
+**Det går med ett gratiskonto**, med andra lärplattformar än Canvas och innan kursen har börjat. Har du Pro, skapa projektet i [Claude-appen på en dator](https://claude.ai/download). Där kan Claude läsa en mapp på datorn, och Claude visar hur du kopplar den.
 
-Har du redan ett projekt för kursen? Använd samma prompt där. Claude frågar innan den ändrar något.
+1. **Skapa ett projekt** på [claude.ai/projects](https://claude.ai/projects) eller i appen, helst vid en dator, och döp det efter kursen. Inga filer eller instruktioner.
+2. **Klistra in prompten** i en ny chatt i projektet. Fyll i kursen och lärosätet.
+3. **Hämta filerna.** Claude säger vilka. Du loggar in själv på lärplattformen och laddar ned dem. På gratiskontot bifogar du dem sedan i chatten, de 20 viktigaste först. Skriv "klar", så skriver Claude om dem till text.
+
+**Välj en stund när du inte behöver Claude till annat.** Första gången läses allt material. Det tar ofta under en halvtimme och kan göra slut på det du får använda Claude just då. Gränsen nollställs efter fem timmar, även på [gratiskontot](https://support.claude.com/en/articles/8114491-get-started-with-claude).
 
 </div>
 
@@ -490,7 +497,18 @@ Lärosäte:
 
 </div>
 
-<p class="liten">Bara webbläsaren? Det går också, men då laddar du själv ned filerna och upp dem i projektet.</p>
+<p class="liten" id="vad-gor-prompten">Länken i prompten är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/kursprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur kursen sätts upp. Claude läser det du laddar upp, mappar du godkänner och kursens sidor när du har loggat in. Den ändrar inte dina original och frågar aldrig efter lösenordet.</p>
+
+<details class="note" id="passar-det-dig" markdown>
+<summary>Redan ett projekt eller bara mobilen?</summary>
+
+- **Redan ett projekt för kursen:** använd samma prompt där. Claude frågar innan den ändrar något.
+- **Projektet är ett enda långt samtal i stället för en lista med chattar:** skriv prompten i samtalet.
+- **Annan lärplattform än Canvas:** det fungerar så länge du kan ladda ned filerna.
+- **Kursen har inte börjat:** gör det ändå. Claude tar det som är öppet, till exempel kursplanen, och fyller på när resten läggs upp.
+- **Bara mobilen:** det går, men det är många filer att ladda ned och upp. Spara sidan till nästa gång du sitter vid en dator. Säg till Claude att du vill plugga på mobilen, så läggs texterna där mobilen når dem.
+
+</details>
 
 </div>
 
@@ -502,7 +520,7 @@ Lärosäte:
 <div class="vr-kort">
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Högar av PDF:er blir en ordnad lista med textfiler"><g opacity=".55"><rect x="14" y="30" width="58" height="72" rx="6" class="ill-gra" transform="rotate(-8 43 66)"/><rect x="24" y="24" width="58" height="72" rx="6" class="ill-gra2" transform="rotate(5 53 60)"/><rect x="20" y="20" width="58" height="72" rx="6" class="ill-vit"/><text x="49" y="62" text-anchor="middle" class="ill-txt-m">PDF</text></g><path d="M100 60h34" class="ill-pil"/><path d="M128 54l7 6-7 6" class="ill-pil" fill="none"/><g><rect x="150" y="16" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="29" class="ill-txt">kap-03.md</text><rect x="150" y="40" width="96" height="18" rx="5" class="ill-bla"/><text x="158" y="53" class="ill-txt-v">kap-04.md</text><rect x="150" y="64" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="77" class="ill-txt">tenta-juni.md</text><rect x="150" y="88" width="96" height="18" rx="5" class="ill-vit"/><text x="158" y="101" class="ill-txt">tentaindex.md</text></g></svg></div><h3>PDF:er räcker inte</h3><p>Ligger föreläsningarna som PDF i projektet läser Claude dem bara delvis. Som text, en fil per kapitel, hittar Claude rätt sida och följer bokens beteckningar.</p></div>
 <div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt läses allt vid varje fråga, med projekt bara några filer"><text x="14" y="30" class="ill-txt-m">Hela PDF:en, varje fråga</text><rect x="14" y="38" width="232" height="16" rx="8" class="ill-gra"/><text x="14" y="80" class="ill-txt-b">Bara filerna frågan gäller</text><rect x="14" y="88" width="232" height="16" rx="8" class="ill-spar"/><rect x="14" y="88" width="46" height="16" rx="8" class="ill-bla"/></svg></div><h3>Några små filer per fråga</h3><p>Utan projekt läses hela PDF:en vid varje fråga. Med kursmappen läser Claude bara filerna frågan gäller, så gränsen räcker längre i tentaveckan.</p></div>
-<div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt kostar varje fråga mycket. Med projekt kostar set-upen en gång, sedan lite per fråga"><text x="14" y="22" class="ill-txt-m">Utan projekt</text><text x="146" y="22" class="ill-txt-b">Med projekt</text><rect x="18" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="35" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="52" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="69" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="86" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="103" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="146" y="30" width="15" height="72" rx="3" class="ill-bla"/><rect x="168" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="185" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="202" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="219" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="236" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><path d="M14 104H118M142 104H250" stroke="#d5dae4" stroke-width="1.5"/><text x="153" y="116" text-anchor="middle" class="ill-txt-b">set-up</text><text x="210" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text><text x="66" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text></svg></div><h3>Set-upen kostar en gång</h3><p>Första chatten läser hela kursen och kan ta mycket av din användning för stunden. Gör den när du inte behöver Claude de närmaste timmarna, <a href="../12-anvandningen-och-priset/#vad-du-redan-betalar-for">gränsen nollställs efter fem timmar</a>. Sedan görs det aldrig om.</p></div>
+<div class="vr"><div class="ill"><svg viewBox="0 0 260 120" role="img" aria-label="Utan projekt kostar varje fråga mycket. Med projekt kostar set-upen en gång, sedan lite per fråga"><text x="14" y="22" class="ill-txt-m">Utan projekt</text><text x="146" y="22" class="ill-txt-b">Med projekt</text><rect x="18" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="35" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="52" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="69" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="86" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="103" y="62" width="11" height="40" rx="3" class="ill-gra"/><rect x="146" y="30" width="15" height="72" rx="3" class="ill-bla"/><rect x="168" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="185" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="202" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="219" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><rect x="236" y="92" width="11" height="10" rx="3" class="ill-bla" opacity=".55"/><path d="M14 104H118M142 104H250" stroke="#d5dae4" stroke-width="1.5"/><text x="153" y="116" text-anchor="middle" class="ill-txt-b">set-up</text><text x="210" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text><text x="66" y="116" text-anchor="middle" class="ill-txt-m">varje fråga</text></svg></div><h3>Set-upen kostar en gång</h3><p>Första chatten läser hela kursen och kan ta mycket av din användning för stunden. Gör den när du inte behöver Claude de närmaste timmarna, <a href="../12-anvandningen-och-priset/#vad-du-redan-betalar-for">på Pro nollställs gränsen efter fem timmar</a>. Sedan fyller du bara på med det som är nytt.</p></div>
 </div>
 </div>
 
@@ -511,7 +529,7 @@ Lärosäte:
 <details class="note" id="det-har-far-du" markdown>
 <summary>Det här får du</summary>
 
-En mapp på datorn med hela kursen som text som Claude läser snabbt, och instruktioner som säger var allt ligger.
+En mapp med kursen som text som Claude läser snabbt, och instruktioner som säger var allt ligger. Mappen ligger på din dator eller bland projektets filer. På gratisplanen blir det i stället några samlade textfiler i projektet, med det viktigaste först.
 
 ```text
 Kurskod/
@@ -528,6 +546,7 @@ Sedan kan du fråga kort:
 - "Vilka ämnen kommer oftast på tentan?"
 - "Förklara kapitel 4 med ett exempel från föreläsningen."
 - "Rätta min lösning på uppgift 3 mot facit."
+- "Förhör mig på kapitel 2, en fråga i taget, tills jag kan alla namn."
 
 Så gick det till för min egen kurs: [En ny kurs på en eftermiddag](07-satta-upp-ett-projekt.md#en-ny-kurs-pa-en-eftermiddag).
 
@@ -621,7 +640,7 @@ Inget av det behöver du nu. [Så växer ett system, varv för varv](04-hur-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/jobbprojekt.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Jobbet: ett projekt per uppdrag
 
@@ -783,14 +802,16 @@ Arbetar ni i Outlook, Teams och SharePoint kan Claude läsa din mejl, din kalend
 | **Mejl och kalender** | Läsa och söka i Outlook | Läsa och söka i Outlook, och se när ett möte passar |
 | **Filer** | Din egen OneDrive | OneDrive och SharePoint: Word, Excel, PowerPoint, PDF och textfiler |
 | **Teams** | Nej | Chattar och kanaler. Utskrifter av möten om it har slagit på dem. |
-| **Skicka och ändra** | Ja, Claude frågar först | Bara om it har godkänt det också. Claude frågar först. |
+| **Skicka och ändra** | Ja | Om it har skrivverktygen på. Lägger bolaget till kopplingen nu är de på från början. |
+
+Claude frågar innan den skickar eller ändrar, utom i läget Auto eller när du har valt Always allow. Vill du godkänna varje mejl själv, välj Manual om du har det valet i rutan där du skriver. Mer om det: [Dina uppgifter och säkerhet](sakerhet.md#vad-far-en-koppling-lasa-och-gora).
 
 **Så frågar du it-avdelningen:** "Jag vill använda Claudes koppling till Microsoft 365. Är den godkänd hos oss, och får jag använda den med jobbets mejl och filer?" Är svaret nej fungerar projektet ändå. Då laddar du ned det du får kopiera till uppdragsmappen, som i diagrammet ovan.
 
-!!! info "Läget december 2026"
-    Kopplingen finns i alla abonnemang. Den som godkänner den för ett jobbkonto är en global administratör i Microsoft Entra. Ett privat Microsoft-konto går att koppla till Free, Pro, Max och Ultra. På Team och Enterprise slår dessutom en ägare av Claude-kontot på den i organisationens inställningar. OneNote går inte att läsa, och Claude kan inte bifoga filer i mejl den vägen.
+!!! info "Läget januari 2027"
+    Kopplingen finns i alla abonnemang. Den som godkänner den för ett jobbkonto är en global administratör i Microsoft Entra. Ett privat Microsoft-konto går att koppla till Free, Pro, Max och Ultra. På Team och Enterprise slår dessutom en ägare av Claude-kontot på den i organisationens inställningar. Skrivverktygen är på från början hos organisationer som lade till kopplingen efter den 9 november 2026, och it kan stänga av dem ett och ett. OneNote går inte att läsa, och Claude kan inte bifoga filer i mejl den vägen.
 
-    Källor, lästa 21 december 2026: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [säkerhetsguiden för kopplingen](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide). Det ändras, kontrollera själv.
+    Källor, lästa 1 januari 2027: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [säkerhetsguiden för kopplingen](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide). Det ändras, kontrollera själv.
 
 Använder ni Google på jobbet finns motsvarande kopplingar till Gmail, Kalender och Drive.
 
@@ -958,7 +979,7 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 ## Så kommer du igång
 
 1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
-2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter arbetsflödet. Inga filer eller instruktioner.
+2. **Skapa ett projekt** i Claude, helst vid en dator, och döp det efter arbetsflödet. Inga filer eller instruktioner.
 3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
 
 Har du redan ett projekt? Skriv "redan i bruk". Claude frågar innan den ändrar något.
@@ -1156,7 +1177,7 @@ I trådarna pratar du med Claude om bolaget, brevet eller intervjun. Bolag och k
 ## Så kommer du igång
 
 1. **Välj ett område**: Karriär, Vardag eller Privatekonomi. Börja med det som skaver mest.
-2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter området. Inga filer eller instruktioner.
+2. **Skapa ett projekt** i Claude, helst vid en dator, och döp det efter området. Inga filer eller instruktioner.
 3. **Klistra in prompten** i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.
 
 Har du redan ett projekt för området? Använd samma prompt där. Claude frågar innan den ändrar något.
@@ -1503,7 +1524,7 @@ Mitt karriärprojekt vet vad jag vill jobba med och har hela min profil: vad jag
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/01-fran-chatt-till-system.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 01: Från chatt till system
 
@@ -1671,7 +1692,7 @@ Nästa: [Kapitel 02: Byggstenarna](02-byggstenarna.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/02-byggstenarna.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 02: Byggstenarna
 
@@ -1690,7 +1711,7 @@ Granskad: 2026-12-21
 
 | Byggsten | Vad den gör | I Claude-appen | I en mapp |
 |---|---|---|---|
-| **Regler** | Gäller varje gång, så du slipper upprepa dig | Projektinstruktioner | CLAUDE.md (AGENTS.md i andra verktyg) |
+| **Regler** | Gäller varje gång, så du slipper upprepa dig | Projektinstruktioner | CLAUDE.md eller AGENTS.md |
 | **Material** | Det Claude arbetar utifrån | Projektets kontext | Filerna i mappen |
 | **Minne** | Det Claude själv kommer ihåg | Kontots och projektets minne | En anteckningsfil Claude för |
 | **Automatisering** | Händer utan att du sitter där | Schemalagda uppgifter | Skript, schemalagda körningar |
@@ -1759,7 +1780,7 @@ Tänk dig tre appar i varsin mapp under en gemensam övermapp. Du bygger varje a
 
 ### Hur projekten hänger ihop
 
-Projekt ser inte varandra och kan inte ligga i varandra. Det ger ren kontext, men det finns ingen övermapp. Ett gemensamt second brain och en förvaltare ([kapitel 04](04-hur-systemet-vaxer.md)) är mitt sätt att få en.
+Projekt kan inte ligga i varandra, och som standard läser inget projekt ett annat. Det ger ren kontext, men det finns ingen övermapp. I [projekt med koordinator](#projekt-med-koordinator-och-tradar) kan Claude sedan december 2026 skicka meddelanden till dina andra projekt, till exempel ett beslut eller en fråga. Det är ett bud mellan två projekt och inte ett gemensamt minne. Ett gemensamt second brain och en förvaltare ([kapitel 04](04-hur-systemet-vaxer.md)) är mitt sätt att få en.
 
 ## Minne: vad Claude kommer ihåg mellan samtal
 
@@ -1835,10 +1856,12 @@ Anthropic rullar ut en ny sorts projekt gradvis, och webben och datorappen skilj
 I ett klassiskt projekt håller du själv ordning på chattarna: varje nytt ämne blir en ny chatt som du startar. I den nya sortens projekt är projektet i stället ett enda långt samtal, där Claude är **koordinator**. Du skriver allt där, och koordinatorn bestämmer vad som händer med det.
 
 - **Koordinatorn** svarar själv på korta frågor och lämnar resten till trådar. Den säger vilken tråd som tog uppgiften och ser vad trådarna rapporterar, men inte varje steg de tar.
-- **En tråd** gör en sak, i ett eget samtal med eget kontextfönster, och rapporterar tillbaka när den är klar. Flera trådar kan arbeta samtidigt, och de fortsätter när du stänger datorn.
+- **En tråd** gör en sak, i ett eget samtal med eget kontextfönster, och rapporterar tillbaka när den är klar. Flera trådar kan arbeta samtidigt. De körs i molnet och fortsätter när du stänger datorn.
 - **Översikten** vid sidan visar vilka trådar som är klara, vilka som arbetar och vilka som väntar på dig.
 
 Byggstenarna är desamma. Projektinstruktionerna går till koordinatorn och till varje ny tråd. Minnet delas av alla trådar, så det en tråd lär sig når nästa. Det trådarna producerar hamnar bland projektets filer.
+
+Eftersom trådarna körs i molnet når de inte mappar på din dator. De läser repon på GitHub och det du laddar upp i projektet. Behövs en mapp på datorn kan en enskild tråd köras där, medan datorn är på och Claude-appen är öppen.
 
 Vill du styra en tråd direkt öppnar du den och skriver där. Väntar en tråd på ditt godkännande ger du det i tråden: säger du ja i projektets samtal väntar tråden kvar.
 
@@ -1872,25 +1895,26 @@ Den sparar sådant i minnet, men minnet är ingen garanti. Det som alltid ska g�
 
 Ett klassiskt projekt kan bli ett projekt med koordinator på tre sätt.
 
-1. **Anthropic flyttar det åt dig.** Det rullas ut gradvis. Instruktioner, filer, hela chatthistoriken och schemalagda uppgifter följer med, och inget raderas.
+1. **Anthropic flyttar det åt dig.** Det rullas ut gradvis. Instruktioner, filer, hela chatthistoriken och schemalagda uppgifter följer med, och inget raderas. Låt det gamla projektet ligga kvar: raderar du det försvinner dess chattar ur det nya också.
 2. **Du uppgraderar själv** från projektets sida, där appen erbjuder det. Det nya projektet får kopior av instruktioner, filer och minne, och det gamla arkiveras och kan återställas. En fil i det nya projektet listar det som inte kom med.
 3. **Du gör om det för hand** när inget av det andra finns:
     1. Be det gamla projektet skriva en överlämning: vad projektet är till för, vad som är bestämt, vad som pågår och vad minnet säger.
     2. Skapa ett nytt projekt med koordinatorn påslagen. Ser du ett reglage för den när du skapar projektet, låt det vara på.
     3. Klistra in instruktionerna, lägg till materialet och ladda upp överlämningen som en fil. Be koordinatorn spara det viktigaste i minnet.
     4. Lägg till i instruktionerna vad koordinatorn ska svara på själv, vad som ska bli trådar och vad som behöver ditt ja.
-    5. Chattar som du vill ha med flyttar du in med menyn vid chattens namn om appen erbjuder det. Då blir chatten en tråd och originalet arkiveras. Annars får de ligga kvar i det gamla projektet.
+    5. Chattar som du vill ha med flyttar du in med menyn vid chattens namn om appen erbjuder det. Då blir chatten en tråd. Det går inte att ångra, och originalet raderas av sig självt, tidigast efter 14 dagar. Annars får de ligga kvar i det gamla projektet.
     6. Pröva med en liten uppgift. Arkivera det gamla projektet först när det nya fungerar.
 
 En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. Projekt med koordinator kan inte heller delas med andra än så länge.
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - Projekt med koordinator är i beta på Pro, Max, Ultra, Team och Enterprise och rullas ut gradvis. Pro, Max och Ultra kan behöva ställa sig i kö.
     - Anthropic flyttar befintliga projekt för en del Pro, Max och Ultra. Har du använt projektet de senaste 30 dagarna får du ett mejl först.
     - På Team och Enterprise stannar gamla projekt kvar tills den som skapade dem uppgraderar dem.
-    - Ett projekt med koordinator kan inte delas med andra, och flera trådar samtidigt drar användningen snabbare.
+    - Ett projekt med koordinator kan inte delas med andra, och flera trådar samtidigt drar användningen snabbare. En tråd som når gränsen fortsätter av sig själv när den nollställs.
+    - Projekt kan skicka meddelanden till varandra (beta) på Pro, Max och Ultra. På Team och Enterprise måste en ägare slå på det. Första gången frågar Claude om lov, och det går att stänga av i projektets inställningar. Att låta ett projekt läsa ett annat är av tills du slår på det.
 
-    Källor: [supportsidan om projekt](https://support.claude.com/en/articles/9517075-claude-s-projects), [dokumentationen för projekt](https://code.claude.com/docs/en/claude-projects), [Anthropics presentation](https://claude.com/blog/projects-redesigned). Det ändras, kontrollera själv.
+    Källor, lästa 1 januari 2027: [supportsidan om projekt](https://support.claude.com/en/articles/9517075-claude-s-projects), [dokumentationen för projekt](https://code.claude.com/docs/en/claude-projects), [meddelanden mellan projekt](https://claude.com/changelog/projects-can-message-each-other), [Anthropics presentation](https://claude.com/blog/projects-redesigned). Det ändras, kontrollera själv.
 
 !!! tip "Gör det med din Claude"
     Vill du flytta ett projekt, klistra in det här i en ny chatt i det gamla projektet.
@@ -1904,12 +1928,14 @@ En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. 
 
 | Det du vill ha | Claude | ChatGPT |
 |---|---|---|
-| Samlad kontext för ett område | Projekt | Projekt, Custom GPTs |
+| Samlad kontext för ett område | Projekt | Projekt |
 | Minne mellan samtal | Minne och sökning i chattar | Minne |
-| Regelfil i en mapp | CLAUDE.md | AGENTS.md |
+| Regelfil i en mapp | CLAUDE.md, eller AGENTS.md om den första saknas | AGENTS.md |
 | Agent för kod och filer | Claude Code | Codex |
 | Uppgifter vid bestämda tider | Schemalagda uppgifter | Schemalagda uppgifter |
-| Återanvändbara arbetssätt | Skills | Skills, Custom GPTs |
+| Återanvändbara arbetssätt | Skills | Skills och plugins |
+
+Har du byggt en Custom GPT: OpenAI planerar att avveckla dem på alla planer och hänvisar till plugins, där GPT:ns instruktioner blir en skill. Datumen hittills gäller Enterprise, se [OpenAIs frågor och svar](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) (läst 1 januari 2027).
 
 ---
 
@@ -2021,7 +2047,7 @@ Nästa: [Kapitel 04: Hur systemet växer](04-hur-systemet-vaxer.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/04-hur-systemet-vaxer.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 04: Hur systemet växer
 
@@ -2158,7 +2184,7 @@ Nästa: [Kapitel 05: Varven](05-varven.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/05-varven.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 05: Varven
 
@@ -2206,7 +2232,7 @@ Säg till när ett svar är fel: "kortare", "visa alla steg". Kommer samma rätt
 
 ## Instruktionerna är levande
 
-I appen är det du som klistrar in ändringar i instruktionerna, så de glöms lätt bort. Be Claude säga till, med en rad i instruktionerna:
+I ett klassiskt projekt klistrar du själv in ändringar i instruktionerna, så de glöms lätt bort. I ett projekt med koordinator kan du be Claude ändra dem. Be Claude säga till, med en rad i instruktionerna:
 
 ```text
 När vi har ändrat hur du ska bete dig, och det borde gälla framöver: säg till
@@ -2244,7 +2270,7 @@ Nästa: [Kapitel 06: Var saker ligger](06-var-saker-ligger.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/06-var-saker-ligger.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 06: Var saker ligger
 
@@ -2271,7 +2297,7 @@ Granskad: 2026-12-21
 <text class="s" x="36" y="166">Original och Markdown i projektets mapp</text>
 <text class="s" x="36" y="190">CLAUDE.md är originalet för reglerna</text>
 <text class="s" x="36" y="214">Second brain i ett repo eller en mapp</text>
-<text class="s" x="36" y="238">Schemalagda uppgifter körs på datorn</text>
+<text class="s" x="36" y="238">Schemalagt i mappen kräver datorn på</text>
 <text class="s" x="36" y="262">Billigast för Claude, historik på köpet</text>
 <rect class="box" x="340" y="108" width="280" height="176" rx="12"/>
 <text class="tb" x="480" y="136" text-anchor="middle">Även mobilen</text>
@@ -2346,7 +2372,7 @@ Det viktigaste i ditt system är text: reglerna, profilen, det bearbetade materi
 | Schemalagda uppgifter och kopplingar | Nej, de sätts upp på nytt |
 | Chattar | Räkna inte med det. Skriv ned det viktiga i en fil medan du arbetar |
 
-Filerna har olika namn men samma roll. Claude Code läser `CLAUDE.md`, och OpenAI:s Codex läser [`AGENTS.md`](https://developers.openai.com/codex/guides/agents-md). Projekt med egna instruktioner och filer finns i både Claude och ChatGPT.
+Filerna har olika namn men samma roll. Claude Code läser `CLAUDE.md`, eller [`AGENTS.md`](https://code.claude.com/docs/en/memory#agents-md) om det inte finns någon `CLAUDE.md`. OpenAI:s Codex läser [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md). Projekt med egna instruktioner och filer finns i både Claude och ChatGPT.
 
 Två vanor håller systemet flyttbart: det som ska gälla länge står i en fil och inte bara i minnet, och originalen ligger kvar hos dig.
 
@@ -2370,7 +2396,7 @@ Lägg materialet i en mapp på datorn och kom igång med ett projekt. När ett a
 ??? info "Källor"
     - Principen om en källa till sanning (single source of truth) och gallring enligt ISO 15489 om informationsförvaltning.
     - [Claudes hjälpsida om minne](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) och om att [exportera minnet](https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude).
-    - [OpenAI om AGENTS.md i Codex](https://developers.openai.com/codex/guides/agents-md).
+    - [OpenAI om AGENTS.md i Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 
 Nästa: [Kapitel 07: Sätta upp ett projekt](07-satta-upp-ett-projekt.md)
 
@@ -2429,7 +2455,7 @@ Samma skelett i varje kurs gör att Claude hittar rätt direkt. Se [repot för F
 
 1. **Samla** originalen i en mapp och behåll dem.
 2. **Extrahera.** Be Claude skriva om dem till Markdown, en fil per avsnitt. Dela efter avsnitt, inte sida, så att inget tappas.
-3. **Koppla** mappen till projektet, via datorn eller ett repo om du vill nå den från mobilen.
+3. **Ge projektet filerna.** Koppla mappen på datorn (betald plan), ladda upp filerna i projektet eller lägg dem i ett repo. De två sista når du från mobilen, och i ett projekt med koordinator behövs en av dem för att trådarna i molnet ska nå filerna.
 
 En hel kursbok som PDF kostar tusentals tokens varje gång. Som Markdown läser Claude bara avsnittet frågan gäller. Behöver du Word eller PDF i slutet konverterar Claude då.
 
@@ -2710,14 +2736,14 @@ Gör samma filer i en mapp på datorn, till exempel `Projects/second-brain/`, oc
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/sakerhet.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Dina uppgifter och säkerhet
 
 *Vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in. För dig som enskild användare. Det här är inte juridisk rådgivning.*
 
 !!! abstract "Kort version"
-    - Du bestämmer själv om dina privata chattar får användas för att förbättra modellerna. Titta på inställningen en gång.
+    - Dina privata chattar kan användas för att förbättra modellerna när inställningen är på. Titta på den en gång, och stäng av den om du inte vill.
     - En koppling kan det du kan: läsa, och ofta även skicka och ändra. Koppla bara det du behöver.
     - Lösenord, nycklar, BankID och andras känsliga uppgifter hör inte hemma i en chatt, ett projekt eller ett repo.
     - Tvåstegsverifiering på mejlen och GitHub. Repon med privat innehåll är privata.
@@ -2731,19 +2757,26 @@ Det beror på vilket konto du sitter i.
 
 | | Eget konto (Free, Pro, Max, Ultra) | Jobbets konto (Team, Enterprise) |
 |---|---|---|
-| **Träning** | Bara om du har sagt ja i inställningarna | Nej, som standard |
+| **Träning** | Ja, när inställningen är på. Du kan stänga av den | Nej, som standard |
 | **En chatt du raderar** | Borta ur historiken direkt, ur systemen inom 30 dagar | Inom 30 dagar, eller efter bolagets egen tid på Enterprise |
 | **Vem på jobbet kan se den** | Ingen | Kontots huvudägare kan begära ut chattar och filer |
 
-Har du sagt ja kan nya chattar, och gamla som du fortsätter i, sparas i upp till fem år utan koppling till ditt namn. Två undantag gäller även när du har sagt nej: chattar som flaggas i en säkerhetsgranskning, och chattar där du trycker på tummen upp eller ned. Då skickas chatten in som återkoppling.
+Är den på kan nya chattar, och gamla som du fortsätter i, sparas i upp till fem år utan koppling till ditt namn. Två undantag gäller även när den är av: chattar som flaggas i en säkerhetsgranskning, och chattar där du trycker på tummen upp eller ned. Då skickas chatten in som återkoppling.
 
-**Gör så här:** öppna [integritetsinställningarna](https://claude.ai/settings/data-privacy-controls) och välj själv. En inkognitochatt används aldrig för träning och hamnar inte i historiken.
+**Gör så här:** öppna [integritetsinställningarna](https://claude.ai/settings/data-privacy-controls) och välj själv. En inkognitochatt används aldrig för träning och hamnar inte i historiken. På jobbets konto följer den ändå arbetsgivarens lagring och kan komma med när bolaget tar ut data.
 
 Använder du ChatGPT finns motsvarande val bland dess inställningar för data.
 
 ## Vad får en koppling läsa och göra?
 
-En koppling har dina behörigheter. Den ser det du ser, och kan ofta göra det du kan: skicka mejl, skapa och ta bort möten, dela filer. Claude frågar innan den skickar, delar eller slänger något, utom när du har slagit på automatiskt läge.
+En koppling har dina behörigheter. Den ser det du ser, och kan ofta göra det du kan: skicka mejl, skapa och ta bort möten, dela filer. Som standard frågar Claude innan den skickar, delar eller slänger något. På betalda planer finns också ett val i rutan där du skriver, och då är det läget som avgör:
+
+- **Manual:** Claude frågar först.
+- **Auto:** Claude fortsätter utan att fråga, och en automatisk kontroll granskar de flesta stegen. Den kan missa något. Det här läget håller på att bli standard på Pro, Max, Ultra och Team, så titta efter vilket du har.
+
+En koppling som du har satt på Always allow frågar aldrig, och granskas oftast inte heller.
+
+Så håller du det i ordning:
 
 - **Koppla det projektet behöver**, inte allt som går. Koppla från det du har slutat använda, på [sidan med dina kopplingar](https://claude.ai/customize/connectors/yours).
 - **Säg gränsen i instruktionerna:** "Skriv utkast. Skicka, boka och köp aldrig något utan mitt ja."
@@ -2765,7 +2798,7 @@ Ja, det kan hända genom det Claude läser. Ett mejl, en webbsida eller ett doku
 Därför är det bra att begränsa vad som kan hända om det ändå går fel:
 
 - **Schemalagda uppgifter förbereder, de skickar inte.** Låt dem skriva utkast och förslag. Inget som skickar, köper eller raderar körs utan att du ser det.
-- **Ge Claude en egen mapp** på datorn, inte hela hemkatalogen.
+- **Ge Claude en egen mapp** på datorn, inte hela hemkatalogen. Filer som Claude öppnar där behandlas på Anthropics servrar, de stannar alltså inte bara hos dig.
 - **Läs vad uppgiften gjorde** de första gångerna, och efter varje ändring av den.
 
 ## Vad lägger jag aldrig in?
@@ -2803,12 +2836,12 @@ IMY:s vägledning om generativ AI är skriven för offentlig förvaltning men fu
 
 ---
 
-!!! info "Läget december 2026"
-    Lagringstiderna, inställningarna och kopplingarnas behörigheter är kontrollerade den 21 december 2026. Det ändras, kontrollera själv.
+!!! info "Läget januari 2027"
+    Lagringstiderna, inställningarna och kopplingarnas behörigheter är kontrollerade den 1 januari 2027. Det ändras, kontrollera själv.
 
-    - Eget konto: [hur länge chattar sparas](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data), [när de används för träning](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) och [hur du ändrar valet](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings).
-    - Jobbets konto: [träning](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [lagring](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) och [vem som äger uppgifterna](https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team).
-    - Kopplingar: [så fungerar de](https://support.claude.com/en/articles/11176164), [Google Workspace](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) och [Anthropics säkerhetsråd](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely).
+    - Eget konto: [hur länge chattar sparas](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data), [när de används för träning](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) och [hur du ändrar valet](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings). Att träningen är något man stänger av står på [prissidan](https://claude.com/pricing) ("Opt-out").
+    - Jobbets konto: [träning](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [lagring](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data), [inkognitochattar](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) och [vem som äger uppgifterna](https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team).
+    - Kopplingar: [så fungerar de](https://support.claude.com/en/articles/11176164), [Google Workspace](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), [lägena Auto och Manual](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) och [Anthropics säkerhetsråd](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely).
     - Konton: [inloggning i Claude](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) och [GitHub om hemligheter som har hamnat i ett repo](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository).
     - [IMY: GDPR vid användning av generativ AI](https://www.imy.se/publikationer/gdpr-vid-anvandning-av-generativ-ai/) (februari 2025).
 
@@ -2826,7 +2859,7 @@ IMY:s vägledning om generativ AI är skriven för offentlig förvaltning men fu
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/11-modellerna-och-troskeln.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 09: Modellerna och tröskeln
 
@@ -2864,7 +2897,7 @@ Claude-appen, ChatGPT och Claude Code är produkter. Under dem ligger modeller. 
 
 Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är beräkningen som äter av gränsen. Jag börjar lågt och går upp när resultatet inte räcker. Anthropic rekommenderar Opus som standard, så har du utrymme är det inget fel att ligga högre.
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - **Modeller:** Claude Haiku 5.5, Sonnet 5.6 och Opus 5.6, de två sista från den 21 december. Mythos-nivån finns publikt som Claude Fable 5.2. Anthropic rekommenderar att börja med Opus för det mesta.
     - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.6 2 / 10, Opus 5.6 4 / 20 och Fable 5.2 8 / 40 dollar.
     - **Fable per plan:** finns inte på Free. På Pro körs den mot usage credits, alltså extra betalning. På Max och Ultra ingår den, och du kan lägga upp till hälften av veckogränsen på Fable utan extra kostnad. Den delen är ingen extra kvot utan en del av samma veckogräns.
@@ -2873,14 +2906,14 @@ Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är ber�
 
 ## Motsvarigheter hos OpenAI och Google
 
-I ChatGPT följer modellen mest av planen. Google har Gemini Pro och Flash. Trappan med en billig, en mellan och en dyr nivå är det som består.
+I ChatGPT följer modellen mest av planen. Google har också flera nivåer i Gemini. Trappan med en billig, en mellan och en dyr nivå är det som består.
 
-!!! info "Läget december 2026: ChatGPT"
-    Enligt OpenAIs hjälpsida drivs de betalda planerna av GPT-6 Sol, medan Free och Go får GPT-5.6 Luna. Pro har dessutom GPT-6 Pro. Källa: [help.openai.com](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). Namnen byts ofta, så räkna med att det här är inaktuellt snart.
+!!! info "Läget januari 2027: ChatGPT"
+    Plus, Pro, Business och Enterprise får GPT-6 Sol, medan Free och Go får den mindre Luna. OpenAIs egna sidor säger olika om det är [GPT-6 Luna](https://openai.com/index/gpt-6-for-everyone/) eller [GPT-5.6 Luna](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). GPT-6 Pro finns på Pro, Business och Enterprise. Namnen byts ofta, så räkna med att det här är inaktuellt snart.
 
 ## Vad benchmarks säger och inte säger
 
-Tester som SWE-bench och GPQA ger en grov bild. Nära taket blir skillnaderna brus, frågor kan ha läckt in i träningsdata och bolagen väljer själva vilka siffror de visar. I en sammanställning från Artificial Analysis i oktober 2026 låg de fyra främsta inom två poäng. Det stora glappet låg mellan slutna och öppna modeller.
+Tester som SWE-bench och GPQA ger en grov bild. Nära taket blir skillnaderna brus, frågor kan ha läckt in i träningsdata och bolagen väljer själva vilka siffror de visar. När Artificial Analysis bytte version på sitt index i [oktober 2026](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) låg de tre främsta inom tre poäng, 58, 57 och 55. Glappet till den bästa öppna modellen gick samtidigt från 3 till 12 poäng. Hur testet är byggt avgör alltså mycket av bilden.
 
 ??? begrepp "Begrepp: Benchmark"
     **Vad det är:** Ett standardiserat test som många modeller får köra, så att resultaten går att jämföra i en tabell. Exempel är frågor på forskarnivå eller riktiga felrapporter från kodprojekt.
@@ -2911,10 +2944,10 @@ Claude började som en chatt. Sedan november 2024 har det byggts mycket runt den
     - 14 juli 2025: [Katalogen över connectors](https://claude.com/blog/connectors-directory) öppnas i Claude, så att du kopplar en tjänst med ett klick.
     - 25 augusti 2025: [Claude in Chrome](https://claude.com/blog/claude-for-chrome) börjar testas med ett begränsat antal användare.
     - 16 oktober 2025: [Skills](https://claude.com/blog/skills) kommer, mappar med instruktioner och skript som Claude hämtar vid behov.
-    - 12 januari 2026: Cowork släpps som förhandsversion i Claude-appen på datorn, först för Max på Mac och några dagar senare för Pro. Källa: [Anthropics versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes).
-    - 25 februari 2026: Schemalagda uppgifter kommer till Cowork, enligt samma [versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes), och [hjälpsidan](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) beskriver hur de fungerar.
-    - 9 april 2026: Cowork blir allmänt tillgängligt på Mac och Windows, enligt versionsanteckningarna.
-    - 16 september 2026: Cowork och chatten slås ihop till en och samma Claude-app, och namnet Cowork försvinner som egen produkt. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
+    - 12 januari 2026: Cowork släpps som förhandsversion i Claude-appen på datorn, först för Max på Mac och några dagar senare för Pro. Källa: Anthropics versionsanteckningar, lästa i december 2026. Länken dit går nu till [ändringsloggen](https://claude.com/changelog), som inte går så långt tillbaka.
+    - 25 februari 2026: Schemalagda uppgifter kommer till Cowork, enligt samma versionsanteckningar, och [hjälpsidan](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) beskriver hur de fungerar.
+    - 9 april 2026: Cowork blir [allmänt tillgängligt](https://claude.com/blog/cowork-for-enterprise) på Mac och Windows, på alla betalplaner.
+    - 16 september 2026: Cowork och chatten slås ihop till en och samma Claude-app, först på Pro, Max och Ultra. En del organisationer har fortfarande Cowork för sig. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
 
 ## Används modellerna för att bygga sig själva?
 
@@ -2958,7 +2991,7 @@ Nästa: [Kapitel 10: Användningen och priset](12-anvandningen-och-priset.md)
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/12-anvandningen-och-priset.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Kapitel 10: Användningen och priset
 
@@ -2974,7 +3007,7 @@ Granskad: 2026-12-21
 
 ## Vad du redan betalar för
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - **Free:** 0 dollar, upp till fem projekt, Sonnet och Haiku.
     - **Pro:** 20 dollar i månaden (17 vid årsbetalning). Opus och Claude Code.
     - **Max:** 100 dollar, fem gånger Pros användning. Upp till hälften av veckogränsen får gå till Fable.
@@ -2988,7 +3021,7 @@ Pro räcker långt för det guiden beskriver. Börja gärna gratis och uppgrader
 
 ## Varför långa chattar blir dyra
 
-Modellen minns inget själv. Vid meddelande femtioett läses alla femtio tidigare om, plus filerna. Tjugo frågor i en lång chatt kostar mycket mer än tjugo frågor i varsin ny. En kort cache mildrar det, men den går ut efter några minuters paus.
+Modellen minns inget själv. Vid meddelande femtioett läses alla femtio tidigare om, plus filerna. Tjugo frågor i en lång chatt kostar mycket mer än tjugo frågor i varsin ny. En cache mildrar det, men den går ut efter en stunds paus.
 
 En PDF kostar några tusen tokens per sida. En kursbok på trehundra sidor kan bli en miljon tokens, som läses om vid varje meddelande.
 
@@ -3006,7 +3039,7 @@ En PDF kostar några tusen tokens per sida. En kursbok på trehundra sidor kan b
 - **Ny chatt per uppgift.** I ett projekt finns instruktioner och material kvar.
 - **Be om en sammanfattning** av läget innan du byter, och klistra in den i den nya chatten.
 - **Markdown i stället för PDF** ([kapitel 07](07-satta-upp-ett-projekt.md#fran-pdf-till-markdown)).
-- **Material i projektet**, inte uppladdat i chatten. Det cachas, och vid stora mängder hämtar Claude bara det relevanta.
+- **Material i projektet**, inte uppladdat i chatten. Det cachas, och på betalplanerna hämtar Claude bara det relevanta när materialet är stort.
 - **Rätt modell.** Spara toppmodellen till det som kräver den.
 - **Samla frågor** i ett meddelande.
 
@@ -3080,7 +3113,7 @@ Det var sista kapitlet. Se hur jag själv har gjort i [Mitt system](09-mitt-syst
 
 ---
 Källa: https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/docs/nytt.md
-Granskad: 2026-12-21
+Granskad: 2027-01-01
 
 # Nytt
 
@@ -3097,14 +3130,18 @@ Granskad: 2026-12-21
 
 ### December 2026
 
+- **22 dec: Projekt skriver till varandra** (beta) på Pro, Max och Ultra. Be Claude i ett projekt skicka ett beslut eller en fråga till ett annat. [Källa](https://claude.com/changelog/projects-can-message-each-other)  
+  *För dig:* Du slipper kopiera mellan projekt. Det gäller projekt med koordinator, och Claude frågar första gången. Det som flera projekt ska läsa varje gång hör fortfarande hemma i ett [second brain](04-hur-systemet-vaxer.md#dags-for-ett-second-brain).
 - **21 dec: Opus 5.6 och Sonnet 5.6.** Båda finns på betalplanerna, Sonnet 5.6 även på gratisplanen. [Källa](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)  
   *För dig:* Ditt system behöver inte ändras. Prova med en uppgift där du vet hur svaret ska se ut.
 - **18 dec: Filer genom kopplingar.** Claude kan skicka en fil till en kopplad tjänst och spara filer därifrån, om tjänsten stöder det. [Källa](https://claude.com/changelog/files-now-work-with-connectors)  
   *För dig:* Färre filer att flytta för hand. Claude frågar innan den första filen till varje tjänst. På jobbet slår en ägare på det.
 - **17 dec: Claude Sheets.** Ett kalkylark som du och Claude ändrar i tillsammans. Det rullas ut på alla planer. [Källa](https://claude.com/changelog/claude-sheets-is-generally-available)  
   *För dig:* Ett alternativ till Google Kalkylark och Excel för budget och listor.
+- **16 dec: Flera Google-konton** (beta) på Free, Pro och Max. [Källa](https://claude.com/changelog/connect-multiple-google-accounts)  
+  *För dig:* Skolans och ditt eget konto kan vara kopplade samtidigt. Jobbets konto kopplar du bara om arbetsplatsen tillåter det.
 - **14 dec: Flytta chattar till ett projekt** (beta). Bara egna chattar, till privata projekt i den nya vyn, på Pro, Max och Ultra. [Källa](https://claude.com/changelog/move-chats-into-projects)  
-  *För dig:* Samla det som ligger löst. Det går inte att ångra, så börja med en chatt.
+  *För dig:* Samla det som ligger löst. Det går inte att ångra, och originalet raderas av sig självt tidigast efter 14 dagar. Börja med en chatt.
 - **14 dec: Widget på hemskärmen** (beta) på Pro, Max och Ultra. Be Claude om en. [Källa](https://claude.com/changelog/home-screen-widgets-from-claude)  
   *För dig:* Ett sätt att se läget utan att öppna appen. När den frågar Claude räknas det av din användning.
 
@@ -3124,6 +3161,11 @@ Granskad: 2026-12-21
 Allt som ändras, även det som inte står här, finns i [Claudes ändringslogg](https://claude.com/changelog).
 
 ## I guiden
+
+### Januari 2027
+
+- **1 jan: [Kursprompten fungerar på alla planer](kursprojekt.md#sa-kommer-du-igang).** Med ett gratiskonto, med en mapp på datorn eller i ett projekt med koordinator. Sidan säger nu före prompten vad du behöver och vad länken ber Claude göra.
+- **1 jan: [Manual eller Auto](sakerhet.md#vad-far-en-koppling-lasa-och-gora).** Vilket läge som avgör om Claude frågar innan den skickar något.
 
 ### December 2026
 
@@ -3442,7 +3484,7 @@ Några ord är mina, eller används på ett särskilt sätt här. Söker du mer 
 
 ### AGENTS.md { #agents-md }
 
-**Vad det är:** En öppen konvention för en regelfil i repot, motsvarigheten till CLAUDE.md. Den kom från OpenAI:s Codex och läses i dag av flera kodverktyg innan de börjar arbeta.
+**Vad det är:** En öppen konvention för en regelfil i repot, motsvarigheten till CLAUDE.md. Den kom från OpenAI:s Codex och läses i dag av flera kodverktyg innan de börjar arbeta. Claude Code läser den också, när det inte finns någon CLAUDE.md i mappen eller ovanför.
 
 **Varför det spelar roll här:** Idén är densamma oavsett leverantör: regler som ligger i mappen och följer med den. Skriver du dina regler tydligt går de att flytta mellan verktygen.
 

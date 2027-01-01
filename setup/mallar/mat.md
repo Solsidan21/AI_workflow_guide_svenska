@@ -44,7 +44,7 @@ Föreslå de här först när projektet har använts några veckor och användar
 | Dagen efter, när användaren har godkänt listan | inköpslistan | varor i varukorgen i matbutiken på nätet | användaren granskar korgen, väljer leveranstid och betalar |
 
 - Den första är en vanlig schemalagd uppgift i Claude-appen. Den behöver en koppling till arket (till exempel Google Drive) och, om kalendern ska vara med, till kalendern. Den körs i molnet.
-- Den andra behöver webbläsaren på datorn, eftersom matbutikerna inte har öppna gränssnitt för varukorgen (se Läget nedan). Den kan schemaläggas i Claude in Chrome, men då bara när datorn är vaken och Chrome är öppet, och användaren är själv inloggad i butiken. Den läser bara en lista som användaren har godkänt i arket, och den slutar alltid före betalningen. Många vill hellre säga "fyll korgen" i en tråd när det passar. Föreslå det först.
+- Den andra behöver webbläsaren på datorn, eftersom matbutikerna inte har öppna gränssnitt för varukorgen (se Läget nedan). Den kan gå på schema som en schemalagd uppgift som skapas i Claude-appen på datorn med Require this computer påslaget. Då måste datorn vara vaken och appen öppen, och användaren är själv inloggad i butiken i Chrome. Den läser bara en lista som användaren har godkänt i arket, och den slutar alltid före betalningen. Många vill hellre säga "fyll korgen" i en tråd när det passar. Föreslå det först.
 - Vill användaren hellre ha förslagen i ett morgonbrev än i arket, skriv dem dit i stället.
 
 ### Det som också går att koppla
@@ -83,10 +83,10 @@ Ta reda på själv:
 
 Bygg i början bara det användaren valde, till exempel lagret och fliken Logg, eller veckomenyn. Beställning och schemalagda uppgifter kommer när det andra har använts en tid.
 
-### Läget december 2026: matbutiker och webbläsaren
+### Läget januari 2027: matbutiker och webbläsaren
 
 - De stora svenska matbutikerna har inga öppna gränssnitt för att fylla en varukorg. Det som finns är inofficiella skrapor, och dem använder du inte. Varukorgen fylls därför i webbläsaren på datorn, där användaren själv är inloggad.
-- Claude in Chrome finns i abonnemangen Pro, Max, Team och Enterprise och kan köra schemalagda webbläsaruppgifter (dagligen, veckovis, månadsvis). Chrome måste vara öppet.
+- Claude in Chrome finns i alla betalda abonnemang. På Pro, Max och Ultra ligger schemat inte längre i webbläsartillägget utan i Claudes schemalagda uppgifter: skapa uppgiften i Claude-appen på datorn och slå på Require this computer. Den körs när datorn är vaken och appen är öppen.
 - Schemalagda uppgifter i Claude-appen körs i molnet och når arket och kalendern via kopplingar. Se rutan i README.
 
-Källor: [Get started with Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), läst 8 december 2026, och webbsökning efter öppna API:er hos ICA, Coop och Axfood, 8 december 2026. Kontrollera igen om användaren nämner en butik som säger sig ha en koppling.
+Källor: [Get started with Claude in Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome), läst 1 januari 2027, och webbsökning efter öppna API:er hos ICA, Coop och Axfood, 8 december 2026. Kontrollera igen om användaren nämner en butik som säger sig ha en koppling.
