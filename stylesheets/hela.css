@@ -1,0 +1,54 @@
+/* Startsidan: bilden av ett fullt utbyggt system (diagram/start/hela.html, scripts/build_hela.py).
+   Färg betyder byggsten. Company brain får violett, morgonbrevet mintgrönt eftersom det väntar på dig. */
+:root,[data-md-color-scheme=default]{--cb:#7048c8;--cb-bg:#f3effc;--cb-t:#4b2a9e;--vy-bg:#e9faf3}
+[data-md-color-scheme=slate]{--cb:#9d7bff;--cb-bg:#221a3a;--cb-t:#c9b6ff;--vy-bg:#0f2a22}
+.md-typeset .hela-bild{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card,20px);padding:.7rem}
+.md-typeset .hela-bild svg{display:block;width:100%;height:auto}
+.md-typeset .hela-bild .hela-smal{display:none}
+@media(max-width:44.9375em){.md-typeset .hela-bild .hela-bred{display:none}.md-typeset .hela-bild .hela-smal{display:block}}
+.hela-bild text{font-family:Inter,sans-serif;fill:var(--ink)}
+.hela-bild .ht{font-weight:700}
+.hela-bild .hs{font-size:14.5px;fill:var(--mute)}
+.hela-bild .hs.b{font-weight:600}
+.hela-bild .hb{stroke-width:2;fill:var(--card);stroke:var(--ink)}
+.hela-bild .hb.du{stroke:var(--wait);stroke-width:2.5}
+.hela-bild .hb.proj{fill:var(--proj-bg);stroke:var(--proj);stroke-opacity:.6;stroke-width:1.6}
+.hela-bild .hb.proj.start{stroke-opacity:1;stroke-width:3}
+.hela-bild .hb.sb{fill:var(--sb-bg);stroke:var(--sb)}
+.hela-bild .hb.forv{fill:var(--forv-bg);stroke:var(--forv)}
+.hela-bild .hb.cb{fill:var(--cb-bg);stroke:var(--cb)}
+.hela-bild .hb.vy{fill:var(--vy-bg);stroke:var(--wait)}
+.hela-bild .proj-t,.hela-bild .start-t{fill:var(--proj-t)}
+.hela-bild .sb-t{fill:var(--sb-t)}.hela-bild .forv-t{fill:var(--forv-t)}.hela-bild .cb-t{fill:var(--cb-t)}.hela-bild .vy-t{fill:var(--ink)}
+.hela-bild .mapp{fill:var(--card);stroke:var(--proj);stroke-opacity:.6;stroke-width:1.3}
+.hela-bild .mapp-rad{fill:var(--proj);opacity:.45}
+.hela-bild .region{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:8 6}
+.hela-bild .region-t{font-size:14px;font-weight:600;fill:var(--mute)}
+.hela-bild .chip{fill:var(--soft);stroke:var(--line)}
+.hela-bild .chip.streck{fill:var(--card);stroke:var(--proj);stroke-opacity:.6;stroke-dasharray:5 4}
+.hela-bild .hl{fill:none;stroke-width:2}
+.hela-bild .hl.read{stroke:var(--mute);stroke-opacity:.7;stroke-dasharray:6 4}
+.hela-bild .hl.own{stroke:var(--forv);stroke-width:4;stroke-linecap:round}
+.hela-bild .hl.you{stroke:var(--wait);stroke-dasharray:6 5}
+.hela-bild .nr circle{fill:var(--ink)}
+.hela-bild .nr text{fill:var(--bg);font-size:14px;font-weight:700}
+/* Tänds i tur och ordning: ett projekt först, sedan resten. Allt syns redan svagt. */
+.hela-bild.spela .d2,.hela-bild.spela .d3,.hela-bild.spela .d4{animation:hela-tand .8s ease both}
+.hela-bild.spela .d2{animation-delay:1s}.hela-bild.spela .d3{animation-delay:2s}.hela-bild.spela .d4{animation-delay:3s}
+@keyframes hela-tand{from{opacity:.12}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hela-bild.spela .d2,.hela-bild.spela .d3,.hela-bild.spela .d4{animation:none}}
+/* Texten runt bilden */
+.md-typeset ol.hela-steg{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.35rem 1rem;grid-template-columns:repeat(2,minmax(0,1fr));counter-reset:hs}
+@media(max-width:30em){.md-typeset ol.hela-steg{grid-template-columns:minmax(0,1fr)}}
+.md-typeset ol.hela-steg li{margin:0!important;padding-left:1.7rem;position:relative;font-size:.68rem;line-height:1.45;color:var(--mute);counter-increment:hs}
+.md-typeset ol.hela-steg li::before{content:counter(hs);position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;font-size:.62rem;display:flex;align-items:center;justify-content:center}
+.md-typeset .hela-steg b{color:var(--ink)}
+.md-typeset .hela-rad{font-size:.75rem;margin:.7rem 0 0;padding:.6rem .8rem;border-radius:var(--r-inner,14px);background:var(--proj-bg);color:var(--ink)}
+.md-typeset .hela-rad b{color:var(--proj-t)}
+/* Variant A: eget band under titeln */
+.md-typeset .hela-band{display:grid;gap:1rem 2rem;align-items:center;margin:.4rem 0 1.4rem}
+@media(min-width:60em){.md-typeset .hela-band{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr)}}
+.md-typeset .hela-band h2{margin:0 0 .3em;font-size:1.3rem}
+.md-typeset .hela-band p{font-size:.78rem;margin:.4em 0}
+/* Variant B: bilden tar högerspalten, lite bredare än förut */
+@media(min-width:60em){.md-typeset .topp:has(.hela-bild){grid-template-columns:minmax(0,.62fr) minmax(0,1.5fr);gap:0 2rem}}

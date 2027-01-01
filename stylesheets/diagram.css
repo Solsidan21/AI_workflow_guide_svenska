@@ -1,0 +1,174 @@
+/* Diagram i guiden: inline-SVG som följer sajtens färger och mörkt läge */
+.md-typeset .diagram{margin:1.6em 0;display:grid;gap:1.2rem 1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.md-typeset .diagram figure{margin:0;width:100%;display:flex;flex-direction:column;align-items:stretch;gap:.4rem}
+.md-typeset .diagram svg{width:100%;height:auto;display:block;background:var(--soft);border-radius:var(--r-inner,14px);color:var(--ink)}
+.md-typeset .diagram figure{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card,20px);padding:.6rem;box-sizing:border-box}
+.md-typeset .diagram figcaption{font-size:.7rem;line-height:1.45;text-align:left;max-width:none;margin:.2rem .2rem .1rem;font-style:normal;color:var(--mute)}
+.md-typeset .diagram figcaption b{display:block;font-size:.8rem;color:var(--md-default-fg-color)}
+.md-typeset .diagram .step{font-size:.6rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.md-typeset .diagram figure.valfri{border:1.5px dashed var(--line);background:transparent}
+.md-typeset .diagram-kalla{font-size:.64rem;color:var(--md-default-fg-color--light);margin-top:-.6em}
+/* Färger inne i SVG */
+.diagram svg .box{fill:var(--card);stroke:var(--ink);stroke-width:1.5}
+.diagram svg .rule{stroke:currentColor;stroke-width:2}
+.diagram svg .read{stroke:var(--mute);stroke-width:2.2;stroke-dasharray:6 4;fill:none}
+.diagram svg .prop{stroke:var(--forv);stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round;fill:none}
+.diagram svg .own{stroke:var(--forv);stroke-width:4;fill:none;stroke-linecap:round}
+.diagram svg .faint{stroke:var(--md-default-fg-color--lighter);stroke-width:1.6;stroke-dasharray:5 4;fill:none}
+.diagram svg text{fill:var(--ink);font-family:Inter,var(--md-text-font-family,sans-serif)}
+.diagram svg .t{font-size:14px;font-weight:700}
+.diagram svg .tb{font-size:15px;font-weight:800}
+.diagram svg .s{font-size:12px;fill:var(--mute)}
+.diagram svg .acc{fill:var(--red)}
+.diagram svg .pri{fill:var(--red)}
+.diagram svg .bar{fill:var(--ink)}
+.md-typeset .diagram.bred{grid-template-columns:minmax(0,1fr)}
+.md-typeset .diagram{--diagram-bal:var(--red)}
+
+.diagram svg .bal{stroke:var(--diagram-bal)}
+.diagram svg .balt{fill:var(--diagram-bal)}
+.diagram svg .rule{stroke:currentColor}
+.md-typeset .diagram.varv{grid-template-columns:minmax(0,22rem) minmax(0,1fr);align-items:center}
+@media(max-width:44em){.md-typeset .diagram.varv{grid-template-columns:minmax(0,1fr)}}
+.md-typeset .diagram .faser{display:grid;gap:.7rem;font-size:.75rem}
+.md-typeset .diagram .faser div{border-left:4px solid var(--md-default-fg-color);padding-left:.7rem}
+.md-typeset .diagram .faser div.b{border-left-color:var(--diagram-bal)}
+.md-typeset .diagram .faser b{display:block}
+.diagram svg .balf{fill:var(--diagram-bal)}
+.diagram svg .gate{fill:var(--card);stroke:var(--diagram-bal);stroke-width:2.2}
+.diagram svg .lane0{fill:var(--lane)}
+.diagram svg .lane1{fill:transparent}
+.diagram svg .databg{fill:var(--card)}
+.md-typeset .diagram .scroll{overflow-x:auto}
+.md-typeset .diagram .scroll svg{min-width:34rem}
+.md-typeset .diagram.tre{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:1rem}
+
+
+/* Stora ritningar i artefaktstil: SVG i naturlig storlek, skrollas på smala skärmar */
+.md-typeset .fig{margin:1.4em 0 1.8em;border:1px solid var(--line);border-radius:var(--r-card,20px);padding:.9rem}
+.md-typeset .fig .scroll{overflow-x:auto;padding-bottom:6px}
+.md-typeset .fig svg{display:block;width:100%;height:auto;min-width:var(--min,860px);max-width:var(--max,none)}
+.md-typeset .fig svg text{font-family:Inter,sans-serif;fill:var(--ink)}
+.md-typeset .fig figcaption,.md-typeset .fig .cap{font-size:.72rem;color:var(--mute);margin:.5rem 0 0;max-width:80ch;text-align:left;font-style:normal}
+.md-typeset .fig figcaption b{color:var(--ink);display:block;font-size:.8rem}
+.md-typeset .legend{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.7rem;align-items:center;margin:.2rem 0 .6rem}
+.md-typeset .legend span{display:inline-flex;gap:.4rem;align-items:center}
+.md-typeset .legend svg{min-width:0;width:auto;display:inline}
+.md-typeset .regler3{display:grid;gap:.8rem 1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));margin:1.2em 0}
+.md-typeset .regler3>div{background:var(--soft);border-radius:var(--r-inner,14px);padding:.7rem .9rem;font-size:.75rem}
+.md-typeset .regler3 b{display:block;font-size:.85rem}
+/* Matrisen i sex faser */
+.md-typeset .mx{display:grid;grid-template-columns:8rem repeat(6,minmax(9rem,1fr));min-width:58rem;border:1px solid var(--line);border-radius:var(--r-inner,14px);overflow:hidden;font-size:.68rem;line-height:1.45}
+.md-typeset .mx>div{padding:.5rem;border-bottom:1px solid var(--line)}
+.md-typeset .mx .rh{font-weight:700;background:var(--soft)}
+.md-typeset .mx .rh small{display:block;font-weight:400;color:var(--mute)}
+.md-typeset .mx .ph{font-weight:600;font-size:.78rem;font-family:'Inter Tight',sans-serif;background:var(--soft)}
+.md-typeset .mx .ph i{display:block;font-style:normal;font-weight:600;font-size:.62rem;color:var(--mute)}
+.md-typeset .mx .you{border-left:3px solid var(--red)}
+.md-typeset .mx .grp{border-left:3px dashed var(--ink);background:var(--soft)}
+.md-typeset .mx .gate{color:var(--red);font-weight:600}
+.md-typeset .mx .gate::before{content:"◆ "}
+.md-typeset .mx .where,.md-typeset .mx .ex{color:var(--mute)}
+.md-typeset .mx .ex{font-style:italic}
+.md-typeset .mxscroll{overflow-x:auto;margin:1em 0}
+
+/* Byggstenarnas färger i diagrammen */
+.diagram svg .box.proj{fill:var(--proj-bg);stroke:var(--proj)}
+.diagram svg .box.sb{fill:var(--sb-bg);stroke:var(--sb)}
+.diagram svg .box.forv{fill:var(--forv-bg);stroke:var(--forv)}
+.diagram svg .proj-t{fill:var(--proj-t)}
+.diagram svg .sb-t{fill:var(--sb-t)}
+.diagram svg .forv-t{fill:var(--forv-t)}
+
+/* Rörelse: flöde längs linjer som läser eller föreslår */
+@keyframes flode{to{stroke-dashoffset:-20}}
+@keyframes flode2{to{stroke-dashoffset:-12}}
+.diagram svg .read{animation:flode 1.2s linear infinite}
+.diagram svg .prop{animation:flode2 1.4s linear infinite}
+.fig svg [stroke-dasharray="6 4"]{animation:flode 1.2s linear infinite}
+
+/* Rörelse: stegen tänds ett i taget, i den ordning det skaver */
+@keyframes tand{0%{opacity:.3}5%,93%{opacity:1}100%{opacity:.3}}
+.md-typeset .diagram.steg figure{animation:tand 9s ease-out infinite both}
+.md-typeset .diagram.steg figure:nth-child(2){animation-delay:1.6s}
+.md-typeset .diagram.steg figure:nth-child(3){animation-delay:3.2s}
+.md-typeset .diagram.steg figure:nth-child(4){animation-delay:4.8s}
+
+/* Rörelse: bitar går från utspritt till ordning, grå blir projektets blå */
+.md-typeset .ordning{position:relative;height:220px;container-type:inline-size;border-radius:var(--r-card,20px);background:var(--soft);overflow:hidden;margin:1.6em 0 .6em}
+.md-typeset .ordning .lbl{position:absolute;left:4%;top:.8rem;font-size:.66rem;font-weight:600;color:var(--mute)}
+.md-typeset .ordning .projekt{position:absolute;left:52%;right:4%;top:36px;height:150px;border-radius:var(--r-inner,14px);background:var(--card);border:1px solid var(--line)}
+.md-typeset .ordning .projekt b{position:absolute;left:.9rem;top:.6rem;font-size:.72rem}
+.md-typeset .ordning .sort{position:absolute;top:154px;font-size:clamp(.5rem,1.5cqw,.62rem);font-weight:600;color:var(--proj-t)}
+.md-typeset .ordning i{position:absolute;width:clamp(6px,1.7cqw,12px);aspect-ratio:1;border-radius:3px;background:var(--c);animation:ordna 5s cubic-bezier(.6,0,.2,1) infinite alternate}
+@keyframes ordna{0%,12%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));background:#b7bfcc}60%,100%{transform:none;background:var(--c)}}
+
+/* Varvdiagrammet (scripts/build_varv.py) */
+.md-typeset .varv-bild{margin:1.4em auto 1.8em;max-width:34rem;text-align:center}
+.md-typeset .varv-bild svg{display:block;width:100%;height:auto}
+.md-typeset .varv-bild figcaption{font-size:.74rem;color:var(--mute);max-width:30rem;margin:.4em auto 0}
+.md-typeset .varv-bild figcaption b{display:block;color:var(--ink);font-size:.85rem}
+.varv{fill:none;stroke-width:5;stroke-linecap:round}
+.varv-p{stroke:var(--proj);fill:var(--proj)}.varv-s{stroke:var(--sb);fill:var(--sb)}.varv-f{stroke:var(--forv);fill:var(--forv)}
+path.varv{fill:none}
+.varv-spets{fill:var(--forv)}
+.varv-prick{stroke:var(--bg);stroke-width:3}
+.varv-etikett{font:600 17px Inter,system-ui,sans-serif;stroke:none}
+.varv-steg{font:600 17px Inter,system-ui,sans-serif;fill:var(--ink)}
+.varv-motvikt{fill:var(--mute)}
+.varv-liten{font:500 14px Inter,system-ui,sans-serif;fill:var(--mute)}
+.varv-svag{opacity:.28}
+.md-typeset .varv-bild.liten{margin:0;max-width:none}
+.md-typeset .varv-bild.liten .varv-etikett{font-size:26px}
+.md-typeset .varv-bild.liten .varv{stroke-width:9}
+.md-typeset .nasta-varv{display:grid;gap:1rem 1.6rem;align-items:center;background:var(--proj-bg);border-radius:var(--r-card,20px);padding:1.2rem 1.4rem;margin:1.2rem 0}
+@media(min-width:45em){.md-typeset .nasta-varv{grid-template-columns:minmax(0,15rem) minmax(0,1fr)}}
+.md-typeset .nasta-varv p{margin:.3em 0}
+.varv-etikett{paint-order:stroke;stroke:var(--bg)!important;stroke-width:7px;stroke-linejoin:round}
+.md-typeset .nasta-varv .varv-etikett{stroke:var(--proj-bg)!important}
+
+/* Så växer det: mappar med innehållet synligt, ett steg i taget (scripts/build_stegen.py, stegen.js) */
+.md-typeset .stegen{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:8px;max-width:36rem;margin:1.2rem 0}
+.md-typeset .stegen .st-rubrik{margin:4px 6px 0;font:600 1rem/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
+.stegen .st-yta{position:relative;background:var(--soft);border-radius:14px;overflow:hidden}
+.stegen .st-yta>svg{width:100%;max-height:320px;height:auto;display:block;margin:0 auto;transition:opacity .4s}
+.stegen text{font-family:Inter,system-ui,sans-serif;fill:var(--ink)}
+.stegen .st-lag{opacity:0;transition:opacity .6s ease,transform .7s cubic-bezier(.3,.7,.2,1);transform:translateY(10px);transform-box:fill-box}
+.stegen[data-steg="1"] .st-s1,.stegen[data-steg="2"] .st-s2,.stegen[data-steg="3"] .st-s3{opacity:1;transform:none}
+.st-f{stroke-width:1.6}.st-f-proj{fill:var(--proj-bg);stroke:var(--proj)}.st-f-sb{fill:var(--sb-bg);stroke:var(--sb)}.st-f-forv{fill:var(--forv-bg);stroke:var(--forv)}
+.st-tab-proj{fill:var(--proj)}.st-tab-sb{fill:var(--sb)}.st-tab-forv{fill:var(--forv)}
+.stegen .st-h-proj{fill:var(--proj-t)}.stegen .st-h-sb{fill:var(--sb-t)}.stegen .st-h-forv{fill:var(--forv-t)}
+.st-hd{font-size:15px;font-weight:700}.st-14{font-size:14px}.st-12{font-size:12px}.st-fil{font-size:13px}.st-b{font-weight:600}
+.stegen .st-sm{font-size:11.5px;fill:var(--mute)}
+.stegen .st-sm.st-h-forv{fill:var(--forv-t)}
+.st-doc{fill:var(--card);stroke:var(--mute);stroke-width:1.2}
+.st-read{stroke:var(--mute);stroke-width:2;stroke-dasharray:5 4;fill:none}
+.st-own{stroke:var(--forv);stroke-width:3.5;fill:none;stroke-linecap:round}
+.st-prop{stroke:var(--forv);stroke-width:2;stroke-dasharray:2 4;stroke-linecap:round;fill:none}
+.st-ovan{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:6 4}
+.st-forslag{fill:var(--forv-bg)}
+.stegen .st-varv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0;pointer-events:none;transition:opacity .35s}
+.stegen .st-varv svg{width:56px;height:56px}
+.stegen .st-varv span{font-weight:600;font-size:15px}
+.stegen .st-varv small{font-size:13px;color:var(--mute)}
+.st-ring{fill:none;stroke-width:4;stroke-linecap:round}.st-ring-a{stroke:var(--ink)}.st-ring-b{stroke:var(--mute)}
+.st-pil{fill:none;stroke:var(--mute);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.stegen.varvar .st-varv{opacity:1}
+.stegen.varvar .st-yta>svg{opacity:.05}
+.stegen.varvar .st-varv svg{animation:st-snurr 1.3s ease-in-out}
+@keyframes st-snurr{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.md-typeset .stegen .st-bild{margin:0 6px;font-size:.78rem;line-height:1.45;color:var(--mute);min-height:2.9em}
+.md-typeset .stegen .st-bild b{color:var(--ink)}
+.stegen .st-knappar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:0 2px}
+.stegen .st-knappar button{font:600 13px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer;display:flex;gap:7px;align-items:center}
+.stegen .st-knappar button i{width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.5}
+.stegen .st-knappar button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.stegen .st-knappar button[aria-pressed=true] i{opacity:1}
+.stegen .st-knappar button[data-n="1"][aria-pressed=true] i{background:var(--proj)}
+.stegen .st-knappar button[data-n="2"][aria-pressed=true] i{background:var(--sb)}
+.stegen .st-knappar button[data-n="3"][aria-pressed=true] i{background:var(--forv)}
+.stegen .st-knappar .st-igen{margin-left:auto;border:0;padding:0 6px;text-decoration:underline;text-underline-offset:3px}
+.stegen .st-knappar button:focus-visible{outline:2px solid var(--proj);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.stegen .st-lag,.stegen .st-yta>svg,.stegen .st-varv{transition:none}.stegen.varvar .st-varv svg{animation:none}}
+.md-typeset .vaxer-sa{display:grid;gap:.6rem 1.8rem;align-items:center}
+@media(min-width:60em){.md-typeset .vaxer-sa{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.md-typeset .vaxer-sa .stegen{margin:0}}

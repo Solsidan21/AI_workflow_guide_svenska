@@ -1,0 +1,13 @@
+/* Sidan Skillnaden: två chattar bredvid varandra, förr och nu */
+.md-typeset .sk-chattar{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.2rem 0 .4rem}
+.md-typeset .sk-chatt{margin:0;padding:.9rem .9rem 1rem;border-radius:var(--r-card);border:1px solid var(--line);background:var(--soft);display:flex;flex-direction:column;gap:.5rem}
+.md-typeset .sk-nu{background:var(--proj-bg);border-color:transparent}
+.md-typeset .sk-chatt figcaption{font-size:.62rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--mute);margin:0 0 .2rem;text-align:left}
+.md-typeset .sk-nu figcaption{color:var(--proj-t)}
+.md-typeset .sk-chatt p{margin:0;text-align:left;font-size:.68rem;line-height:1.5;padding:.5rem .7rem;border-radius:14px;max-width:92%}
+.md-typeset .sk-du{align-self:flex-end;background:var(--ink);color:var(--bg);border-bottom-right-radius:4px}
+.md-typeset .sk-ai{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.md-typeset .sk-fore .sk-du{background:#5b6475}
+.md-typeset .sk-fil{display:inline-block;padding:0 .35em;border-radius:var(--r-chip);background:rgba(255,255,255,.18);font-family:var(--md-code-font)}
+.md-typeset .sk-nu .sk-du{font-size:.8rem}
+@media (max-width:700px){.md-typeset .sk-chattar{grid-template-columns:1fr}}
