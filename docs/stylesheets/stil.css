@@ -99,6 +99,9 @@
 .md-typeset .startprompt p{color:#c9cfdb}
 .md-typeset .startprompt a{color:#9db6ff}
 .md-typeset .startprompt pre{background:rgba(255,255,255,.05);border-radius:var(--r-inner)}
+.md-typeset .startprompt.sp-klar .md-clipboard,.md-typeset .startprompt.sp-klar .md-code__nav{display:none}
+.md-typeset .startprompt .sp-efter{font-size:.74rem;margin:.6rem 0 0}
+.md-typeset .startprompt .sp-efter:empty{display:none}
 .md-main__inner:has(.startprompt) .md-content{max-width:46rem;margin:0 auto}
 .md-typeset .wrap pre code{white-space:pre-wrap;word-break:break-word}
 

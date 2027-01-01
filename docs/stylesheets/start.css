@@ -84,6 +84,8 @@
 /* Prompterna har egna knappar, Materials kopieringsikon låg ovanpå texten */
 .md-typeset .st .md-code__nav{display:none}
 .st-kop,.st-kop:hover{background:var(--wait);color:#06281d;margin-top:.8rem}
+.md-typeset .st-fil{font-size:.74rem;line-height:1.5;color:#c9cfdb;margin:.8rem 0 0!important}
+.md-typeset .st-gor .st-krav{font-size:.84rem;line-height:1.5;color:#c9cfdb;max-width:40rem;margin:0 0 1.2rem!important}
 .md-typeset .st-efter{font-size:.78rem;color:#c9cfdb;margin:.7rem 0 0!important;min-height:2.4em}
 
 /* Andra vägar in, och vem som står bakom */

@@ -31,7 +31,7 @@
         kopiera(kod.textContent.trim(), function () {
           b.textContent = "Kopierad";
           setTimeout(function () { b.textContent = text; }, 2000);
-          if (efter) efter.innerHTML = 'Nu: <a href="https://claude.ai/projects">öppna Claude</a>, skapa projektet och klistra in i en ny chatt där.';
+          if (efter) efter.innerHTML = 'Nu: <a href="https://claude.ai/projects">öppna Claude</a>, skapa projektet och klistra in i en ny chatt där. Är projektet ett enda långt samtal, klistra in den i det.';
           rot.querySelectorAll(".st-steg li:first-child").forEach(function (l) { l.classList.add("nasta"); });
         }, function () {
           var d = b.closest(".st-vag"); if (d && d.querySelector("details")) d.querySelector("details").open = true;

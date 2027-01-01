@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 hide:
   - navigation
   - toc
@@ -127,13 +127,14 @@ hide:
 <button type="button" data-omr="foretag" aria-pressed="false">Eget företag</button>
 <button type="button" data-omr="privat" aria-pressed="false">Privatlivet</button>
 </div>
+<p class="st-krav">Det går med ett gratiskonto. Då laddar du upp filerna själv. Har du Pro, skapa projektet i <a href="https://claude.ai/download">Claude-appen på en dator</a>. Där kan Claude läsa en mapp på datorn, och Claude visar hur du kopplar den.</p>
 <div data-for="plugget">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Skapa ett projekt</b> i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter kursen. Lägg inte in något mer.</li>
+<div><ol class="st-steg"><li><b>Skapa ett projekt</b> i Claude, helst vid en dator, och döp det efter kursen. Lägg inte in något mer.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i kursen och lärosätet.</li>
-<li><b>Logga in på lärplattformen</b> när Claude ber om det och klicka på länkarna du får. Skriv "klar", så sorterar Claude filerna medan du gör annat.</li>
+<li><b>Hämta filerna.</b> Claude säger vilka. Du loggar in själv på lärplattformen och laddar ned dem. Skriv "klar", så skriver Claude om dem till text.</li>
 </ol>
-<p class="st-klart">När det är klart ligger hela kursen som text i en mapp och Claude vet hur den examineras. <a href="kursprojekt/">Se hur ett kursprojekt ser ut inifrån</a></p></div>
+<p class="st-klart">Första gången läses allt material, så välj en stund när du inte behöver Claude till annat. Sedan ligger den som text i projektet och Claude vet hur den examineras. <a href="kursprojekt/">Se hur ett kursprojekt ser ut inifrån</a></p></div>
 <div class="st-prompt">
 <pre><code id="p-plugget">Hjälp mig sätta upp det här projektet för en kurs. Läs och följ instruktionerna här:
 https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setup/kursprojekt.md
@@ -141,6 +142,7 @@ https://raw.githubusercontent.com/Solsidan21/AI_workflow_guide_svenska/main/setu
 Kursen:
 Lärosäte:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-plugget">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/kursprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur kursen sätts upp. Claude läser det du laddar upp, mappar du godkänner och kursens sidor när du har loggat in. Den frågar aldrig efter lösenordet.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
@@ -161,12 +163,13 @@ Bakgrund:
 - Uppdraget, kunden eller rollen:
 - Arbetsplatsens regler för AI, om jag vet dem:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-jobbet">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
 <div data-for="foretag">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Välj ett arbetsflöde</b>, det som tar mest tid. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter flödet.</li>
+<div><ol class="st-steg"><li><b>Välj ett arbetsflöde</b>, det som tar mest tid. Skapa ett projekt i Claude och döp det efter flödet.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.</li>
 <li><b>Svara på frågorna.</b> Claude frågar hur ni gör i dag och säger vad du ska samla.</li>
 </ol>
@@ -181,12 +184,13 @@ Bakgrund:
 - Uppgifter: (till exempel löpande bokföring, fakturering, moms)
 - Arbetsflödet:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-foretag">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>
 <div data-for="privat">
 <div class="st-gor-rutnat">
-<div><ol class="st-steg"><li><b>Välj ett område</b>: jobbsök, mat eller pengar. Skapa ett projekt i <a href="https://claude.ai/download">Claude-appen på datorn</a> och döp det efter området.</li>
+<div><ol class="st-steg"><li><b>Välj ett område</b>: jobbsök, mat eller pengar. Skapa ett projekt i Claude och döp det efter området.</li>
 <li><b>Klistra in prompten</b> i en ny chatt i projektet. Fyll i området och vad du vill ha hjälp med.</li>
 <li><b>Svara på frågorna.</b> Claude frågar hur du gör i dag och säger vad du ska samla.</li>
 </ol>
@@ -200,6 +204,7 @@ Bakgrund:
 - Området: (Karriär, Vardag eller Privatekonomi)
 - Det jag vill ha hjälp med:</code></pre>
 <button type="button" class="st-knapp st-kop" data-kopiera="p-privat">Kopiera prompten</button>
+<p class="st-fil">Länken är <a href="https://github.com/Solsidan21/AI_workflow_guide_svenska/blob/main/setup/fokusprojekt.md">en vanlig text på svenska</a> som säger åt Claude hur projektet sätts upp. Claude ändrar inte dina original och frågar innan den ändrar i ett projekt du redan använder.</p>
 <p class="st-efter" aria-live="polite"></p></div>
 </div>
 </div>

@@ -96,7 +96,7 @@ Samma varv återkommer i alla projekt: [Varven](05-varven.md).
 ## Så kommer du igång
 
 1. **Välj ett arbetsflöde.** Det som tar mest tid eller där misstag kostar mest. Bara ett.
-2. **Skapa ett projekt** i [Claude-appen på datorn](https://claude.ai/download) och döp det efter arbetsflödet. Inga filer eller instruktioner.
+2. **Skapa ett projekt** i Claude, helst vid en dator, och döp det efter arbetsflödet. Inga filer eller instruktioner.
 3. **Klistra in prompten** i en ny chatt i projektet. Stryk det som inte stämmer och fyll i resten.
 
 Har du redan ett projekt? Skriv "redan i bruk". Claude frågar innan den ändrar något.

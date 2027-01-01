@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 09: Modellerna och tröskeln
@@ -34,7 +34,7 @@ Claude-appen, ChatGPT och Claude Code är produkter. Under dem ligger modeller. 
 
 Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är beräkningen som äter av gränsen. Jag börjar lågt och går upp när resultatet inte räcker. Anthropic rekommenderar Opus som standard, så har du utrymme är det inget fel att ligga högre.
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - **Modeller:** Claude Haiku 5.5, Sonnet 5.6 och Opus 5.6, de två sista från den 21 december. Mythos-nivån finns publikt som Claude Fable 5.2. Anthropic rekommenderar att börja med Opus för det mesta.
     - **API-pris per miljon tokens (indata / utdata):** Haiku 5.5 från 0,10 / 0,50 dollar (dyrare över 100 000 tokens), Sonnet 5.6 2 / 10, Opus 5.6 4 / 20 och Fable 5.2 8 / 40 dollar.
     - **Fable per plan:** finns inte på Free. På Pro körs den mot usage credits, alltså extra betalning. På Max och Ultra ingår den, och du kan lägga upp till hälften av veckogränsen på Fable utan extra kostnad. Den delen är ingen extra kvot utan en del av samma veckogräns.
@@ -43,14 +43,14 @@ Toppnivån kostar fyra gånger så mycket per token som Sonnet, och det är ber�
 
 ## Motsvarigheter hos OpenAI och Google
 
-I ChatGPT följer modellen mest av planen. Google har Gemini Pro och Flash. Trappan med en billig, en mellan och en dyr nivå är det som består.
+I ChatGPT följer modellen mest av planen. Google har också flera nivåer i Gemini. Trappan med en billig, en mellan och en dyr nivå är det som består.
 
-!!! info "Läget december 2026: ChatGPT"
-    Enligt OpenAIs hjälpsida drivs de betalda planerna av GPT-6 Sol, medan Free och Go får GPT-5.6 Luna. Pro har dessutom GPT-6 Pro. Källa: [help.openai.com](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). Namnen byts ofta, så räkna med att det här är inaktuellt snart.
+!!! info "Läget januari 2027: ChatGPT"
+    Plus, Pro, Business och Enterprise får GPT-6 Sol, medan Free och Go får den mindre Luna. OpenAIs egna sidor säger olika om det är [GPT-6 Luna](https://openai.com/index/gpt-6-for-everyone/) eller [GPT-5.6 Luna](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt). GPT-6 Pro finns på Pro, Business och Enterprise. Namnen byts ofta, så räkna med att det här är inaktuellt snart.
 
 ## Vad benchmarks säger och inte säger
 
-Tester som SWE-bench och GPQA ger en grov bild. Nära taket blir skillnaderna brus, frågor kan ha läckt in i träningsdata och bolagen väljer själva vilka siffror de visar. I en sammanställning från Artificial Analysis i oktober 2026 låg de fyra främsta inom två poäng. Det stora glappet låg mellan slutna och öppna modeller.
+Tester som SWE-bench och GPQA ger en grov bild. Nära taket blir skillnaderna brus, frågor kan ha läckt in i träningsdata och bolagen väljer själva vilka siffror de visar. När Artificial Analysis bytte version på sitt index i [oktober 2026](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5) låg de tre främsta inom tre poäng, 58, 57 och 55. Glappet till den bästa öppna modellen gick samtidigt från 3 till 12 poäng. Hur testet är byggt avgör alltså mycket av bilden.
 
 ??? begrepp "Begrepp: Benchmark"
     --8<-- "benchmark.md"
@@ -77,10 +77,10 @@ Claude började som en chatt. Sedan november 2024 har det byggts mycket runt den
     - 14 juli 2025: [Katalogen över connectors](https://claude.com/blog/connectors-directory) öppnas i Claude, så att du kopplar en tjänst med ett klick.
     - 25 augusti 2025: [Claude in Chrome](https://claude.com/blog/claude-for-chrome) börjar testas med ett begränsat antal användare.
     - 16 oktober 2025: [Skills](https://claude.com/blog/skills) kommer, mappar med instruktioner och skript som Claude hämtar vid behov.
-    - 12 januari 2026: Cowork släpps som förhandsversion i Claude-appen på datorn, först för Max på Mac och några dagar senare för Pro. Källa: [Anthropics versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes).
-    - 25 februari 2026: Schemalagda uppgifter kommer till Cowork, enligt samma [versionsanteckningar](https://support.claude.com/en/articles/12138966-release-notes), och [hjälpsidan](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) beskriver hur de fungerar.
-    - 9 april 2026: Cowork blir allmänt tillgängligt på Mac och Windows, enligt versionsanteckningarna.
-    - 16 september 2026: Cowork och chatten slås ihop till en och samma Claude-app, och namnet Cowork försvinner som egen produkt. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
+    - 12 januari 2026: Cowork släpps som förhandsversion i Claude-appen på datorn, först för Max på Mac och några dagar senare för Pro. Källa: Anthropics versionsanteckningar, lästa i december 2026. Länken dit går nu till [ändringsloggen](https://claude.com/changelog), som inte går så långt tillbaka.
+    - 25 februari 2026: Schemalagda uppgifter kommer till Cowork, enligt samma versionsanteckningar, och [hjälpsidan](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) beskriver hur de fungerar.
+    - 9 april 2026: Cowork blir [allmänt tillgängligt](https://claude.com/blog/cowork-for-enterprise) på Mac och Windows, på alla betalplaner.
+    - 16 september 2026: Cowork och chatten slås ihop till en och samma Claude-app, först på Pro, Max och Ultra. En del organisationer har fortfarande Cowork för sig. Enligt [inlägget](https://claude.com/blog/cowork-is-now-claude) var det frustrerande att behöva avgöra var en uppgift hörde hemma.
 
 ## Används modellerna för att bygga sig själva?
 

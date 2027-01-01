@@ -37,17 +37,17 @@ Uppgiften skickar aldrig rapporten. Användaren läser utkastet, rättar och ski
 Det kräver tre saker, och saknas någon av dem föreslår du inte uppgiften:
 
 1. **Arbetsplatsen tillåter det.** Att en AI läser jobbets mejl och kalender är något arbetsplatsen bestämmer, inte användaren.
-2. **En koppling finns.** På Team och Enterprise ska en ägare av organisationen i Claude slå på kopplingen innan användaren kan logga in i den. För Microsoft 365 behöver också en administratör hos arbetsplatsen godkänna den en gång.
+2. **En koppling finns.** På Team och Enterprise måste kopplingen vara påslagen i organisationen innan användaren kan logga in i den. Är den inte det slår en ägare på den. För Microsoft 365 behöver också en administratör hos arbetsplatsen godkänna den en gång.
 3. **Projektet ligger i det konto som kopplingen hör till.** Jobbets mejl kopplas inte till ett privat konto om arbetsplatsen inte uttryckligen tillåter det.
 
 Går det inte, fungerar samma flöde för hand: användaren klistrar in veckans anteckningar eller punkter i en chatt i projektet på fredag, och Claude skriver utkastet. Det är ofta där man ska börja ändå.
 
-### Läget december 2026: kopplingar till jobbets mejl och kalender
+### Läget januari 2027: kopplingar till jobbets mejl och kalender
 
-- **Microsoft 365** (Outlook, kalender, SharePoint, OneDrive, Teams) finns i alla abonnemang. På Team och Enterprise slår en ägare på den i organisationens inställningar, och en global administratör i Microsoft Entra godkänner den en gång. Den läser bara det användaren själv kommer åt. Ett jobbkonto kan läsa, och skriva först när administratören har godkänt det också. Ett privat Microsoft-konto kopplar användaren själv (Outlook, kalender och egen OneDrive, inte Teams eller SharePoint).
-- **Google Workspace** (Gmail, Kalender, Drive) finns för alla. På Team och Enterprise måste en ägare slå på kopplingarna innan användarna kan logga in. Gmail kan skicka mejl och Kalender kan skapa händelser, och utanför auto-läge frågar Claude före varje sådan åtgärd.
+- **Microsoft 365** (Outlook, kalender, SharePoint, OneDrive, Teams) finns i alla abonnemang. På Team och Enterprise slår en ägare på den i organisationens inställningar, och en global administratör i Microsoft Entra godkänner den en gång. Den läser bara det användaren själv kommer åt. Ett jobbkonto kan skriva, till exempel skicka mejl, när skrivverktygen är på. Det är de från början hos organisationer som lade till kopplingen efter den 9 november 2026. Administratören kan stänga av dem. Ett privat Microsoft-konto kopplar användaren själv (Outlook, kalender och egen OneDrive, inte Teams eller SharePoint).
+- **Google Workspace** (Gmail, Kalender, Drive) finns för alla. På Team och Enterprise är de ofta på för nya organisationer, annars slår en ägare på dem. Gmail kan skicka mejl och Kalender kan skapa händelser. Som standard frågar Claude före varje sådan åtgärd utanför läget Auto. Skriv därför in i instruktionerna att inget skickas utan användarens ja, och låt schemalagda uppgifter bara skriva utkast.
 
-Källor: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), lästa 21 december 2026.
+Källor: [Set up the Microsoft 365 connector](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector) och [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), lästa 1 januari 2027.
 
 ### Det som också går att koppla
 

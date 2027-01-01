@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Dina uppgifter och säkerhet
@@ -7,7 +7,7 @@ granskad: 2026-12-21
 *Vad Claude sparar, vad en koppling får göra och vad du aldrig lägger in. För dig som enskild användare. Det här är inte juridisk rådgivning.*
 
 !!! abstract "Kort version"
-    - Du bestämmer själv om dina privata chattar får användas för att förbättra modellerna. Titta på inställningen en gång.
+    - Dina privata chattar kan användas för att förbättra modellerna när inställningen är på. Titta på den en gång, och stäng av den om du inte vill.
     - En koppling kan det du kan: läsa, och ofta även skicka och ändra. Koppla bara det du behöver.
     - Lösenord, nycklar, BankID och andras känsliga uppgifter hör inte hemma i en chatt, ett projekt eller ett repo.
     - Tvåstegsverifiering på mejlen och GitHub. Repon med privat innehåll är privata.
@@ -21,19 +21,26 @@ Det beror på vilket konto du sitter i.
 
 | | Eget konto (Free, Pro, Max, Ultra) | Jobbets konto (Team, Enterprise) |
 |---|---|---|
-| **Träning** | Bara om du har sagt ja i inställningarna | Nej, som standard |
+| **Träning** | Ja, när inställningen är på. Du kan stänga av den | Nej, som standard |
 | **En chatt du raderar** | Borta ur historiken direkt, ur systemen inom 30 dagar | Inom 30 dagar, eller efter bolagets egen tid på Enterprise |
 | **Vem på jobbet kan se den** | Ingen | Kontots huvudägare kan begära ut chattar och filer |
 
-Har du sagt ja kan nya chattar, och gamla som du fortsätter i, sparas i upp till fem år utan koppling till ditt namn. Två undantag gäller även när du har sagt nej: chattar som flaggas i en säkerhetsgranskning, och chattar där du trycker på tummen upp eller ned. Då skickas chatten in som återkoppling.
+Är den på kan nya chattar, och gamla som du fortsätter i, sparas i upp till fem år utan koppling till ditt namn. Två undantag gäller även när den är av: chattar som flaggas i en säkerhetsgranskning, och chattar där du trycker på tummen upp eller ned. Då skickas chatten in som återkoppling.
 
-**Gör så här:** öppna [integritetsinställningarna](https://claude.ai/settings/data-privacy-controls) och välj själv. En inkognitochatt används aldrig för träning och hamnar inte i historiken.
+**Gör så här:** öppna [integritetsinställningarna](https://claude.ai/settings/data-privacy-controls) och välj själv. En inkognitochatt används aldrig för träning och hamnar inte i historiken. På jobbets konto följer den ändå arbetsgivarens lagring och kan komma med när bolaget tar ut data.
 
 Använder du ChatGPT finns motsvarande val bland dess inställningar för data.
 
 ## Vad får en koppling läsa och göra?
 
-En koppling har dina behörigheter. Den ser det du ser, och kan ofta göra det du kan: skicka mejl, skapa och ta bort möten, dela filer. Claude frågar innan den skickar, delar eller slänger något, utom när du har slagit på automatiskt läge.
+En koppling har dina behörigheter. Den ser det du ser, och kan ofta göra det du kan: skicka mejl, skapa och ta bort möten, dela filer. Som standard frågar Claude innan den skickar, delar eller slänger något. På betalda planer finns också ett val i rutan där du skriver, och då är det läget som avgör:
+
+- **Manual:** Claude frågar först.
+- **Auto:** Claude fortsätter utan att fråga, och en automatisk kontroll granskar de flesta stegen. Den kan missa något. Det här läget håller på att bli standard på Pro, Max, Ultra och Team, så titta efter vilket du har.
+
+En koppling som du har satt på Always allow frågar aldrig, och granskas oftast inte heller.
+
+Så håller du det i ordning:
 
 - **Koppla det projektet behöver**, inte allt som går. Koppla från det du har slutat använda, på [sidan med dina kopplingar](https://claude.ai/customize/connectors/yours).
 - **Säg gränsen i instruktionerna:** "Skriv utkast. Skicka, boka och köp aldrig något utan mitt ja."
@@ -51,7 +58,7 @@ Ja, det kan hända genom det Claude läser. Ett mejl, en webbsida eller ett doku
 Därför är det bra att begränsa vad som kan hända om det ändå går fel:
 
 - **Schemalagda uppgifter förbereder, de skickar inte.** Låt dem skriva utkast och förslag. Inget som skickar, köper eller raderar körs utan att du ser det.
-- **Ge Claude en egen mapp** på datorn, inte hela hemkatalogen.
+- **Ge Claude en egen mapp** på datorn, inte hela hemkatalogen. Filer som Claude öppnar där behandlas på Anthropics servrar, de stannar alltså inte bara hos dig.
 - **Läs vad uppgiften gjorde** de första gångerna, och efter varje ändring av den.
 
 ## Vad lägger jag aldrig in?
@@ -89,12 +96,12 @@ IMY:s vägledning om generativ AI är skriven för offentlig förvaltning men fu
 
 ---
 
-!!! info "Läget december 2026"
-    Lagringstiderna, inställningarna och kopplingarnas behörigheter är kontrollerade den 21 december 2026. Det ändras, kontrollera själv.
+!!! info "Läget januari 2027"
+    Lagringstiderna, inställningarna och kopplingarnas behörigheter är kontrollerade den 1 januari 2027. Det ändras, kontrollera själv.
 
-    - Eget konto: [hur länge chattar sparas](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data), [när de används för träning](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) och [hur du ändrar valet](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings).
-    - Jobbets konto: [träning](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [lagring](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) och [vem som äger uppgifterna](https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team).
-    - Kopplingar: [så fungerar de](https://support.claude.com/en/articles/11176164), [Google Workspace](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) och [Anthropics säkerhetsråd](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely).
+    - Eget konto: [hur länge chattar sparas](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data), [när de används för träning](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) och [hur du ändrar valet](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings). Att träningen är något man stänger av står på [prissidan](https://claude.com/pricing) ("Opt-out").
+    - Jobbets konto: [träning](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), [lagring](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data), [inkognitochattar](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) och [vem som äger uppgifterna](https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team).
+    - Kopplingar: [så fungerar de](https://support.claude.com/en/articles/11176164), [Google Workspace](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), [lägena Auto och Manual](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) och [Anthropics säkerhetsråd](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely).
     - Konton: [inloggning i Claude](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) och [GitHub om hemligheter som har hamnat i ett repo](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository).
     - [IMY: GDPR vid användning av generativ AI](https://www.imy.se/publikationer/gdpr-vid-anvandning-av-generativ-ai/) (februari 2025).
 

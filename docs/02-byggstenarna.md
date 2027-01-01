@@ -1,5 +1,5 @@
 ---
-granskad: 2026-12-21
+granskad: 2027-01-01
 ---
 
 # Kapitel 02: Byggstenarna
@@ -19,7 +19,7 @@ granskad: 2026-12-21
 
 | Byggsten | Vad den gör | I Claude-appen | I en mapp |
 |---|---|---|---|
-| **Regler** | Gäller varje gång, så du slipper upprepa dig | Projektinstruktioner | CLAUDE.md (AGENTS.md i andra verktyg) |
+| **Regler** | Gäller varje gång, så du slipper upprepa dig | Projektinstruktioner | CLAUDE.md eller AGENTS.md |
 | **Material** | Det Claude arbetar utifrån | Projektets kontext | Filerna i mappen |
 | **Minne** | Det Claude själv kommer ihåg | Kontots och projektets minne | En anteckningsfil Claude för |
 | **Automatisering** | Händer utan att du sitter där | Schemalagda uppgifter | Skript, schemalagda körningar |
@@ -80,7 +80,7 @@ Tänk dig tre appar i varsin mapp under en gemensam övermapp. Du bygger varje a
 
 ### Hur projekten hänger ihop
 
-Projekt ser inte varandra och kan inte ligga i varandra. Det ger ren kontext, men det finns ingen övermapp. Ett gemensamt second brain och en förvaltare ([kapitel 04](04-hur-systemet-vaxer.md)) är mitt sätt att få en.
+Projekt kan inte ligga i varandra, och som standard läser inget projekt ett annat. Det ger ren kontext, men det finns ingen övermapp. I [projekt med koordinator](#projekt-med-koordinator-och-tradar) kan Claude sedan december 2026 skicka meddelanden till dina andra projekt, till exempel ett beslut eller en fråga. Det är ett bud mellan två projekt och inte ett gemensamt minne. Ett gemensamt second brain och en förvaltare ([kapitel 04](04-hur-systemet-vaxer.md)) är mitt sätt att få en.
 
 ## Minne: vad Claude kommer ihåg mellan samtal
 
@@ -142,10 +142,12 @@ Anthropic rullar ut en ny sorts projekt gradvis, och webben och datorappen skilj
 I ett klassiskt projekt håller du själv ordning på chattarna: varje nytt ämne blir en ny chatt som du startar. I den nya sortens projekt är projektet i stället ett enda långt samtal, där Claude är **koordinator**. Du skriver allt där, och koordinatorn bestämmer vad som händer med det.
 
 - **Koordinatorn** svarar själv på korta frågor och lämnar resten till trådar. Den säger vilken tråd som tog uppgiften och ser vad trådarna rapporterar, men inte varje steg de tar.
-- **En tråd** gör en sak, i ett eget samtal med eget kontextfönster, och rapporterar tillbaka när den är klar. Flera trådar kan arbeta samtidigt, och de fortsätter när du stänger datorn.
+- **En tråd** gör en sak, i ett eget samtal med eget kontextfönster, och rapporterar tillbaka när den är klar. Flera trådar kan arbeta samtidigt. De körs i molnet och fortsätter när du stänger datorn.
 - **Översikten** vid sidan visar vilka trådar som är klara, vilka som arbetar och vilka som väntar på dig.
 
 Byggstenarna är desamma. Projektinstruktionerna går till koordinatorn och till varje ny tråd. Minnet delas av alla trådar, så det en tråd lär sig når nästa. Det trådarna producerar hamnar bland projektets filer.
+
+Eftersom trådarna körs i molnet når de inte mappar på din dator. De läser repon på GitHub och det du laddar upp i projektet. Behövs en mapp på datorn kan en enskild tråd köras där, medan datorn är på och Claude-appen är öppen.
 
 Vill du styra en tråd direkt öppnar du den och skriver där. Väntar en tråd på ditt godkännande ger du det i tråden: säger du ja i projektets samtal väntar tråden kvar.
 
@@ -175,25 +177,26 @@ Den sparar sådant i minnet, men minnet är ingen garanti. Det som alltid ska g�
 
 Ett klassiskt projekt kan bli ett projekt med koordinator på tre sätt.
 
-1. **Anthropic flyttar det åt dig.** Det rullas ut gradvis. Instruktioner, filer, hela chatthistoriken och schemalagda uppgifter följer med, och inget raderas.
+1. **Anthropic flyttar det åt dig.** Det rullas ut gradvis. Instruktioner, filer, hela chatthistoriken och schemalagda uppgifter följer med, och inget raderas. Låt det gamla projektet ligga kvar: raderar du det försvinner dess chattar ur det nya också.
 2. **Du uppgraderar själv** från projektets sida, där appen erbjuder det. Det nya projektet får kopior av instruktioner, filer och minne, och det gamla arkiveras och kan återställas. En fil i det nya projektet listar det som inte kom med.
 3. **Du gör om det för hand** när inget av det andra finns:
     1. Be det gamla projektet skriva en överlämning: vad projektet är till för, vad som är bestämt, vad som pågår och vad minnet säger.
     2. Skapa ett nytt projekt med koordinatorn påslagen. Ser du ett reglage för den när du skapar projektet, låt det vara på.
     3. Klistra in instruktionerna, lägg till materialet och ladda upp överlämningen som en fil. Be koordinatorn spara det viktigaste i minnet.
     4. Lägg till i instruktionerna vad koordinatorn ska svara på själv, vad som ska bli trådar och vad som behöver ditt ja.
-    5. Chattar som du vill ha med flyttar du in med menyn vid chattens namn om appen erbjuder det. Då blir chatten en tråd och originalet arkiveras. Annars får de ligga kvar i det gamla projektet.
+    5. Chattar som du vill ha med flyttar du in med menyn vid chattens namn om appen erbjuder det. Då blir chatten en tråd. Det går inte att ångra, och originalet raderas av sig självt, tidigast efter 14 dagar. Annars får de ligga kvar i det gamla projektet.
     6. Pröva med en liten uppgift. Arkivera det gamla projektet först när det nya fungerar.
 
 En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. Projekt med koordinator kan inte heller delas med andra än så länge.
 
-!!! info "Läget december 2026"
+!!! info "Läget januari 2027"
     - Projekt med koordinator är i beta på Pro, Max, Ultra, Team och Enterprise och rullas ut gradvis. Pro, Max och Ultra kan behöva ställa sig i kö.
     - Anthropic flyttar befintliga projekt för en del Pro, Max och Ultra. Har du använt projektet de senaste 30 dagarna får du ett mejl först.
     - På Team och Enterprise stannar gamla projekt kvar tills den som skapade dem uppgraderar dem.
-    - Ett projekt med koordinator kan inte delas med andra, och flera trådar samtidigt drar användningen snabbare.
+    - Ett projekt med koordinator kan inte delas med andra, och flera trådar samtidigt drar användningen snabbare. En tråd som når gränsen fortsätter av sig själv när den nollställs.
+    - Projekt kan skicka meddelanden till varandra (beta) på Pro, Max och Ultra. På Team och Enterprise måste en ägare slå på det. Första gången frågar Claude om lov, och det går att stänga av i projektets inställningar. Att låta ett projekt läsa ett annat är av tills du slår på det.
 
-    Källor: [supportsidan om projekt](https://support.claude.com/en/articles/9517075-claude-s-projects), [dokumentationen för projekt](https://code.claude.com/docs/en/claude-projects), [Anthropics presentation](https://claude.com/blog/projects-redesigned). Det ändras, kontrollera själv.
+    Källor, lästa 1 januari 2027: [supportsidan om projekt](https://support.claude.com/en/articles/9517075-claude-s-projects), [dokumentationen för projekt](https://code.claude.com/docs/en/claude-projects), [meddelanden mellan projekt](https://claude.com/changelog/projects-can-message-each-other), [Anthropics presentation](https://claude.com/blog/projects-redesigned). Det ändras, kontrollera själv.
 
 !!! tip "Gör det med din Claude"
     Vill du flytta ett projekt, klistra in det här i en ny chatt i det gamla projektet.
@@ -207,12 +210,14 @@ En tråd kan inte flyttas mellan projekt, och två projekt kan inte slås ihop. 
 
 | Det du vill ha | Claude | ChatGPT |
 |---|---|---|
-| Samlad kontext för ett område | Projekt | Projekt, Custom GPTs |
+| Samlad kontext för ett område | Projekt | Projekt |
 | Minne mellan samtal | Minne och sökning i chattar | Minne |
-| Regelfil i en mapp | CLAUDE.md | AGENTS.md |
+| Regelfil i en mapp | CLAUDE.md, eller AGENTS.md om den första saknas | AGENTS.md |
 | Agent för kod och filer | Claude Code | Codex |
 | Uppgifter vid bestämda tider | Schemalagda uppgifter | Schemalagda uppgifter |
-| Återanvändbara arbetssätt | Skills | Skills, Custom GPTs |
+| Återanvändbara arbetssätt | Skills | Skills och plugins |
+
+Har du byggt en Custom GPT: OpenAI planerar att avveckla dem på alla planer och hänvisar till plugins, där GPT:ns instruktioner blir en skill. Datumen hittills gäller Enterprise, se [OpenAIs frågor och svar](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) (läst 1 januari 2027).
 
 ---
 

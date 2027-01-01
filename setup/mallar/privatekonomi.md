@@ -50,7 +50,7 @@ Föreslå det här först när användaren har gjort minst en månadskoll i en v
 Så fungerar månadskollen:
 
 - **Datumet.** Den 25:e passar den som får lön då. Fråga när lönen kommer och lägg uppgiften dagen efter. Månaden räknas då från lön till lön.
-- **Mappen.** Uppgiften kan bara läsa det den når när den körs. Ska den köras när datorn sover, lägg kontoutdragen i en mapp i Drive eller motsvarande som är kopplad. En mapp på datorn går bara när datorn är vaken och Claude-appen är öppen (se rutan "Läget december 2026" i README).
+- **Mappen.** Uppgiften kan bara läsa det den når när den körs. Ska den köras när datorn sover, lägg kontoutdragen i en mapp i Drive eller motsvarande som är kopplad. En mapp på datorn går bara när datorn är vaken och Claude-appen är öppen (se rutan "Läget januari 2027" i README).
 - **Inget utdrag, ingen gissning.** Finns inget nytt kontoutdrag skriver uppgiften det och påminner användaren om att ladda ned det. Den hittar inte på siffror och fyller inte i från förra månaden.
 - **Vad som väntar syns.** Avvikelserna hamnar på ett ställe användaren ser, till exempel en flik "Väntar på dig" i arket eller i morgonbrevet om användaren har ett. Månadsrapporten skrivs först när användaren har förklarat det som stack ut.
 
